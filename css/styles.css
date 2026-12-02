@@ -404,8 +404,8 @@ body {
 /* Paket Bank Soal Cards */
 .paket-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
 }
 
 .paket-card {
@@ -1380,6 +1380,53 @@ table.data-table tbody tr:nth-child(even) {
   background: var(--surface-alt);
   border-left: 4px solid var(--navy);
   font-size: 13.5px;
+}
+
+.review-card-meta-foot {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.report-q-link {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.report-q-link:hover {
+  text-decoration: underline;
+  color: var(--navy);
+}
+
+.time-eval-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+.time-eval-item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  background: var(--surface-alt);
+}
+
+.time-eval-item strong {
+  color: var(--navy);
+  font-size: 14px;
+}
+
+.time-eval-item small {
+  display: block;
+  margin-top: 3px;
+  font-size: 12px;
+  color: var(--text-muted);
 }
 
 /* Kisi-kisi Cards */

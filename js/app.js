@@ -11,6 +11,9 @@
   const DATA_TWK_P3 = appNs.DATA_TWK_P3 || [];
   const DATA_TIU_P3 = appNs.DATA_TIU_P3 || [];
   const DATA_TKP_P3 = appNs.DATA_TKP_P3 || [];
+  const DATA_TWK_P4 = appNs.DATA_TWK_P4 || [];
+  const DATA_TIU_P4 = appNs.DATA_TIU_P4 || [];
+  const DATA_TKP_P4 = appNs.DATA_TKP_P4 || [];
 
   if (!REGULASI_2026 || !Figural || !DATA_TWK.length || !DATA_TIU.length || !DATA_TKP.length) {
     document.addEventListener('DOMContentLoaded', () => {
@@ -71,6 +74,20 @@
         'P3-TIU-02', 'P3-TIU-05', 'P3-TIU-17', 'P3-TIU-18', 'P3-TIU-24', 'P3-TIU-32', 'P3-TIU-33',
         'P3-TKP-23', 'P3-TKP-24', 'P3-TKP-26', 'P3-TKP-39'
       ]
+    },
+    paket4: {
+      id: 'paket4',
+      shortLabel: 'Paket 4 • Prediksi 2026',
+      label: 'Paket 4 (Prediksi SKD 2026 — Riset Bimbel & Tren FR)',
+      deskripsi: 'Bank soal prediksi 2026 hasil sintesis tren soal bimbel CPNS (studi kasus integritas/bela negara, EYD V, pecahan istimewa, pekerja berbalik nilai, penalaran induktif, tabel deret, kecukupan data, matriks 3×3, SPBE & keamanan siber).',
+      twk: DATA_TWK_P4,
+      tiu: DATA_TIU_P4,
+      tkp: DATA_TKP_P4,
+      quickIds: [
+        'P4-TWK-19', 'P4-TWK-20', 'P4-TWK-25', 'P4-TWK-27',
+        'P4-TIU-01', 'P4-TIU-02', 'P4-TIU-17', 'P4-TIU-18', 'P4-TIU-24', 'P4-TIU-32', 'P4-TIU-34',
+        'P4-TKP-23', 'P4-TKP-24', 'P4-TKP-25', 'P4-TKP-40'
+      ]
     }
   };
 
@@ -83,7 +100,10 @@
     ...DATA_TKP_P2,
     ...DATA_TWK_P3,
     ...DATA_TIU_P3,
-    ...DATA_TKP_P3
+    ...DATA_TKP_P3,
+    ...DATA_TWK_P4,
+    ...DATA_TIU_P4,
+    ...DATA_TKP_P4
   ];
   const QUESTION_MAP = Object.fromEntries(ALL_QUESTIONS.map((q) => [q.id, q]));
 
@@ -328,7 +348,14 @@
       if (stateBadge) stateBadge.textContent = isActive ? 'Dipilih' : 'Pilih';
     });
 
-    const pillClass = state.paket === 'paket2' ? 'badge badge-amber' : state.paket === 'paket3' ? 'badge badge-emerald' : 'badge badge-blue';
+    const pillClass =
+      state.paket === 'paket2'
+        ? 'badge badge-amber'
+        : state.paket === 'paket3'
+          ? 'badge badge-emerald'
+          : state.paket === 'paket4'
+            ? 'badge badge-indigo'
+            : 'badge badge-blue';
     const pillText = `Paket Aktif: ${pkg.shortLabel}`;
     const pill = document.getElementById('active-package-pill');
     if (pill) {
@@ -412,7 +439,14 @@
   }
 
   function getModeMeta(mode) {
-    const pkgTag = state.paket === 'paket2' ? 'Paket 2 HOTS' : state.paket === 'paket3' ? 'Paket 3 FR × 2026' : 'Paket 1';
+    const pkgTag =
+      state.paket === 'paket2'
+        ? 'Paket 2 HOTS'
+        : state.paket === 'paket3'
+          ? 'Paket 3 FR × 2026'
+          : state.paket === 'paket4'
+            ? 'Paket 4 Prediksi 2026'
+            : 'Paket 1';
     const mult = state.disabilitasNetra ? 1.3 : 1;
     const map = {
       full: { title: `Simulasi Full CAT SKD 2026 — ${pkgTag}`, minutes: Math.round(100 * mult), instantExplain: false },
@@ -454,6 +488,7 @@
       answers: {},
       ragu: {},
       showExplain: {},
+      catTimeSpent: { TWK: 0, TIU: 0, TKP: 0 },
       totalSeconds: meta.minutes * 60,
       remainingSeconds: meta.minutes * 60,
       startedAt: new Date().toISOString()
@@ -486,12 +521,22 @@
     const elapsedSec = Math.floor((now - state.lastTickMs) / 1000);
     if (elapsedSec <= 0) return;
 
+    const s = state.session;
+    const activeDelta = Math.min(elapsedSec, s.remainingSeconds);
+    if (!s.catTimeSpent || typeof s.catTimeSpent !== 'object') {
+      s.catTimeSpent = { TWK: 0, TIU: 0, TKP: 0 };
+    }
+    const curQ = getCurrentQuestion();
+    if (curQ && curQ.kategori && activeDelta > 0) {
+      s.catTimeSpent[curQ.kategori] = (s.catTimeSpent[curQ.kategori] || 0) + activeDelta;
+    }
+
     state.lastTickMs += elapsedSec * 1000;
-    state.session.remainingSeconds = Math.max(0, state.session.remainingSeconds - elapsedSec);
+    s.remainingSeconds = Math.max(0, s.remainingSeconds - elapsedSec);
     updateTimerDisplay();
     saveActiveSession();
 
-    if (state.session.remainingSeconds <= 0) {
+    if (s.remainingSeconds <= 0) {
       stopTimer();
       finishExam(true);
     }
@@ -832,6 +877,7 @@
       passed,
       passNotes,
       durationUsed,
+      catTimeSpent: s.catTimeSpent || { TWK: 0, TIU: 0, TKP: 0 },
       subtopics: Object.values(subtopics)
     };
   }
@@ -1041,6 +1087,36 @@
       `
         : '';
 
+    const catTargets = { TWK: 36, TIU: 60, TKP: 52 };
+    const catTimeObj = res.catTimeSpent || {};
+    const timeCardsHtml = activeCats
+      .map((cat) => {
+        const sec = catTimeObj[cat] || 0;
+        const nQ = res.counts[cat] || 1;
+        const avg = sec > 0 ? Math.round(sec / nQ) : 0;
+        const paceNote =
+          sec === 0
+            ? 'Belum tercatat (ujian diselesaikan cepat)'
+            : avg <= catTargets[cat]
+              ? `Kecepatan baik (target ≤ ${catTargets[cat]} dtk/soal)`
+              : `Cukup lambat (target ideal ≤ ${catTargets[cat]} dtk/soal)`;
+        return `
+          <div class="time-eval-item">
+            <strong>${cat}: ${formatTime(sec)}</strong>
+            <small>Rata-rata ${avg} detik/soal (${nQ} soal) • ${paceNote}</small>
+          </div>
+        `;
+      })
+      .join('');
+    const timeEvalCardHtml = activeCats.length
+      ? `
+        <div class="card">
+          <h3 style="margin-top:0;">Evaluasi Manajemen Waktu per Subtes</h3>
+          <div class="time-eval-grid">${timeCardsHtml}</div>
+        </div>
+      `
+      : '';
+
     container.innerHTML = `
       <div class="result-hero ${heroClass}">
         <div>
@@ -1061,6 +1137,8 @@
         ${renderKpi('TKP', res.scores.TKP, res.maxScores.TKP, res.mode === 'full' ? pg.tkp : null, `${res.counts.TKP} soal (bobot 1–5)`)}
         ${singleStatCard}
       </div>
+
+      ${timeEvalCardHtml}
 
       <div class="card">
         <h3 style="margin-top:0;">Analisis Capaian per Subtopik Kisi-Kisi 2026</h3>
@@ -1139,6 +1217,12 @@
         })
         .join('');
 
+      const issueTitle = encodeURIComponent(`[Koreksi Soal] ${q.id} (${q.kategori} - ${q.subtopik})`);
+      const issueBody = encodeURIComponent(
+        `ID Soal: ${q.id}\nKategori/Subtopik: ${q.kategori} / ${q.subtopik}\nCuplikan Soal: ${String(q.soal || '').slice(0, 140)}...\n\nJelaskan kendala atau usul perbaikan (typo/hitungan/kunci/bobot):`
+      );
+      const reportUrl = `https://github.com/Kurniadinur/tryoutskdskb/issues/new?title=${issueTitle}&body=${issueBody}`;
+
       items.push(`
         <article class="review-card">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
@@ -1153,6 +1237,10 @@
           ${q.visual ? `<div style="margin-bottom:12px;">${Figural.renderPromptVisual(q.visual)}</div>` : ''}
           <div>${optsHtml}</div>
           <div class="review-explain"><strong>Pembahasan:</strong> ${escHtml(q.pembahasan)}</div>
+          <div class="review-card-meta-foot">
+            <span>Kode Soal: <code>${escHtml(q.id)}</code></span>
+            <a class="report-q-link" href="${reportUrl}" target="_blank" rel="noopener noreferrer">Laporkan / Usul Koreksi →</a>
+          </div>
         </article>
       `);
     });
