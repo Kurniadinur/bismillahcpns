@@ -8,6 +8,9 @@
   const DATA_TWK_P2 = appNs.DATA_TWK_P2 || [];
   const DATA_TIU_P2 = appNs.DATA_TIU_P2 || [];
   const DATA_TKP_P2 = appNs.DATA_TKP_P2 || [];
+  const DATA_TWK_P3 = appNs.DATA_TWK_P3 || [];
+  const DATA_TIU_P3 = appNs.DATA_TIU_P3 || [];
+  const DATA_TKP_P3 = appNs.DATA_TKP_P3 || [];
 
   if (!REGULASI_2026 || !Figural || !DATA_TWK.length || !DATA_TIU.length || !DATA_TKP.length) {
     document.addEventListener('DOMContentLoaded', () => {
@@ -54,6 +57,20 @@
         'P2-TIU-02', 'P2-TIU-06', 'P2-TIU-13', 'P2-TIU-17', 'P2-TIU-19', 'P2-TIU-32', 'P2-TIU-33',
         'P2-TKP-01', 'P2-TKP-26', 'P2-TKP-31', 'P2-TKP-39'
       ]
+    },
+    paket3: {
+      id: 'paket3',
+      shortLabel: 'Paket 3 • FR Tahun Lalu × 2026',
+      label: 'Paket 3 (Referensi FR Tahun Lalu × Kisi 2026)',
+      deskripsi: 'Disusun dari pola soal FR CPNS 2023–2024 yang masih masuk kisi-kisi 2026 (penulisan gelar, peneliti bela negara, debit/bruto, silogisme) dipadukan dengan Penalaran Induktif, Tabel Deret & Matriks 3×3.',
+      twk: DATA_TWK_P3,
+      tiu: DATA_TIU_P3,
+      tkp: DATA_TKP_P3,
+      quickIds: [
+        'P3-TWK-19', 'P3-TWK-21', 'P3-TWK-25', 'P3-TWK-26',
+        'P3-TIU-02', 'P3-TIU-05', 'P3-TIU-17', 'P3-TIU-18', 'P3-TIU-24', 'P3-TIU-32', 'P3-TIU-33',
+        'P3-TKP-23', 'P3-TKP-24', 'P3-TKP-26', 'P3-TKP-39'
+      ]
     }
   };
 
@@ -63,7 +80,10 @@
     ...DATA_TKP,
     ...DATA_TWK_P2,
     ...DATA_TIU_P2,
-    ...DATA_TKP_P2
+    ...DATA_TKP_P2,
+    ...DATA_TWK_P3,
+    ...DATA_TIU_P3,
+    ...DATA_TKP_P3
   ];
   const QUESTION_MAP = Object.fromEntries(ALL_QUESTIONS.map((q) => [q.id, q]));
 
@@ -278,7 +298,7 @@
     const pill = document.getElementById('active-package-pill');
     if (pill) {
       pill.textContent = `Paket Aktif: ${pkg.shortLabel}`;
-      pill.className = state.paket === 'paket2' ? 'badge badge-amber' : 'badge badge-blue';
+      pill.className = state.paket === 'paket2' ? 'badge badge-amber' : state.paket === 'paket3' ? 'badge badge-emerald' : 'badge badge-blue';
     }
 
     const info = REGULASI_2026.jalur[state.jalur];
@@ -352,7 +372,7 @@
   }
 
   function getModeMeta(mode) {
-    const pkgTag = state.paket === 'paket2' ? 'Paket 2 HOTS' : 'Paket 1';
+    const pkgTag = state.paket === 'paket2' ? 'Paket 2 HOTS' : state.paket === 'paket3' ? 'Paket 3 FR × 2026' : 'Paket 1';
     const mult = state.disabilitasNetra ? 1.3 : 1;
     const map = {
       full: { title: `Simulasi Full CAT SKD 2026 — ${pkgTag}`, minutes: Math.round(100 * mult), instantExplain: false },
