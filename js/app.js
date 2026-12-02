@@ -466,6 +466,14 @@
 
   function startExamUI() {
     const s = state.session;
+    if (!s || !Array.isArray(s.questionIds) || s.questionIds.length === 0) return;
+    if (typeof s.currentIndex !== 'number' || s.currentIndex < 0 || s.currentIndex >= s.questionIds.length) {
+      s.currentIndex = 0;
+    }
+    if (s.remainingSeconds <= 0) {
+      finishExam(true);
+      return;
+    }
     const jalurInfo = REGULASI_2026.jalur[s.jalur] || REGULASI_2026.jalur.umum;
     const namePrefix = s.participantName ? `${s.participantName} • ` : '';
     document.getElementById('exam-title').textContent = s.title;
@@ -1200,23 +1208,171 @@
     if (btnKisiHome) btnKisiHome.addEventListener('click', () => switchView('home'));
   }
 
+  function buildTransferBundle() {
+    if (state.currentView === 'exam' && state.session) {
+      syncTimerDelta();
+      saveActiveSession();
+    }
+    return {
+      type: 'skd2026_transfer_v1',
+      exportedAt: new Date().toISOString(),
+      profile: loadProfile(),
+      activeSession: state.session || loadActiveSession() || null,
+      history: loadHistory()
+    };
+  }
+
+  function encodeTransferCode(bundle) {
+    const json = JSON.stringify(bundle);
+    const bytes = new TextEncoder().encode(json);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) {
+      bin += String.fromCharCode(bytes[i]);
+    }
+    return 'SKD26:' + btoa(bin);
+  }
+
+  function decodeTransferCode(raw) {
+    const cleaned = String(raw || '').trim();
+    const prefixIdx = cleaned.indexOf('SKD26:');
+    if (prefixIdx < 0) {
+      throw new Error('Format kode tidak valid');
+    }
+    const b64 = cleaned.slice(prefixIdx + 6).replace(/\s+/g, '');
+    const bin = atob(b64);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) {
+      bytes[i] = bin.charCodeAt(i);
+    }
+    return JSON.parse(new TextDecoder().decode(bytes));
+  }
+
+  function applyTransferPayload(parsed) {
+    let incomingHistory = [];
+    let incomingSession = null;
+    let incomingProfile = null;
+
+    if (Array.isArray(parsed)) {
+      incomingHistory = parsed;
+    } else if (parsed && parsed.type === 'skd2026_transfer_v1') {
+      incomingHistory = Array.isArray(parsed.history) ? parsed.history : [];
+      incomingSession = parsed.activeSession || null;
+      incomingProfile = parsed.profile || null;
+    } else {
+      throw new Error('Format backup tidak dikenali');
+    }
+
+    const validHistory = incomingHistory.filter(
+      (item) => item && item.id && Array.isArray(item.questionIds) && item.scores
+    );
+
+    const currentHistory = loadHistory();
+    const existingIds = new Set(currentHistory.map((c) => c.id));
+    const addedHistoryCount = validHistory.filter((v) => !existingIds.has(v.id)).length;
+    const mergedHistory = [...validHistory.filter((v) => !existingIds.has(v.id)), ...currentHistory].sort(
+      (a, b) => new Date(b.finishedAt) - new Date(a.finishedAt)
+    );
+    saveHistory(mergedHistory);
+
+    if (incomingProfile && typeof incomingProfile === 'object') {
+      if (typeof incomingProfile.participantName === 'string') state.participantName = incomingProfile.participantName;
+      if (incomingProfile.paket && PACKAGES[incomingProfile.paket]) state.paket = incomingProfile.paket;
+      if (incomingProfile.jalur && REGULASI_2026.jalur[incomingProfile.jalur]) state.jalur = incomingProfile.jalur;
+      if (typeof incomingProfile.shuffle === 'boolean') state.shuffle = incomingProfile.shuffle;
+      if (typeof incomingProfile.disabilitasNetra === 'boolean') state.disabilitasNetra = incomingProfile.disabilitasNetra;
+      saveProfile();
+      applySavedProfileToInputs();
+      updateConfigState();
+    }
+
+    let restoredSession = false;
+    if (incomingSession && Array.isArray(incomingSession.questionIds) && incomingSession.questionIds.length > 0) {
+      const existingActive = state.session || loadActiveSession();
+      let allowOverwrite = true;
+      if (existingActive && existingActive.id !== incomingSession.id) {
+        const curAns = Object.values(existingActive.answers || {}).filter((v) => v !== null && v !== undefined).length;
+        if (curAns > 0) {
+          allowOverwrite = window.confirm(
+            `Perangkat ini juga memiliki sesi ujian aktif (${existingActive.title}, ${curAns} soal terjawab). Ganti dengan sesi dari perangkat lain?`
+          );
+        }
+      }
+      if (allowOverwrite) {
+        try {
+          localStorage.setItem(STORAGE_ACTIVE, JSON.stringify(incomingSession));
+          restoredSession = true;
+        } catch {
+          showToast('Penyimpanan browser penuh, sesi aktif gagal disimpan. Hapus sebagian riwayat atau gunakan mode incognito normal.');
+        }
+      }
+    }
+
+    closeTransferModal();
+    if (state.currentView === 'history') renderHistoryView();
+    if (state.currentView === 'home') renderResumeBanner();
+
+    if (restoredSession) {
+      const ansCount = Object.values(incomingSession.answers || {}).filter((v) => v !== null && v !== undefined).length;
+      if (state.currentView !== 'exam') {
+        const goNow = window.confirm(
+          `Data berhasil dipulihkan (+${addedHistoryCount} riwayat baru & sesi ujian "${incomingSession.title}", ${ansCount} soal terjawab). Langsung lanjutkan ujian sekarang?`
+        );
+        if (goNow) {
+          state.session = incomingSession;
+          state.navFilter = 'ALL';
+          startExamUI();
+          return;
+        }
+      } else {
+        state.session = incomingSession;
+        state.navFilter = 'ALL';
+        startExamUI();
+      }
+    }
+
+    showToast(`Data berhasil dipulihkan (+${addedHistoryCount} riwayat${restoredSession ? ' + sesi aktif' : ''}).`);
+  }
+
+  function openTransferModal() {
+    const bundle = buildTransferBundle();
+    const histCount = (bundle.history || []).length;
+    const ses = bundle.activeSession;
+    const sesDesc = ses
+      ? `1 sesi ujian aktif (${ses.title}, sisa ${formatTime(ses.remainingSeconds)})`
+      : 'tidak ada sesi ujian aktif';
+    document.getElementById('transfer-summary-desc').textContent =
+      `Data perangkat ini yang siap dibawa: ${sesDesc} dan ${histCount} riwayat skor.`;
+    document.getElementById('input-transfer-code').value = '';
+    document.getElementById('transfer-modal').classList.remove('hidden');
+  }
+
+  function closeTransferModal() {
+    document.getElementById('transfer-modal').classList.add('hidden');
+  }
+
   function bindHistoryBackupControls(history) {
     const fileInput = document.getElementById('input-import-history');
     const btnImport = document.getElementById('btn-import-history');
     const btnExport = document.getElementById('btn-export-history');
+    const btnTransfer = document.getElementById('btn-history-transfer');
+
+    if (btnTransfer) {
+      btnTransfer.addEventListener('click', openTransferModal);
+    }
 
     if (btnExport) {
       btnExport.addEventListener('click', () => {
-        const blob = new Blob([JSON.stringify(history, null, 2)], { type: 'application/json;charset=utf-8' });
+        const bundle = buildTransferBundle();
+        const blob = new Blob([JSON.stringify(bundle, null, 2)], { type: 'application/json;charset=utf-8' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = `backup-riwayat-skd-2026.json`;
+        a.download = 'backup-lengkap-skd-2026.json';
         document.body.appendChild(a);
         a.click();
         a.remove();
         URL.revokeObjectURL(url);
-        showToast('Backup riwayat (.json) berhasil diunduh.');
+        showToast('Backup lengkap (.json) berhasil diunduh.');
       });
     }
 
@@ -1228,16 +1384,8 @@
         const reader = new FileReader();
         reader.onload = () => {
           try {
-            const parsed = JSON.parse(String(reader.result || '[]'));
-            if (!Array.isArray(parsed)) throw new Error('Format tidak valid');
-            const valid = parsed.filter((item) => item && item.id && Array.isArray(item.questionIds) && item.scores);
-            const current = loadHistory();
-            const existingIds = new Set(current.map((c) => c.id));
-            const merged = [...valid.filter((v) => !existingIds.has(v.id)), ...current]
-              .sort((a, b) => new Date(b.finishedAt) - new Date(a.finishedAt));
-            saveHistory(merged);
-            renderHistoryView();
-            showToast(`Berhasil memulihkan ${valid.length} riwayat.`);
+            const parsed = JSON.parse(String(reader.result || '{}'));
+            applyTransferPayload(parsed);
           } catch {
             showToast('File backup tidak valid. Pilih file .json hasil ekspor aplikasi ini.');
           }
@@ -1258,6 +1406,7 @@
           <p style="color:#475569;">Belum ada riwayat pengerjaan tryout. Mulai simulasi atau latihan soal dari halaman Beranda, atau pulihkan file backup jika sudah pernah ekspor.</p>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button class="btn btn-primary" id="btn-hist-home">Mulai Tryout Sekarang</button>
+            <button class="btn btn-outline" id="btn-history-transfer">Pindah Perangkat (Kode / File)</button>
             <button class="btn btn-outline" id="btn-import-history">Impor Backup (.json)</button>
             <input type="file" id="input-import-history" accept=".json,application/json" class="hidden" />
           </div>
@@ -1298,8 +1447,9 @@
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;">
           <h2 style="margin:0;">Riwayat Nilai & Pembahasan</h2>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="btn btn-outline" id="btn-export-history">Ekspor Backup (.json)</button>
-            <button class="btn btn-outline" id="btn-import-history">Impor Backup</button>
+            <button class="btn btn-primary" id="btn-history-transfer">Pindah Perangkat</button>
+            <button class="btn btn-outline" id="btn-export-history">Ekspor (.json)</button>
+            <button class="btn btn-outline" id="btn-import-history">Impor (.json)</button>
             <button class="btn btn-outline" id="btn-clear-history">Hapus Semua</button>
             <input type="file" id="input-import-history" accept=".json,application/json" class="hidden" />
           </div>
@@ -1456,10 +1606,89 @@
     document.getElementById('modal-cancel').addEventListener('click', closeFinishModal);
     document.getElementById('modal-confirm').addEventListener('click', () => finishExam(false));
 
+    const btnHomeTransfer = document.getElementById('btn-home-transfer');
+    if (btnHomeTransfer) btnHomeTransfer.addEventListener('click', openTransferModal);
+    const btnExamTransfer = document.getElementById('btn-exam-transfer');
+    if (btnExamTransfer) btnExamTransfer.addEventListener('click', openTransferModal);
+    document.getElementById('btn-transfer-close').addEventListener('click', closeTransferModal);
+
+    document.getElementById('btn-transfer-copy-code').addEventListener('click', () => {
+      const code = encodeTransferCode(buildTransferBundle());
+      const box = document.getElementById('input-transfer-code');
+      const fallbackShow = () => {
+        if (box) {
+          box.value = code;
+          box.focus();
+          box.select();
+        }
+        showToast('Salin teks kode di kotak bawah secara manual (Ctrl+C / tekan lama).');
+      };
+      const okMsg =
+        code.length > 35000
+          ? `Kode disalin (${code.length} karakter). Karena sangat panjang, disarankan juga pakai "Unduh File Lengkap (.json)" agar tidak terpotong di chat.`
+          : 'Kode Pindah berhasil disalin! Tempelkan di perangkat lain.';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(
+          () => showToast(okMsg),
+          fallbackShow
+        );
+      } else {
+        fallbackShow();
+      }
+    });
+
+    document.getElementById('btn-transfer-download').addEventListener('click', () => {
+      const bundle = buildTransferBundle();
+      const blob = new Blob([JSON.stringify(bundle, null, 2)], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'pindah-perangkat-skd-2026.json';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast('File Pindah Perangkat (.json) berhasil diunduh.');
+    });
+
+    document.getElementById('btn-transfer-restore-code').addEventListener('click', () => {
+      const raw = document.getElementById('input-transfer-code').value;
+      try {
+        const parsed = decodeTransferCode(raw);
+        applyTransferPayload(parsed);
+      } catch {
+        showToast('Kode Pindah tidak valid. Pastikan seluruh kode SKD26:... tersalin utuh.');
+      }
+    });
+
+    const transferFileInput = document.getElementById('input-transfer-file');
+    document.getElementById('btn-transfer-import-file').addEventListener('click', () => {
+      transferFileInput.value = '';
+      transferFileInput.click();
+    });
+    transferFileInput.addEventListener('change', () => {
+      const file = transferFileInput.files && transferFileInput.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || '{}'));
+          applyTransferPayload(parsed);
+        } catch {
+          showToast('File .json tidak valid atau rusak.');
+        }
+      };
+      reader.readAsText(file);
+    });
+
     document.addEventListener('keydown', (e) => {
-      const modalOpen = !document.getElementById('confirm-modal').classList.contains('hidden');
-      if (modalOpen) {
-        if (e.key === 'Escape') closeFinishModal();
+      const confirmOpen = !document.getElementById('confirm-modal').classList.contains('hidden');
+      const transferOpen = !document.getElementById('transfer-modal').classList.contains('hidden');
+      if (confirmOpen || transferOpen) {
+        if (e.key === 'Escape') {
+          if (confirmOpen) closeFinishModal();
+          if (transferOpen) closeTransferModal();
+        }
         return;
       }
       if (state.currentView !== 'exam' || !state.session) return;

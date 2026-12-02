@@ -83,6 +83,11 @@
               <input type="checkbox" id="check-netra" />
               <span>Penyesuaian waktu Disabilitas Sensorik Netra (130 menit pada Simulasi Penuh)</span>
             </label>
+
+            <div style="margin-top:14px;padding-top:12px;border-top:1px solid #e2e8f0;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:12.5px;color:#475569;">Mau lanjut di HP / laptop lain?</span>
+              <button type="button" id="btn-home-transfer" class="btn btn-outline" style="padding:7px 12px;font-size:13px;">Pindah Perangkat</button>
+            </div>
           </div>
         </div>
 
@@ -243,6 +248,10 @@
               <span><i class="dot dot-empty"></i> Kosong</span>
               <span><i class="dot dot-current"></i> Aktif</span>
             </div>
+
+            <button type="button" id="btn-exam-transfer" class="btn btn-outline btn-block" style="margin-top:12px;font-size:13px;">
+              Simpan &amp; Pindah Perangkat
+            </button>
           </div>
         </aside>
       </div>
@@ -315,6 +324,38 @@
       <div class="modal-actions">
         <button id="modal-cancel" class="btn btn-outline">Lanjutkan Mengerjakan</button>
         <button id="modal-confirm" class="btn btn-danger">Ya, Akhiri Sekarang</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Pindah Perangkat -->
+  <div id="transfer-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="transfer-modal-title">
+    <div class="modal-box modal-box-wide">
+      <h3 id="transfer-modal-title">Pindah Perangkat (Sesi Ujian &amp; Riwayat)</h3>
+      <p id="transfer-summary-desc"></p>
+
+      <div class="transfer-section">
+        <h4>1. Bawa Data dari Perangkat Ini</h4>
+        <p>Salin Kode Pindah (bisa langsung ditempel ke chat WhatsApp) atau unduh file backup lengkap untuk dibuka di HP/laptop lain.</p>
+        <div class="transfer-btn-row">
+          <button type="button" id="btn-transfer-copy-code" class="btn btn-primary">Salin Kode Pindah</button>
+          <button type="button" id="btn-transfer-download" class="btn btn-outline">Unduh File Lengkap (.json)</button>
+        </div>
+      </div>
+
+      <div class="transfer-section">
+        <h4>2. Pulihkan Data dari Perangkat Lain</h4>
+        <p>Tempel Kode Pindah (diawali <code>SKD26:...</code>) di bawah ini atau pilih file <code>.json</code> dari perangkat sebelumnya.</p>
+        <textarea id="input-transfer-code" class="transfer-textarea" placeholder="Tempel kode SKD26:... di sini"></textarea>
+        <div class="transfer-btn-row">
+          <button type="button" id="btn-transfer-restore-code" class="btn btn-secondary">Pulihkan dari Kode</button>
+          <button type="button" id="btn-transfer-import-file" class="btn btn-outline">Pilih File (.json)</button>
+          <input type="file" id="input-transfer-file" accept=".json,application/json" class="hidden" />
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" id="btn-transfer-close" class="btn btn-outline">Tutup</button>
       </div>
     </div>
   </div>
