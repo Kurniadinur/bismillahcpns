@@ -94,6 +94,7 @@
     jalur: 'umum',
     shuffle: false,
     disabilitasNetra: false,
+    fontSize: 'md',
     session: null,
     timerId: null,
     lastTickMs: 0,
@@ -113,9 +114,10 @@
 
   function formatTime(totalSeconds) {
     const s = Math.max(0, Math.floor(totalSeconds));
-    const mins = Math.floor(s / 60);
+    const hrs = Math.floor(s / 3600);
+    const mins = Math.floor((s % 3600) / 60);
     const secs = s % 60;
-    return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    return `${String(hrs).padStart(2, '0')}:${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
   }
 
   function catBadgeClass(cat) {
@@ -161,11 +163,33 @@
           paket: state.paket,
           jalur: state.jalur,
           shuffle: state.shuffle,
-          disabilitasNetra: state.disabilitasNetra
+          disabilitasNetra: state.disabilitasNetra,
+          fontSize: state.fontSize
         })
       );
     } catch {
       // ignore
+    }
+  }
+
+  function applyQuestionFontSize(size) {
+    const allowed = ['sm', 'md', 'lg'];
+    const nextSize = allowed.includes(size) ? size : 'md';
+    state.fontSize = nextSize;
+
+    const qBody = document.getElementById('question-body');
+    if (qBody) {
+      qBody.classList.remove('font-sm', 'font-md', 'font-lg');
+      qBody.classList.add(`font-${nextSize}`);
+    }
+
+    const controls = document.getElementById('font-size-controls');
+    if (controls) {
+      controls.querySelectorAll('.font-btn').forEach((btn) => {
+        const isActive = btn.dataset.fontSize === nextSize;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
     }
   }
 
@@ -276,6 +300,7 @@
     if (selectJalur && prof.jalur && REGULASI_2026.jalur[prof.jalur]) selectJalur.value = prof.jalur;
     if (checkShuffle && typeof prof.shuffle === 'boolean') checkShuffle.checked = prof.shuffle;
     if (checkNetra && typeof prof.disabilitasNetra === 'boolean') checkNetra.checked = prof.disabilitasNetra;
+    applyQuestionFontSize(prof.fontSize || 'md');
   }
 
   function updateConfigState() {
@@ -515,11 +540,13 @@
     const selected = s.answers[q.id];
     const isRagu = !!s.ragu[q.id];
 
-    document.getElementById('q-number-badge').textContent = `Soal ${idx + 1} dari ${total}`;
+    document.getElementById('q-number-badge').textContent = `Soal No. ${idx + 1} dari ${total}`;
     const catBadge = document.getElementById('q-cat-badge');
     catBadge.textContent = q.kategori;
     catBadge.className = `badge ${catBadgeClass(q.kategori)}`;
-    document.getElementById('q-subtopic-badge').textContent = q.subtopik;
+    const subtopicBadge = document.getElementById('q-subtopic-badge');
+    subtopicBadge.textContent = q.subtopik;
+    subtopicBadge.classList.toggle('hidden', !s.instantExplain);
 
     document.getElementById('q-flag-status').classList.toggle('hidden', !isRagu);
     const btnRagu = document.getElementById('btn-ragu');
@@ -541,14 +568,18 @@
         if (isVisualOptions) {
           return `
             <button type="button" class="option-item option-visual-card ${isSel ? 'selected' : ''}" data-opt-index="${i}">
-              <span class="opt-letter">${LETTERS[i]}</span>
+              <div style="display:flex;align-items:center;gap:6px;">
+                <span class="opt-radio"></span>
+                <span class="opt-letter">${LETTERS[i]}.</span>
+              </div>
               <div>${Figural.renderCellSvg(q.opsiVisual[i], 88)}</div>
             </button>
           `;
         }
         return `
           <button type="button" class="option-item ${isSel ? 'selected' : ''}" data-opt-index="${i}">
-            <span class="opt-letter">${LETTERS[i]}</span>
+            <span class="opt-radio"></span>
+            <span class="opt-letter">${LETTERS[i]}.</span>
             <span class="opt-text">${escHtml(label)}</span>
           </button>
         `;
@@ -592,10 +623,12 @@
     document.getElementById('btn-prev').disabled = idx === 0;
     document.getElementById('btn-clear').disabled = selected === undefined || selected === null;
     const nextBtn = document.getElementById('btn-save-next');
-    nextBtn.textContent = idx === total - 1 ? 'Simpan & Cek Ringkasan →' : 'Simpan & Lanjutkan →';
+    nextBtn.textContent = idx === total - 1 ? 'Simpan & Selesai Ujian' : 'Simpan dan Lanjutkan';
 
     const answeredCount = Object.values(s.answers).filter((v) => v !== null && v !== undefined).length;
     document.getElementById('exam-answered-count').textContent = String(answeredCount);
+    const unansEl = document.getElementById('exam-unanswered-count');
+    if (unansEl) unansEl.textContent = String(Math.max(0, total - answeredCount));
   }
 
   function renderNavigator() {
@@ -1280,6 +1313,7 @@
       if (incomingProfile.jalur && REGULASI_2026.jalur[incomingProfile.jalur]) state.jalur = incomingProfile.jalur;
       if (typeof incomingProfile.shuffle === 'boolean') state.shuffle = incomingProfile.shuffle;
       if (typeof incomingProfile.disabilitasNetra === 'boolean') state.disabilitasNetra = incomingProfile.disabilitasNetra;
+      if (incomingProfile.fontSize) applyQuestionFontSize(incomingProfile.fontSize);
       saveProfile();
       applySavedProfileToInputs();
       updateConfigState();
@@ -1545,6 +1579,16 @@
       });
     }
 
+    const fontSizeControls = document.getElementById('font-size-controls');
+    if (fontSizeControls) {
+      fontSizeControls.addEventListener('click', (e) => {
+        const btn = e.target.closest('.font-btn');
+        if (!btn) return;
+        applyQuestionFontSize(btn.dataset.fontSize);
+        saveProfile();
+      });
+    }
+
     document.getElementById('btn-prev').addEventListener('click', () => {
       if (!state.session || state.session.currentIndex <= 0) return;
       state.session.currentIndex -= 1;
@@ -1565,6 +1609,29 @@
         openFinishModal();
       }
     });
+
+    const btnSkip = document.getElementById('btn-skip');
+    if (btnSkip) {
+      btnSkip.addEventListener('click', () => {
+        const s = state.session;
+        if (!s) return;
+        if (s.currentIndex < s.questionIds.length - 1) {
+          s.currentIndex += 1;
+        } else {
+          const firstEmpty = s.questionIds.findIndex((id) => s.answers[id] === undefined || s.answers[id] === null);
+          if (firstEmpty >= 0) {
+            s.currentIndex = firstEmpty;
+            showToast(`Melompat ke soal belum terjawab (No. ${firstEmpty + 1}).`);
+          } else {
+            openFinishModal();
+            return;
+          }
+        }
+        saveActiveSession();
+        renderCurrentQuestion();
+        renderNavigator();
+      });
+    }
 
     document.getElementById('btn-ragu').addEventListener('click', () => {
       const s = state.session;
