@@ -37,71 +37,100 @@
 
         <div class="portal-header-strip">
           <div>
-            <h1>Portal Simulasi Exam Browser CAT SKD 2026</h1>
-            <p>
-              330 soal HOTS (3 paket penuh × 110 soal: 30 TWK, 35 TIU, 45 TKP) mencakup Empat Konsensus Kebangsaan,
-              Bahasa Indonesia, Penalaran Induktif, Deret Angka Bentuk Tabel, Kecukupan Data, Matriks 3×3, dan Adaptasi TIK.
-            </p>
+            <h1>Simulasi CAT SKD CPNS 2026</h1>
+            <p>3 paket lengkap × 110 soal mengacu KepmenPANRB Nomor 674 Tahun 2026.</p>
           </div>
           <div class="portal-mini-stats">
-            <div class="stat-chip"><strong>330</strong><span>Bank Soal</span></div>
-            <div class="stat-chip"><strong>3 Paket</strong><span>Full CAT 110</span></div>
-            <div class="stat-chip"><strong>100 mnt</strong><span>Durasi Umum</span></div>
+            <div class="stat-chip"><strong>330</strong><span>Total Soal</span></div>
+            <div class="stat-chip"><strong>100 mnt</strong><span>Durasi CAT</span></div>
             <div class="stat-chip"><strong>550</strong><span>Skor Maks</span></div>
           </div>
         </div>
 
-        <div class="portal-grid">
-          <!-- Kiri: Data Peserta & Pengaturan -->
+        <div class="portal-flow">
+          <!-- Kontainer 1: Data Peserta & Pengaturan (Opsional) -->
           <div class="panel-box">
-            <div class="panel-title-bar">
-              <span>Data Peserta &amp; Pengaturan Sesi</span>
+            <div class="panel-title-bar panel-title-bar-light">
+              <span class="step-heading">Data Peserta &amp; Pengaturan</span>
+              <span class="step-note">Opsional • Tersimpan otomatis</span>
             </div>
             <div class="panel-body">
-              <label class="field-label" for="input-participant-name">Nama Peserta (Opsional)</label>
-              <input type="text" id="input-participant-name" class="text-input" placeholder="Misal: Budi Santoso" maxlength="60" />
+              <div class="config-two-col">
+                <div>
+                  <label class="field-label" for="input-participant-name">Nama Peserta (Opsional)</label>
+                  <input type="text" id="input-participant-name" class="text-input" placeholder="Misal: Budi Santoso" maxlength="60" />
+                </div>
+                <div>
+                  <label class="field-label" for="select-jalur">Jalur Formasi (Passing Grade)</label>
+                  <select id="select-jalur" class="select-input">
+                    <option value="umum">Kebutuhan Umum (TWK ≥ 65, TIU ≥ 80, TKP ≥ 166)</option>
+                    <option value="cumlaude">Cum Laude &amp; Diaspora (Total ≥ 311, TIU ≥ 85)</option>
+                    <option value="disabilitas">Disabilitas &amp; Putra/Putri Papua (Total ≥ 286, TIU ≥ 60)</option>
+                  </select>
+                  <p id="jalur-desc" class="field-hint hidden"></p>
+                </div>
+              </div>
 
-              <label class="field-label" for="select-paket">Paket Bank Soal</label>
-              <select id="select-paket" class="select-input">
-                <option value="paket1">Paket 1 — Standar CAT SKD 2026 (110 Soal)</option>
-                <option value="paket2">Paket 2 — HOTS Intensif Ala Bimbel (110 Soal)</option>
-                <option value="paket3">Paket 3 — Referensi FR Tahun Lalu × Kisi 2026 (110 Soal)</option>
-              </select>
-              <p id="paket-desc" class="field-hint"></p>
-
-              <label class="field-label" for="select-jalur">Jalur Formasi (Nilai Ambang Batas)</label>
-              <select id="select-jalur" class="select-input">
-                <option value="umum">Kebutuhan Umum (TWK ≥ 65, TIU ≥ 80, TKP ≥ 166)</option>
-                <option value="cumlaude">Cum Laude &amp; Diaspora (Total ≥ 311, TIU ≥ 85)</option>
-                <option value="disabilitas">Disabilitas &amp; Putra/Putri Papua (Total ≥ 286, TIU ≥ 60)</option>
-              </select>
-              <p id="jalur-desc" class="field-hint"></p>
-
-              <label class="checkbox-row" style="margin-bottom:8px;">
-                <input type="checkbox" id="check-shuffle" />
-                <span>Acak urutan soal dalam tiap subtes (TWK → TIU → TKP tetap berurutan)</span>
-              </label>
-
-              <label class="checkbox-row">
-                <input type="checkbox" id="check-netra" />
-                <span>Penyesuaian waktu Disabilitas Sensorik Netra (130 menit Simulasi Penuh)</span>
-              </label>
-
-              <div style="margin-top:14px;padding-top:12px;border-top:1px solid #cbd5e1;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-                <span style="font-size:12px;color:#475569;">Pindah / pulihkan data antarperangkat:</span>
-                <button type="button" id="btn-home-transfer" class="btn btn-outline" style="padding:6px 11px;font-size:12.5px;">Pindah Perangkat</button>
+              <div class="config-options-bar">
+                <div class="config-checkboxes">
+                  <label class="checkbox-row">
+                    <input type="checkbox" id="check-shuffle" />
+                    <span>Acak urutan soal</span>
+                  </label>
+                  <label class="checkbox-row">
+                    <input type="checkbox" id="check-netra" />
+                    <span>Disabilitas Netra (130 menit)</span>
+                  </label>
+                </div>
+                <button type="button" id="btn-home-transfer" class="btn btn-outline btn-sm-action">Pindah Perangkat</button>
               </div>
             </div>
           </div>
 
-          <!-- Kanan: Pilihan Mode Ujian -->
-          <div class="panel-box">
-            <div class="panel-title-bar panel-title-bar-light">
-              <span>Pilih Mode Pelaksanaan Ujian</span>
+          <!-- Kontainer 2: Pilih Paket Bank Soal & Mulai Simulasi Ujian CAT (Satu Kontainer Utama) -->
+          <div class="panel-box panel-box-main">
+            <div class="panel-title-bar">
+              <span class="step-heading">Tryout CAT SKD 2026 — Pilih Paket &amp; Mulai</span>
               <span id="active-package-pill" class="badge badge-blue">Paket Aktif: Paket 1</span>
             </div>
             <div class="panel-body">
-              <div class="mode-list">
+              <select id="select-paket" class="hidden" aria-hidden="true">
+                <option value="paket1">Paket 1 — Standar CAT SKD 2026 (110 Soal)</option>
+                <option value="paket2">Paket 2 — HOTS Intensif Ala Bimbel (110 Soal)</option>
+                <option value="paket3">Paket 3 — Referensi FR Tahun Lalu × Kisi 2026 (110 Soal)</option>
+              </select>
+
+              <div class="paket-grid" id="paket-card-grid" role="group" aria-label="Pilih Paket Bank Soal">
+                <button type="button" class="paket-card active" data-select-paket="paket1" aria-pressed="true">
+                  <div class="paket-card-top">
+                    <span class="badge badge-blue">Standar 2026</span>
+                    <span class="paket-pick-state">Dipilih</span>
+                  </div>
+                  <h3>Paket 1 — Standar CAT</h3>
+                  <p>Mengacu langsung pada kisi-kisi resmi 2026.</p>
+                </button>
+
+                <button type="button" class="paket-card" data-select-paket="paket2" aria-pressed="false">
+                  <div class="paket-card-top">
+                    <span class="badge badge-amber">HOTS</span>
+                    <span class="paket-pick-state">Pilih</span>
+                  </div>
+                  <h3>Paket 2 — HOTS Intensif</h3>
+                  <p>Penalaran analitis mendalam &amp; TKP tingkat lanjut.</p>
+                </button>
+
+                <button type="button" class="paket-card" data-select-paket="paket3" aria-pressed="false">
+                  <div class="paket-card-top">
+                    <span class="badge badge-emerald">Adaptasi FR</span>
+                    <span class="paket-pick-state">Pilih</span>
+                  </div>
+                  <h3>Paket 3 — FR × 2026</h3>
+                  <p>Adaptasi pola FR tahun lalu dengan kisi 2026.</p>
+                </button>
+              </div>
+              <p id="paket-desc" class="field-hint hidden"></p>
+
+              <div class="simulasi-launch-divider">
                 <article class="mode-row-card mode-featured">
                   <div class="mode-row-info">
                     <div class="mode-row-meta">
@@ -109,66 +138,77 @@
                       <span class="mode-meta">110 Soal • <span id="full-duration-label">100</span> Menit</span>
                     </div>
                     <h3>Simulasi Penuh CAT SKD 2026</h3>
-                    <p>30 TWK + 35 TIU + 45 TKP lengkap dengan perhitungan kelulusan ambang batas dan analisis subtopik.</p>
+                    <p>30 TWK + 35 TIU + 45 TKP lengkap dengan hasil &amp; pembahasan.</p>
                   </div>
                   <div class="mode-row-action">
                     <button class="btn btn-bkn-save btn-block" data-start-mode="full">Mulai Ujian (110 Soal)</button>
                   </div>
                 </article>
+              </div>
+            </div>
+          </div>
 
-                <article class="mode-row-card">
+          <!-- Kontainer 3: Kontainer Terpisah Khusus Latihan Per Subtes & Mode Belajar -->
+          <div class="panel-box panel-box-practice">
+            <div class="panel-title-bar panel-title-bar-practice">
+              <span class="step-heading">Latihan Per Subtes &amp; Mode Belajar</span>
+              <span id="latihan-package-pill" class="badge badge-blue">Paket Aktif: Paket 1</span>
+            </div>
+            <div class="panel-body">
+              <div class="mode-subgrid">
+                <article class="mode-row-card mode-compact">
                   <div class="mode-row-info">
                     <div class="mode-row-meta">
                       <span class="badge badge-rose">TWK</span>
-                      <span class="mode-meta">30 Soal • <span id="twk-duration-label">27</span> Menit</span>
+                      <span class="mode-meta">30 Soal • <span id="twk-duration-label">27</span> mnt</span>
                     </div>
-                    <h3>Latihan Subtes TWK</h3>
-                    <p>Nasionalisme, Integritas, Bela Negara, Empat Konsensus Kebangsaan, dan Bahasa Indonesia (EYD V).</p>
+                    <h3>Latihan TWK</h3>
+                    <p>Wawasan Kebangsaan &amp; Bahasa.</p>
                   </div>
                   <div class="mode-row-action">
-                    <button class="btn btn-outline btn-block" data-start-mode="twk">Latihan TWK (30 Soal)</button>
+                    <button class="btn btn-outline btn-block" data-start-mode="twk">Mulai TWK</button>
                   </div>
                 </article>
 
-                <article class="mode-row-card">
+                <article class="mode-row-card mode-compact">
                   <div class="mode-row-info">
                     <div class="mode-row-meta">
                       <span class="badge badge-indigo">TIU</span>
-                      <span class="mode-meta">35 Soal • <span id="tiu-duration-label">32</span> Menit</span>
+                      <span class="mode-meta">35 Soal • <span id="tiu-duration-label">32</span> mnt</span>
                     </div>
-                    <h3>Latihan Subtes TIU</h3>
-                    <p>Penalaran Induktif, Silogisme, Analitis, Deret &amp; Tabel Angka, Kecukupan Data, dan Figural Matriks 3×3.</p>
+                    <h3>Latihan TIU</h3>
+                    <p>Verbal, Numerik &amp; Figural.</p>
                   </div>
                   <div class="mode-row-action">
-                    <button class="btn btn-outline btn-block" data-start-mode="tiu">Latihan TIU (35 Soal)</button>
+                    <button class="btn btn-outline btn-block" data-start-mode="tiu">Mulai TIU</button>
                   </div>
                 </article>
 
-                <article class="mode-row-card">
+                <article class="mode-row-card mode-compact">
                   <div class="mode-row-info">
                     <div class="mode-row-meta">
                       <span class="badge badge-emerald">TKP</span>
-                      <span class="mode-meta">45 Soal • <span id="tkp-duration-label">41</span> Menit</span>
+                      <span class="mode-meta">45 Soal • <span id="tkp-duration-label">41</span> mnt</span>
                     </div>
-                    <h3>Latihan Subtes TKP</h3>
-                    <p>Pelayanan Publik, Jejaring Kerja, Sosial Budaya, Adaptasi TIK &amp; Keamanan Siber, Profesionalisme, Anti-Radikalisme.</p>
+                    <h3>Latihan TKP</h3>
+                    <p>Pelayanan, TIK &amp; Profesionalisme.</p>
                   </div>
                   <div class="mode-row-action">
-                    <button class="btn btn-outline btn-block" data-start-mode="tkp">Latihan TKP (45 Soal)</button>
+                    <button class="btn btn-outline btn-block" data-start-mode="tkp">Mulai TKP</button>
                   </div>
                 </article>
 
-                <article class="mode-row-card mode-highlight">
+                <article class="mode-row-card mode-compact mode-highlight">
                   <div class="mode-row-info">
                     <div class="mode-row-meta">
-                      <span class="badge badge-amber">Sorotan 2026</span>
-                      <span class="mode-meta">15 Soal • Mode Belajar</span>
+                      <span class="badge badge-amber">Kisi 2026</span>
+                      <span class="mode-meta">15 Soal</span>
                     </div>
-                    <h3>Latihan Kilat Pembaruan 2026</h3>
-                    <p>15 soal fokus materi terbaru 2026 dilengkapi tombol "Lihat Pembahasan" langsung di setiap nomor.</p>
+                    <h3>Mode Belajar</h3>
+                    <p>Ada tombol pembahasan per soal.</p>
                   </div>
                   <div class="mode-row-action">
-                    <button class="btn btn-secondary btn-block" data-start-mode="quick2026">Mulai Mode Belajar</button>
+                    <button class="btn btn-secondary btn-block" data-start-mode="quick2026">Mulai Belajar</button>
                   </div>
                 </article>
               </div>

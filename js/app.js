@@ -320,10 +320,25 @@
     const paketDescEl = document.getElementById('paket-desc');
     if (paketDescEl) paketDescEl.textContent = pkg.deskripsi;
 
+    document.querySelectorAll('[data-select-paket]').forEach((card) => {
+      const isActive = card.dataset.selectPaket === state.paket;
+      card.classList.toggle('active', isActive);
+      card.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      const stateBadge = card.querySelector('.paket-pick-state');
+      if (stateBadge) stateBadge.textContent = isActive ? 'Dipilih' : 'Pilih';
+    });
+
+    const pillClass = state.paket === 'paket2' ? 'badge badge-amber' : state.paket === 'paket3' ? 'badge badge-emerald' : 'badge badge-blue';
+    const pillText = `Paket Aktif: ${pkg.shortLabel}`;
     const pill = document.getElementById('active-package-pill');
     if (pill) {
-      pill.textContent = `Paket Aktif: ${pkg.shortLabel}`;
-      pill.className = state.paket === 'paket2' ? 'badge badge-amber' : state.paket === 'paket3' ? 'badge badge-emerald' : 'badge badge-blue';
+      pill.textContent = pillText;
+      pill.className = pillClass;
+    }
+    const latPill = document.getElementById('latihan-package-pill');
+    if (latPill) {
+      latPill.textContent = pillText;
+      latPill.className = pillClass;
     }
 
     const info = REGULASI_2026.jalur[state.jalur];
@@ -1548,11 +1563,24 @@
       btn.addEventListener('click', () => switchView('home'));
     });
 
+    document.querySelectorAll('[data-switch-view]').forEach((btn) => {
+      btn.addEventListener('click', () => switchView(btn.dataset.switchView));
+    });
+
     const nameInput = document.getElementById('input-participant-name');
     if (nameInput) nameInput.addEventListener('input', updateConfigState);
 
     const selectPaket = document.getElementById('select-paket');
     if (selectPaket) selectPaket.addEventListener('change', updateConfigState);
+
+    document.querySelectorAll('[data-select-paket]').forEach((card) => {
+      card.addEventListener('click', () => {
+        if (selectPaket && PACKAGES[card.dataset.selectPaket]) {
+          selectPaket.value = card.dataset.selectPaket;
+          updateConfigState();
+        }
+      });
+    });
 
     const checkShuffle = document.getElementById('check-shuffle');
     if (checkShuffle) checkShuffle.addEventListener('change', updateConfigState);
