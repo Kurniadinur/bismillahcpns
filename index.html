@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Simulasi Tryout CAT SKD CPNS 2026 berbasis KepmenPANRB Nomor 674 Tahun 2026 lengkap dengan 2 paket 220 soal HOTS dan pembahasan." />
+  <title>Tryout CAT SKD CPNS 2026 — Berbasis KepmenPANRB No. 674/2026</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar" id="main-topbar">
+    <div class="container topbar-inner">
+      <div class="brand" id="brand-home" role="button" tabindex="0">
+        <div class="brand-badge">CAT</div>
+        <div>
+          <div class="brand-title">Tryout SKD CPNS 2026</div>
+          <div class="brand-sub">KepmenPANRB No. 674 Tahun 2026</div>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <button class="nav-btn active" data-view="home">Tryout</button>
+        <button class="nav-btn" data-view="kisi">Kisi-Kisi 2026</button>
+        <button class="nav-btn" data-view="history">Riwayat</button>
+        <button class="nav-btn" data-view="skb">SKB <span class="pill-soon">Segera</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- ==================== VIEW: HOME ==================== -->
+    <section id="view-home" class="view active">
+      <div class="container">
+        <div id="inapp-warning" class="inapp-warning hidden"></div>
+        <div id="resume-banner" class="resume-banner hidden"></div>
+
+        <div class="hero-card">
+          <div class="hero-content">
+            <span class="hero-tag">Update Resmi • KepmenPANRB No. 674 Tahun 2026</span>
+            <h1>Simulasi CAT SKD CPNS 2026</h1>
+            <p>
+              Latihan soal HOTS lengkap <strong>110 butir soal</strong> (30 TWK, 35 TIU, 45 TKP)
+              sesuai kisi-kisi terbaru 2026 — termasuk <em>Empat Konsensus Kebangsaan</em>,
+              <em>Bahasa Indonesia</em>, <em>Penalaran Induktif</em>, <em>Deret Angka Bentuk Tabel</em>,
+              <em>Kecukupan Data</em>, <em>Penalaran Matriks Figural 3×3</em>, dan <em>Adaptasi terhadap TIK</em>.
+            </p>
+            <div class="hero-stats">
+              <div class="stat-chip"><strong>220</strong><span>Bank Soal</span></div>
+              <div class="stat-chip"><strong>2 Paket</strong><span>Full CAT 110</span></div>
+              <div class="stat-chip"><strong>100 mnt</strong><span>Durasi Umum</span></div>
+              <div class="stat-chip"><strong>550</strong><span>Skor Maksimal</span></div>
+            </div>
+          </div>
+
+          <div class="config-box">
+            <h3>Pengaturan Peserta</h3>
+            <label class="field-label" for="input-participant-name">Nama Peserta (Opsional)</label>
+            <input type="text" id="input-participant-name" class="text-input" placeholder="Misal: Budi Santoso" maxlength="60" />
+
+            <label class="field-label" for="select-paket">Pilih Paket Soal</label>
+            <select id="select-paket" class="select-input" style="margin-bottom:10px;">
+              <option value="paket1">Paket 1 — Standar CAT SKD 2026 (110 Soal)</option>
+              <option value="paket2">Paket 2 — HOTS Intensif Ala Bimbel (110 Soal)</option>
+            </select>
+            <p id="paket-desc" class="field-hint" style="margin-top:0;margin-bottom:12px;"></p>
+
+            <label class="field-label" for="select-jalur">Jalur Formasi (Passing Grade)</label>
+            <select id="select-jalur" class="select-input">
+              <option value="umum">Kebutuhan Umum (TWK ≥ 65, TIU ≥ 80, TKP ≥ 166)</option>
+              <option value="cumlaude">Cum Laude & Diaspora (Total ≥ 311, TIU ≥ 85)</option>
+              <option value="disabilitas">Disabilitas & Putra/Putri Papua (Total ≥ 286, TIU ≥ 60)</option>
+            </select>
+            <p id="jalur-desc" class="field-hint"></p>
+
+            <label class="checkbox-row" style="margin-bottom:8px;">
+              <input type="checkbox" id="check-shuffle" />
+              <span>Acak urutan soal di dalam tiap subtes (TWK → TIU → TKP tetap berurutan)</span>
+            </label>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="check-netra" />
+              <span>Penyesuaian waktu Disabilitas Sensorik Netra (130 menit pada Simulasi Penuh)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="section-head" style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;">
+          <div>
+            <h2>Pilih Mode Ujian atau Latihan</h2>
+            <p>Semua soal disertai kunci jawaban, bobot TKP (1–5), dan pembahasan lengkap.</p>
+          </div>
+          <span id="active-package-pill" class="badge badge-blue">Paket Aktif: Paket 1</span>
+        </div>
+
+        <div class="mode-grid">
+          <article class="mode-card mode-featured">
+            <div class="mode-top">
+              <span class="badge badge-blue">Simulasi Resmi</span>
+              <span class="mode-meta">110 Soal • <span id="full-duration-label">100</span> Menit</span>
+            </div>
+            <h3>Tryout Akbar Full CAT SKD 2026</h3>
+            <p>
+              Simulasi utuh menyerupai CAT BKN: 30 TWK + 35 TIU + 45 TKP dengan penghitungan
+              kelulusan ambang batas otomatis dan analisis tiap subtopik.
+            </p>
+            <button class="btn btn-primary btn-block" data-start-mode="full">Mulai Simulasi Penuh</button>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-top">
+              <span class="badge badge-rose">TWK</span>
+              <span class="mode-meta">30 Soal • <span id="twk-duration-label">27</span> Menit</span>
+            </div>
+            <h3>Latihan Subtes TWK</h3>
+            <p>
+              Nasionalisme, Integritas, Bela Negara, Empat Konsensus Kebangsaan, dan Bahasa Indonesia (EYD V & kalimat efektif).
+            </p>
+            <button class="btn btn-outline btn-block" data-start-mode="twk">Latihan TWK (30 Soal)</button>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-top">
+              <span class="badge badge-indigo">TIU</span>
+              <span class="mode-meta">35 Soal • <span id="tiu-duration-label">32</span> Menit</span>
+            </div>
+            <h3>Latihan Subtes TIU</h3>
+            <p>
+              Verbal (Penalaran Induktif, Silogisme, Analitis), Numerik (Deret &amp; Tabel Angka, Kecukupan Data, Multi-data), dan Figural (Analogi, Serial, Matriks 3×3).
+            </p>
+            <button class="btn btn-outline btn-block" data-start-mode="tiu">Latihan TIU (35 Soal)</button>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-top">
+              <span class="badge badge-emerald">TKP</span>
+              <span class="mode-meta">45 Soal • <span id="tkp-duration-label">41</span> Menit</span>
+            </div>
+            <h3>Latihan Subtes TKP</h3>
+            <p>
+              Studi kasus Pelayanan Publik, Jejaring Kerja, Sosial Budaya, Adaptasi TIK & Keamanan Siber, Profesionalisme, dan Anti-Radikalisme.
+            </p>
+            <button class="btn btn-outline btn-block" data-start-mode="tkp">Latihan TKP (45 Soal)</button>
+          </article>
+
+          <article class="mode-card mode-highlight">
+            <div class="mode-top">
+              <span class="badge badge-amber">Sorotan 2026</span>
+              <span class="mode-meta">15 Soal • Mode Belajar</span>
+            </div>
+            <h3>Latihan Kilat Pembaruan 2026</h3>
+            <p>
+              Paket ringkas 15 soal fokus pada materi pembaruan 2026 (Penalaran Induktif, Kecukupan Data, Matriks 3×3, Adaptasi TIK, Konsensus & Bahasa) dengan tombol intip pembahasan langsung.
+            </p>
+            <button class="btn btn-secondary btn-block" data-start-mode="quick2026">Mulai Mode Belajar</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: KISI-KISI 2026 ==================== -->
+    <section id="view-kisi" class="view">
+      <div class="container" id="kisi-container"></div>
+    </section>
+
+    <!-- ==================== VIEW: EXAM ==================== -->
+    <section id="view-exam" class="view">
+      <div class="exam-topbar">
+        <div class="container exam-topbar-inner">
+          <div>
+            <div id="exam-title" class="exam-title">Simulasi CAT SKD 2026</div>
+            <div id="exam-subtitle" class="exam-subtitle">Jalur Kebutuhan Umum</div>
+          </div>
+
+          <div class="exam-controls">
+            <button id="btn-toggle-nav-mobile" type="button" class="btn btn-outline mobile-only-btn" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.25);">Daftar Soal</button>
+            <div class="progress-pill">
+              Dijawab: <strong id="exam-answered-count">0</strong> / <span id="exam-total-count">110</span>
+            </div>
+            <div id="exam-timer" class="timer-pill" aria-live="polite">100:00</div>
+            <button id="btn-finish-exam" class="btn btn-danger">Akhiri Ujian</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container exam-layout">
+        <div class="question-area">
+          <div class="question-card">
+            <div class="question-meta">
+              <div class="question-meta-left">
+                <span class="q-number" id="q-number-badge">Soal 1</span>
+                <span class="badge" id="q-cat-badge">TWK</span>
+                <span class="q-subtopic" id="q-subtopic-badge">Nasionalisme</span>
+              </div>
+              <span class="q-flag-status hidden" id="q-flag-status">Ditandai Ragu-Ragu</span>
+            </div>
+
+            <div id="q-text" class="question-text"></div>
+            <div id="q-visual" class="question-visual"></div>
+
+            <div id="q-options" class="options-list"></div>
+
+            <div id="q-instant-explain" class="instant-explain hidden"></div>
+
+            <div class="question-actions">
+              <div class="qa-left">
+                <button id="btn-prev" class="btn btn-outline">← Sebelumnya</button>
+                <button id="btn-ragu" class="btn btn-warning-outline">Tandai Ragu-Ragu</button>
+                <button id="btn-clear" class="btn btn-ghost">Kosongkan</button>
+              </div>
+              <div class="qa-right">
+                <button id="btn-toggle-explain" class="btn btn-ghost hidden">Lihat Pembahasan</button>
+                <button id="btn-save-next" class="btn btn-primary">Simpan & Lanjutkan →</button>
+              </div>
+            </div>
+          </div>
+          <div class="keyboard-hint">
+            Pintasan keyboard: <code>A</code>–<code>E</code> pilih jawaban • <code>←</code> / <code>→</code> pindah soal • <code>R</code> tandai ragu-ragu
+          </div>
+        </div>
+
+        <aside id="navigator-panel" class="navigator-panel mobile-collapsed">
+          <div class="nav-panel-card">
+            <div class="nav-panel-head">
+              <h3>Navigasi Soal</h3>
+              <div class="nav-summary-mini" id="nav-summary-mini"></div>
+            </div>
+
+            <div class="nav-filter-row" id="nav-filter-row">
+              <button class="chip active" data-nav-filter="ALL">Semua</button>
+              <button class="chip" data-nav-filter="TWK">TWK</button>
+              <button class="chip" data-nav-filter="TIU">TIU</button>
+              <button class="chip" data-nav-filter="TKP">TKP</button>
+              <button class="chip" data-nav-filter="RAGU">Ragu</button>
+            </div>
+
+            <div id="question-grid" class="question-grid"></div>
+
+            <div class="nav-legend">
+              <span><i class="dot dot-answered"></i> Terjawab</span>
+              <span><i class="dot dot-ragu"></i> Ragu</span>
+              <span><i class="dot dot-empty"></i> Kosong</span>
+              <span><i class="dot dot-current"></i> Aktif</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: RESULT & REVIEW ==================== -->
+    <section id="view-result" class="view">
+      <div class="container" id="result-container"></div>
+    </section>
+
+    <!-- ==================== VIEW: HISTORY ==================== -->
+    <section id="view-history" class="view">
+      <div class="container" id="history-container"></div>
+    </section>
+
+    <!-- ==================== VIEW: SKB ROADMAP ==================== -->
+    <section id="view-skb" class="view">
+      <div class="container">
+        <div class="card skb-card">
+          <span class="badge badge-blue">Tahap Pengembangan Berikutnya</span>
+          <h2>Modul Tryout SKB (Seleksi Kompetensi Bidang)</h2>
+          <p>
+            Sesuai rencana pengembangan bertahap, saat ini seluruh fitur difokuskan pada <strong>SKD CPNS 2026</strong>
+            berdasarkan KepmenPANRB No. 674 Tahun 2026. Pada tahap selanjutnya, modul SKB akan ditambahkan dengan struktur integrasi nilai akhir resmi:
+          </p>
+          <div class="skb-formula">
+            <div class="formula-box">
+              <strong>40%</strong>
+              <span>Nilai SKD</span>
+            </div>
+            <div class="formula-plus">+</div>
+            <div class="formula-box">
+              <strong>60%</strong>
+              <span>Nilai SKB</span>
+            </div>
+            <div class="formula-plus">=</div>
+            <div class="formula-box formula-total">
+              <strong>100%</strong>
+              <span>Skor Integrasi Akhir</span>
+            </div>
+          </div>
+          <div class="skb-plans">
+            <div class="skb-plan-item">
+              <h4>1. SKB CAT Substansi Jabatan</h4>
+              <p>Bank soal per rumpun formasi (Pranata Komputer, Analis Kebijakan, Tenaga Kesehatan, Auditor, Guru/Dosen, Keuangan).</p>
+            </div>
+            <div class="skb-plan-item">
+              <h4>2. Simulasi SKB Tambahan</h4>
+              <p>Latihan kisi-kisi wawancara, studi kasus tugas jabatan, serta simulasi kalkulator integrasi skor SKD + SKB.</p>
+            </div>
+          </div>
+          <button class="btn btn-primary" data-goto-home>Kembali ke Tryout SKD 2026</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer">
+    <div class="container site-footer-inner">
+      <div><strong>Tryout CAT SKD CPNS 2026</strong> • Mengacu kisi-kisi KepmenPANRB No. 674 Tahun 2026 (220 soal latihan HOTS + pembahasan).</div>
+      <div>Simulasi latihan mandiri (bukan portal resmi BKN/SSCASN). Progres &amp; nilai tersimpan di browser perangkat Anda.</div>
+    </div>
+  </footer>
+
+  <!-- Modal Konfirmasi Akhiri Ujian -->
+  <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <h3 id="modal-title">Akhiri & Kumpulkan Ujian?</h3>
+      <p id="modal-desc"></p>
+      <div class="modal-actions">
+        <button id="modal-cancel" class="btn btn-outline">Lanjutkan Mengerjakan</button>
+        <button id="modal-confirm" class="btn btn-danger">Ya, Akhiri Sekarang</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/kisi2026.js"></script>
+  <script src="js/figural.js"></script>
+  <script src="js/data/twk.js"></script>
+  <script src="js/data/tiu.js"></script>
+  <script src="js/data/tkp.js"></script>
+  <script src="js/data/twk-p2.js"></script>
+  <script src="js/data/tiu-p2.js"></script>
+  <script src="js/data/tkp-p2.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
