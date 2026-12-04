@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <meta name="description" content="Simulasi CAT BKN SKD CPNS 2026 berbasis KepmenPANRB Nomor 674 Tahun 2026 lengkap dengan 4 paket 440 soal HOTS dan pembahasan." />
+  <meta name="description" content="Simulasi CAT BKN SKD CPNS 2026 berbasis KepmenPANRB Nomor 674 Tahun 2026 lengkap dengan 5 paket 550 soal HOTS dan pembahasan." />
   <title>CAT Simulasi SKD CPNS 2026 — Exam Browser Style</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
@@ -23,7 +23,8 @@
         <button class="nav-btn active" data-view="home">Beranda Ujian</button>
         <button class="nav-btn" data-view="kisi">Kisi-Kisi 2026</button>
         <button class="nav-btn" data-view="history">Riwayat Nilai</button>
-        <button class="nav-btn" data-view="skb">SKB <span class="pill-soon">Segera</span></button>
+        <a href="kalkulator.html" class="nav-btn">Hitung SKD &amp; SKB</a>
+        <a href="skb.html" class="nav-btn">SKB SDMA <span class="pill-new">Baru</span></a>
       </nav>
     </div>
   </header>
@@ -38,10 +39,10 @@
         <div class="portal-header-strip">
           <div>
             <h1>Simulasi CAT SKD CPNS 2026</h1>
-            <p>4 paket lengkap × 110 soal mengacu KepmenPANRB Nomor 674 Tahun 2026.</p>
+            <p>5 paket lengkap × 110 soal mengacu KepmenPANRB Nomor 674 Tahun 2026.</p>
           </div>
           <div class="portal-mini-stats">
-            <div class="stat-chip"><strong>440</strong><span>Total Soal</span></div>
+            <div class="stat-chip"><strong>550</strong><span>Total Soal</span></div>
             <div class="stat-chip"><strong>100 mnt</strong><span>Durasi CAT</span></div>
             <div class="stat-chip"><strong>550</strong><span>Skor Maks</span></div>
           </div>
@@ -99,6 +100,7 @@
                 <option value="paket2">Paket 2 — HOTS Intensif Ala Bimbel (110 Soal)</option>
                 <option value="paket3">Paket 3 — Referensi FR Tahun Lalu × Kisi 2026 (110 Soal)</option>
                 <option value="paket4">Paket 4 — Prediksi SKD 2026 Riset Tren &amp; Bimbel (110 Soal)</option>
+                <option value="paket5">Paket 5 — Prediksi Tinggi SKD 2026 Sintesis FR Wajib (110 Soal)</option>
               </select>
 
               <div class="paket-grid" id="paket-card-grid" role="group" aria-label="Pilih Paket Bank Soal">
@@ -136,6 +138,14 @@
                   </div>
                   <h3>Paket 4 — Riset Bimbel</h3>
                   <p>Prediksi soal terbaru hasil riset bimbel &amp; tren FR.</p>
+                </button>
+                <button type="button" class="paket-card" data-select-paket="paket5" aria-pressed="false">
+                  <div class="paket-card-top">
+                    <span class="badge badge-rose">Prediksi Tinggi</span>
+                    <span class="paket-pick-state">Pilih</span>
+                  </div>
+                  <h3>Paket 5 — SKD 2026</h3>
+                  <p>Sintesis FR wajib &amp; jebakan opsi mirip BKN.</p>
                 </button>
               </div>
               <p id="paket-desc" class="field-hint hidden"></p>
@@ -379,7 +389,11 @@
               <p>Latihan kisi-kisi wawancara, studi kasus tugas jabatan, serta simulasi kalkulator integrasi skor SKD + SKB.</p>
             </div>
           </div>
-          <button class="btn btn-primary" data-goto-home>Kembali ke Beranda Ujian</button>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="skb.html" class="btn btn-bkn-save">Buka Bahan Belajar &amp; 50 Soal SKB Analis SDMA</a>
+            <a href="kalkulator.html" class="btn btn-secondary">Buka Kalkulator SKD &amp; SKB</a>
+            <button class="btn btn-primary" data-goto-home>Kembali ke Beranda Ujian</button>
+          </div>
         </div>
       </div>
     </section>
@@ -387,7 +401,7 @@
 
   <footer id="site-footer" class="site-footer">
     <div class="container site-footer-inner">
-      <div><strong>Simulasi CAT SKD CPNS 2026</strong> • Mengacu kisi-kisi KepmenPANRB No. 674 Tahun 2026 (440 soal latihan HOTS + pembahasan).</div>
+      <div><strong>Simulasi CAT SKD CPNS 2026</strong> • Mengacu kisi-kisi KepmenPANRB No. 674 Tahun 2026 (550 soal latihan HOTS + pembahasan).</div>
       <div>Simulasi latihan mandiri (bukan portal resmi BKN/SSCASN). Progres &amp; nilai tersimpan di browser perangkat Anda.</div>
     </div>
   </footer>
@@ -450,6 +464,9 @@
   <script src="js/data/twk-p4.js"></script>
   <script src="js/data/tiu-p4.js"></script>
   <script src="js/data/tkp-p4.js"></script>
+  <script src="js/data/twk-p5.js"></script>
+  <script src="js/data/tiu-p5.js"></script>
+  <script src="js/data/tkp-p5.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Bahan belajar, kisi-kisi resmi, cheat-sheet regulasi, dan bank 50 soal SKB CPNS Analis SDM Aparatur Ahli Pertama berbasis referensi FR tahun-tahun sebelumnya." />
+  <title>SKB Analis SDM Aparatur Ahli Pertama — Bahan Belajar &amp; Soal FR</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar" id="main-topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand" style="text-decoration:none;">
+        <div class="brand-badge">CAT</div>
+        <div>
+          <div class="brand-title">Simulasi CAT SKD &amp; SKB CPNS 2026</div>
+          <div class="brand-sub">Modul Formasi Analis SDM Aparatur Ahli Pertama</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-btn">Beranda Ujian</a>
+        <a href="index.html?view=kisi" class="nav-btn">Kisi-Kisi 2026</a>
+        <a href="index.html?view=history" class="nav-btn">Riwayat Nilai</a>
+        <a href="kalkulator.html" class="nav-btn">Hitung SKD &amp; SKB</a>
+        <a href="skb.html" class="nav-btn active">SKB SDMA <span class="pill-new">Baru</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <div class="container">
+      <div class="portal-header-strip">
+        <div>
+          <h1>SKB Analis SDM Aparatur Ahli Pertama</h1>
+          <p id="skb-hero-sub">Bahan belajar terstruktur + 50 soal referensi FR tahun sebelumnya beserta pembahasan regulasi mutakhir.</p>
+        </div>
+        <div class="portal-mini-stats">
+          <div class="stat-chip"><strong>50</strong><span>Soal FR</span></div>
+          <div class="stat-chip"><strong>6</strong><span>Modul Inti</span></div>
+          <div class="stat-chip stat-chip-accent"><strong id="skb-last-score-chip">-</strong><span>Nilai Terakhir</span></div>
+        </div>
+      </div>
+
+      <!-- Tab Switcher: Bahan Belajar vs Latihan Soal -->
+      <div class="skb-mode-tabs" role="tablist" aria-label="Bagian Modul SKB">
+        <button type="button" class="skb-tab-btn active" id="btn-tab-study" data-skb-tab="study" role="tab" aria-selected="true">1. Bahan Belajar &amp; Rangkuman FR</button>
+        <button type="button" class="skb-tab-btn" id="btn-tab-quiz" data-skb-tab="quiz" role="tab" aria-selected="false">2. Latihan Soal SKB (50 Soal FR)</button>
+        <a href="kalkulator.html" class="btn btn-outline btn-sm-action" style="margin-left:auto;">Buka Kalkulator SKD + SKB →</a>
+      </div>
+
+      <!-- ==================== TAB 1: BAHAN BELAJAR ==================== -->
+      <section id="skb-panel-study" class="skb-tab-panel">
+        <div class="panel-box" style="margin-bottom:16px;">
+          <div class="panel-title-bar panel-title-bar-light">
+            <span class="step-heading">Profil Jabatan &amp; Peta Regulasi Wajib</span>
+            <span class="badge badge-blue" id="skb-jabatan-badge">III/a – III/b • Kelas Jabatan 8</span>
+          </div>
+          <div class="panel-body">
+            <div class="skb-study-toolbar">
+              <input type="search" id="input-study-search" class="text-input" placeholder="Cari topik/angka/pasal di bahan belajar (misal: 94/2021, angka kredit, cuti, BUP, KASN)..." aria-label="Cari materi SKB" />
+              <button type="button" id="btn-goto-quiz-top" class="btn btn-bkn-save">Langsung Latihan Soal SKB →</button>
+            </div>
+            <div class="skb-reg-chips" id="skb-reg-list"></div>
+          </div>
+        </div>
+
+        <!-- Grid Modul Belajar -->
+        <div id="skb-modules-grid" class="skb-modules-grid"></div>
+
+        <!-- Cheat-Sheet Angka Wajib Hafal & Matriks Kuadran/Disiplin -->
+        <div class="calc-two-col" style="margin-top:16px;">
+          <section class="panel-box">
+            <div class="panel-title-bar panel-title-bar-light">
+              <span class="step-heading">Cheat-Sheet Angka Wajib Hafal (FR SKB)</span>
+              <span class="badge badge-amber">Sering Keluar</span>
+            </div>
+            <div class="panel-body">
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Topik / Ketentuan</th>
+                      <th>Angka / Batas Resmi</th>
+                    </tr>
+                  </thead>
+                  <tbody id="skb-cheatsheet-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel-box">
+            <div class="panel-title-bar panel-title-bar-light">
+              <span class="step-heading">Matriks Kuadran Kinerja &amp; Skala Disiplin Bolos</span>
+              <span class="badge badge-rose">Anti-Jebakan</span>
+            </div>
+            <div class="panel-body">
+              <h4 style="margin:0 0 6px;color:var(--navy);font-size:13.5px;">A. Kuadran Kinerja Pegawai (PermenPANRB 6/2022)</h4>
+              <div class="table-wrap" style="margin-bottom:14px;">
+                <table class="data-table skb-mini-table">
+                  <thead>
+                    <tr>
+                      <th>Hasil Kerja \ Perilaku</th>
+                      <th>Di Bawah Ekspektasi</th>
+                      <th>Sesuai Ekspektasi</th>
+                      <th>Di Atas Ekspektasi</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Di Atas Ekspektasi</strong></td>
+                      <td><span class="badge badge-rose">Kurang / Misconduct</span></td>
+                      <td><strong>Baik</strong></td>
+                      <td><span class="badge badge-emerald">Sangat Baik</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Sesuai Ekspektasi</strong></td>
+                      <td><span class="badge badge-rose">Kurang / Misconduct</span></td>
+                      <td><strong>Baik</strong></td>
+                      <td><strong>Baik</strong></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Di Bawah Ekspektasi</strong></td>
+                      <td><strong>Sangat Kurang</strong></td>
+                      <td><strong>Butuh Perbaikan</strong></td>
+                      <td><strong>Butuh Perbaikan</strong></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h4 style="margin:0 0 6px;color:var(--navy);font-size:13.5px;">B. Skala Tidak Masuk Kerja Tanpa Alasan Sah (PP 94/2021)</h4>
+              <div class="table-wrap">
+                <table class="data-table skb-mini-table">
+                  <thead>
+                    <tr>
+                      <th>Tingkat</th>
+                      <th>Hari Kerja / Tahun</th>
+                      <th>Jenis Hukuman</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="badge badge-blue">Ringan</span></td>
+                      <td>3 • 4–6 • 7–10 hr</td>
+                      <td>Teguran lisan • tertulis • pernyataan tdk puas</td>
+                    </tr>
+                    <tr>
+                      <td><span class="badge badge-amber">Sedang</span></td>
+                      <td>11–13 • 14–16 • 17–20 hr</td>
+                      <td>Potong tukin 25%: 6 bln • 9 bln • 12 bln</td>
+                    </tr>
+                    <tr>
+                      <td><span class="badge badge-rose">Berat</span></td>
+                      <td>21–24 • 25–27 • ≥28 / <strong>10 berturut</strong></td>
+                      <td>Turun jab 12 bln • Bebas jab • <strong>Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS) + stop gaji</strong></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Box Terpisah: Kamus / Glosarium Singkatan Kepegawaian -->
+        <section class="panel-box skb-glossary-panel" aria-labelledby="heading-glosarium" style="margin-top:16px;">
+          <div class="panel-title-bar">
+            <span class="step-heading" id="heading-glosarium">Kamus Singkatan Resmi (JPT, NSPK, PDHTAPS, CLTN, dll.)</span>
+            <span class="badge badge-blue" id="skb-glossary-count">34 Istilah</span>
+          </div>
+          <div class="panel-body">
+            <div class="skb-glossary-toolbar">
+              <input type="search" id="input-glossary-search" class="text-input" placeholder="Cari singkatan atau kepanjangannya (misal: JPT, PDHTAPS, FES, PyB, CLTN)..." aria-label="Cari singkatan kepegawaian" />
+              <div class="nav-filter-row" id="skb-glossary-filters" style="margin:0;">
+                <button type="button" class="chip active" data-glos-cat="ALL">Semua</button>
+                <button type="button" class="chip" data-glos-cat="Kelembagaan & Dasar">Kelembagaan &amp; Dasar</button>
+                <button type="button" class="chip" data-glos-cat="Jabatan & Karier">Jabatan &amp; Karier</button>
+                <button type="button" class="chip" data-glos-cat="Kinerja, Cuti & Disiplin">Kinerja, Cuti &amp; Disiplin</button>
+                <button type="button" class="chip" data-glos-cat="Seleksi & Skor">Seleksi &amp; Skor</button>
+              </div>
+            </div>
+            <div id="skb-glossary-grid" class="skb-glossary-grid"></div>
+          </div>
+        </section>
+
+        <div class="skb-bottom-cta">
+          <button type="button" id="btn-goto-quiz-bottom" class="btn btn-bkn-save">Uji Pemahaman di Latihan 50 Soal FR →</button>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: LATIHAN SOAL FR ==================== -->
+      <section id="skb-panel-quiz" class="skb-tab-panel hidden">
+        <!-- Konfigurasi Latihan -->
+        <div class="panel-box" id="skb-quiz-setup" style="margin-bottom:16px;">
+          <div class="panel-title-bar">
+            <span class="step-heading">Pengaturan Latihan Soal SKB — Analis SDM Aparatur Ahli Pertama</span>
+            <span class="badge badge-emerald" id="skb-quiz-count-badge">50 Soal Tersedia</span>
+          </div>
+          <div class="panel-body">
+            <div class="skb-quiz-setup-grid">
+              <div>
+                <label class="field-label" for="select-skb-topic">Pilih Klaster Topik FR</label>
+                <select id="select-skb-topic" class="select-input">
+                  <option value="ALL">Semua Topik (50 Soal Campuran Lengkap)</option>
+                  <option value="UU 20/2023 & Sistem Merit">1. UU 20/2023 &amp; Sistem Merit (10 Soal)</option>
+                  <option value="Jabfung SDMA & Angka Kredit">2. Jabfung SDMA &amp; Angka Kredit (10 Soal)</option>
+                  <option value="Kebutuhan, Pengadaan & Bangkom">3. Kebutuhan, Pengadaan &amp; Bangkom (10 Soal)</option>
+                  <option value="Kinerja, Cuti & Pensiun">4. Kinerja, Cuti &amp; Pensiun (10 Soal)</option>
+                  <option value="Disiplin PNS & Studi Kasus">5. Disiplin PNS &amp; Studi Kasus (10 Soal)</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="select-skb-quiz-mode">Mode Pengerjaan</label>
+                <select id="select-skb-quiz-mode" class="select-input">
+                  <option value="belajar">Mode Belajar (Tombol Lihat Pembahasan per Soal)</option>
+                  <option value="ujian">Simulasi CAT SKB (Skor &amp; Pembahasan di Akhir)</option>
+                </select>
+              </div>
+              <div style="display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap;">
+                <label class="checkbox-row" style="margin-bottom:6px;">
+                  <input type="checkbox" id="check-skb-shuffle" />
+                  <span>Acak urutan soal</span>
+                </label>
+                <button type="button" id="btn-start-skb-quiz" class="btn btn-bkn-save">Mulai / Muat Ulang Latihan</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Area Ujian / Latihan Aktif -->
+        <div id="skb-exam-stage" class="exam-layout">
+          <div class="question-area">
+            <div class="question-card">
+              <div class="question-meta">
+                <div class="question-meta-left">
+                  <span class="q-number" id="skb-q-number">Soal No. 1</span>
+                  <span class="badge badge-blue" id="skb-q-topic">Topik</span>
+                  <span class="q-subtopic" id="skb-q-source">FR SKB</span>
+                </div>
+                <div class="question-meta-right">
+                  <div class="font-size-controls" role="group" aria-label="Ukuran teks soal">
+                    <button type="button" class="font-btn" data-skb-font="sm">A-</button>
+                    <button type="button" class="font-btn active" data-skb-font="md">A</button>
+                    <button type="button" class="font-btn" data-skb-font="lg">A+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="question-body font-md" id="skb-question-body">
+                <div id="skb-q-text" class="question-text"></div>
+                <div id="skb-q-options" class="options-list"></div>
+                <div id="skb-instant-explain" class="instant-explain hidden"></div>
+              </div>
+
+              <div class="question-actions">
+                <div class="qa-left">
+                  <button type="button" id="btn-skb-next" class="btn btn-bkn-save">Simpan &amp; Lanjut</button>
+                  <button type="button" id="btn-skb-prev" class="btn btn-ghost">← Sebelumnya</button>
+                </div>
+                <div class="qa-right">
+                  <button type="button" id="btn-skb-clear" class="btn btn-ghost">Kosongkan</button>
+                  <button type="button" id="btn-skb-explain" class="btn btn-outline">Lihat Pembahasan</button>
+                  <button type="button" id="btn-skb-finish" class="btn btn-danger">Selesai &amp; Hitung Nilai</button>
+                </div>
+              </div>
+            </div>
+            <div class="keyboard-hint">
+              <span>Pintasan keyboard: <code>A</code>–<code>E</code> pilih opsi • <code>←</code> / <code>→</code> pindah nomor soal</span>
+            </div>
+
+            <details class="skb-quiz-glossary" id="skb-quiz-glossary">
+              <summary>Kamus Singkatan Cepat (JPT, NSPK, CLTN, PDHTAPS, MHPK, FES, PyB, dll.) — Klik untuk buka/tutup tanpa keluar soal</summary>
+              <div id="skb-quiz-glossary-body" class="skb-quiz-glossary-body"></div>
+            </details>
+          </div>
+
+          <aside class="navigator-panel">
+            <div class="nav-panel-card">
+              <div class="nav-panel-head">
+                <h3>Nomor Soal SKB</h3>
+                <div class="nav-summary-mini" id="skb-nav-summary">0 terisi • 50 kosong</div>
+              </div>
+              <div class="nav-panel-inner">
+                <div id="skb-question-grid" class="question-grid"></div>
+                <div class="nav-legend">
+                  <span><i class="dot dot-answered"></i> Hijau: Dijawab</span>
+                  <span><i class="dot dot-empty"></i> Merah: Belum</span>
+                  <span><i class="dot dot-current"></i> Bingkai: Aktif</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Hasil & Review Latihan SKB -->
+        <div id="skb-result-stage" class="hidden"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer">
+    <div class="container site-footer-inner">
+      <div><strong>Modul Belajar &amp; Latihan SKB Analis SDM Aparatur Ahli Pertama</strong> • Mengacu PermenPANRB 37/2020, UU 20/2023, PP 11/2017, PP 94/2021, PermenPANRB 6/2022 &amp; 1/2023.</div>
+      <div>Simulasi latihan mandiri (bukan portal resmi BKN/SSCASN). Nilai SKB dapat langsung dikirim ke Kalkulator SKD + SKB.</div>
+    </div>
+  </footer>
+
+  <script src="js/data/skb-sdma.js"></script>
+  <script src="js/skb.js"></script>
+</body>
+</html>

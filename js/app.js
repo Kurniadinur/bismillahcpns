@@ -14,6 +14,9 @@
   const DATA_TWK_P4 = appNs.DATA_TWK_P4 || [];
   const DATA_TIU_P4 = appNs.DATA_TIU_P4 || [];
   const DATA_TKP_P4 = appNs.DATA_TKP_P4 || [];
+  const DATA_TWK_P5 = appNs.DATA_TWK_P5 || [];
+  const DATA_TIU_P5 = appNs.DATA_TIU_P5 || [];
+  const DATA_TKP_P5 = appNs.DATA_TKP_P5 || [];
 
   if (!REGULASI_2026 || !Figural || !DATA_TWK.length || !DATA_TIU.length || !DATA_TKP.length) {
     document.addEventListener('DOMContentLoaded', () => {
@@ -88,6 +91,20 @@
         'P4-TIU-01', 'P4-TIU-02', 'P4-TIU-17', 'P4-TIU-18', 'P4-TIU-24', 'P4-TIU-32', 'P4-TIU-34',
         'P4-TKP-23', 'P4-TKP-24', 'P4-TKP-25', 'P4-TKP-40'
       ]
+    },
+    paket5: {
+      id: 'paket5',
+      shortLabel: 'Paket 5 • Prediksi Tinggi 2026',
+      label: 'Paket 5 (Prediksi Tinggi SKD 2026 — Sintesis FR Wajib)',
+      deskripsi: 'Bank soal prediksi tinggi SKD 2026 berisi skenario penalaran pasal & etika ASN, EYD V mutakhir, penalaran induktif/analitis, tabel deret, kecukupan data, matriks figural, serta TKP BerAKHLAK jebakan opsi mirip BKN.',
+      twk: DATA_TWK_P5,
+      tiu: DATA_TIU_P5,
+      tkp: DATA_TKP_P5,
+      quickIds: [
+        'P5-TWK-07', 'P5-TWK-14', 'P5-TWK-20', 'P5-TWK-26',
+        'P5-TIU-01', 'P5-TIU-06', 'P5-TIU-12', 'P5-TIU-17', 'P5-TIU-19', 'P5-TIU-24', 'P5-TIU-32',
+        'P5-TKP-02', 'P5-TKP-23', 'P5-TKP-24', 'P5-TKP-39'
+      ]
     }
   };
 
@@ -103,7 +120,10 @@
     ...DATA_TKP_P3,
     ...DATA_TWK_P4,
     ...DATA_TIU_P4,
-    ...DATA_TKP_P4
+    ...DATA_TKP_P4,
+    ...DATA_TWK_P5,
+    ...DATA_TIU_P5,
+    ...DATA_TKP_P5
   ];
   const QUESTION_MAP = Object.fromEntries(ALL_QUESTIONS.map((q) => [q.id, q]));
 
@@ -355,7 +375,9 @@
           ? 'badge badge-emerald'
           : state.paket === 'paket4'
             ? 'badge badge-indigo'
-            : 'badge badge-blue';
+            : state.paket === 'paket5'
+              ? 'badge badge-rose'
+              : 'badge badge-blue';
     const pillText = `Paket Aktif: ${pkg.shortLabel}`;
     const pill = document.getElementById('active-package-pill');
     if (pill) {
@@ -446,7 +468,9 @@
           ? 'Paket 3 FR × 2026'
           : state.paket === 'paket4'
             ? 'Paket 4 Prediksi 2026'
-            : 'Paket 1';
+            : state.paket === 'paket5'
+              ? 'Paket 5 Prediksi Tinggi 2026'
+              : 'Paket 1';
     const mult = state.disabilitasNetra ? 1.3 : 1;
     const map = {
       full: { title: `Simulasi Full CAT SKD 2026 — ${pkgTag}`, minutes: Math.round(100 * mult), instantExplain: false },
@@ -1942,7 +1966,13 @@
       }
     });
 
-    renderResumeBanner();
+    const params = new URLSearchParams(window.location.search);
+    const reqView = params.get('view');
+    if (reqView === 'kisi' || reqView === 'history' || reqView === 'skb' || reqView === 'home') {
+      switchView(reqView);
+    } else {
+      renderResumeBanner();
+    }
   }
 
   document.addEventListener('DOMContentLoaded', init);
