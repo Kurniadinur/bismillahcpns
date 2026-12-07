@@ -2269,6 +2269,100 @@ table.data-table tbody tr:nth-child(even) {
   align-items: end;
 }
 
+.skb-timer-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 700;
+  background: #f1f5f9;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+}
+
+.skb-timer-active {
+  background: var(--navy);
+  color: #ffffff;
+  border-color: var(--navy);
+}
+
+.skb-timer-warn {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-color: #fca5a5;
+}
+
+.skb-inline-quiz-box {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 2px dashed var(--border);
+}
+
+.skb-inline-quiz-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.skb-inline-quiz-head h3 {
+  margin: 0 0 2px;
+  font-size: 15px;
+  color: var(--navy);
+}
+
+.skb-inline-quiz-head p {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.skb-inline-qlist {
+  display: grid;
+  gap: 12px;
+}
+
+.skb-inline-qcard {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+
+.skb-inline-qhead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.skb-inline-qstem {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.48;
+}
+
+.skb-inline-opts {
+  gap: 6px;
+}
+
+.skb-inline-opt {
+  padding: 8px 11px;
+  font-size: 13.5px;
+}
+
+.skb-inline-explain-bad {
+  background: #fffbeb;
+  border-color: #fcd34d;
+  border-left-color: var(--bkn-amber);
+}
+
 .skb-glossary-toolbar {
   display: grid;
   gap: 10px;

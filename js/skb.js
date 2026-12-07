@@ -9,12 +9,14 @@
   const state = {
     activeTab: 'study',
     activeStudyId: null,
+    inlineAnswers: {},
     studyQuery: '',
     glossaryQuery: '',
     glossaryCat: 'ALL',
     topic: 'ALL',
     mode: 'belajar',
     shuffle: false,
+    disabilitas: false,
     fontSize: 'md',
     quizIds: [],
     currentIndex: 0,
@@ -22,8 +24,59 @@
     showExplain: {},
     finished: false,
     reviewFilter: 'ALL',
-    lastResult: null
+    lastResult: null,
+    timerId: null,
+    remainingSeconds: 0
   };
+
+  function formatDuration(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const r = s % 60;
+    return [h, m, r].map((v) => String(v).padStart(2, '0')).join(':');
+  }
+
+  function stopSkbTimer() {
+    if (state.timerId) {
+      clearInterval(state.timerId);
+      state.timerId = null;
+    }
+  }
+
+  function updateSkbTimerUI() {
+    const pill = document.getElementById('skb-timer-pill');
+    if (!pill) return;
+    if (state.mode !== 'ujian') {
+      pill.className = 'skb-timer-badge';
+      pill.textContent = 'Mode Belajar • Tanpa Timer';
+      return;
+    }
+    pill.textContent = formatDuration(state.remainingSeconds);
+    pill.className = state.remainingSeconds <= 300 ? 'skb-timer-badge skb-timer-warn' : 'skb-timer-badge skb-timer-active';
+  }
+
+  function startSkbTimer() {
+    stopSkbTimer();
+    if (state.mode !== 'ujian') {
+      state.remainingSeconds = 0;
+      updateSkbTimerUI();
+      return;
+    }
+    const baseMins = state.disabilitas ? 120 : 90;
+    const mins =
+      state.quizIds.length >= 100 ? baseMins : Math.max(5, Math.round((state.quizIds.length / 100) * baseMins));
+    state.remainingSeconds = mins * 60;
+    updateSkbTimerUI();
+    state.timerId = setInterval(() => {
+      state.remainingSeconds -= 1;
+      updateSkbTimerUI();
+      if (state.remainingSeconds <= 0) {
+        stopSkbTimer();
+        finishSkbQuiz(true);
+      }
+    }, 1000);
+  }
 
   function escHtml(str) {
     return String(str == null ? '' : str)
@@ -85,8 +138,19 @@
     document.getElementById('skb-panel-study').classList.toggle('hidden', tabName !== 'study');
     document.getElementById('skb-panel-quiz').classList.toggle('hidden', tabName !== 'quiz');
 
-    if (tabName === 'quiz' && !state.quizIds.length) {
+    if (tabName !== 'quiz') {
+      stopSkbTimer();
+    } else if (!state.quizIds.length) {
       startQuizSession();
+    } else if (state.mode === 'ujian' && !state.finished && !state.timerId && state.remainingSeconds > 0) {
+      state.timerId = setInterval(() => {
+        state.remainingSeconds -= 1;
+        updateSkbTimerUI();
+        if (state.remainingSeconds <= 0) {
+          stopSkbTimer();
+          finishSkbQuiz(true);
+        }
+      }, 1000);
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -368,6 +432,100 @@
         <div class="skb-fr-callout">
           <strong>Fokus &amp; Jebakan FR:</strong> ${escHtml(m.catatanFr)}
         </div>
+        <div id="skb-inline-quiz-container"></div>
+      </div>
+    `;
+    renderInlineModuleQuestions(m);
+  }
+
+  function renderInlineModuleQuestions(m) {
+    const container = document.getElementById('skb-inline-quiz-container');
+    if (!container || !m || !Array.isArray(m.sampleQuestionIds) || !m.sampleQuestionIds.length) {
+      if (container) container.innerHTML = '';
+      return;
+    }
+
+    const qs = m.sampleQuestionIds.map((id) => getQuestionById(id)).filter(Boolean);
+    if (!qs.length) {
+      container.innerHTML = '';
+      return;
+    }
+
+    let answeredCount = 0;
+    let correctCount = 0;
+    qs.forEach((q) => {
+      const ans = state.inlineAnswers[q.id];
+      if (typeof ans === 'number') {
+        answeredCount += 1;
+        if (ans === q.kunci) correctCount += 1;
+      }
+    });
+
+    const itemsHtml = qs
+      .map((q, qIdx) => {
+        const userAns = state.inlineAnswers[q.id];
+        const isAnswered = typeof userAns === 'number';
+        const isCorrect = isAnswered && userAns === q.kunci;
+
+        const opsiHtml = q.opsi
+          .map((optText, oIdx) => {
+            let cls = 'option-item skb-inline-opt';
+            if (isAnswered) {
+              if (oIdx === q.kunci) cls += ' option-correct';
+              else if (oIdx === userAns) cls += ' option-wrong';
+              if (oIdx === userAns) cls += ' selected';
+            }
+            return `
+            <button type="button" class="${cls}" data-inline-qid="${escHtml(q.id)}" data-inline-opt="${oIdx}">
+              <span class="opt-radio"></span>
+              <span class="opt-letter">${LETTERS[oIdx]}.</span>
+              <span class="opt-text">${escHtml(optText)}</span>
+            </button>`;
+          })
+          .join('');
+
+        const feedbackHtml = isAnswered
+          ? `
+          <div class="instant-explain ${isCorrect ? '' : 'skb-inline-explain-bad'}">
+            <div class="explain-head">
+              <span class="badge ${isCorrect ? 'badge-emerald' : 'badge-rose'}">
+                ${isCorrect ? 'Jawaban Tepat!' : `Pilihan ${LETTERS[userAns]} Kurang Tepat`}
+              </span>
+              <strong>Kunci Jawaban: ${LETTERS[q.kunci]}</strong>
+            </div>
+            <p class="explain-body">${escHtml(q.pembahasan)}</p>
+          </div>`
+          : '';
+
+        return `
+        <article class="skb-inline-qcard">
+          <div class="skb-inline-qhead">
+            <span class="badge badge-blue">Contoh Soal ${qIdx + 1}</span>
+            <span class="q-subtopic">${escHtml(q.sumber || '')}</span>
+          </div>
+          <p class="skb-inline-qstem">${escHtml(q.soal)}</p>
+          <div class="options-list skb-inline-opts">${opsiHtml}</div>
+          ${feedbackHtml}
+        </article>`;
+      })
+      .join('');
+
+    const scoreBadgeClass =
+      answeredCount === 0 ? 'badge-blue' : correctCount === qs.length ? 'badge-emerald' : 'badge-amber';
+
+    container.innerHTML = `
+      <div class="skb-inline-quiz-box">
+        <div class="skb-inline-quiz-head">
+          <div>
+            <h3>Latihan Mini: Contoh Soal Peraturan Ini</h3>
+            <p>Klik langsung salah satu pilihan A–E di bawah untuk menguji pemahaman &amp; melihat pembahasannya.</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="badge ${scoreBadgeClass}" id="skb-inline-score-badge">Terjawab ${answeredCount}/${qs.length} • Benar ${correctCount}</span>
+            ${answeredCount > 0 ? '<button type="button" class="btn btn-ghost btn-sm-action" id="btn-reset-inline-quiz">Reset Contoh</button>' : ''}
+          </div>
+        </div>
+        <div class="skb-inline-qlist">${itemsHtml}</div>
       </div>
     `;
   }
@@ -424,10 +582,13 @@
     const topicVal = document.getElementById('select-skb-topic').value;
     const modeVal = document.getElementById('select-skb-quiz-mode').value;
     const doShuffle = document.getElementById('check-skb-shuffle').checked;
+    const disEl = document.getElementById('check-skb-disabilitas');
+    const isDisab = !!(disEl && disEl.checked);
 
     state.topic = topicVal;
     state.mode = modeVal;
     state.shuffle = doShuffle;
+    state.disabilitas = isDisab;
     state.answers = {};
     state.showExplain = {};
     state.finished = false;
@@ -443,6 +604,7 @@
     document.getElementById('skb-result-stage').classList.add('hidden');
     document.getElementById('skb-exam-stage').classList.remove('hidden');
 
+    startSkbTimer();
     renderCurrentQuizQuestion();
     renderQuizNavigator();
   }
@@ -538,8 +700,9 @@
     document.getElementById('skb-nav-summary').textContent = `${answeredCount} terisi • ${emptyCount} kosong`;
   }
 
-  function finishSkbQuiz() {
+  function finishSkbQuiz(isTimeout = false) {
     if (!state.quizIds.length) return;
+    stopSkbTimer();
     let correct = 0;
     let answered = 0;
     const perTopic = {};
@@ -731,6 +894,23 @@
         renderStudyDetailPanel();
         return;
       }
+      if (e.target.id === 'btn-reset-inline-quiz') {
+        const m = STUDY && STUDY.modul.find((item) => item.id === state.activeStudyId);
+        if (m && Array.isArray(m.sampleQuestionIds)) {
+          m.sampleQuestionIds.forEach((qid) => delete state.inlineAnswers[qid]);
+          renderInlineModuleQuestions(m);
+        }
+        return;
+      }
+      const inlineBtn = e.target.closest('[data-inline-qid]');
+      if (inlineBtn) {
+        const qid = inlineBtn.dataset.inlineQid;
+        const optIdx = Number(inlineBtn.dataset.inlineOpt);
+        state.inlineAnswers[qid] = optIdx;
+        const m = STUDY && STUDY.modul.find((item) => item.id === state.activeStudyId);
+        if (m) renderInlineModuleQuestions(m);
+        return;
+      }
       const topicBtn = e.target.closest('[data-practice-topic]');
       if (topicBtn) {
         document.getElementById('select-skb-topic').value = topicBtn.dataset.practiceTopic;
@@ -756,6 +936,8 @@
     document.getElementById('btn-start-skb-quiz').addEventListener('click', startQuizSession);
     document.getElementById('select-skb-topic').addEventListener('change', startQuizSession);
     document.getElementById('select-skb-quiz-mode').addEventListener('change', startQuizSession);
+    const disCheck = document.getElementById('check-skb-disabilitas');
+    if (disCheck) disCheck.addEventListener('change', startQuizSession);
 
     document.querySelectorAll('[data-skb-font]').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -811,7 +993,7 @@
       renderCurrentQuizQuestion();
     });
 
-    document.getElementById('btn-skb-finish').addEventListener('click', finishSkbQuiz);
+    document.getElementById('btn-skb-finish').addEventListener('click', () => finishSkbQuiz(false));
 
     document.getElementById('skb-result-stage').addEventListener('click', (e) => {
       if (e.target.id === 'btn-retry-skb') {
