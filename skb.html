@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <meta name="description" content="Bahan belajar 12 regulasi wajib, kisi-kisi resmi KemenPANRB, cheat-sheet angka, dan bank 100 soal SKB CPNS Analis SDM Aparatur Ahli Pertama berbasis referensi FR beserta timer CAT 90 menit." />
+  <meta name="description" content="Bahan belajar 12 regulasi wajib, kisi-kisi resmi KemenPANRB, cheat-sheet angka, dan bank 200 soal SKB CPNS Analis SDM Aparatur Ahli Pertama (Paket 1 &amp; Paket 2) beserta timer CAT 90 menit." />
   <title>SKB Analis SDM Aparatur Ahli Pertama — Bahan Belajar &amp; Soal FR</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
@@ -34,10 +34,10 @@
       <div class="portal-header-strip">
         <div>
           <h1>SKB Analis SDM Aparatur Ahli Pertama</h1>
-          <p id="skb-hero-sub">12 modul regulasi mutakhir (termasuk PermenPANRB 18/2026) + 100 soal referensi FR format CAT 90 menit.</p>
+          <p id="skb-hero-sub">12 modul regulasi mutakhir (PermenPANRB 18/2026) + 200 soal referensi FR &amp; sumber tepercaya (2 Paket CAT × 100 soal).</p>
         </div>
         <div class="portal-mini-stats">
-          <div class="stat-chip"><strong>100</strong><span>Soal FR</span></div>
+          <div class="stat-chip"><strong>200</strong><span>Soal FR</span></div>
           <div class="stat-chip"><strong>12</strong><span>Regulasi Inti</span></div>
           <div class="stat-chip stat-chip-accent"><strong id="skb-last-score-chip">-</strong><span>Nilai Terakhir</span></div>
         </div>
@@ -46,7 +46,7 @@
       <!-- Tab Switcher: Bahan Belajar vs Latihan Soal -->
       <div class="skb-mode-tabs" role="tablist" aria-label="Bagian Modul SKB">
         <button type="button" class="skb-tab-btn active" id="btn-tab-study" data-skb-tab="study" role="tab" aria-selected="true">1. Bahan Belajar &amp; Rangkuman FR</button>
-        <button type="button" class="skb-tab-btn" id="btn-tab-quiz" data-skb-tab="quiz" role="tab" aria-selected="false">2. Latihan Soal SKB (100 Soal FR)</button>
+        <button type="button" class="skb-tab-btn" id="btn-tab-quiz" data-skb-tab="quiz" role="tab" aria-selected="false">2. Latihan Soal SKB (200 Soal FR)</button>
         <a href="kalkulator.html" class="btn btn-outline btn-sm-action" style="margin-left:auto;">Buka Kalkulator SKD + SKB →</a>
       </div>
 
@@ -72,7 +72,7 @@
         <section id="skb-study-detail-panel" class="panel-box skb-detail-panel hidden" aria-live="polite"></section>
 
         <div class="skb-bottom-cta">
-          <button type="button" id="btn-goto-quiz-bottom" class="btn btn-bkn-save">Uji Pemahaman di Latihan 100 Soal FR →</button>
+          <button type="button" id="btn-goto-quiz-bottom" class="btn btn-bkn-save">Uji Pemahaman di Bank 200 Soal FR →</button>
         </div>
       </section>
 
@@ -82,20 +82,28 @@
         <div class="panel-box" id="skb-quiz-setup" style="margin-bottom:16px;">
           <div class="panel-title-bar">
             <span class="step-heading">Pengaturan Latihan Soal SKB — Analis SDM Aparatur Ahli Pertama</span>
-            <span class="badge badge-emerald" id="skb-quiz-count-badge">100 Soal Tersedia</span>
+            <span class="badge badge-emerald" id="skb-quiz-count-badge">100 Soal Aktif</span>
           </div>
           <div class="panel-body">
             <div class="skb-quiz-setup-grid">
               <div>
+                <label class="field-label" for="select-skb-paket">Pilih Paket Bank Soal SKB</label>
+                <select id="select-skb-paket" class="select-input">
+                  <option value="paket1">Paket 1 — Soal Inti &amp; Regulasi (100 Soal • CAT 90 mnt)</option>
+                  <option value="paket2">Paket 2 — HOTS Studi Kasus &amp; Pendalaman (100 Soal • CAT 90 mnt)</option>
+                  <option value="ALL">Gabungan Lengkap Paket 1 + Paket 2 (200 Soal)</option>
+                </select>
+              </div>
+              <div>
                 <label class="field-label" for="select-skb-topic">Pilih Klaster Topik FR</label>
                 <select id="select-skb-topic" class="select-input">
-                  <option value="ALL">Semua Topik (100 Soal Simulasi CAT BKN)</option>
-                  <option value="UU 20/2023 & Sistem Merit">1. UU 20/2023 &amp; Sistem Merit (15 Soal)</option>
-                  <option value="Jabfung SDMA & Angka Kredit">2. Jabfung SDMA &amp; Angka Kredit (15 Soal)</option>
-                  <option value="Kebutuhan, Pengadaan & Bangkom">3. Kebutuhan, Pengadaan &amp; Bangkom (20 Soal)</option>
-                  <option value="Kinerja, Cuti & Pensiun">4. Kinerja, Cuti &amp; Pensiun (15 Soal)</option>
-                  <option value="Disiplin PNS & Studi Kasus">5. Disiplin PNS &amp; Studi Kasus (20 Soal)</option>
-                  <option value="Tata Laksana, ZI, Penghargaan & Kebijakan">6. Tata Laksana, ZI, Penghargaan &amp; Kebijakan (15 Soal)</option>
+                  <option value="ALL">Semua Klaster Topik</option>
+                  <option value="UU 20/2023 & Sistem Merit">1. UU 20/2023 &amp; Sistem Merit (30 total)</option>
+                  <option value="Jabfung SDMA & Angka Kredit">2. Jabfung SDMA &amp; Angka Kredit (30 total)</option>
+                  <option value="Kebutuhan, Pengadaan & Bangkom">3. Kebutuhan, Pengadaan &amp; Bangkom (40 total)</option>
+                  <option value="Kinerja, Cuti & Pensiun">4. Kinerja, Cuti &amp; Pensiun (30 total)</option>
+                  <option value="Disiplin PNS & Studi Kasus">5. Disiplin PNS &amp; Studi Kasus (40 total)</option>
+                  <option value="Tata Laksana, ZI, Penghargaan & Kebijakan">6. Tata Laksana, ZI, Penghargaan &amp; Kebijakan (30 total)</option>
                 </select>
               </div>
               <div>

@@ -1,0 +1,115 @@
+[
+  {
+    "label": "menpan_1",
+    "url": "https://www.menpan.go.id/files/1-lampiran-rekap-hasil-integrasi-skd-dan-skb-pengadaan-cpns-kementerian-panrb-tahun-anggaran-2024-2-form-surat-lamaran-cpns-kementerian-panrb-tahun-anggaran-2024",
+    "candidates": [],
+    "downloaded": []
+  },
+  {
+    "label": "menpan_2",
+    "url": "https://menpan.go.id/files/pengumuman-tentang-hasil-akhir-cpns-di-lingkungan-kementerian-panrb-tahun-anggaran-2024-jakarta-9-januari-2025",
+    "candidates": [],
+    "downloaded": []
+  },
+  {
+    "label": "acehbesar_1",
+    "url": "https://bkpsdm.acehbesarkab.go.id/?p=1200",
+    "candidates": [
+      "https://drive.google.com/file/d/1r_S8wcJoFiYBpOfS1CPU1FlLVkUV7ibW/preview",
+      "https://drive.google.com/file/d/1rc7Bqv5V3q9CU0QqBkXVUD8iLvJIiyyK/preview"
+    ],
+    "downloaded": [
+      "C:\\Users\\Tokek\\Documents\\GitHub\\tryoutskdskb\\cpns2024_analisis\\pdfs\\acehbesar_1__28489421__download.pdf",
+      "C:\\Users\\Tokek\\Documents\\GitHub\\tryoutskdskb\\cpns2024_analisis\\pdfs\\acehbesar_1__ccd1739a__download.pdf"
+    ]
+  },
+  {
+    "label": "acehbaratdaya_1",
+    "url": "https://bkpsdm.acehbaratdayakab.go.id/berita/kategori/casn/pengumuman-tentang-hasil-integrasi-nilai-skd-dan-skb-seleksi-cpns-tahun-anggaran-2024",
+    "candidates": [],
+    "downloaded": []
+  },
+  {
+    "label": "acehutara_1",
+    "url": "https://kepegawaian.acehutara.go.id/halaman/pengumuman-hasil-seleksi-cpns-formasi-2024-pasca-sanggah-dilingkungan-pemerintah-kabupaten-aceh-utara-tahun-anggaran-2024",
+    "candidates": [],
+    "downloaded": []
+  },
+  {
+    "label": "bandaaceh_1",
+    "url": "https://bkpsdm.bandaacehkota.go.id/pengumuman-hasil-akhir-seleksi-cpns-pemko-banda-aceh-ta-2024-pra-sanggah/",
+    "candidates": [
+      "https://drive.google.com/drive/folders/1baaSYJeEeDJQuwYbDXDWsE6SMcHkJVrG"
+    ],
+    "downloaded": []
+  },
+  {
+    "label": "bireuen_1",
+    "url": "https://bkpsdm.bireuenkab.go.id/berita/kategori/berita-bkpsdm-bireuen/pengumuman-hasil-akhir-seleksi-calon-pegawai-negeri-sipil-cpns-di-lingkungan-pemerintah-kabupaten-tahun-anggaran-2024",
+    "candidates": [],
+    "downloaded": []
+  },
+  {
+    "label": "naganraya_1",
+    "url": "https://bkpsdm.naganrayakab.go.id/berita/kategori/pengumuman/pengumuman-hasil-akhir-seleksi-penerimaan-cpns-kabupaten-nagan-raya-tahun-anggaran-2024",
+    "candidates": [],
+    "downloaded": []
+  },
+  {
+    "label": "acehsingkil_1",
+    "url": "https://bkpsdm.acehsingkilkab.go.id/halaman/info-cpns-2024",
+    "candidates": [],
+    "downloaded": []
+  },
+  {
+    "label": "kemenkeu_1",
+    "url": "https://rekrutmen.kemenkeu.go.id/pengumuman/0343128c-7a60-450a-8a73-35ea35a75ebd",
+    "candidates": [],
+    "downloaded": []
+  },
+  {
+    "label": "atrbpn_2",
+    "url": "https://www.atrbpn.go.id/pengumuman/pengumuman-pasca-sanggah-hasil-akhir-cpns-ta-2024",
+    "candidates": [],
+    "downloaded": []
+  },
+  {
+    "label": "pu_pdf_direct",
+    "url": "https://bpsdm.pu.go.id/webbalaipensi/uploads/pdf/Pengumuman_Hasil_Seleksi_Pengadaan_CPNS_PUPR_2024.pdf",
+    "candidates": [],
+    "downloaded": [
+      "C:\\Users\\Tokek\\Documents\\GitHub\\tryoutskdskb\\cpns2024_analisis\\pdfs\\pu_pdf_direct__a99f93b7__Pengumuman_Hasil_Seleksi_Pengadaan_CPNS_PUPR_2024.pdf"
+    ]
+  },
+  {
+    "label": "kemenag_v2",
+    "url": "http://cdnpdn.kemenag.go.id/3012_a5f4037b2e7a4687ae995b01aca7c4e6_v2.pdf",
+    "candidates": [],
+    "downloaded": [],
+    "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>"
+  },
+  {
+    "label": "kemenag_detail",
+    "url": "http://cdnpdn.kemenag.go.id/3012_a5f4037b2e7a4687ae995b01aca7c4e6_detail.pdf",
+    "candidates": [],
+    "downloaded": [],
+    "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>"
+  },
+  {
+    "label": "pu_1",
+    "url": "https://bpsdm.pu.go.id/webbalaipensi/detailpost/pengumuman-hasil-seleksi-cpns-kementerian-pupr-tahun-2024",
+    "candidates": [
+      "http://bpsdm.pu.go.id/webbalaipensi/uploads/pdf/Pengumuman_Hasil_Seleksi_Pengadaan_CPNS_PUPR_2024.pdf",
+      "https://bpsdm.pu.go.id/webbalaipensi/uploads/SOP/1-_SOP_Perencanaan_Penilaian_Potensi_dan_Kompetensi_2024_terpakai.pdf",
+      "https://bpsdm.pu.go.id/webbalaipensi/uploads/SOP/2-_SOP_Persiapan_Penilaian_Potensi_dan_Kompetensi_2024_terpakai.pdf",
+      "https://bpsdm.pu.go.id/webbalaipensi/uploads/SOP/3-_SOP_Pelaksanaan_Penilaian_potensi_dan_kompetensi_2024_terpakai.pdf",
+      "https://bpsdm.pu.go.id/webbalaipensi/uploads/SOP/4-_SOP_Penyampaian_hasil_penilaian_potensi_dan_Kompetensi_2024_terpakai.pdf"
+    ],
+    "downloaded": [
+      "C:\\Users\\Tokek\\Documents\\GitHub\\tryoutskdskb\\cpns2024_analisis\\pdfs\\pu_1__c3390ce5__1-_SOP_Perencanaan_Penilaian_Potensi_dan_Kompetensi_2024_terpakai.pdf",
+      "C:\\Users\\Tokek\\Documents\\GitHub\\tryoutskdskb\\cpns2024_analisis\\pdfs\\pu_1__3675f4f4__2-_SOP_Persiapan_Penilaian_Potensi_dan_Kompetensi_2024_terpakai.pdf",
+      "C:\\Users\\Tokek\\Documents\\GitHub\\tryoutskdskb\\cpns2024_analisis\\pdfs\\pu_1__412f8ae8__3-_SOP_Pelaksanaan_Penilaian_potensi_dan_kompetensi_2024_terpakai.pdf",
+      "C:\\Users\\Tokek\\Documents\\GitHub\\tryoutskdskb\\cpns2024_analisis\\pdfs\\pu_1__d84574b5__4-_SOP_Penyampaian_hasil_penilaian_potensi_dan_Kompetensi_2024_terpakai.pdf"
+    ]
+  }
+]

@@ -503,7 +503,327 @@
     }
 
     renderRankTable(m);
+    renderBenchmarkPanel(m);
     saveCalcState();
+  }
+
+  const BENCH_DATA = window.CPNS2024_ACEH_DATA || { integrasi: [], skdPidie: [], summary: {} };
+  const benchState = {
+    dataset: 'integrasi',
+    status: 'failed',
+    instansi: 'ALL',
+    major: 'ALL',
+    search: '',
+    sortBy: 'akhir_desc',
+    onlySdma: false
+  };
+
+  function getActiveBenchRows() {
+    return benchState.dataset === 'skdPidie' ? (BENCH_DATA.skdPidie || []) : (BENCH_DATA.integrasi || []);
+  }
+
+  function populateBenchmarkFilters() {
+    const rows = getActiveBenchRows();
+    const instSel = document.getElementById('bench-filter-instansi');
+    const majSel = document.getElementById('bench-filter-major');
+    const statusSel = document.getElementById('bench-filter-status');
+    if (!instSel || !majSel || !statusSel) return;
+
+    const prevInst = instSel.value;
+    const prevMaj = majSel.value;
+
+    const instList = Array.from(new Set(rows.map((r) => r.i).filter(Boolean))).sort((a, b) => a.localeCompare(b, 'id'));
+    const majList = Array.from(new Set(rows.map((r) => r.m).filter(Boolean))).sort((a, b) => a.localeCompare(b, 'id'));
+
+    instSel.innerHTML = `<option value="ALL">Semua Instansi (${instList.length})</option>` +
+      instList.map((inst) => `<option value="${escHtml(inst)}">${escHtml(inst)}</option>`).join('');
+    majSel.innerHTML = `<option value="ALL">Semua Jurusan (${majList.length})</option>` +
+      majList.map((maj) => `<option value="${escHtml(maj)}">${escHtml(maj)}</option>`).join('');
+
+    benchState.instansi = instList.includes(prevInst) ? prevInst : 'ALL';
+    benchState.major = majList.includes(prevMaj) ? prevMaj : 'ALL';
+    instSel.value = benchState.instansi;
+    majSel.value = benchState.major;
+
+    if (benchState.dataset === 'skdPidie') {
+      benchState.status = 'failed';
+      statusSel.value = 'failed';
+      statusSel.disabled = true;
+    } else {
+      statusSel.disabled = false;
+      statusSel.value = benchState.status;
+    }
+  }
+
+  function renderBenchmarkPanel(m) {
+    const tbody = document.getElementById('bench-table-body');
+    if (!tbody) return;
+
+    const integRows = BENCH_DATA.integrasi || [];
+    const failedInteg = integRows.filter((r) => !r.lulus && r.akhir != null);
+    const passedInteg = integRows.filter((r) => r.lulus && r.akhir != null);
+
+    const beatFailed = failedInteg.filter((r) => m.finalScore >= r.akhir).length;
+    const beatPassed = passedInteg.filter((r) => m.finalScore >= r.akhir).length;
+    const pctFailed = failedInteg.length ? Math.round((beatFailed / failedInteg.length) * 100) : 0;
+    const pctPassed = passedInteg.length ? Math.round((beatPassed / passedInteg.length) * 100) : 0;
+
+    const badge = document.getElementById('bench-live-badge');
+    if (badge) {
+      if (benchState.dataset === 'skdPidie') {
+        const pidieValid = (BENCH_DATA.skdPidie || []).filter((r) => r.skd > 0);
+        const beatPidieSkd = pidieValid.filter((r) => m.totalSkd >= r.skd).length;
+        const pctPidie = pidieValid.length ? Math.round((beatPidieSkd / pidieValid.length) * 100) : 0;
+        badge.className = `badge ${pctPidie >= 75 ? 'badge-emerald' : 'badge-blue'}`;
+        badge.textContent = `SKD Ungguli ${beatPidieSkd}/${pidieValid.length} Gagal Pidie (${pctPidie}%)`;
+      } else {
+        badge.className = `badge ${pctPassed >= 50 ? 'badge-emerald' : pctFailed >= 75 ? 'badge-blue' : 'badge-amber'}`;
+        badge.textContent = `Ungguli ${pctFailed}% Gagal • ${pctPassed}% Lulus 2024`;
+      }
+    }
+
+    const beatFailedEl = document.getElementById('bench-beat-failed');
+    const beatPassedEl = document.getElementById('bench-beat-passed');
+    const medFailedDiffEl = document.getElementById('bench-med-failed-diff');
+    const medPassedDiffEl = document.getElementById('bench-med-passed-diff');
+    if (beatFailedEl) beatFailedEl.textContent = `${beatFailed} / ${failedInteg.length} (${pctFailed}%)`;
+    if (beatPassedEl) beatPassedEl.textContent = `${beatPassed} / ${passedInteg.length} (${pctPassed}%)`;
+
+    if (medFailedDiffEl) {
+      const df = m.finalScore - 60.264;
+      medFailedDiffEl.textContent = `Skor akhir kamu ${df >= 0 ? '+' : ''}${fmt(df, 3)} vs median gagal`;
+    }
+    if (medPassedDiffEl) {
+      const dp = m.finalScore - 69.364;
+      medPassedDiffEl.textContent = `Skor akhir kamu ${dp >= 0 ? '+' : ''}${fmt(dp, 3)} vs median lulus`;
+    }
+
+    const rows = getActiveBenchRows();
+    const q = benchState.search.trim().toLowerCase();
+    const isSkdOnly = benchState.dataset === 'skdPidie';
+
+    const filtered = rows.filter((r) => {
+      if (!isSkdOnly) {
+        if (benchState.status === 'failed' && r.lulus) return false;
+        if (benchState.status === 'passed' && !r.lulus) return false;
+      }
+      if (benchState.onlySdma && !String(r.j || '').toUpperCase().includes('SUMBER DAYA MANUSIA APARATUR')) {
+        return false;
+      }
+      if (benchState.instansi !== 'ALL' && r.i !== benchState.instansi) return false;
+      if (benchState.major !== 'ALL' && r.m !== benchState.major) return false;
+      if (q) {
+        const hay = `${r.n} ${r.np} ${r.i} ${r.j} ${r.l} ${r.m} ${r.ket}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    filtered.sort((a, b) => {
+      const aMetric = isSkdOnly ? (a.skd ?? -1) : (a.akhir ?? -1);
+      const bMetric = isSkdOnly ? (b.skd ?? -1) : (b.akhir ?? -1);
+      if (benchState.sortBy === 'akhir_desc') return bMetric - aMetric;
+      if (benchState.sortBy === 'akhir_asc') return aMetric - bMetric;
+      if (benchState.sortBy === 'skd_desc') return (b.skd ?? -1) - (a.skd ?? -1);
+      if (benchState.sortBy === 'skb_desc') return (b.skb ?? -1) - (a.skb ?? -1);
+      return 0;
+    });
+
+    const countLabel = document.getElementById('bench-count-label');
+    if (countLabel) {
+      countLabel.textContent = `Menampilkan ${filtered.length} dari ${rows.length} peserta (${isSkdOnly ? 'Tahap SKD Kab. Pidie' : 'Integrasi SKD+SKB'})`;
+    }
+
+    const sdmaBtn = document.getElementById('btn-bench-sdma');
+    if (sdmaBtn) sdmaBtn.classList.toggle('active', benchState.onlySdma);
+
+    if (!filtered.length) {
+      tbody.innerHTML = '<tr><td colspan="12" style="text-align:center;padding:18px;color:var(--text-muted);">Tidak ada peserta yang cocok dengan filter saat ini.</td></tr>';
+      return;
+    }
+
+    tbody.innerHTML = filtered
+      .map((r, idx) => {
+        const statusCls = r.lulus ? 'badge-emerald' : r.ket === 'TMS-1' || r.ket === 'TH' ? 'badge-amber' : 'badge-rose';
+        const skbCell = isSkdOnly || r.skb == null ? '-' : fmt(r.skb, 1);
+        const akhirCell = isSkdOnly || r.akhir == null ? '-' : `<strong>${fmt(r.akhir, 3)}</strong>`;
+        let diffHtml = '-';
+        if (isSkdOnly && r.skd != null) {
+          const d = m.totalSkd - r.skd;
+          const cls = d >= 0 ? 'badge-emerald' : 'badge-rose';
+          diffHtml = `<span class="badge ${cls}">${d >= 0 ? '+' : ''}${d} SKD</span>`;
+        } else if (!isSkdOnly && r.akhir != null) {
+          const d = m.finalScore - r.akhir;
+          const cls = d >= 0 ? 'badge-emerald' : 'badge-rose';
+          diffHtml = `<span class="badge ${cls}">${d >= 0 ? '+' : ''}${fmt(d, 2)}</span>`;
+        }
+
+        const blokNote = !isSkdOnly && r.blokMin != null && !r.lulus
+          ? ` • Ambang lulus unit: ${fmt(r.blokMin, 3)}`
+          : '';
+
+        return `<tr data-bench-np="${escHtml(r.np)}" data-bench-ds="${escHtml(benchState.dataset)}">
+          <td>${idx + 1}</td>
+          <td><span class="badge ${statusCls}">${escHtml(r.ket)}</span></td>
+          <td>
+            <div class="bench-cell-title">${escHtml(r.n)}</div>
+            <div class="bench-cell-sub">${escHtml(r.m)}</div>
+          </td>
+          <td>
+            <div class="bench-cell-title">${escHtml(r.j)}</div>
+            <div class="bench-cell-sub">${escHtml(r.i)} — ${escHtml(r.l)}${escHtml(blokNote)}</div>
+          </td>
+          <td>${r.twk ?? '-'}</td>
+          <td>${r.tiu ?? '-'}</td>
+          <td>${r.tkp ?? '-'}</td>
+          <td><strong>${r.skd ?? '-'}</strong></td>
+          <td>${skbCell}</td>
+          <td>${akhirCell}</td>
+          <td>${diffHtml}</td>
+          <td>
+            <div class="bench-btn-row">
+              <button type="button" class="btn btn-outline bench-act-target" title="Salin ke Kalkulator Target SKB">Target</button>
+              <button type="button" class="btn btn-outline bench-act-rank" title="Tambahkan ke Tabel Simulasi Peringkat">+ Rank</button>
+            </div>
+          </td>
+        </tr>`;
+      })
+      .join('');
+  }
+
+  function bindBenchmarkEvents() {
+    document.querySelectorAll('[data-bench-dataset]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        benchState.dataset = btn.dataset.benchDataset;
+        if (benchState.dataset === 'skdPidie') benchState.onlySdma = false;
+        document.querySelectorAll('[data-bench-dataset]').forEach((b) => {
+          b.classList.toggle('active', b === btn);
+        });
+        populateBenchmarkFilters();
+        renderBenchmarkPanel(computeMetrics());
+      });
+    });
+
+    const statusSel = document.getElementById('bench-filter-status');
+    const instSel = document.getElementById('bench-filter-instansi');
+    const majSel = document.getElementById('bench-filter-major');
+    const searchInp = document.getElementById('bench-filter-search');
+    const sortSel = document.getElementById('bench-sort-by');
+
+    if (statusSel) {
+      statusSel.addEventListener('change', (e) => {
+        benchState.status = e.target.value;
+        renderBenchmarkPanel(computeMetrics());
+      });
+    }
+    if (instSel) {
+      instSel.addEventListener('change', (e) => {
+        benchState.instansi = e.target.value;
+        renderBenchmarkPanel(computeMetrics());
+      });
+    }
+    if (majSel) {
+      majSel.addEventListener('change', (e) => {
+        benchState.major = e.target.value;
+        renderBenchmarkPanel(computeMetrics());
+      });
+    }
+    if (searchInp) {
+      searchInp.addEventListener('input', (e) => {
+        benchState.search = e.target.value;
+        renderBenchmarkPanel(computeMetrics());
+      });
+    }
+    if (sortSel) {
+      sortSel.addEventListener('change', (e) => {
+        benchState.sortBy = e.target.value;
+        renderBenchmarkPanel(computeMetrics());
+      });
+    }
+
+    const sdmaBtn = document.getElementById('btn-bench-sdma');
+    if (sdmaBtn) {
+      sdmaBtn.addEventListener('click', () => {
+        benchState.onlySdma = !benchState.onlySdma;
+        if (benchState.onlySdma) {
+          benchState.dataset = 'integrasi';
+          benchState.status = 'all';
+          document.querySelectorAll('[data-bench-dataset]').forEach((b) => {
+            b.classList.toggle('active', b.dataset.benchDataset === 'integrasi');
+          });
+          populateBenchmarkFilters();
+        }
+        renderBenchmarkPanel(computeMetrics());
+      });
+    }
+
+    const resetBtn = document.getElementById('btn-bench-reset');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        benchState.dataset = 'integrasi';
+        benchState.status = 'failed';
+        benchState.instansi = 'ALL';
+        benchState.major = 'ALL';
+        benchState.search = '';
+        benchState.sortBy = 'akhir_desc';
+        benchState.onlySdma = false;
+        document.querySelectorAll('[data-bench-dataset]').forEach((b) => {
+          b.classList.toggle('active', b.dataset.benchDataset === 'integrasi');
+        });
+        if (searchInp) searchInp.value = '';
+        if (sortSel) sortSel.value = 'akhir_desc';
+        populateBenchmarkFilters();
+        renderBenchmarkPanel(computeMetrics());
+      });
+    }
+
+    const tbody = document.getElementById('bench-table-body');
+    if (tbody) {
+      tbody.addEventListener('click', (e) => {
+        const isTarget = e.target.classList.contains('bench-act-target');
+        const isRank = e.target.classList.contains('bench-act-rank');
+        if (!isTarget && !isRank) return;
+
+        const tr = e.target.closest('tr[data-bench-np]');
+        if (!tr) return;
+        const ds = tr.dataset.benchDs === 'skdPidie' ? (BENCH_DATA.skdPidie || []) : (BENCH_DATA.integrasi || []);
+        const rec = ds.find((x) => x.np === tr.dataset.benchNp);
+        if (!rec) return;
+
+        if (isTarget) {
+          state.rivalSkd = clampNum(rec.skd, 0, 550, state.rivalSkd);
+          if (rec.skb != null) state.rivalSkb = clampNum(rec.skb, 0, 100, state.rivalSkb);
+          document.getElementById('target-rival-skd').value = state.rivalSkd;
+          document.getElementById('target-rival-skb').value = state.rivalSkb;
+          renderAll();
+          showNotice(`Nilai ${rec.n} (SKD ${rec.skd}${rec.skb != null ? `, SKB ${rec.skb}` : ''}) diterapkan ke Kalkulator Target SKB.`);
+          document.getElementById('heading-target').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else if (isRank) {
+          if (state.rivals.length >= 6) {
+            state.rivals[state.rivals.length - 1] = {
+              id: `b_${rec.np}_${Date.now()}`,
+              nama: `${rec.n.slice(0, 18)} (${rec.ket})`,
+              twk: clampNum(rec.twk, 0, 150, 0),
+              tiu: clampNum(rec.tiu, 0, 175, 0),
+              tkp: clampNum(rec.tkp, 0, 225, 0),
+              skb: clampNum(rec.skb != null ? rec.skb : 60, 0, 100, 0)
+            };
+          } else {
+            state.rivals.push({
+              id: `b_${rec.np}_${Date.now()}`,
+              nama: `${rec.n.slice(0, 18)} (${rec.ket})`,
+              twk: clampNum(rec.twk, 0, 150, 0),
+              tiu: clampNum(rec.tiu, 0, 175, 0),
+              tkp: clampNum(rec.tkp, 0, 225, 0),
+              skb: clampNum(rec.skb != null ? rec.skb : 60, 0, 100, 0)
+            });
+          }
+          renderAll();
+          showNotice(`${rec.n} ditambahkan ke Tabel Simulasi Peringkat Formasi (Panel 5).`);
+          document.getElementById('heading-rank').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+    }
   }
 
   function populateHistoryDropdown() {
@@ -839,7 +1159,9 @@
     updateCatHelperPreview();
     syncSkdControls();
     renderSkbComponents();
+    populateBenchmarkFilters();
     bindEvents();
+    bindBenchmarkEvents();
     renderAll();
   }
 

@@ -1,0 +1,326 @@
+[
+  {
+    "label": "kemenag_v2",
+    "seed": "http://cdnpdn.kemenag.go.id/3012_a5f4037b2e7a4687ae995b01aca7c4e6_v2.pdf",
+    "resolved_url": null,
+    "status": "error: <urlopen error timed out>",
+    "pdfs": []
+  },
+  {
+    "label": "kemenag_detail",
+    "seed": "http://cdnpdn.kemenag.go.id/3012_a5f4037b2e7a4687ae995b01aca7c4e6_detail.pdf",
+    "resolved_url": null,
+    "status": "error: <urlopen error timed out>",
+    "pdfs": []
+  },
+  {
+    "label": "acehbesar_bkpsdm",
+    "seed": "https://bkpsdm.acehbesarkab.go.id/",
+    "resolved_url": "https://bkpsdm.acehbesarkab.go.id/home",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "acehbaratdaya_bkpsdm",
+    "seed": "https://bkpsdm.acehbaratdayakab.go.id/",
+    "resolved_url": "https://bkpsdm.acehbaratdayakab.go.id/",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "bireuen_bkpsdm",
+    "seed": "https://bkpsdm.bireuenkab.go.id/",
+    "resolved_url": "https://bkpsdm.bireuenkab.go.id/",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "pidie_bkpsdm",
+    "seed": "https://bkpsdm.pidiekab.go.id/",
+    "resolved_url": "https://bkpsdm.pidiekab.go.id/",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "acehsingkil_bkpsdm",
+    "seed": "https://bkpsdm.acehsingkilkab.go.id/",
+    "resolved_url": "https://bkpsdm.acehsingkilkab.go.id/",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "naganraya_bkpsdm",
+    "seed": "https://bkpsdm.naganrayakab.go.id/",
+    "resolved_url": "https://bkpsdm.naganrayakab.go.id/",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "kemenkeu_pengumuman",
+    "seed": "https://rekrutmen.kemenkeu.go.id/pengumuman",
+    "resolved_url": "https://rekrutmen.kemenkeu.go.id/pengumuman",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "bps_casn",
+    "seed": "https://casn.bps.go.id/",
+    "resolved_url": "https://casn.bps.go.id/",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "bpk_rekrutmen",
+    "seed": "https://rekrutmen-asn.bpk.go.id/",
+    "resolved_url": "https://rekrutmen-asn.bpk.go.id/",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "komdigi_casn",
+    "seed": "https://casn.komdigi.go.id/",
+    "resolved_url": null,
+    "status": "error: HTTP Error 403: Forbidden",
+    "pdfs": []
+  },
+  {
+    "label": "kejaksaan_biropeg",
+    "seed": "https://biropeg.kejaksaan.go.id/",
+    "resolved_url": "https://biropeg.kejaksaan.go.id/",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "bkn_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7nP_aabB94SQvE5cX2BjVOuqEFu6OCp7dDLFdqg4k5dJ1bLWw0uN8Mq2dqz_pZYkn6FphY8C21r9rtG-c09k5R9PaeaGVHilxgFZt240mqbrc5LNnaEfyahrMZ7zuTxCWZsW0tAykF3VqybLzgwCVsJlHhrPxoo-0sRSAvW_slmFytugy4VRJlpIsQLGajoONr94e1xAhy1mcbLcVgQOfpoc=",
+    "resolved_url": null,
+    "status": "error: <urlopen error timed out>",
+    "pdfs": []
+  },
+  {
+    "label": "bkn_2",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFraSJw8aakbm7tlX8Yp0CrQwebJv0SQyL91UF0qGBcu5yMT1_WxNMnJmHxzEQfEXrPP18vP0LkO_mNI9BesL6nolMZVpodnYsdjPBW7H-xUpBy6-otnDtjA5eT0g8vb07gdjKWUoyXp6gNktKEMLZYw==",
+    "resolved_url": null,
+    "status": "error: <urlopen error timed out>",
+    "pdfs": []
+  },
+  {
+    "label": "bkn_3",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgXoOMavZUrSSmK8vJR-PQJU69z6XIHU0-rPM2CSU2RqKPN9DpwyGqi5g_kwXHWO__suERlA9IgFIORTtzy3I24HBLem4cXfruysZt22AL0KyR8e1c9Vb10P5L7zHacpT4wJ5xLU5mxfmu5qbJmzF_ZKgV00oxq2y9i2ZRSQX8wFvJfkiu01grhf8=",
+    "resolved_url": null,
+    "status": "error: <urlopen error timed out>",
+    "pdfs": []
+  },
+  {
+    "label": "bkn_4",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLMgEIYXyvbojla0D8Qz1cBLwGpBBbmz9pveysrvtv7HceIYnFnFRY96sT7ZGWC9-xNArJ-z7WkYV8XjsHK0koVVJ8MFXvLHm4LYqlPMYcdPqNSGfgsYfXFxd3dJZT9M_tdp7wfvylK1W7kjgk2oQ2",
+    "resolved_url": null,
+    "status": "error: <urlopen error timed out>",
+    "pdfs": []
+  },
+  {
+    "label": "bkn_5",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcH0cfFg5Skt4sYOh1GImNdnWlunT9fpIFUZFUjB40XEItgA7p55Qb6WcjiAIibapjyu_HRbQl1jRY2iAhB3SHyR66Z5W4BsHFV6JauJuhO-VwQddUnpQwHVwa6bJTjXoud-jiWq8whJVmmF6he0gSqTJWhk1MwUwHLVz-9PWpIZbvT3Vy1UHSrw==",
+    "resolved_url": null,
+    "status": "error: <urlopen error timed out>",
+    "pdfs": []
+  },
+  {
+    "label": "bkn_6",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyxiQy1IfU-wX6BoNW5nzgYj2wrkOfojeIao1dxGHXTyJMZWX14TSpul2qDrE7apww5jTVIDVHRmadyJ7c5xfvfeIsMWDhtU9sKYGzQXXPwbYGS-vv7OkvGYlY2CAz_4bdNMRmgvEyNLgsuaHEIzMm5pHkgTUKR-qyV4l-uqhy0nxxQwPl_cY5SkLEG3Nha52bueX2GOB3_ocO-_O5ta9H-g==",
+    "resolved_url": null,
+    "status": "error: <urlopen error timed out>",
+    "pdfs": []
+  },
+  {
+    "label": "bkn_7",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRaPLANge7VbvXH8z_j1gvkvhuMuItq1aoLvL4-lrUA9Ae7tg_XgZLvdeBqhfctWI8HnrRhj7vAy80c--Rz9xBneb_eRUGiQE6aZYhQrIidcEksppBN47cbCGuhZnGqOLmw4EBpu6A3MBcUG9OFtMRLa_E1Mf2VHiTBR6unfeVqkKXvQ_uK8ICNg==",
+    "resolved_url": null,
+    "status": "error: <urlopen error timed out>",
+    "pdfs": []
+  },
+  {
+    "label": "bkn_8",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf7_ov-ZDCXBH2uHFIqTYBcl58EzxjAeJPBktAQtKbXavBXVGfYRlhwwOaRwxEgT-hoDEw8z78d-1B2JUh7bDxAHITGUcYACZBQXNO_WYbM88hsRq8AMzp3INvjtrvpJdpXUFn6A3_hSJkHfb-R_VLFRFGkQOJVR9QWdVQlJ27QnFsA5ZKCNFYpcLnft-xFyYZvBca-sNh1WtgGtBgF_XsKtI=",
+    "resolved_url": null,
+    "status": "error: <urlopen error timed out>",
+    "pdfs": []
+  },
+  {
+    "label": "menpan_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyhCmq3u7Nh6zRA0hydEhz_NnvyScJoWJXPnX4EVmsDS2s0SU5odGDF9gOkodi0FushioOl3Zd1J43iHR5q7S8N_1DUVVbO-L0_BCQ0NLGFNSQhAowbh_Q5KuXtSEKe2sK826HIUyLFHVkJ2hIa7-fj-xYeotuqcr1cUXvYQ1EcV46muk0v_eoS3U6-hA9_wRboMbe3KGTUB1590DF3fMyH6r21jxdS_wjDM1yTA_7QkmSEbFhSYIRxy4x1JJi0ed5G8gHGHnXN31tS_Xe4S36oMWyapWEkgfipkwgSaJ2rJl2XPy5J2mGhPU4uv9_V8MY2QSMtBk=",
+    "resolved_url": "https://www.menpan.go.id/files/1-lampiran-rekap-hasil-integrasi-skd-dan-skb-pengadaan-cpns-kementerian-panrb-tahun-anggaran-2024-2-form-surat-lamaran-cpns-kementerian-panrb-tahun-anggaran-2024",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "menpan_2",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoeFYhNpL9UiCukGTR6_JMS_qVTq8EiOX6GQf3jBeW7TE0vWtLGB7Uuva-jVNoD_w74qwiG3yrRPK0fBW7dWdcnEbnywvdMOaJWHB0K71WA_uLg19YzBSj1t7vtD1LlV05LW6C8ZhHHemfBbWA2Q4lqehb23MGQ-Mlp8eD7NE2C2TV_zvO43wyxSbJ-U-OJl-qjrMYh4whcfMm1SfvK_BPyFUzIunod2naPSH5y3LrWvK8RqCldy1S8LoiuS78UQ==",
+    "resolved_url": "https://menpan.go.id/files/pengumuman-tentang-hasil-akhir-cpns-di-lingkungan-kementerian-panrb-tahun-anggaran-2024-jakarta-9-januari-2025",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "acehbesar_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrSltuPMUd0rFS3JF8B0UYnOqamkg7b0mYdbB1tu575lG29KJFq-Jb9lduLCt_8K6rFUEwUBU7nm9n2ryRcyfmaVFNC3mSUF57n1hW0_vI0cR0pG06LTu0DbszVFIz",
+    "resolved_url": "https://bkpsdm.acehbesarkab.go.id/?p=1200",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "acehbesar_2",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhSLn6--DpuYBg_lSRUVIs71Uv0mcDI_wrivTBN1xqy7Q46xKryeWGuHNiT3K4NddM3Eb6QudbaG_dnHrX9VbsA_rP-h4XYu6SsK_Ajv3VwOK3-y82kIKaKc25Vku6mqwFAxvqd55FWfyvzxYFsnSQNIt3n-aR2g11rMS34qhuGOYuKzcot2_DV4VwTtL5qD8UNq8Ac9jaYY8nMGDONA==",
+    "resolved_url": "https://acehbesarkab.go.id/berita/kategori/pemerintahan/pemkab-aceh-besar-umumkan-hasil-skd-dan-skb-cpns",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "acehbaratdaya_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5s6qjWDEaoy-Ei_e_glPzBQQmz4Y6z3tbtKI29iAyL2BoHWEPrVXmJbsWYEbuKpZt3Q__y3nZmYqoiF3IiCgKxdNv_wfUrXOWEi2t1b5ieU7qz7a62hczUr6vMR4vZh_l1L_doABhMiFAUg0BOR4R3kWDRuwA_aVhnzOKXBh9U1V8k_GKPWsdLg2VhsMaffQZbOFRbaKaMH9voVuDUIPrQLfcnb2zEU5UeugiRShXrMcPW-M3DqTk_3NpROj-f_zNbBKveKeb",
+    "resolved_url": "https://bkpsdm.acehbaratdayakab.go.id/berita/kategori/casn/pengumuman-tentang-hasil-integrasi-nilai-skd-dan-skb-seleksi-cpns-tahun-anggaran-2024",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "acehutara_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvH6lTqTO3qC3bYOAehWRLOizxguEKE1FuVkDX_jsU1gOszXIO8BqCBzpvbNpF4_etf4GOrG2FQcpzoH8NxcJVydddAaCruZD_d-8IDxPxU1NzXiTfktFtOxtRxw0dp8cvQ2u5pKvFlhjt7KUk64CH7XbZrBl3XqiCDprJptMzcZ9joS6AWujqESbh2OFYz48TkPMu2QhduhCYHRIvApijsR1qO5d2DHBqWaN8hu_wgfSqH3cOEORNXO75wAywVziQ-qX1NzzbRh_GHsy06D9a1fx9I6l4DHSyjagG",
+    "resolved_url": "https://kepegawaian.acehutara.go.id/halaman/pengumuman-hasil-seleksi-cpns-formasi-2024-pasca-sanggah-dilingkungan-pemerintah-kabupaten-aceh-utara-tahun-anggaran-2024",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "acehtimur_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExDZJQjTikNweodLXzj6wwp0-OeTHvOMOuz2w2xDlZUcwCND9MfrY9HyLnIxmc7XsGOSkD4jW-t2SyweX0aefBin3356dBlUg1A9VYlewMxt_SyrkC90xcJqvMMlpJI6bU--6LOMT-B-KP12VEKAfxDunjmpkcXvx1D1ifRIKd",
+    "resolved_url": null,
+    "status": "error: HTTP Error 403: Forbidden",
+    "pdfs": []
+  },
+  {
+    "label": "acehtengah_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKgY_ncM31jf8u8bnGpb8LeSy0GiCtnle9HPRFF3GfrPh8BI96oby9fhfctWhUSgx56mw_HiJA02znwBlseq4Pw0tza374vPWJhLyl1S6R3uJ5S8hgFeICFizVT4t1_fKxngwF5C_pyY0PUR17mzGTtU78odabeA-jgViutXw9LLNhU-YmuvkHX3ZMCnL-aTBRtYk4jKjZdqqN_MuwUg==",
+    "resolved_url": null,
+    "status": "error: Download exceeded 35.0s for https://bkpsdm.acehtengahkab.go.id/media/2025.06/lampiran_ii_-_hasil_seleksi_kompetensi_pppk_teknis1.pdf",
+    "pdfs": []
+  },
+  {
+    "label": "simeulue_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyk2bg0K9TKfvpZrfmX9f_BBbTZ3CLpViF46TLeNDYvA5KPH6cqbj8jcydXwTE54k0mU51fFzUHg9OqJr5Z1MZ1xp6iLLpk064m0f-Xqe_JLuPis9xMz75mV-xo6l88yEAaaexWcpLYTb0wEJoxfcff1Vssw==",
+    "resolved_url": "https://bkpsdm.simeuluekab.go.id/media/2025.01/lampiran_i1.pdf",
+    "status": "pdf_direct",
+    "pdfs": [
+      {
+        "url": "https://bkpsdm.simeuluekab.go.id/media/2025.01/lampiran_i1.pdf",
+        "file": "C:\\Users\\Tokek\\Documents\\GitHub\\tryoutskdskb\\cpns2024_analisis\\pdfs\\simeulue_1__7550584d__lampiran_i1.pdf",
+        "bytes": 882961
+      }
+    ]
+  },
+  {
+    "label": "bandaaceh_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOmriM-2qHpz6KMp5HAHZO_oDXHUzGPKpSk-maULFGdktBCPEzh64LCXpMjmJWCUVXr5YlXAEqCVxjwUwQLjCJAgJ6QL0z0lcd386Y4j5OT_3HdCdFbZ18jHF3etNpqNaLASgO577v_jBYkzpg6PEJYlkaxRa_F_41JdeGq9tdGPl8R2C5opjr8g9wpUleov8npSM7iJPIOFsdomVbBmGT6FA=",
+    "resolved_url": "https://bkpsdm.bandaacehkota.go.id/pengumuman-hasil-akhir-seleksi-cpns-pemko-banda-aceh-ta-2024-pra-sanggah/",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "bireuen_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwH1LM3TkUa6rbyKzkTJTfVC7wmnmmd7c7pBMApbY3BA4SoEeM3dq1KWK0cdeS5p-ZrsH0gHAa-2xSLNoCxaF0bn96FS6_RQ54mPejdXNASp6FT2bDilY76Q3l63Vnmr1hN7a3__PiXO3FLbvH_ULn6Ub9wduBE1043CqlMi0fJJW-uXm7Rrl2pSOFJ8vJocltN3NFt0hzE-afqRPxg1hHOh9zeXLOr9BCw761ukXliSFVQ6IZQeIrVYiO1kpicTw24foDHMq47ymPvJ0cMiFaUw1ENd6squPHIXon0aq8OKN4npZXW1cVnXODXT2oVG9a",
+    "resolved_url": "https://bkpsdm.bireuenkab.go.id/berita/kategori/berita-bkpsdm-bireuen/pengumuman-hasil-akhir-seleksi-calon-pegawai-negeri-sipil-cpns-di-lingkungan-pemerintah-kabupaten-tahun-anggaran-2024",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "pidie_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvp_-KGvIL0pcRbfY8JvuqRdSAiTxPkjcJ6WK0k-mgNjyK-sUfPApxw3m1343T02YSjAiwYaTdHCS2hk0VC9pcvE7l6c35N-gbvz5PxJu6oX2VbVBl7mvpD5JOFoO_lKHIQYSZospb21AGNTQgqEnTbz1jC_gXLRYyWRMgrkiaPKDDle_RxXJenPKM9cUr",
+    "resolved_url": "https://bkpsdm.pidiekab.go.id/media/2024.11/pengumuman_hasil_skd_cpns_2024_kab_pidie1.pdf",
+    "status": "pdf_direct",
+    "pdfs": [
+      {
+        "url": "https://bkpsdm.pidiekab.go.id/media/2024.11/pengumuman_hasil_skd_cpns_2024_kab_pidie1.pdf",
+        "file": "C:\\Users\\Tokek\\Documents\\GitHub\\tryoutskdskb\\cpns2024_analisis\\pdfs\\pidie_1__de818564__pengumuman_hasil_skd_cpns_2024_kab_pidie1.pdf",
+        "bytes": 1053118
+      }
+    ]
+  },
+  {
+    "label": "lhokseumawe_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhWZ1jP4vxBRkKWqfcTSVPqWVnFUs2oKDKq72B4yvaS-hh5hSJYIng5Br-8Ys4-divZBKHX_-iddSPp5VoRRF9k4mEYWZyHa700Mv4h3wjl2LvJC68AiXQ729lFNPRedTo96RjrwTSW3ZG89d9mI6yUP8uem3kEG01HN6xeqtofXmM_Z0DVKUjPebXXaTmEHTWgMuKyXs=",
+    "resolved_url": null,
+    "status": "error: HTTP Error 403: Forbidden",
+    "pdfs": []
+  },
+  {
+    "label": "naganraya_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRvHluacfqJvSWVhL_InxJHzN6dhIGB-nNSIokY4DR22-WvqcB3S5s4auofk-skLhQH7qR2Jy4EDsy9-Mrzt12ac2egoQjILzafrpqEk2m5p8Dv-gW8LRwYY6V2q54493yYDrHqLP6vttylJXWfq_KXd0CKkKd8xeMDOtjTdRQEfGCxWoIWYhXU7u8EbbZeN_NZXLOG-0lVnI7Jtj_IFQLYUgaCHfyHZzrV2e-2O3aXQ7TNgM6YTqG7ErAyp1m2fh6o2OURuJq2oke",
+    "resolved_url": "https://bkpsdm.naganrayakab.go.id/berita/kategori/pengumuman/pengumuman-hasil-akhir-seleksi-penerimaan-cpns-kabupaten-nagan-raya-tahun-anggaran-2024",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "acehsingkil_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2FmDfcxmxRqs9NpvU47uDIPu9m2-flLkOzEajwf2bYkpRq4gOUfia2YaGT8N72bwOj7QjiHY9F-wDS2pbt1paDCfi6esBkeLhX3hwpUCWUpclp9_ER8q1U8NEfff5tbXrdztkhPYq6U2oZZ9ZaR0=",
+    "resolved_url": "https://bkpsdm.acehsingkilkab.go.id/halaman/info-cpns-2024",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "kemenkeu_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrYVYM__qIkBk1uaZvxnN-DPZMSg77VZ6dRZlEUMxwQUHSNiYrk2xzZTIKpocIvV0uACvHOejpKI3P_0BUIsRxJwhQY_LGI7CthabZgOTPjEL_3aSxyHlgLdBP2Nila_4wF86zXKt7j-ms3E7Y2-91fOJ0sOmWJLeaJvEBshyH63cfM6FM7w==",
+    "resolved_url": "https://rekrutmen.kemenkeu.go.id/pengumuman/0343128c-7a60-450a-8a73-35ea35a75ebd",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "bpk_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwTIE_lAkslfIjHSEhT553NdDHnLzivrVl9rFsaKXuKiIdykmCX7kekexlbruvv_grvPIzckYax8ithmhGkTK6T3GHmohPrHoiBGze3_w12c2FeX_sVyzIHFg7WdavJzxB9PSoA05_zxxtFb9QQ6qsUA8iW_D6o8LO9w0CFsWFiKnn7J9GmrXFmFt5CaUK-_xM9fAcC8da7wLn76SGfj6AV-pMfMEXo70sqSO_1w==",
+    "resolved_url": "https://rekrutmen-asn.bpk.go.id/wp-content/uploads/2025/01/2-SPeng-Lamp-1_Rekap-Hasil-Integrasi-SKD-dan-SKB-Rincian.pdf",
+    "status": "pdf_direct",
+    "pdfs": [
+      {
+        "url": "https://rekrutmen-asn.bpk.go.id/wp-content/uploads/2025/01/2-SPeng-Lamp-1_Rekap-Hasil-Integrasi-SKD-dan-SKB-Rincian.pdf",
+        "file": "C:\\Users\\Tokek\\Documents\\GitHub\\tryoutskdskb\\cpns2024_analisis\\pdfs\\bpk_1__61c12499__2-SPeng-Lamp-1_Rekap-Hasil-Integrasi-SKD-dan-SKB-Rincian.pdf",
+        "bytes": 2429161
+      }
+    ]
+  },
+  {
+    "label": "komdigi_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfeJvP9Xf90Zuot0Lu_ItO2nvf-GPLChNpwVUS68GG2YNSA16msGfXLVCKu27__Rv6QnO_KIPAjt_VjXQCNnFq_e_NQxd95UCHwyjydUDxYjyOchUvJdh-2Ikg4f8jydOiMHhLiw0lDpHAkFUCboxZu4iFo3mQpMiXtHcjvyk5c51LSVi4s495Biq9iQVfAPLz1-AuHGe9XG5-28MAtoL4gQ-EaCTDHibxVII-SwPYeI9SC5M7s2q6Y7xEBkX1Wz6oun6zntxG7xhjN08l3h8CAPpsSkp37whi8RjakzVWEYEwMwDOEQ==",
+    "resolved_url": null,
+    "status": "error: HTTP Error 403: Forbidden",
+    "pdfs": []
+  },
+  {
+    "label": "atrbpn_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC_Gkw7iPF0SPeX1ZL356PVAqhza7eaNI57S1-UBPyLHFPMQPVYw-t4XVaW7_RDZce8An7MF6MzGa0zaYM_V5hpwW1eDGVmnXEaHbY2aMhIoRV-ASmFHacfB5qP6NmvKIHQhu0sL2hKpqKLwTQnauvo8-shyN-1A21MoAFItk2NXqQ8csT5lrLsTiH8iRAy2adePs4hzWYBbvwhmYufmewGfr7-tBT3RX5kxLbTvzbcjljoR3U_7cigMyw",
+    "resolved_url": "https://www.atrbpn.go.id/pengumuman/pengumuman-cpns-kementerian-agraria-dan-tata-ruang-badan-pertanahan-nasional-tahun-anggaran-2024",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "atrbpn_2",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF55XRLVwDZtyI4qepny2_131pV4LPJ0SX7ay7CifsQd_5Ch_8--Zvt8O6j0tcmSvEblS5_Ig07M3L0QU76OZ_uNoba1Ar0DeQ3HsUn_0PyhwFG4VE8-j6hU9ZW0RGtYFQ7YAzRu91pbRX1qlDaKezs5De8hV1vTqM_2lA6p8JdAAh24NCSMGdm4GNi",
+    "resolved_url": "https://www.atrbpn.go.id/pengumuman/pengumuman-pasca-sanggah-hasil-akhir-cpns-ta-2024",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "bps_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo1-PEZ4X4FGKNNDJiXktmQz2MiMuPNNVCj4qLqgFXEn9x3gyXfR58MKvYUZCdLQmxbvALy7rTTLjQ1AFRRrcVTLqokFBVv2Pa6yksOYdGYTlM8mfkCRR0a2vRrm1vZ1LN26HtwlGfp4VK8tv_Qk7ncVsAEkJuX97lRCEDJB4hju8OHCX9j4d2qNqSFRPm9Iyh_6D2xLE=",
+    "resolved_url": "https://yogyakarta.bps.go.id/id/news/2025/01/24/368/final-result-of-cpns-bps-2024-selection.html",
+    "status": "html_crawled (0 items)",
+    "pdfs": []
+  },
+  {
+    "label": "pu_1",
+    "seed": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCOltfgAbMgPJ6gZLIU8XzZOmkEkZOStkD8ATXb7bjMKFrs8zh0rtL-0bKs9h6hIC01JBQJdVsrAaIxvCzsVZV_EGfLjtqLZPM7xy0OwBM0Soaoo7K3wROC8yfiUyLRR5_wk4BYYfm4aIKcL0E3xxnHG3Rhs2VVPGom-hKUeDuhpwlQN6aV_au9jL2CFYQUWrQFaz5ousd6ZGFqK1pjTE=",
+    "resolved_url": "https://bpsdm.pu.go.id/webbalaipensi/detailpost/pengumuman-hasil-seleksi-cpns-kementerian-pupr-tahun-2024",
+    "status": "html_crawled (1 items)",
+    "pdfs": [
+      {
+        "url": "http://bpsdm.pu.go.id/webbalaipensi/uploads/pdf/Pengumuman_Hasil_Seleksi_Pengadaan_CPNS_PUPR_2024.pdf",
+        "error": "Download exceeded 35.0s for https://bpsdm.pu.go.id/webbalaipensi/uploads/pdf/Pengumuman_Hasil_Seleksi_Pengadaan_CPNS_PUPR_2024.pdf"
+      }
+    ]
+  }
+]

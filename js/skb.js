@@ -10,9 +10,11 @@
     activeTab: 'study',
     activeStudyId: null,
     inlineAnswers: {},
+    inlineExpanded: {},
     studyQuery: '',
     glossaryQuery: '',
     glossaryCat: 'ALL',
+    paket: 'paket1',
     topic: 'ALL',
     mode: 'belajar',
     shuffle: false,
@@ -288,11 +290,13 @@
     const grid = document.getElementById('skb-reg-menu-grid');
     const cards = regs.map((m) => {
       const isActive = state.activeStudyId === m.id;
+      const sampleCount = Array.isArray(m.sampleQuestionIds) ? m.sampleQuestionIds.length : 0;
+      const idleLabel = sampleCount ? `Baca + ${sampleCount} Soal ▼` : 'Baca Materi ▼';
       return `
       <button type="button" class="skb-reg-menu-btn ${isActive ? 'active' : ''}" data-study-id="${escHtml(m.id)}" aria-expanded="${String(isActive)}">
         <div class="skb-reg-menu-top">
           <span class="badge ${isActive ? 'badge-emerald' : 'badge-blue'}">${escHtml(m.nomorReg)}</span>
-          <span class="skb-reg-menu-state">${isActive ? 'Terbuka ▲' : 'Baca Materi ▼'}</span>
+          <span class="skb-reg-menu-state">${isActive ? 'Terbuka ▲' : idleLabel}</span>
         </div>
         <h3 class="skb-reg-menu-title">${escHtml(m.judul)}</h3>
         <p class="skb-reg-menu-sub">${escHtml(m.subLabel)}</p>
@@ -461,7 +465,10 @@
       }
     });
 
-    const itemsHtml = qs
+    const showAll = !!state.inlineExpanded[m.id] || qs.length <= 4;
+    const visibleQs = showAll ? qs : qs.slice(0, 4);
+
+    const itemsHtml = visibleQs
       .map((q, qIdx) => {
         const userAns = state.inlineAnswers[q.id];
         const isAnswered = typeof userAns === 'number';
@@ -513,11 +520,20 @@
     const scoreBadgeClass =
       answeredCount === 0 ? 'badge-blue' : correctCount === qs.length ? 'badge-emerald' : 'badge-amber';
 
+    const toggleFooter =
+      qs.length > 4
+        ? `<div style="margin-top:12px;display:flex;justify-content:center;">
+            <button type="button" class="btn ${showAll ? 'btn-outline' : 'btn-primary'}" id="btn-toggle-inline-all">
+              ${showAll ? 'Ringkas Jadi 4 Soal Awal ▲' : `Tampilkan Semua ${qs.length} Contoh Soal (+${qs.length - 4} Soal Lagi) ▼`}
+            </button>
+          </div>`
+        : '';
+
     container.innerHTML = `
       <div class="skb-inline-quiz-box">
         <div class="skb-inline-quiz-head">
           <div>
-            <h3>Latihan Mini: Contoh Soal Peraturan Ini</h3>
+            <h3>Latihan Mini: Contoh Soal Peraturan Ini (${qs.length} Soal)</h3>
             <p>Klik langsung salah satu pilihan A–E di bawah untuk menguji pemahaman &amp; melihat pembahasannya.</p>
           </div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -526,6 +542,7 @@
           </div>
         </div>
         <div class="skb-inline-qlist">${itemsHtml}</div>
+        ${toggleFooter}
       </div>
     `;
   }
@@ -579,12 +596,15 @@
   }
 
   function startQuizSession() {
+    const paketEl = document.getElementById('select-skb-paket');
+    const paketVal = paketEl ? paketEl.value : 'paket1';
     const topicVal = document.getElementById('select-skb-topic').value;
     const modeVal = document.getElementById('select-skb-quiz-mode').value;
     const doShuffle = document.getElementById('check-skb-shuffle').checked;
     const disEl = document.getElementById('check-skb-disabilitas');
     const isDisab = !!(disEl && disEl.checked);
 
+    state.paket = paketVal;
     state.topic = topicVal;
     state.mode = modeVal;
     state.shuffle = doShuffle;
@@ -596,7 +616,11 @@
     state.reviewFilter = 'ALL';
     state.lastResult = null;
 
-    let pool = topicVal === 'ALL' ? QUESTIONS : QUESTIONS.filter((q) => q.subtopik === topicVal);
+    let pool = QUESTIONS.filter((q) => {
+      const pkgOk = paketVal === 'ALL' || q.paket === paketVal;
+      const topOk = topicVal === 'ALL' || q.subtopik === topicVal;
+      return pkgOk && topOk;
+    });
     if (doShuffle) pool = shuffleArray(pool);
     state.quizIds = pool.map((q) => q.id);
 
@@ -894,6 +918,14 @@
         renderStudyDetailPanel();
         return;
       }
+      if (e.target.id === 'btn-toggle-inline-all') {
+        const m = STUDY && STUDY.modul.find((item) => item.id === state.activeStudyId);
+        if (m) {
+          state.inlineExpanded[m.id] = !state.inlineExpanded[m.id];
+          renderInlineModuleQuestions(m);
+        }
+        return;
+      }
       if (e.target.id === 'btn-reset-inline-quiz') {
         const m = STUDY && STUDY.modul.find((item) => item.id === state.activeStudyId);
         if (m && Array.isArray(m.sampleQuestionIds)) {
@@ -913,6 +945,8 @@
       }
       const topicBtn = e.target.closest('[data-practice-topic]');
       if (topicBtn) {
+        const paketEl = document.getElementById('select-skb-paket');
+        if (paketEl) paketEl.value = 'ALL';
         document.getElementById('select-skb-topic').value = topicBtn.dataset.practiceTopic;
         switchTab('quiz');
         startQuizSession();
@@ -934,6 +968,8 @@
     });
 
     document.getElementById('btn-start-skb-quiz').addEventListener('click', startQuizSession);
+    const paketSel = document.getElementById('select-skb-paket');
+    if (paketSel) paketSel.addEventListener('change', startQuizSession);
     document.getElementById('select-skb-topic').addEventListener('change', startQuizSession);
     document.getElementById('select-skb-quiz-mode').addEventListener('change', startQuizSession);
     const disCheck = document.getElementById('check-skb-disabilitas');
