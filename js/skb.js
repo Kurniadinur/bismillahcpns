@@ -8,6 +8,7 @@
 
   const state = {
     activeTab: 'study',
+    activeStudyId: null,
     studyQuery: '',
     glossaryQuery: '',
     glossaryCat: 'ALL',
@@ -93,27 +94,290 @@
   function renderStudySection() {
     if (!STUDY) return;
     document.getElementById('skb-jabatan-badge').textContent = STUDY.jabatanKode;
-    document.getElementById('skb-reg-list').innerHTML = STUDY.regulasiUtama
-      .map((reg) => `<span class="skb-reg-pill">${escHtml(reg)}</span>`)
-      .join('');
-
-    document.getElementById('skb-cheatsheet-body').innerHTML = STUDY.cheatSheetAngka
-      .map(
-        (row) => `
-      <tr>
-        <td><strong>${escHtml(row.item)}</strong></td>
-        <td><code>${escHtml(row.nilai)}</code></td>
-      </tr>`
-      )
-      .join('');
-
-    renderFilteredModules();
-    renderGlossarySection();
+    renderRegMenuGrid();
+    renderStudyDetailPanel();
     renderQuizGlossaryQuick();
+  }
+
+  function renderEmbeddedTableHtml(tableType) {
+    if (tableType === 'konversi') {
+      return `
+      <div class="skb-detail-table-wrap">
+        <h4 class="skb-mini-heading">Tabel Konversi Predikat Kinerja ke Angka Kredit (PermenPANRB 1/2023)</h4>
+        <div class="table-wrap">
+          <table class="data-table skb-mini-table">
+            <thead>
+              <tr>
+                <th>Predikat Kinerja</th>
+                <th>Pengali</th>
+                <th>Ahli Pertama (12,5)</th>
+                <th>Ahli Muda (25)</th>
+                <th>Ahli Madya (37,5)</th>
+                <th>Ahli Utama (50)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="badge badge-emerald">Sangat Baik</span></td><td>150%</td><td><strong>18,75</strong></td><td>37,50</td><td>56,25</td><td>75,00</td></tr>
+              <tr><td><span class="badge badge-blue">Baik</span></td><td>100%</td><td><strong>12,50</strong></td><td>25,00</td><td>37,50</td><td>50,00</td></tr>
+              <tr><td><span class="badge badge-amber">Butuh Perbaikan</span></td><td>75%</td><td>9,375</td><td>18,75</td><td>28,125</td><td>37,50</td></tr>
+              <tr><td><span class="badge badge-rose">Kurang</span></td><td>50%</td><td>6,25</td><td>12,50</td><td>18,75</td><td>25,00</td></tr>
+              <tr><td><span class="badge badge-rose">Sangat Kurang</span></td><td>25%</td><td>3,125</td><td>6,25</td><td>9,375</td><td>12,50</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>`;
+    }
+
+    if (tableType === 'kuadran') {
+      return `
+      <div class="skb-detail-table-wrap">
+        <h4 class="skb-mini-heading">Matriks Kuadran Kinerja Pegawai (PermenPANRB No. 6 Tahun 2022)</h4>
+        <div class="table-wrap">
+          <table class="data-table skb-mini-table">
+            <thead>
+              <tr>
+                <th>Hasil Kerja \\ Perilaku Kerja</th>
+                <th>Di Bawah Ekspektasi</th>
+                <th>Sesuai Ekspektasi</th>
+                <th>Di Atas Ekspektasi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Di Atas Ekspektasi</strong></td>
+                <td><span class="badge badge-rose">Kurang / Misconduct</span></td>
+                <td><strong>Baik</strong></td>
+                <td><span class="badge badge-emerald">Sangat Baik</span></td>
+              </tr>
+              <tr>
+                <td><strong>Sesuai Ekspektasi</strong></td>
+                <td><span class="badge badge-rose">Kurang / Misconduct</span></td>
+                <td><strong>Baik</strong></td>
+                <td><strong>Baik</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Di Bawah Ekspektasi</strong></td>
+                <td><strong>Sangat Kurang</strong></td>
+                <td><strong>Butuh Perbaikan</strong></td>
+                <td><strong>Butuh Perbaikan</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>`;
+    }
+
+    if (tableType === 'disiplin') {
+      return `
+      <div class="skb-detail-table-wrap">
+        <h4 class="skb-mini-heading">Skala Sanksi Tidak Masuk Kerja Tanpa Alasan Sah (Pasal 9–11 &amp; 15 PP 94/2021)</h4>
+        <div class="table-wrap">
+          <table class="data-table skb-mini-table">
+            <thead>
+              <tr>
+                <th>Tingkat</th>
+                <th>Akumulasi Hari / Tahun</th>
+                <th>Jenis Hukuman Disiplin</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge badge-blue">Ringan</span></td>
+                <td>3 • 4–6 • 7–10 hari</td>
+                <td>Teguran lisan • Teguran tertulis • Pernyataan tidak puas secara tertulis</td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-amber">Sedang</span></td>
+                <td>11–13 • 14–16 • 17–20 hari</td>
+                <td>Pemotongan Tukin 25% selama: 6 bulan • 9 bulan • 12 bulan</td>
+              </tr>
+              <tr>
+                <td><span class="badge badge-rose">Berat</span></td>
+                <td>21–24 • 25–27 • ≥28 / <strong>10 berturut-turut</strong></td>
+                <td>Penurunan jabatan 12 bln • Pembebasan jadi pelaksana 12 bln • <strong>Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS) + stop gaji bulan berikutnya</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>`;
+    }
+
+    return '';
+  }
+
+  function renderRegMenuGrid() {
+    if (!STUDY) return;
+    const q = state.studyQuery.trim().toLowerCase();
+    const regs = STUDY.modul.filter((m) => {
+      if (!q) return true;
+      const blob = [m.nomorReg, m.judul, m.subLabel, m.ringkasan, m.catatanFr, ...m.poinKunci].join(' ').toLowerCase();
+      return blob.includes(q);
+    });
+
+    const showCheat =
+      !q || STUDY.cheatSheetAngka.some((r) => `${r.item} ${r.nilai}`.toLowerCase().includes(q)) || 'cheat-sheet angka wajib hafal'.includes(q);
+    const showGlos =
+      !q ||
+      STUDY.glosarium.some((g) => `${g.singkatan} ${g.kepanjangan} ${g.keterangan}`.toLowerCase().includes(q)) ||
+      'kamus singkatan glosarium istilah'.includes(q);
+
+    const grid = document.getElementById('skb-reg-menu-grid');
+    const cards = regs.map((m) => {
+      const isActive = state.activeStudyId === m.id;
+      return `
+      <button type="button" class="skb-reg-menu-btn ${isActive ? 'active' : ''}" data-study-id="${escHtml(m.id)}" aria-expanded="${String(isActive)}">
+        <div class="skb-reg-menu-top">
+          <span class="badge ${isActive ? 'badge-emerald' : 'badge-blue'}">${escHtml(m.nomorReg)}</span>
+          <span class="skb-reg-menu-state">${isActive ? 'Terbuka ▲' : 'Baca Materi ▼'}</span>
+        </div>
+        <h3 class="skb-reg-menu-title">${escHtml(m.judul)}</h3>
+        <p class="skb-reg-menu-sub">${escHtml(m.subLabel)}</p>
+      </button>`;
+    });
+
+    if (showCheat) {
+      const isActive = state.activeStudyId === 'cheatsheet';
+      cards.push(`
+      <button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${isActive ? 'active' : ''}" data-study-id="cheatsheet" aria-expanded="${String(isActive)}">
+        <div class="skb-reg-menu-top">
+          <span class="badge badge-amber">Rangkuman Cepat</span>
+          <span class="skb-reg-menu-state">${isActive ? 'Terbuka ▲' : 'Buka Tabel ▼'}</span>
+        </div>
+        <h3 class="skb-reg-menu-title">Cheat-Sheet Angka Wajib Hafal</h3>
+        <p class="skb-reg-menu-sub">10 batas angka resmi yang paling sering diuji di FR SKB</p>
+      </button>`);
+    }
+
+    if (showGlos) {
+      const isActive = state.activeStudyId === 'glosarium';
+      cards.push(`
+      <button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${isActive ? 'active' : ''}" data-study-id="glosarium" aria-expanded="${String(isActive)}">
+        <div class="skb-reg-menu-top">
+          <span class="badge badge-indigo">Kamus Istilah</span>
+          <span class="skb-reg-menu-state">${isActive ? 'Terbuka ▲' : 'Buka Kamus ▼'}</span>
+        </div>
+        <h3 class="skb-reg-menu-title">Kamus Singkatan Kepegawaian</h3>
+        <p class="skb-reg-menu-sub">Penjabaran ${STUDY.glosarium.length} singkatan (JPT, NSPK, PDHTAPS, CLTN, PyB, FES, dll.)</p>
+      </button>`);
+    }
+
+    if (!cards.length) {
+      grid.innerHTML = `<div class="card" style="grid-column:1/-1;"><p style="margin:0;color:var(--text-muted);">Tidak ditemukan peraturan atau istilah yang cocok dengan kata kunci "<strong>${escHtml(state.studyQuery)}</strong>".</p></div>`;
+      return;
+    }
+
+    grid.innerHTML = cards.join('');
+  }
+
+  function renderStudyDetailPanel() {
+    const panel = document.getElementById('skb-study-detail-panel');
+    if (!STUDY || !state.activeStudyId) {
+      panel.classList.add('hidden');
+      panel.innerHTML = '';
+      return;
+    }
+
+    panel.classList.remove('hidden');
+
+    if (state.activeStudyId === 'cheatsheet') {
+      const rowsHtml = STUDY.cheatSheetAngka
+        .map(
+          (row) => `
+        <tr>
+          <td><strong>${escHtml(row.item)}</strong></td>
+          <td><code>${escHtml(row.nilai)}</code></td>
+        </tr>`
+        )
+        .join('');
+
+      panel.innerHTML = `
+        <div class="panel-title-bar">
+          <span class="step-heading">Cheat-Sheet Angka Wajib Hafal (FR SKB Analis SDMA)</span>
+          <button type="button" class="btn btn-ghost btn-sm-action" id="btn-close-study-detail">× Tutup Bacaan</button>
+        </div>
+        <div class="panel-body">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Topik / Ketentuan</th>
+                  <th>Angka / Batas Resmi</th>
+                </tr>
+              </thead>
+              <tbody>${rowsHtml}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    if (state.activeStudyId === 'glosarium') {
+      panel.innerHTML = `
+        <div class="panel-title-bar">
+          <div>
+            <span class="step-heading">Kamus Singkatan Resmi Kepegawaian &amp; SKB</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <span class="badge badge-blue" id="skb-glossary-count">${STUDY.glosarium.length} Istilah</span>
+            <button type="button" class="btn btn-ghost btn-sm-action" id="btn-close-study-detail">× Tutup Bacaan</button>
+          </div>
+        </div>
+        <div class="panel-body">
+          <div class="skb-glossary-toolbar">
+            <input type="search" id="input-glossary-search" class="text-input" value="${escHtml(state.glossaryQuery)}" placeholder="Cari singkatan atau kepanjangannya (misal: JPT, PDHTAPS, FES, PyB, CLTN)..." aria-label="Cari singkatan kepegawaian" />
+            <div class="nav-filter-row" id="skb-glossary-filters" style="margin:0;">
+              <button type="button" class="chip ${state.glossaryCat === 'ALL' ? 'active' : ''}" data-glos-cat="ALL">Semua</button>
+              <button type="button" class="chip ${state.glossaryCat === 'Kelembagaan & Dasar' ? 'active' : ''}" data-glos-cat="Kelembagaan & Dasar">Kelembagaan &amp; Dasar</button>
+              <button type="button" class="chip ${state.glossaryCat === 'Jabatan & Karier' ? 'active' : ''}" data-glos-cat="Jabatan & Karier">Jabatan &amp; Karier</button>
+              <button type="button" class="chip ${state.glossaryCat === 'Kinerja, Cuti & Disiplin' ? 'active' : ''}" data-glos-cat="Kinerja, Cuti & Disiplin">Kinerja, Cuti &amp; Disiplin</button>
+              <button type="button" class="chip ${state.glossaryCat === 'Seleksi & Skor' ? 'active' : ''}" data-glos-cat="Seleksi & Skor">Seleksi &amp; Skor</button>
+            </div>
+          </div>
+          <div id="skb-glossary-grid" class="skb-glossary-grid"></div>
+        </div>
+      `;
+      renderGlossarySection();
+      return;
+    }
+
+    const m = STUDY.modul.find((item) => item.id === state.activeStudyId);
+    if (!m) {
+      state.activeStudyId = null;
+      panel.classList.add('hidden');
+      return;
+    }
+
+    panel.innerHTML = `
+      <div class="panel-title-bar">
+        <div>
+          <span class="step-heading">${escHtml(m.nomorReg)}</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          ${m.quizTopic ? `<button type="button" class="btn btn-bkn-save btn-sm-action" data-practice-topic="${escHtml(m.quizTopic)}">Latihan Soal Topik Ini →</button>` : ''}
+          <button type="button" class="btn btn-ghost btn-sm-action" id="btn-close-study-detail">× Tutup Bacaan</button>
+        </div>
+      </div>
+      <div class="panel-body">
+        <h2 class="skb-detail-title">${escHtml(m.judul)}</h2>
+        <p class="skb-mod-desc">${escHtml(m.ringkasan)}</p>
+        <ul class="skb-mod-list">
+          ${m.poinKunci.map((p) => `<li>${escHtml(p)}</li>`).join('')}
+        </ul>
+        ${renderEmbeddedTableHtml(m.tableType)}
+        <div class="skb-fr-callout">
+          <strong>Fokus &amp; Jebakan FR:</strong> ${escHtml(m.catatanFr)}
+        </div>
+      </div>
+    `;
   }
 
   function renderGlossarySection() {
     if (!STUDY || !Array.isArray(STUDY.glosarium)) return;
+    const countEl = document.getElementById('skb-glossary-count');
+    const grid = document.getElementById('skb-glossary-grid');
+    if (!grid || !countEl) return;
+
     const q = state.glossaryQuery.trim().toLowerCase();
     const list = STUDY.glosarium.filter((item) => {
       const catOk = state.glossaryCat === 'ALL' || item.kategori === state.glossaryCat;
@@ -123,8 +387,7 @@
       return blob.includes(q);
     });
 
-    document.getElementById('skb-glossary-count').textContent = `${list.length} Istilah`;
-    const grid = document.getElementById('skb-glossary-grid');
+    countEl.textContent = `${list.length} Istilah`;
     if (!list.length) {
       grid.innerHTML = `<p style="margin:0;color:var(--text-muted);">Tidak ditemukan singkatan untuk kata kunci "<strong>${escHtml(state.glossaryQuery)}</strong>".</p>`;
       return;
@@ -153,44 +416,6 @@
       .map(
         (item) =>
           `<div class="skb-qglos-item"><strong>${escHtml(item.singkatan)}</strong>: ${escHtml(item.kepanjangan)}</div>`
-      )
-      .join('');
-  }
-
-  function renderFilteredModules() {
-    if (!STUDY) return;
-    const q = state.studyQuery.trim().toLowerCase();
-    const list = !q
-      ? STUDY.modul
-      : STUDY.modul.filter((m) => {
-          const blob = [m.kode, m.judul, m.ringkasan, m.catatanFr, ...m.poinKunci].join(' ').toLowerCase();
-          return blob.includes(q);
-        });
-
-    const grid = document.getElementById('skb-modules-grid');
-    if (!list.length) {
-      grid.innerHTML = `<div class="card"><p style="margin:0;color:var(--text-muted);">Tidak ditemukan modul yang cocok dengan kata kunci "<strong>${escHtml(state.studyQuery)}</strong>".</p></div>`;
-      return;
-    }
-
-    grid.innerHTML = list
-      .map(
-        (m) => `
-      <article class="panel-box skb-module-card">
-        <div class="panel-title-bar panel-title-bar-light">
-          <span class="step-heading">${escHtml(m.kode)}</span>
-        </div>
-        <div class="panel-body">
-          <h3 class="skb-mod-title">${escHtml(m.judul)}</h3>
-          <p class="skb-mod-desc">${escHtml(m.ringkasan)}</p>
-          <ul class="skb-mod-list">
-            ${m.poinKunci.map((p) => `<li>${escHtml(p)}</li>`).join('')}
-          </ul>
-          <div class="skb-fr-callout">
-            <strong>Fokus &amp; Jebakan FR:</strong> ${escHtml(m.catatanFr)}
-          </div>
-        </div>
-      </article>`
       )
       .join('');
   }
@@ -481,20 +706,51 @@
 
     document.getElementById('input-study-search').addEventListener('input', (e) => {
       state.studyQuery = e.target.value;
-      renderFilteredModules();
+      renderRegMenuGrid();
     });
 
-    document.getElementById('input-glossary-search').addEventListener('input', (e) => {
-      state.glossaryQuery = e.target.value;
-      renderGlossarySection();
+    document.getElementById('skb-reg-menu-grid').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-study-id]');
+      if (!btn) return;
+      const picked = btn.dataset.studyId;
+      state.activeStudyId = state.activeStudyId === picked ? null : picked;
+      renderRegMenuGrid();
+      renderStudyDetailPanel();
+      if (state.activeStudyId) {
+        const panel = document.getElementById('skb-study-detail-panel');
+        if (panel && panel.scrollIntoView) {
+          panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      }
     });
 
-    document.getElementById('skb-glossary-filters').addEventListener('click', (e) => {
+    document.getElementById('skb-study-detail-panel').addEventListener('click', (e) => {
+      if (e.target.id === 'btn-close-study-detail') {
+        state.activeStudyId = null;
+        renderRegMenuGrid();
+        renderStudyDetailPanel();
+        return;
+      }
+      const topicBtn = e.target.closest('[data-practice-topic]');
+      if (topicBtn) {
+        document.getElementById('select-skb-topic').value = topicBtn.dataset.practiceTopic;
+        switchTab('quiz');
+        startQuizSession();
+        return;
+      }
       const chip = e.target.closest('[data-glos-cat]');
-      if (!chip) return;
-      state.glossaryCat = chip.dataset.glosCat;
-      document.querySelectorAll('[data-glos-cat]').forEach((btn) => btn.classList.toggle('active', btn === chip));
-      renderGlossarySection();
+      if (chip) {
+        state.glossaryCat = chip.dataset.glosCat;
+        document.querySelectorAll('[data-glos-cat]').forEach((b) => b.classList.toggle('active', b === chip));
+        renderGlossarySection();
+      }
+    });
+
+    document.getElementById('skb-study-detail-panel').addEventListener('input', (e) => {
+      if (e.target.id === 'input-glossary-search') {
+        state.glossaryQuery = e.target.value;
+        renderGlossarySection();
+      }
     });
 
     document.getElementById('btn-start-skb-quiz').addEventListener('click', startQuizSession);

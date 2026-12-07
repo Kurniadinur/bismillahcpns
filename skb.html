@@ -38,7 +38,7 @@
         </div>
         <div class="portal-mini-stats">
           <div class="stat-chip"><strong>50</strong><span>Soal FR</span></div>
-          <div class="stat-chip"><strong>6</strong><span>Modul Inti</span></div>
+          <div class="stat-chip"><strong>9</strong><span>Regulasi Inti</span></div>
           <div class="stat-chip stat-chip-accent"><strong id="skb-last-score-chip">-</strong><span>Nilai Terakhir</span></div>
         </div>
       </div>
@@ -50,140 +50,26 @@
         <a href="kalkulator.html" class="btn btn-outline btn-sm-action" style="margin-left:auto;">Buka Kalkulator SKD + SKB →</a>
       </div>
 
-      <!-- ==================== TAB 1: BAHAN BELAJAR ==================== -->
+      <!-- ==================== TAB 1: BAHAN BELAJAR (KLIK MENU PERATURAN) ==================== -->
       <section id="skb-panel-study" class="skb-tab-panel">
-        <div class="panel-box" style="margin-bottom:16px;">
+        <div class="panel-box" style="margin-bottom:14px;">
           <div class="panel-title-bar panel-title-bar-light">
-            <span class="step-heading">Profil Jabatan &amp; Peta Regulasi Wajib</span>
+            <span class="step-heading">Pilih Menu Peraturan / UU untuk Membuka Bahan Baca</span>
             <span class="badge badge-blue" id="skb-jabatan-badge">III/a – III/b • Kelas Jabatan 8</span>
           </div>
           <div class="panel-body">
             <div class="skb-study-toolbar">
-              <input type="search" id="input-study-search" class="text-input" placeholder="Cari topik/angka/pasal di bahan belajar (misal: 94/2021, angka kredit, cuti, BUP, KASN)..." aria-label="Cari materi SKB" />
+              <input type="search" id="input-study-search" class="text-input" placeholder="Cari peraturan, pasal, angka, atau istilah (misal: ABK, BPASN, 94/2021, JPT, CLTN)..." aria-label="Cari materi SKB" />
               <button type="button" id="btn-goto-quiz-top" class="btn btn-bkn-save">Langsung Latihan Soal SKB →</button>
             </div>
-            <div class="skb-reg-chips" id="skb-reg-list"></div>
+
+            <!-- Grid Menu Peraturan & Alat Bantu (Ringkas & Tidak Rame) -->
+            <div id="skb-reg-menu-grid" class="skb-reg-menu-grid" role="list" aria-label="Menu Peraturan SKB"></div>
           </div>
         </div>
 
-        <!-- Grid Modul Belajar -->
-        <div id="skb-modules-grid" class="skb-modules-grid"></div>
-
-        <!-- Cheat-Sheet Angka Wajib Hafal & Matriks Kuadran/Disiplin -->
-        <div class="calc-two-col" style="margin-top:16px;">
-          <section class="panel-box">
-            <div class="panel-title-bar panel-title-bar-light">
-              <span class="step-heading">Cheat-Sheet Angka Wajib Hafal (FR SKB)</span>
-              <span class="badge badge-amber">Sering Keluar</span>
-            </div>
-            <div class="panel-body">
-              <div class="table-wrap">
-                <table class="data-table">
-                  <thead>
-                    <tr>
-                      <th>Topik / Ketentuan</th>
-                      <th>Angka / Batas Resmi</th>
-                    </tr>
-                  </thead>
-                  <tbody id="skb-cheatsheet-body"></tbody>
-                </table>
-              </div>
-            </div>
-          </section>
-
-          <section class="panel-box">
-            <div class="panel-title-bar panel-title-bar-light">
-              <span class="step-heading">Matriks Kuadran Kinerja &amp; Skala Disiplin Bolos</span>
-              <span class="badge badge-rose">Anti-Jebakan</span>
-            </div>
-            <div class="panel-body">
-              <h4 style="margin:0 0 6px;color:var(--navy);font-size:13.5px;">A. Kuadran Kinerja Pegawai (PermenPANRB 6/2022)</h4>
-              <div class="table-wrap" style="margin-bottom:14px;">
-                <table class="data-table skb-mini-table">
-                  <thead>
-                    <tr>
-                      <th>Hasil Kerja \ Perilaku</th>
-                      <th>Di Bawah Ekspektasi</th>
-                      <th>Sesuai Ekspektasi</th>
-                      <th>Di Atas Ekspektasi</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><strong>Di Atas Ekspektasi</strong></td>
-                      <td><span class="badge badge-rose">Kurang / Misconduct</span></td>
-                      <td><strong>Baik</strong></td>
-                      <td><span class="badge badge-emerald">Sangat Baik</span></td>
-                    </tr>
-                    <tr>
-                      <td><strong>Sesuai Ekspektasi</strong></td>
-                      <td><span class="badge badge-rose">Kurang / Misconduct</span></td>
-                      <td><strong>Baik</strong></td>
-                      <td><strong>Baik</strong></td>
-                    </tr>
-                    <tr>
-                      <td><strong>Di Bawah Ekspektasi</strong></td>
-                      <td><strong>Sangat Kurang</strong></td>
-                      <td><strong>Butuh Perbaikan</strong></td>
-                      <td><strong>Butuh Perbaikan</strong></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <h4 style="margin:0 0 6px;color:var(--navy);font-size:13.5px;">B. Skala Tidak Masuk Kerja Tanpa Alasan Sah (PP 94/2021)</h4>
-              <div class="table-wrap">
-                <table class="data-table skb-mini-table">
-                  <thead>
-                    <tr>
-                      <th>Tingkat</th>
-                      <th>Hari Kerja / Tahun</th>
-                      <th>Jenis Hukuman</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><span class="badge badge-blue">Ringan</span></td>
-                      <td>3 • 4–6 • 7–10 hr</td>
-                      <td>Teguran lisan • tertulis • pernyataan tdk puas</td>
-                    </tr>
-                    <tr>
-                      <td><span class="badge badge-amber">Sedang</span></td>
-                      <td>11–13 • 14–16 • 17–20 hr</td>
-                      <td>Potong tukin 25%: 6 bln • 9 bln • 12 bln</td>
-                    </tr>
-                    <tr>
-                      <td><span class="badge badge-rose">Berat</span></td>
-                      <td>21–24 • 25–27 • ≥28 / <strong>10 berturut</strong></td>
-                      <td>Turun jab 12 bln • Bebas jab • <strong>Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS) + stop gaji</strong></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </section>
-        </div>
-
-        <!-- Box Terpisah: Kamus / Glosarium Singkatan Kepegawaian -->
-        <section class="panel-box skb-glossary-panel" aria-labelledby="heading-glosarium" style="margin-top:16px;">
-          <div class="panel-title-bar">
-            <span class="step-heading" id="heading-glosarium">Kamus Singkatan Resmi (JPT, NSPK, PDHTAPS, CLTN, dll.)</span>
-            <span class="badge badge-blue" id="skb-glossary-count">34 Istilah</span>
-          </div>
-          <div class="panel-body">
-            <div class="skb-glossary-toolbar">
-              <input type="search" id="input-glossary-search" class="text-input" placeholder="Cari singkatan atau kepanjangannya (misal: JPT, PDHTAPS, FES, PyB, CLTN)..." aria-label="Cari singkatan kepegawaian" />
-              <div class="nav-filter-row" id="skb-glossary-filters" style="margin:0;">
-                <button type="button" class="chip active" data-glos-cat="ALL">Semua</button>
-                <button type="button" class="chip" data-glos-cat="Kelembagaan & Dasar">Kelembagaan &amp; Dasar</button>
-                <button type="button" class="chip" data-glos-cat="Jabatan & Karier">Jabatan &amp; Karier</button>
-                <button type="button" class="chip" data-glos-cat="Kinerja, Cuti & Disiplin">Kinerja, Cuti &amp; Disiplin</button>
-                <button type="button" class="chip" data-glos-cat="Seleksi & Skor">Seleksi &amp; Skor</button>
-              </div>
-            </div>
-            <div id="skb-glossary-grid" class="skb-glossary-grid"></div>
-          </div>
-        </section>
+        <!-- Panel Bahan Baca (Hanya Muncul Saat Menu Peraturan/UU Diklik) -->
+        <section id="skb-study-detail-panel" class="panel-box skb-detail-panel hidden" aria-live="polite"></section>
 
         <div class="skb-bottom-cta">
           <button type="button" id="btn-goto-quiz-bottom" class="btn btn-bkn-save">Uji Pemahaman di Latihan 50 Soal FR →</button>

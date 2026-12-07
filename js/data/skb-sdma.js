@@ -15,85 +15,156 @@ window.SKDApp.SKB_SDMA_STUDY = {
   ],
   "modul": [
     {
-      "id": "mod-1",
-      "kode": "MODUL 1 • UU 20/2023 & SISTEM MERIT",
-      "judul": "Paradigma Baru UU ASN No. 20 Tahun 2023 & Kelembagaan",
-      "ringkasan": "Materi paling sering keluar di Field Report (FR) SKB terbaru terkait perubahan kelembagaan pengawasan, struktur jabatan baru, dan Core Values Aparatur Sipil Negara (ASN).",
+      "id": "uu-20-2023",
+      "nomorReg": "UU No. 20 Tahun 2023",
+      "judul": "Undang-Undang Aparatur Sipil Negara (Pengganti UU No. 5/2014)",
+      "subLabel": "Kelembagaan, Fungsi ASN, Sistem Merit, Non-ASN, PPK/PyB & SIASN",
+      "quizTopic": "UU 20/2023 & Sistem Merit",
+      "ringkasan": "Payung hukum utama Manajemen ASN yang mengatur kedudukan PNS & PPPK, struktur jabatan baru, penghapusan KASN, netralitas, jaminan sosial, penataan non-ASN, serta pemberhentian PTDH.",
       "poinKunci": [
-        "Pegawai ASN terdiri atas Pegawai Negeri Sipil (PNS) dan Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) dengan kedudukan setara sebagai unsur aparatur negara pelaksana kebijakan publik, pelayanan publik, serta perekat & pemersatu bangsa.",
-        "Perubahan Jabatan ASN: disederhanakan menjadi Jabatan Manajerial — meliputi Jabatan Pimpinan Tinggi (JPT: Utama, Madya, Pratama), Administrator, dan Pengawas — serta Jabatan Nonmanajerial (Pejabat Fungsional dan Pejabat Pelaksana).",
-        "Transformasi Pengawasan Sistem Merit: Komisi Aparatur Sipil Negara (KASN) dibubarkan dalam UU 20/2023; fungsi pengawasan Norma, Standar, Prosedur, dan Kriteria (NSPK) Manajemen ASN dialihkan ke Badan Kepegawaian Negara (BKN) berkoordinasi dengan Kementerian PANRB.",
-        "Nilai Dasar (Core Values) BerAKHLAK resmi masuk batang tubuh UU 20/2023: Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif.",
-        "Netralitas ASN: ASN wajib bebas dari pengaruh/intervensi semua golongan dan partai politik (parpol), serta dilarang menjadi anggota maupun pengurus parpol."
+        "3 Fungsi Utama ASN: (1) Pelaksana kebijakan publik, (2) Pelayan publik, dan (3) Perekat dan pemersatu bangsa (berlaku bagi Pegawai Negeri Sipil / PNS maupun Pegawai Pemerintah dengan Perjanjian Kerja / PPPK).",
+        "Struktur Jabatan ASN disederhanakan menjadi Jabatan Manajerial — meliputi Jabatan Pimpinan Tinggi (JPT: Utama, Madya, Pratama), Administrator, dan Pengawas — serta Jabatan Nonmanajerial (Jabatan Fungsional / JF dan Jabatan Pelaksana).",
+        "Transformasi Pengawasan Sistem Merit: Komisi Aparatur Sipil Negara (KASN) dibubarkan; pengawasan Norma, Standar, Prosedur, dan Kriteria (NSPK) Manajemen ASN dialihkan kepada Badan Kepegawaian Negara (BKN) berkoordinasi dengan Kementerian PANRB.",
+        "Nilai Dasar (Core Values) BerAKHLAK resmi termaktub dalam UU 20/2023: Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, dan Kolaboratif. Kebijakan & manajemen ASN wajib berdasar Sistem Merit (kualifikasi, kompetensi, kinerja secara adil & objektif).",
+        "Netralitas ASN: Wajib bebas dari pengaruh semua golongan dan partai politik (parpol), serta dilarang menjadi anggota/pengurus parpol atau memberi dukungan terbuka di media sosial meski di luar jam kerja.",
+        "Penghargaan & Pengakuan ASN: Memperluas kesetaraan jaminan sosial bagi PNS dan PPPK (jaminan kesehatan, kecelakaan kerja, kematian, pensiun, dan hari tua melalui mekanisme yang diatur peraturan pemerintah).",
+        "Pasal 66 (Penataan Non-ASN): Wajib menyelesaikan penataan tenaga non-ASN serta melarang Pejabat Pembina Kepegawaian (PPK) maupun pejabat lain mengangkat pegawai non-PNS dan/atau non-PPPK (tenaga honorer baru) untuk mengisi jabatan ASN.",
+        "Pembagian Kewenangan PPK vs PyB: Pejabat Pembina Kepegawaian / PPK (Menteri, Kepala Lembaga, Gubernur/Bupati/Wali Kota) menetapkan pengangkatan, pemindahan, dan pemberhentian ASN; Pejabat yang Berwenang / PyB (Sekjen, Sestama, Sekretaris Daerah) memproses administrasi & pertimbangan kepegawaian.",
+        "Digitalisasi Manajemen ASN nasional diwajibkan terintegrasi melalui platform tunggal Sistem Informasi ASN (SIASN) yang dikembangkan dan dikelola oleh BKN.",
+        "Pemberhentian Tidak Dengan Hormat (PTDH) berdasarkan Pasal 52 UU 20/2023: Wajib dijatuhkan kepada PNS yang dihukum penjara/kurungan berdasarkan putusan pengadilan berkekuatan hukum tetap (inkracht) karena kejahatan jabatan atau tindak pidana yang berhubungan dengan jabatan (seperti korupsi)."
       ],
-      "catatanFr": "Jebakan FR: Soal sering menanyakan siapa pengawas sistem merit pasca-UU 20/2023 (jawabannya bukan lagi KASN, melainkan BKN/KemenPANRB) serta pengelompokan Jabatan Manajerial vs Nonmanajerial (JPT masuk Manajerial, JF masuk Nonmanajerial)."
+      "catatanFr": "Jebakan FR: Pengawas sistem merit saat ini bukan lagi KASN melainkan BKN + KemenPANRB; jangan tertukar wewenang PPK (penetap SK: Kepala Daerah/Menteri) dengan PyB (pemroses administratif: Sekda/Sekjen)."
     },
     {
-      "id": "mod-2",
-      "kode": "MODUL 2 • PERMENPANRB 37/2020 & 1/2023",
-      "judul": "Jabfung Analis SDM Aparatur & Konversi Angka Kredit",
-      "ringkasan": "Wajib dikuasai karena menguji substansi langsung Jabatan Fungsional (JF) Analis SDM Aparatur yang dilamar dan cara perhitungan Angka Kredit (AK) model baru.",
+      "id": "permen-37-2020",
+      "nomorReg": "PermenPANRB No. 37 Tahun 2020",
+      "judul": "Jabatan Fungsional Analis Sumber Daya Manusia Aparatur (SDMA)",
+      "subLabel": "Kedudukan, Golongan, 4 Unsur Tugas, Kewenangan & Evaluasi Jabatan (FES)",
+      "quizTopic": "Jabfung SDMA & Angka Kredit",
+      "ringkasan": "Regulasi inti jabatan yang dilamar: memetakan ruang lingkup pekerjaan Analis SDMA Ahli Pertama, instansi pembina, batas kewenangan, serta evaluasi kelas jabatan.",
       "poinKunci": [
-        "Kedudukan Analis SDM Aparatur (SDMA) Ahli Pertama: Kategori Keahlian, golongan ruang Penata Muda (III/a) dan Penata Muda Tingkat I (III/b), Kelas Jabatan 8. Instansi Pembina: Badan Kepegawaian Negara (BKN).",
-        "4 Unsur Tugas (Pasal 7 PermenPANRB 37/2020): (1) Sistem Manajemen ASN, (2) Manajemen SDMA Strategik & Reformasi Birokrasi (RB), (3) Analisis & Rancangan Organisasi Publik, (4) Proses & Analisis Kebijakan/Regulasi Bidang SDMA.",
-        "Peran Analis Ahli Pertama berfokus pada pengolahan data, perumusan bahan teknis, analisis awal — seperti Analisis Jabatan (Anjab) dan Analisis Beban Kerja (ABK), kebutuhan, pola karier, disiplin — serta penyusunan saran kebijakan; BUKAN menetapkan SK hukum kepegawaian (wewenang Pejabat Pembina Kepegawaian / PPK & Pejabat yang Berwenang / PyB).",
-        "Konversi Predikat Kinerja ke Angka Kredit (PermenPANRB 1/2023): Koefisien tahunan Ahli Pertama = 12,5; Ahli Muda = 25; Ahli Madya = 37,5; Ahli Utama = 50 (menggantikan sistem DUPAK / Daftar Usulan Penetapan Angka Kredit lama).",
-        "Pengali Predikat: Sangat Baik = 150% (Ahli Pertama = 18,75 AK/thn), Baik = 100% (12,5 AK/thn), Butuh Perbaikan = 75%, Kurang = 50%, Sangat Kurang = 25%. Target AK Kumulatif Ahli Pertama: Naik pangkat (III/b ke III/c) = 50 AK; Naik jenjang ke Ahli Muda = 100 AK."
+        "Kedudukan Analis SDMA Ahli Pertama: Kategori Keahlian (penyempurnaan/integrasi dari Analis Kepegawaian), pangkat/golongan Penata Muda (III/a) dan Penata Muda Tingkat I (III/b), Kelas Jabatan 8.",
+        "Instansi Pembina Jabatan Fungsional Analis SDMA dan Pranata SDMA adalah Badan Kepegawaian Negara (BKN) yang bertugas menyusun pedoman teknis serta menyelenggarakan uji kompetensi kenaikan jenjang.",
+        "4 Unsur Kegiatan Utama (Pasal 7): (1) Sistem Manajemen ASN, (2) Manajemen SDMA Strategik & Reformasi Birokrasi (RB), (3) Analisis & Rancangan Organisasi Publik, dan (4) Proses & Analisis Kebijakan/Regulasi Bidang SDMA.",
+        "Batas Kewenangan Ahli Pertama: Mengolah data teknis, menyusun Analisis Jabatan (Anjab), Analisis Beban Kerja (ABK), peta jabatan, rancangan pola karier, serta menyiapkan saran/rekomendasi kebijakan — BUKAN menandatangani SK pemberhentian pejabat tinggi (wewenang PPK/Presiden) maupun menerbitkan NIP nasional (wewenang BKN).",
+        "Evaluasi Jabatan dengan Factor Evaluation System (FES): Mengukur bobot 9 faktor jabatan (pengetahuan, pengawasan, pedoman, kompleksitas, ruang lingkup, hubungan personal, tujuan hubungan, persyaratan fisik, lingkungan kerja) untuk menetapkan Nilai Jabatan dan Kelas Jabatan (Grade 1–17) sebagai dasar penetapan Tunjangan Kinerja (Tukin)."
       ],
-      "catatanFr": "Jebakan FR: Hitungan angka kredit 2–3 tahun berturut-turut dengan predikat berbeda (misal Baik + Sangat Baik + Baik = 12,5 + 18,75 + 12,5 = 43,75 AK) dan pembedaan angka 50 AK vs 100 AK."
+      "catatanFr": "Jebakan FR: Soal sering menguji mana tugas teknis analitis Analis SDMA Ahli Pertama versus kewenangan penetapan hukum (PPK) atau kewenangan BKN pusat."
     },
     {
-      "id": "mod-3",
-      "kode": "MODUL 3 • KEBUTUHAN, PENGADAAN & BANGKOM",
-      "judul": "Perencanaan Kebutuhan (Anjab-ABK), Rekrutmen & Pengembangan Kompetensi",
-      "ringkasan": "Mencakup siklus hulu manajemen ASN mulai dari analisis kebutuhan formasi, pengadaan CPNS/PPPK, hingga hak pengembangan kompetensi (Bangkom) pegawai.",
+      "id": "permen-1-2023",
+      "nomorReg": "PermenPANRB No. 1 Tahun 2023 & PerBKN 3/2023",
+      "judul": "Jabatan Fungsional, Konversi Angka Kredit & Kenaikan Pangkat/Jenjang",
+      "subLabel": "Penghapusan DUPAK, Koefisien AK, Predikat Kinerja, Syarat Ukom & Pangkat Reguler",
+      "quizTopic": "Jabfung SDMA & Angka Kredit",
+      "ringkasan": "Mengubah total mekanisme pengumpulan Angka Kredit (AK) dari sistem DUPAK manual menjadi konversi langsung predikat evaluasi kinerja.",
       "poinKunci": [
-        "Penyusunan kebutuhan ASN wajib berbasis Analisis Jabatan (Anjab) dan Analisis Beban Kerja (ABK) serta peta jabatan. Penetapan kebutuhan oleh Menteri PANRB berlaku untuk 5 tahun dan diperinci setiap 1 tahun.",
-        "Syarat Usia Pengadaan: Calon PNS (CPNS) minimal 18 tahun dan maksimal 35 tahun (pengecualian 40 tahun untuk jabatan tertentu spt dokter spesialis, dosen, peneliti); PPPK minimal 20 tahun dan maksimal 1 tahun sebelum Batas Usia Pensiun (BUP) jabatan yang dilamar.",
-        "Masa Percobaan CPNS berlangsung 1 tahun (wajib lulus Pelatihan Dasar / Latsar CPNS serta sehat jasmani/rohani). Masa Hubungan Perjanjian Kerja (MHPK) PPPK paling singkat 1 tahun dan dapat diperpanjang sesuai kebutuhan & kinerja.",
-        "Pengembangan Kompetensi (Bangkom): Hak/kewajiban pemenuhan pembelajaran minimal 20 Jam Pelajaran (JP) per tahun bagi PNS dengan model Corporate University 10-20-70 (10% klasikal, 20% sosial/coaching/mentoring, 70% experiential learning di tempat kerja)."
+        "Penghapusan DUPAK: Pejabat fungsional tidak lagi menyusun Daftar Usulan Penetapan Angka Kredit (DUPAK) berbasis butir kegiatan rumit; AK langsung diperoleh dari konversi predikat evaluasi kinerja periodik/tahunan oleh atasan langsung (Pejabat Penilai Kinerja).",
+        "Koefisien Angka Kredit Tahunan (Kategori Keahlian): Ahli Pertama = 12,5; Ahli Muda = 25; Ahli Madya = 37,5; Ahli Utama = 50 per tahun.",
+        "Persentase Pengali Predikat Kinerja (Pasal 37): Sangat Baik = 150% (Ahli Pertama dapat 18,75 AK/thn); Baik = 100% (12,5 AK/thn); Cukup/Butuh Perbaikan = 75% (9,375 AK); Kurang = 50% (6,25 AK); Sangat Kurang = 25% (3,125 AK).",
+        "Target AK Kumulatif Ahli Pertama: Butuh 50 AK kumulatif untuk kenaikan pangkat setingkat (III/a → III/b atau III/b → III/c), dan butuh 100 AK kumulatif dari Ahli Pertama untuk kenaikan jenjang ke Ahli Muda.",
+        "Syarat Kenaikan Jenjang ke Ahli Muda: Meskipun AK sudah ≥ 100 dan predikat kinerja minimal Baik (1 tahun terakhir), kenaikan jenjang wajib memenuhi (1) ketersediaan kebutuhan/formasi jabatan Ahli Muda pada peta jabatan instansi dan (2) lulus Uji Kompetensi (Ukom).",
+        "Perbedaan Kenaikan Pangkat Reguler vs Pilihan: Pejabat Fungsional memakai Kenaikan Pangkat Pilihan berbasis AK; sedangkan PNS yang tidak menduduki jabatan struktural/fungsional tertentu (Jabatan Pelaksana) mendapat Kenaikan Pangkat Reguler setiap 4 tahun hingga batas puncak pendidikan/ijazah."
       ],
-      "catatanFr": "Jebakan FR: Membedakan usia maksimal pelamar CPNS (35 thn) vs PPPK (1 thn sebelum BUP) dan jangka waktu penetapan kebutuhan (5 thn vs rinci 1 thn)."
+      "tableType": "konversi",
+      "catatanFr": "Jebakan FR: Sering muncul hitungan gabungan 2–3 tahun (contoh: Baik 12,5 + Sangat Baik 18,75 + Baik 12,5 = 43,75 AK) dan jebakan bahwa 100 AK saja tidak otomatis naik ke Ahli Muda tanpa formasi & lulus Uji Kompetensi."
     },
     {
-      "id": "mod-4",
-      "kode": "MODUL 4 • PERMENPANRB 6/2022 (KINERJA ASN)",
-      "judul": "Pengelolaan Kinerja, Kuadran SKP × Perilaku & Pola Distribusi",
-      "ringkasan": "Menggantikan sistem Sasaran Kinerja Pegawai (SKP) lama (PP 46/2011 & teknis PP 30/2019) dengan pendekatan dialog kinerja dan kurva organisasi.",
+      "id": "pp-11-2017",
+      "nomorReg": "PP No. 11/2017 jo. PP No. 17/2020",
+      "judul": "Manajemen PNS: Kebutuhan, Pengadaan, Mutasi, Cuti & Pensiun",
+      "subLabel": "Penetapan Kebutuhan 5 Thn, Rumus ABK, CPNS & Ikatan 10 Thn, 7 Cuti & BUP",
+      "quizTopic": "Kebutuhan, Pengadaan & Bangkom",
+      "ringkasan": "Aturan teknis lengkap perjalanan karier PNS dari hulu perencanaan kebutuhan (Anjab-ABK), pengadaan CPNS, mutasi, hak 7 jenis cuti, hingga Batas Usia Pensiun.",
       "poinKunci": [
-        "Ruang lingkup evaluasi kinerja hanya 2 komponen inti: (1) Hasil Kerja (capaian Sasaran Kinerja Pegawai / SKP) dan (2) Perilaku Kerja (Core Values BerAKHLAK).",
-        "Siklus 4 Tahap: Perencanaan (dialog ekspektasi) → Pelaksanaan, Pemantauan & Pembinaan (ongoing feedback) → Evaluasi (periodik bulanan/triwulanan & tahunan) → Tindak Lanjut.",
-        "Kuadran Kinerja Pegawai: Perpaduan Rating Hasil Kerja × Perilaku Kerja. Perhatian khusus: jika Hasil Kerja \"Di Atas Ekspektasi\" namun Perilaku Kerja \"Di Bawah Ekspektasi\", predikatnya BUKAN Baik, melainkan \"Kurang / Misconduct\"!",
-        "Penentuan predikat kinerja tahunan pegawai wajib memperhatikan Capaian Kinerja Organisasi melalui pola distribusi predikat unit kerja agar objektif dan selaras dengan kinerja instansi."
+        "Penyusunan & Penetapan Kebutuhan ASN: Berbasis Anjab, ABK, dan peta jabatan. Penetapan kebutuhan oleh Menteri PANRB berlaku untuk jangka waktu 5 (lima) tahun dan diperinci setiap 1 (satu) tahun berdasarkan prioritas instansi.",
+        "Rumus Hitung ABK: Kebutuhan Pegawai = (Volume Kerja × Rata-rata Waktu Penyelesaian per Tugas) ÷ Jam Kerja Efektif Tahunan (standar 1.200–1.250 jam/thn). Contoh: 4.800 berkas × 0,5 jam = 2.400 jam ÷ 1.200 jam = 2 pegawai.",
+        "Pengadaan CPNS: Usia pelamar minimal 18 tahun dan maksimal 35 tahun (pengecualian hingga 40 tahun bagi jabatan tertentu seperti dokter spesialis, dosen, peneliti). Tahapan seleksi resmi meliputi Seleksi Administrasi, SKD (CAT), dan SKB.",
+        "Masa Percobaan & Ikatan Pengabdian CPNS: CPNS menjalani masa percobaan 1 tahun dan diangkat menjadi PNS setelah lulus Pelatihan Dasar (Latsar) serta sehat jasmani & rohani. Sesuai regulasi pengadaan PNS, peserta wajib mengabdi pada instansi yang dilamar (umumnya minimal 10 tahun sejak TMT PNS); mengajukan pindah sebelumnya dianggap mengundurkan diri.",
+        "Mutasi vs Promosi vs Demosi: Mutasi (rotasi horizontal) adalah perpindahan jabatan/lokasi yang setara guna penyegaran & pemerataan; Promosi adalah naik jenjang/tanggung jawab lebih tinggi; Demosi adalah penurunan jabatan akibat sanksi disiplin; Detasering adalah penugasan sementara ke instansi lain/luar negeri.",
+        "7 Jenis Cuti PNS: (1) Cuti Tahunan (12 hari kerja setelah bekerja min. 1 tahun terus-menerus); (2) Cuti Besar (maks. 3 bulan setelah 5 tahun kerja, menggugurkan cuti tahunan di tahun berjalan — juga dipakai untuk melahirkan anak ke-4 dst); (3) Cuti Sakit (1–14 hari surat dokter; >14 hari surat Tim Penguji Kesehatan, diberikan maks. 1 tahun + perpanjangan maks. 6 bulan); (4) Cuti Melahirkan (3 bulan utk kelahiran anak ke-1 s.d. ke-3); (5) Cuti Karena Alasan Penting (keluarga inti sakit keras/meninggal, menikah, istri melahirkan); (6) Cuti Bersama (ditetapkan Presiden, TIDAK mengurangi hak Cuti Tahunan); (7) Cuti di Luar Tanggungan Negara / CLTN (masa kerja ≥ 5 tahun, alasan pribadi mendesak, maks. 3 tahun + perpanjangan 1 tahun atas persetujuan Kepala BKN — tanpa gaji/tunjangan & tidak dihitung masa kerja).",
+        "Batas Usia Pensiun (BUP): Pelaksana, Pengawas, Administrator, JF Keterampilan, JF Ahli Pertama, dan JF Ahli Muda = 58 tahun; JPT (Pratama/Madya/Utama) & JF Ahli Madya = 60 tahun; JF Ahli Utama = 65 tahun (kecuali UU profesi khusus spt Guru 60 / Dosen 65)."
       ],
-      "catatanFr": "Jebakan FR: Tabel kuadran kinerja sering diujikan dalam bentuk studi kasus pegawai berprestasi target tapi bermasalah etika/perilaku (hasilnya Kurang/Misconduct)."
+      "catatanFr": "Jebakan FR: Anak ke-4 melahirkan PNS memakai Cuti Besar (membuat Cuti Tahunan tahun itu gugur); Cuti Bersama tidak mengurangi Cuti Tahunan; Cuti Sakit berkepanjangan maksimal 1 tahun + 6 bulan."
     },
     {
-      "id": "mod-5",
-      "kode": "MODUL 5 • CUTI, KARIER & PENSIUN (PP 11/2017 & 49/2018)",
-      "judul": "Jenis Cuti PNS vs PPPK, Manajemen Talenta & Batas Usia Pensiun",
-      "ringkasan": "Perbandingan hak cuti yang paling sering ditukar di opsi jawaban serta aturan Batas Usia Pensiun (BUP) terbaru.",
+      "id": "pp-49-2018",
+      "nomorReg": "PP No. 49 Tahun 2018",
+      "judul": "Manajemen Pegawai Pemerintah dengan Perjanjian Kerja (PPPK)",
+      "subLabel": "Batas Usia Pelamar, Masa Kontrak MHPK & Perbandingan Hak Cuti vs PNS",
+      "quizTopic": "Kebutuhan, Pengadaan & Bangkom",
+      "ringkasan": "Membedah kekhususan manajemen PPPK dibandingkan PNS agar tidak terkecoh soal usia pelamar, kontrak kerja, dan hak cuti.",
       "poinKunci": [
-        "7 Jenis Cuti PNS (PP 11/2017 jo. PP 17/2020): (1) Tahunan (12 hari kerja setelah 1 thn kerja), (2) Besar (maks 3 bln setelah 5 thn kerja; menggugurkan cuti tahunan pada tahun berjalan), (3) Sakit (1–14 hari surat dokter; maks 1 thn + 6 bln), (4) Melahirkan (3 bln utk anak 1–3; anak ke-4 dst pakai Cuti Besar), (5) Karena Alasan Penting, (6) Cuti Bersama (tidak mengurangi cuti tahunan), (7) Cuti di Luar Tanggungan Negara (CLTN, maks 3 thn + perpanjangan 1 thn setelah 5 thn kerja; tanpa gaji & tidak dihitung masa kerja).",
-        "4 Jenis Cuti PPPK (PP 49/2018): Cuti Tahunan, Cuti Sakit, Cuti Melahirkan, Cuti Bersama (PPPK TIDAK memiliki hak Cuti Besar maupun CLTN).",
-        "Manajemen Talenta (9-Box Grid): Memetakan pegawai berdasarkan 2 sumbu yaitu Kinerja (Sumbu Y) dan Potensi/Kompetensi (Sumbu X). Kotak 9 (kinerja tinggi & potensi tinggi) masuk kelompok rencana suksesi utama.",
-        "Batas Usia Pensiun (BUP): Pelaksana / Pengawas / Administrator / Ahli Pertama / Ahli Muda = 58 tahun; Jabatan Pimpinan Tinggi / JPT (Pratama, Madya, Utama) & Ahli Madya = 60 tahun; Ahli Utama = 65 tahun (kecuali diatur UU khusus spt Guru 60 / Dosen 65 / Guru Besar 70)."
+        "Batas Usia Pelamar PPPK: Paling rendah 20 (dua puluh) tahun dan paling tinggi 1 (satu) tahun sebelum Batas Usia Pensiun (BUP) pada jabatan yang dilamar — misalnya jabatan Analis SDMA Ahli Pertama ber-BUP 58 tahun memiliki batas usia melamar maksimal 57 tahun (berbeda dengan batas 35 tahun pada CPNS).",
+        "Masa Hubungan Perjanjian Kerja (MHPK): Ditetapkan paling singkat 1 (satu) tahun dan dapat diperpanjang sesuai kebutuhan instansi serta pencapaian penilaian kinerja pegawai.",
+        "Tahapan Seleksi PPPK: Seleksi Administrasi diikuti Seleksi Kompetensi (Kompetensi Teknis, Kompetensi Manajerial, dan Kompetensi Sosial Kultural) serta Wawancara berbasis komputer.",
+        "Hak Cuti PPPK (Hanya 4 Jenis dalam PP 49/2018): (1) Cuti Tahunan (setelah bekerja 1 tahun penuh), (2) Cuti Sakit, (3) Cuti Melahirkan (anak ke-1 s.d. ke-3), dan (4) Cuti Bersama. PPPK TIDAK memperoleh hak Cuti Besar maupun Cuti di Luar Tanggungan Negara (CLTN) karena status hubungan perjanjian kerja."
       ],
-      "catatanFr": "Jebakan FR: Anak ke-4 melahirkan PNS memakai Cuti Besar (bukan cuti melahirkan lagi), dan Cuti Bersama tidak memotong hak Cuti Tahunan."
+      "catatanFr": "Jebakan FR: Pelamar berusia 50–55 tahun masih memenuhi syarat mendaftar PPPK Ahli Pertama karena batas maksimalnya adalah BUP dikurangi 1 tahun (58 - 1 = 57 tahun)."
     },
     {
-      "id": "mod-6",
-      "kode": "MODUL 6 • DISIPLIN PNS & PERKAWINAN (PP 94/2021 & 45/1990)",
-      "judul": "Ambang Hari Tidak Masuk Kerja, Jenis Hukuman & Etika Perkawinan PNS",
-      "ringkasan": "Angka hari bolos kerja di PP 94/2021 adalah langganan mutlak soal FR setiap tahun.",
+      "id": "bangkom-talenta",
+      "nomorReg": "Bangkom 20 JP, SE 28/2021 & Talenta",
+      "judul": "Pengembangan Kompetensi, Tugas Belajar & Manajemen Talenta (9-Box)",
+      "subLabel": "Hak 20 JP/Thn, Model CorpU 70-20-10, Tugas Belajar & Pemetaan Suksesi 9-Box",
+      "quizTopic": "Kebutuhan, Pengadaan & Bangkom",
+      "ringkasan": "Kumpulan kebijakan kunci pengembangan SDM ASN yang dikelola langsung oleh Analis SDMA.",
       "poinKunci": [
-        "Hukuman Disiplin RINGAN (Pasal 9 PP 94/2021): Bolos kumulatif 3 hari = Teguran Lisan; 4–6 hari = Teguran Tertulis; 7–10 hari = Pernyataan Tidak Puas Secara Tertulis.",
-        "Hukuman Disiplin SEDANG (Pasal 10): Pemotongan Tunjangan Kinerja (Tukin) sebesar 25%: 11–13 hari = selama 6 bulan; 14–16 hari = selama 9 bulan; 17–20 hari = selama 12 bulan.",
-        "Hukuman Disiplin BERAT (Pasal 11): 21–24 hari = Penurunan jabatan setingkat lebih rendah selama 12 bulan; 25–27 hari = Pembebasan dari jabatan menjadi jabatan pelaksana selama 12 bulan; ≥ 28 hari kumulatif ATAU 10 hari kerja berturut-turut = Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS).",
-        "Pasal 15 ayat (2) PP 94/2021: PNS yang tidak masuk kerja 10 hari kerja terus-menerus dihentikan pembayaran gajinya sejak bulan berikutnya. PerBKN 6/2022 mengatur prosedur pemanggilan tertulis & Berita Acara Pemeriksaan (BAP).",
-        "Izin Perkawinan/Perceraian (PP 10/1983 jo. PP 45/1990): Lapor perkawinan paling lambat 1 tahun. Perceraian: PNS Penggugat wajib Izin Tertulis Pejabat; Tergugat cukup Surat Keterangan. PNS wanita DILARANG menjadi istri kedua/ketiga/keempat (ancaman Pemberhentian Tidak Dengan Hormat / PTDH)."
+        "Hak Pengembangan Kompetensi (Bangkom): Setiap PNS berhak sekaligus wajib memenuhi pengembangan kompetensi paling sedikit 20 Jam Pelajaran (JP) dalam 1 tahun (Pasal 203 PP 11/2017 jo. PP 17/2020).",
+        "Model ASN Corporate University (70 : 20 : 10): Porsi 70% berupa pembelajaran berbasis pengalaman langsung di tempat kerja (experiential learning, penugasan khusus, rotasi, pemagangan), 20% pembelajaran sosial (coaching & mentoring), dan 10% pembelajaran klasikal/terstruktur di kelas.",
+        "Kebijakan Tugas Belajar (SE MenPANRB No. 28 Tahun 2021): Menghapus dikotomi lama antara Tugas Belajar dan Izin Belajar. Kini disatukan menjadi Tugas Belajar dengan dua skema: (1) dengan pembebasan sementara dari tugas jabatan, dan (2) tanpa pembebasan dari tugas jabatan (tetap aktif bekerja).",
+        "Manajemen Talenta & Nine-Box Grid (PermenPANRB No. 3 Tahun 2020): Memetakan pegawai ke dalam matriks 9 kotak berdasarkan 2 sumbu utama: Kinerja (Sumbu Y) dan Potensi/Kompetensi (Sumbu X). Pegawai pada Kotak 9 (Kinerja & Potensi di atas ekspektasi) masuk kelompok rencana suksesi utama."
       ],
-      "catatanFr": "Jebakan FR: Sering ditukar antara 10 hari kumulatif (Ringan: pernyataan tidak puas tertulis) dengan 10 hari terus-menerus/berturut-turut (Berat: PDHTAPS & stop gaji!)."
+      "catatanFr": "Jebakan FR: Porsi 70% CorpU adalah experiential learning (praktik di tempat kerja), bukan klasikal/webinar; 2 sumbu 9-Box Grid adalah Kinerja × Potensi/Kompetensi (bukan pangkat/senioritas)."
+    },
+    {
+      "id": "permen-6-2022",
+      "nomorReg": "PermenPANRB No. 6 Tahun 2022",
+      "judul": "Pengelolaan Kinerja Pegawai ASN (SKP & Perilaku BerAKHLAK)",
+      "subLabel": "Siklus 4 Tahap, Ongoing Feedback, Kurva Pola Distribusi & Kuadran Kinerja",
+      "quizTopic": "Kinerja, Cuti & Pensiun",
+      "ringkasan": "Menggantikan pola penilaian SKP lama menjadi dialog kinerja berkelanjutan yang mengikat hasil kerja sekaligus perilaku BerAKHLAK serta kinerja organisasi.",
+      "poinKunci": [
+        "2 Komponen Inti Penilaian Kinerja: (1) Hasil Kerja berupa capaian Sasaran Kinerja Pegawai / SKP (kuantitas, kualitas, waktu) dan (2) Perilaku Kerja berdasarkan Core Values ASN BerAKHLAK.",
+        "Siklus 4 Tahap Pengelolaan Kinerja: (1) Perencanaan Kinerja (dialog penyelarasan ekspektasi pimpinan–pegawai), (2) Pelaksanaan, Pemantauan & Pembinaan Kinerja (melalui ongoing feedback dan coaching), (3) Evaluasi Kinerja (Periodik bulanan/triwulanan & Tahunan), serta (4) Tindak Lanjut.",
+        "Pentingnya Evaluasi Periodik & Ongoing Feedback: Bertujuan agar pimpinan dapat memantau progres, membina, dan mengoreksi kendala kinerja secara dini sepanjang tahun tanpa menunggu penilaian di akhir tahun.",
+        "Keterkaitan Kinerja Organisasi & Pola Distribusi (Kurva): Sebelum menetapkan predikat kinerja individu pegawai di akhir tahun, Pejabat Penilai Kinerja wajib menentukan predikat Capaian Kinerja Organisasi/unit kerja terlebih dahulu untuk membentuk pola distribusi (kurva) predikat pegawai yang objektif dan adil.",
+        "Matriks Kuadran Kinerja: Jika Rating Hasil Kerja \"Di Atas Ekspektasi\" atau \"Sesuai Ekspektasi\", namun Rating Perilaku Kerja dinilai \"Di Bawah Ekspektasi\", predikat akhir pegawai jatuh ke kategori \"Kurang / Misconduct\"!"
+      ],
+      "tableType": "kuadran",
+      "catatanFr": "Jebakan FR: Kasus klasik pegawai berprestasi target tinggi (Di Atas Ekspektasi) tetapi melanggar etika/perilaku (Di Bawah Ekspektasi) → hasilnya bukan Baik, melainkan Kurang / Misconduct."
+    },
+    {
+      "id": "pp-94-2021",
+      "nomorReg": "PP No. 94/2021, PerBKN 6/2022 & PP 79/2021",
+      "judul": "Disiplin PNS, Pemeriksaan Pelanggaran & Upaya Administratif (BPASN)",
+      "subLabel": "Tabel Bolos Pasal 9–15, Hapus Tunda KP/KGB, Panggilan 2× & Banding BPASN",
+      "quizTopic": "Disiplin PNS & Studi Kasus",
+      "ringkasan": "Regulasi penegakan disiplin paling sering diujikan: ambang hari bolos kerja, perubahan hukuman sedang dari PP 53/2010, tata cara BAP, serta banding ke BPASN.",
+      "poinKunci": [
+        "Pembaruan Hukuman Sedang vs PP 53/2010 Lama: PP 94/2021 MENGHAPUS hukuman sedang lama (penundaan Kenaikan Gaji Berkala / KGB, penundaan Kenaikan Pangkat / KP, dan penurunan pangkat 1 tahun) dan menggantinya sepenuhnya dengan pemotongan Tunjangan Kinerja (Tukin) sebesar 25% selama 6, 9, atau 12 bulan.",
+        "Rincian Ambang Hari Bolos Kumulatif per Tahun: Ringan (Pasal 9) = 3 hari (Teguran Lisan), 4–6 hari (Teguran Tertulis), 7–10 hari (Pernyataan Tidak Puas Secara Tertulis); Sedang (Pasal 10, potong Tukin 25%) = 11–13 hari (6 bln), 14–16 hari (9 bln), 17–20 hari (12 bln); Berat (Pasal 11) = 21–24 hari (Penurunan jabatan setingkat lebih rendah 12 bln), 25–27 hari (Pembebasan dari jabatan jadi pelaksana 12 bln), ≥ 28 hari (PDHTAPS).",
+        "Aturan Khusus 10 Hari Terus-Menerus (Pasal 11 ayat 2 & Pasal 15 ayat 2): PNS yang tidak masuk kerja tanpa alasan sah secara terus-menerus selama 10 hari kerja langsung dijatuhi Hukuman Disiplin Berat berupa Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS) DAN dihentikan pembayaran gajinya sejak bulan berikutnya.",
+        "Tata Cara Pemanggilan & BAP (Pasal 27 PP 94/2021 & PerBKN 6/2022): Jika PNS terperiksa dipanggil secara tertulis dua kali secara sah untuk pemeriksaan disiplin sedang/berat namun tetap tidak hadir pada panggilan kedua tanpa alasan sah, pejabat yang berwenang menghukum tetap menjatuhkan hukuman berdasarkan alat bukti dan keterangan yang ada tanpa pemeriksaan terperiksa.",
+        "Upaya Administratif (PP No. 79 Tahun 2021): PNS yang berkeberatan atas keputusan hukuman disiplin atau pemberhentian wajib menempuh Upaya Administratif terlebih dahulu — berupa Keberatan tertulis kepada atasan pejabat penghukum atau Banding Administratif kepada Badan Pertimbangan ASN (BPASN) — sebelum dapat mengajukan gugatan ke Pengadilan Tata Usaha Negara (PTUN)."
+      ],
+      "tableType": "disiplin",
+      "catatanFr": "Jebakan FR: Bedakan 7–10 hari KUMULATIF (Ringan: pernyataan tdk puas) vs 10 hari TERUS-MENERUS (Berat: PDHTAPS & stop gaji). Ingat juga bahwa jika terperiksa mangkir panggilan ke-2, pemeriksaan tidak dibatalkan melainkan tetap diputus berdasar bukti."
+    },
+    {
+      "id": "pp-45-1990",
+      "nomorReg": "PP No. 10/1983 jo. PP No. 45 Tahun 1990",
+      "judul": "Izin Perkawinan dan Perceraian bagi Pegawai Negeri Sipil",
+      "subLabel": "Lapor Perkawinan 1 Thn, Izin Penggugat vs Surat Ket Tergugat & Larangan Istri Ke-2",
+      "quizTopic": "Disiplin PNS & Studi Kasus",
+      "ringkasan": "Mengatur tata tertib administratif kepegawaian terkait pelaporan pernikahan, prosedur izin perceraian, serta pembatasan poligami/poliandri bagi PNS.",
+      "poinKunci": [
+        "Kewajiban Laporan Perkawinan (Pasal 2): Setiap PNS yang melangsungkan perkawinan pertama (serta janda/duda yang menikah lagi) wajib melaporkannya secara tertulis secara hierarki kepada pejabat paling lambat 1 (satu) tahun terhitung sejak tanggal perkawinan.",
+        "Syarat Perceraian (Penggugat vs Tergugat): PNS yang berkedudukan sebagai PENGGUGAT wajib memperoleh Izin Tertulis terlebih dahulu dari Pejabat; sedangkan PNS yang berkedudukan sebagai TERGUGAT cukup memperoleh Surat Keterangan dari Pejabat.",
+        "Larangan Tegas bagi PNS Wanita: PNS wanita DILARANG keras menjadi istri kedua, ketiga, atau keempat dari siapa pun (baik tercatat resmi maupun siri/agama), dengan ancaman sanksi disiplin berat berupa pemberhentian (PDH/PTDH).",
+        "Aturan Ketat bagi PNS Pria Beristri Lebih dari Satu: Diwajibkan memenuhi syarat alternatif/kumulatif ketat (alasan medis istri tidak dapat menjalankan kewajiban/melahirkan/sakit tak tersembuhkan, persetujuan tertulis istri pertama, jaminan penghasilan cukup, adil, dan wajib izin tertulis PPK sebelum menikah)."
+      ],
+      "catatanFr": "Jebakan FR: Sering ditukar antara kewajiban Penggugat (Izin Tertulis) vs Tergugat (Surat Keterangan), serta batas lapor nikah 1 tahun (bukan sebelum akad atau 3 bulan)."
     }
   ],
   "cheatSheetAngka": [

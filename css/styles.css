@@ -2127,6 +2127,91 @@ table.data-table tbody tr:nth-child(even) {
   font-weight: 600;
 }
 
+.skb-reg-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.skb-reg-menu-btn {
+  text-align: left;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 11px 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.skb-reg-menu-btn:hover {
+  border-color: var(--primary);
+  background: #eff6ff;
+}
+
+.skb-reg-menu-btn.active {
+  border-color: var(--primary);
+  background: #eff6ff;
+  box-shadow: inset 3px 0 0 var(--primary);
+}
+
+.skb-reg-menu-tool {
+  background: #f8fafc;
+  border-style: dashed;
+}
+
+.skb-reg-menu-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.skb-reg-menu-state {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--primary-hover);
+  white-space: nowrap;
+}
+
+.skb-reg-menu-title {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--navy);
+  line-height: 1.35;
+}
+
+.skb-reg-menu-sub {
+  margin: 0;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.skb-detail-panel {
+  margin-bottom: 14px;
+  border-color: var(--primary);
+}
+
+.skb-detail-title {
+  margin: 0 0 6px;
+  font-size: 17px;
+  color: var(--navy);
+}
+
+.skb-detail-table-wrap {
+  margin: 12px 0;
+}
+
+.skb-mini-heading {
+  margin: 0 0 6px;
+  font-size: 13.5px;
+  color: var(--navy);
+}
+
 .skb-modules-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2303,6 +2388,7 @@ table.data-table tbody tr:nth-child(even) {
   .calc-cat-helper-grid,
   .calc-comp-row,
   .skb-modules-grid,
+  .skb-reg-menu-grid,
   .skb-quiz-setup-grid,
   .skb-glossary-grid,
   .skb-quiz-glossary-body,
