@@ -355,7 +355,7 @@
         </div>
         <div class="panel-body">
           <p class="calc-desc-sm">
-            Data riil hasil PDF resmi CPNS 2024 dari <strong>Pemerintah Aceh, KemenPUPR (Aceh &amp; Sumatera I), Aceh Barat, Aceh Besar, Simeulue, Banda Aceh</strong> (Integrasi SKD+SKB), serta <strong>Kab. Pidie</strong> (Tahap SKD). Skor Anda di atas otomatis dibandingkan secara langsung.
+            Data riil hasil PDF resmi CPNS 2024 dari <strong>Pemerintah Aceh, KemenPUPR (Aceh &amp; Sumatera I), Kemenkes (UPT Aceh), Kemdikbudristek/Kemendikdasmen/Kemdiktisaintek (UTU, Unsam, BGP Aceh), Aceh Barat, Aceh Besar, Simeulue, Banda Aceh</strong> (Integrasi SKD+SKB), serta <strong>Kab. Pidie</strong> (Tahap SKD). Skor Anda di atas otomatis dibandingkan secara langsung.
           </p>
 
           <!-- Ringkasan Posisi Skor Anda vs Data 2024 -->
@@ -363,21 +363,21 @@
             <div class="calc-bench-stat">
               <span class="calc-bench-label">Posisi vs Peserta Gagal 2024</span>
               <strong id="bench-beat-failed">-</strong>
-              <small id="bench-beat-failed-sub">Dari 73 peserta gagal integrasi</small>
+              <small id="bench-beat-failed-sub">Dari 81 peserta gagal integrasi</small>
             </div>
             <div class="calc-bench-stat">
               <span class="calc-bench-label">Posisi vs Peserta Lulus 2024</span>
               <strong id="bench-beat-passed">-</strong>
-              <small id="bench-beat-passed-sub">Dari 122 peserta lulus integrasi</small>
+              <small id="bench-beat-passed-sub">Dari 134 peserta lulus integrasi</small>
             </div>
             <div class="calc-bench-stat">
               <span class="calc-bench-label">Median Gagal (SKD / SKB / Akhir)</span>
-              <strong id="bench-med-failed">372 / 54,0 / 60,264</strong>
+              <strong id="bench-med-failed">-</strong>
               <small id="bench-med-failed-diff">-</small>
             </div>
             <div class="calc-bench-stat">
               <span class="calc-bench-label">Median Lulus (SKD / SKB / Akhir)</span>
-              <strong id="bench-med-passed">378 / 68,5 / 69,364</strong>
+              <strong id="bench-med-passed">-</strong>
               <small id="bench-med-passed-diff">-</small>
             </div>
           </div>
@@ -385,11 +385,11 @@
           <!-- Filter Bar -->
           <div class="calc-bench-controls">
             <div class="calc-bench-tabs" role="group" aria-label="Pilih sumber data CPNS 2024">
-              <button type="button" class="seg-btn active" data-bench-dataset="integrasi">Integrasi SKD+SKB (195)</button>
-              <button type="button" class="seg-btn" data-bench-dataset="skdPidie">Tahap SKD Pidie (175 Gagal)</button>
+              <button type="button" class="seg-btn active" id="btn-ds-integrasi" data-bench-dataset="integrasi">Integrasi SKD+SKB (215)</button>
+              <button type="button" class="seg-btn" id="btn-ds-pidie" data-bench-dataset="skdPidie">Tahap SKD Pidie (175 Gagal)</button>
             </div>
             <div class="calc-bench-quick">
-              <button type="button" id="btn-bench-sdma" class="btn btn-outline btn-sm-action">Khusus Analis SDMA (11)</button>
+              <button type="button" id="btn-bench-sdma" class="btn btn-outline btn-sm-action">Khusus Analis SDMA (12)</button>
               <button type="button" id="btn-bench-reset" class="btn btn-ghost btn-sm-action">Reset Filter</button>
             </div>
           </div>

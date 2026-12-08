@@ -1,10 +1,10 @@
 {
   "integrasi_skd_skb": {
-    "total_matched_candidates": 195,
-    "total_passed": 122,
-    "total_failed": 73,
+    "total_matched_candidates": 215,
+    "total_passed": 134,
+    "total_failed": 81,
     "failed_by_status": {
-      "TL": 60,
+      "TL": 68,
       "TMS-1": 12,
       "TH": 1
     },
@@ -13,7 +13,9 @@
       "Kementerian Pekerjaan Umum dan Perumahan Rakyat": 13,
       "Pemerintah Kab. Aceh Barat": 11,
       "Pemerintah Kab. Simeulue": 10,
+      "Kementerian Kesehatan": 5,
       "Pemerintah Kab. Aceh Besar": 4,
+      "Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi": 3,
       "Pemerintah Kota Banda Aceh": 2
     },
     "passed_by_instansi": {
@@ -21,38 +23,44 @@
       "Pemerintah Kab. Aceh Barat": 28,
       "Kementerian Pekerjaan Umum dan Perumahan Rakyat": 11,
       "Pemerintah Kab. Simeulue": 11,
-      "Pemerintah Kab. Aceh Besar": 5
+      "Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi": 8,
+      "Pemerintah Kab. Aceh Besar": 5,
+      "Kementerian Kesehatan": 4
     },
     "failed_by_major": {
-      "S-1 MANAJEMEN": 30,
-      "S-1 TEKNIK INFORMATIKA": 20,
+      "S-1 MANAJEMEN": 34,
+      "S-1 TEKNIK INFORMATIKA": 21,
       "S-1 INFORMATIKA": 7,
       "S-1 ILMU PEMERINTAHAN": 6,
+      "S-1 ADMINISTRASI NEGARA": 4,
       "S-1 ADMINISTRASI PUBLIK": 4,
       "S-1 SISTEM INFORMASI": 3,
-      "S-1 ADMINISTRASI NEGARA": 3
+      "S-1 ILMU INFORMATIKA": 1,
+      "S-1 TEKNOLOGI INFORMASI": 1
     },
     "passed_by_major": {
-      "S-1 TEKNIK INFORMATIKA": 67,
-      "S-1 MANAJEMEN": 23,
-      "S-1 SISTEM INFORMASI": 8,
+      "S-1 TEKNIK INFORMATIKA": 68,
+      "S-1 MANAJEMEN": 25,
+      "S-1 SISTEM INFORMASI": 10,
+      "S-1 ADMINISTRASI PUBLIK": 7,
       "S-1 INFORMATIKA": 6,
-      "S-1 ADMINISTRASI PUBLIK": 6,
       "S-1 TEKNOLOGI INFORMASI": 5,
       "S-1 ILMU PEMERINTAHAN": 5,
-      "S-1 ADMINISTRASI NEGARA": 2
+      "S-1 ILMU INFORMATIKA": 5,
+      "S-1 ADMINISTRASI NEGARA": 3
     },
     "failed_by_jabatan": {
-      "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI": 11,
+      "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI": 13,
       "PRANATA KOMPUTER AHLI PERTAMA": 11,
       "FASILITATOR PEMERINTAHAN": 7,
       "ANALIS SUMBER DAYA MANUSIA APARATUR AHLI PERTAMA": 7,
+      "ARSIPARIS AHLI PERTAMA": 6,
       "SANDIMAN AHLI PERTAMA": 5,
       "ANALIS KEBIJAKAN AHLI PERTAMA": 4,
-      "ARSIPARIS AHLI PERTAMA": 4,
       "PENATA KELOLA PEMERINTAHAN": 4,
       "ADYATAMA KEPARIWISATAAN DAN EKONOMI KREATIF AHLI PERTAMA": 3,
       "PRANATA HUBUNGAN MASYARAKAT AHLI PERTAMA": 3,
+      "AUDITOR AHLI PERTAMA": 3,
       "ANALIS KERJA SAMA AHLI PERTAMA": 2,
       "ANALIS PENGEMBANGAN KOMPETENSI ASN AHLI PERTAMA": 2,
       "ANALIS PENGELOLAAN KEUANGAN APBN AHLI PERTAMA": 2,
@@ -61,118 +69,119 @@
       "PENATA KELOLA PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK": 1,
       "PENGAWAS PENYELENGGARA PEMILU": 1,
       "PENATA KELOLA PENANAMAN MODAL AHLI PERTAMA": 1,
-      "PENYULUH SOSIAL AHLI PERTAMA": 1
+      "PENYULUH SOSIAL AHLI PERTAMA": 1,
+      "PENGEMBANG TEKNOLOGI PEMBELAJARAN AHLI PERTAMA": 1
     },
     "scores_failed_all": {
       "total_skd": {
-        "count": 73,
+        "count": 81,
         "min": 325.0,
-        "p25": 353.0,
+        "p25": 349.0,
         "median": 372.0,
-        "mean": 373.014,
-        "p75": 387.0,
+        "mean": 370.531,
+        "p75": 383.0,
         "max": 444.0
       },
       "twk": {
-        "count": 73,
+        "count": 81,
         "min": 65.0,
         "p25": 70.0,
         "median": 80.0,
-        "mean": 80.685,
+        "mean": 79.938,
         "p75": 90.0,
         "max": 105.0
       },
       "tiu": {
-        "count": 73,
+        "count": 81,
         "min": 80.0,
         "p25": 90.0,
         "median": 100.0,
-        "mean": 104.932,
+        "mean": 103.951,
         "p75": 115.0,
         "max": 160.0
       },
       "tkp": {
-        "count": 73,
-        "min": 169.0,
-        "p25": 182.0,
+        "count": 81,
+        "min": 168.0,
+        "p25": 181.0,
         "median": 187.0,
-        "mean": 187.397,
+        "mean": 186.642,
         "p75": 194.0,
         "max": 207.0
       },
       "nilai_skb_hadir": {
-        "count": 72,
+        "count": 80,
         "min": 23.2,
-        "p25": 49.4,
-        "median": 54.0,
-        "mean": 54.342,
+        "p25": 47.8,
+        "median": 53.6,
+        "mean": 53.995,
         "p75": 61.0,
         "max": 81.0
       },
       "nilai_akhir_hadir": {
-        "count": 72,
+        "count": 80,
         "min": 40.974,
-        "p25": 54.836,
-        "median": 60.264,
-        "mean": 59.726,
+        "p25": 54.28,
+        "median": 59.82,
+        "mean": 59.336,
         "p75": 64.211,
         "max": 77.109
       }
     },
     "scores_passed": {
       "total_skd": {
-        "count": 122,
+        "count": 134,
         "min": 308.0,
         "p25": 363.0,
         "median": 378.0,
-        "mean": 380.746,
-        "p75": 401.0,
+        "mean": 381.746,
+        "p75": 403.0,
         "max": 463.0
       },
       "twk": {
-        "count": 122,
+        "count": 134,
         "min": 45.0,
         "p25": 70.0,
         "median": 80.0,
-        "mean": 83.484,
+        "mean": 83.619,
         "p75": 90.0,
         "max": 120.0
       },
       "tiu": {
-        "count": 122,
+        "count": 134,
         "min": 65.0,
         "p25": 95.0,
         "median": 110.0,
-        "mean": 108.648,
-        "p75": 115.0,
-        "max": 160.0
+        "mean": 109.291,
+        "p75": 120.0,
+        "max": 170.0
       },
       "tkp": {
-        "count": 122,
+        "count": 134,
         "min": 167.0,
         "p25": 184.0,
-        "median": 189.0,
-        "mean": 188.615,
+        "median": 189.5,
+        "mean": 188.836,
         "p75": 194.0,
         "max": 208.0
       },
       "nilai_skb": {
-        "count": 122,
+        "count": 134,
         "min": 27.0,
         "p25": 60.0,
-        "median": 68.5,
-        "mean": 67.787,
-        "p75": 78.0,
+        "median": 69.2,
+        "mean": 68.119,
+        "p75": 80.0,
         "max": 89.0
       },
       "nilai_akhir": {
-        "count": 122,
+        "count": 134,
         "min": 39.8,
-        "p25": 63.476,
-        "median": 69.364,
-        "mean": 68.363,
-        "p75": 74.346,
-        "max": 82.073
+        "p25": 63.491,
+        "median": 69.791,
+        "mean": 68.635,
+        "p75": 74.782,
+        "max": 82.218
       }
     },
     "top_30_failed_near_miss": [
@@ -191,6 +200,23 @@
         "nilai_akhir": 77.109,
         "passing_min_akhir_blok": null,
         "selisih": null,
+        "ket": "TL"
+      },
+      {
+        "nama": "RIF'AH NURHIDAYAH NST",
+        "no_peserta": "24301020120023987",
+        "instansi": "Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi",
+        "jabatan": "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI",
+        "lokasi": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI | PERGURUAN TINGGI NEGERI | Universitas Samudra | Unit 9 Penunjang Akademik Teknologi Informasi dan Komunikasi",
+        "major": "S-1 ILMU INFORMATIKA",
+        "twk": 65.0,
+        "tiu": 130.0,
+        "tkp": 199.0,
+        "skd": 394.0,
+        "skb": 75.0,
+        "nilai_akhir": 73.654,
+        "passing_min_akhir_blok": 74.836,
+        "selisih": -1.182,
         "ket": "TL"
       },
       {
@@ -344,6 +370,23 @@
         "nilai_akhir": 66.491,
         "passing_min_akhir_blok": 72.164,
         "selisih": -5.673,
+        "ket": "TL"
+      },
+      {
+        "nama": "T. M. FAJAR PRAMUDYA",
+        "no_peserta": "24301020110020749",
+        "instansi": "Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi",
+        "jabatan": "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI",
+        "lokasi": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI | PERGURUAN TINGGI NEGERI | Universitas Teuku Umar | Unit 2 Penunjang Akademik Teknologi Informasi dan Komunikasi",
+        "major": "S-1 TEKNIK INFORMATIKA",
+        "twk": 70.0,
+        "tiu": 100.0,
+        "tkp": 172.0,
+        "skd": 342.0,
+        "skb": 69.0,
+        "nilai_akhir": 66.273,
+        "passing_min_akhir_blok": 75.127,
+        "selisih": -8.854,
         "ket": "TL"
       },
       {
@@ -651,47 +694,27 @@
         "passing_min_akhir_blok": 72.404,
         "selisih": -10.058,
         "ket": "TMS-1"
-      },
-      {
-        "nama": "T MUHAMMAD IKHLAS AL MABRUR",
-        "no_peserta": "24510020110010296",
-        "instansi": "Pemerintah Aceh",
-        "jabatan": "FASILITATOR PEMERINTAHAN",
-        "lokasi": "ACEH | SEKRETARIAT DAERAH ACEH | ASISTEN PEMERINTAHAN, KEISTIMEWAAN ACEH DAN KESEJAHTERAAN RAKYAT | BIRO 1 PEMERINTAHAN DAN OTONOMI DAERAH | BAGIAN KERJASAMA | SUB BAGIAN KERJASAMA ANTAR PEMERINTAHAN",
-        "major": "S-1 MANAJEMEN",
-        "twk": 75.0,
-        "tiu": 100.0,
-        "tkp": 194.0,
-        "skd": 369.0,
-        "skb": 59.0,
-        "nilai_akhir": 62.236,
-        "passing_min_akhir_blok": 64.6,
-        "selisih": -2.364,
-        "ket": "TL"
-      },
-      {
-        "nama": "FARHAN MAULANA",
-        "no_peserta": "24510020110007153",
-        "instansi": "Pemerintah Aceh",
-        "jabatan": "SANDIMAN AHLI PERTAMA",
-        "lokasi": "ACEH | DINAS KOMUNIKASI, INFORMATIKA DAN PERSANDIAN ACEH | BIDANG PERSANDIAN",
-        "major": "S-1 INFORMATIKA",
-        "twk": 80.0,
-        "tiu": 145.0,
-        "tkp": 190.0,
-        "skd": 415.0,
-        "skb": 53.0,
-        "nilai_akhir": 61.982,
-        "passing_min_akhir_blok": 67.109,
-        "selisih": -5.127,
-        "ket": "TL"
       }
     ],
     "analis_sdma_khusus": {
-      "total": 11,
-      "passed": 4,
+      "total": 12,
+      "passed": 5,
       "failed": 7,
       "candidates": [
+        {
+          "lulus": true,
+          "ket": "P/L-U3",
+          "instansi": "Kementerian Kesehatan",
+          "lokasi": "Kementerian Kesehatan | Direktorat Jenderal Pencegahan dan Pengendalian Penyakit | Balai Kekarantinaan Kesehatan Kelas II Sabang | 1 Subbagian Administrasi Umum",
+          "nama": "PUTRI MAWAS DIRI",
+          "major": "S-1 ADMINISTRASI NEGARA",
+          "twk": 110.0,
+          "tiu": 105.0,
+          "tkp": 203.0,
+          "skd": 418.0,
+          "skb": 66.0,
+          "nilai_akhir": 70.0
+        },
         {
           "lulus": true,
           "ket": "P/L",

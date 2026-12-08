@@ -584,17 +584,43 @@
 
     const beatFailedEl = document.getElementById('bench-beat-failed');
     const beatPassedEl = document.getElementById('bench-beat-passed');
+    const beatFailedSubEl = document.getElementById('bench-beat-failed-sub');
+    const beatPassedSubEl = document.getElementById('bench-beat-passed-sub');
+    const medFailedEl = document.getElementById('bench-med-failed');
+    const medPassedEl = document.getElementById('bench-med-passed');
     const medFailedDiffEl = document.getElementById('bench-med-failed-diff');
     const medPassedDiffEl = document.getElementById('bench-med-passed-diff');
+
+    const sumInt = (BENCH_DATA.summary && BENCH_DATA.summary.integrasi) || {};
+    const sf = sumInt.scoresFailed || {};
+    const sp = sumInt.scoresPassed || {};
+    const medFailSkd = sf.total_skd && sf.total_skd.median != null ? sf.total_skd.median : 372;
+    const medFailSkb = sf.nilai_skb_hadir && sf.nilai_skb_hadir.median != null ? sf.nilai_skb_hadir.median : 53.6;
+    const medFailAkhir = sf.nilai_akhir_hadir && sf.nilai_akhir_hadir.median != null ? sf.nilai_akhir_hadir.median : 59.82;
+    const medPassSkd = sp.total_skd && sp.total_skd.median != null ? sp.total_skd.median : 378;
+    const medPassSkb = sp.nilai_skb && sp.nilai_skb.median != null ? sp.nilai_skb.median : 69.2;
+    const medPassAkhir = sp.nilai_akhir && sp.nilai_akhir.median != null ? sp.nilai_akhir.median : 69.791;
+
     if (beatFailedEl) beatFailedEl.textContent = `${beatFailed} / ${failedInteg.length} (${pctFailed}%)`;
     if (beatPassedEl) beatPassedEl.textContent = `${beatPassed} / ${passedInteg.length} (${pctPassed}%)`;
+    if (beatFailedSubEl) beatFailedSubEl.textContent = `Dari ${failedInteg.length} peserta gagal integrasi`;
+    if (beatPassedSubEl) beatPassedSubEl.textContent = `Dari ${passedInteg.length} peserta lulus integrasi`;
+    if (medFailedEl) medFailedEl.textContent = `${medFailSkd} / ${fmt(medFailSkb, 1)} / ${fmt(medFailAkhir, 3)}`;
+    if (medPassedEl) medPassedEl.textContent = `${medPassSkd} / ${fmt(medPassSkb, 1)} / ${fmt(medPassAkhir, 3)}`;
+
+    const dsIntBtn = document.getElementById('btn-ds-integrasi');
+    const dsPidBtn = document.getElementById('btn-ds-pidie');
+    const sdmaBtnCnt = document.getElementById('btn-bench-sdma');
+    if (dsIntBtn) dsIntBtn.textContent = `Integrasi SKD+SKB (${integRows.length})`;
+    if (dsPidBtn) dsPidBtn.textContent = `Tahap SKD Pidie (${(BENCH_DATA.skdPidie || []).length} Gagal)`;
+    if (sdmaBtnCnt && sumInt.sdma) sdmaBtnCnt.textContent = `Khusus Analis SDMA (${sumInt.sdma.total})`;
 
     if (medFailedDiffEl) {
-      const df = m.finalScore - 60.264;
+      const df = m.finalScore - medFailAkhir;
       medFailedDiffEl.textContent = `Skor akhir kamu ${df >= 0 ? '+' : ''}${fmt(df, 3)} vs median gagal`;
     }
     if (medPassedDiffEl) {
-      const dp = m.finalScore - 69.364;
+      const dp = m.finalScore - medPassAkhir;
       medPassedDiffEl.textContent = `Skor akhir kamu ${dp >= 0 ? '+' : ''}${fmt(dp, 3)} vs median lulus`;
     }
 
