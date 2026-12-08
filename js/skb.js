@@ -337,6 +337,15 @@
     grid.innerHTML = cards.join('');
   }
 
+  function formatPoinKunci(text) {
+    const str = String(text || '');
+    const colonIdx = str.indexOf(':');
+    if (colonIdx > 0 && colonIdx <= 96) {
+      return `<strong>${escHtml(str.slice(0, colonIdx + 1))}</strong>${escHtml(str.slice(colonIdx + 1))}`;
+    }
+    return escHtml(str);
+  }
+
   function renderStudyDetailPanel() {
     const panel = document.getElementById('skb-study-detail-panel');
     if (!STUDY || !state.activeStudyId) {
@@ -430,7 +439,7 @@
         <h2 class="skb-detail-title">${escHtml(m.judul)}</h2>
         <p class="skb-mod-desc">${escHtml(m.ringkasan)}</p>
         <ul class="skb-mod-list">
-          ${m.poinKunci.map((p) => `<li>${escHtml(p)}</li>`).join('')}
+          ${m.poinKunci.map((p) => `<li>${formatPoinKunci(p)}</li>`).join('')}
         </ul>
         ${renderEmbeddedTableHtml(m.tableType)}
         <div class="skb-fr-callout">
