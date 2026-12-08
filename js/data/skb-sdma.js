@@ -784,15 +784,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB 2023–2024 × UU 20/2023",
     "soal": "Pasca berlakunya Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara, terjadi transformasi kelembagaan pengawasan penerapan Sistem Merit. Lembaga yang sebelumnya menjalankan fungsi pengawasan sistem merit dibubarkan dan kewenangan pengawasannya dialihkan kepada...",
     "opsi": [
-      "Badan Kepegawaian Negara (BKN) berkoordinasi dengan Kementerian PANRB sesuai peraturan pelaksana",
-      "Komisi Pemberantasan Korupsi (KPK) bersama Inspektorat Jenderal masing-masing kementerian",
-      "Lembaga Administrasi Negara (LAN) sebagai koordinator tunggal pengawasan NSPK nasional",
-      "Ombudsman Republik Indonesia bekerja sama dengan Dewan Perwakilan Rakyat",
-      "Kementerian Dalam Negeri untuk instansi pusat maupun pemerintah daerah secara penuh"
+      "Ombudsman Republik Indonesia berkoordinasi dengan Inspektorat Daerah tingkat provinsi",
+      "Badan Kepegawaian Negara berkoordinasi dengan Kementerian PANRB sesuai peraturan pelaksana",
+      "Komisi Pemberantasan Korupsi berkoordinasi dengan Inspektorat Jenderal masing-masing instansi",
+      "Lembaga Administrasi Negara sebagai koordinator tunggal pengawasan NSPK secara nasional",
+      "Kementerian Dalam Negeri bersama Badan Kepegawaian Daerah untuk seluruh instansi pusat/daerah"
     ],
-    "kunci": 0,
-    "pembahasan": "Berdasarkan UU No. 20 Tahun 2023 beserta peraturan turunannya, KASN dibubarkan dan fungsi pengawasan penerapan Sistem Merit serta penegakan NSPK Manajemen ASN dialihkan kepada Badan Kepegawaian Negara (BKN) berkoordinasi dengan KemenPANRB (A).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Berdasarkan UU No. 20 Tahun 2023 beserta peraturan turunannya, KASN dibubarkan dan fungsi pengawasan penerapan Sistem Merit serta penegakan NSPK Manajemen ASN dialihkan kepada Badan Kepegawaian Negara (BKN) berkoordinasi dengan KemenPANRB (B).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-02",
@@ -801,15 +802,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pasal 13–18 UU 20/2023",
     "soal": "Dalam UU No. 20 Tahun 2023, struktur Jabatan ASN disederhanakan menjadi Jabatan Manajerial dan Jabatan Nonmanajerial. Manakah kelompok yang termasuk ke dalam Jabatan Nonmanajerial?",
     "opsi": [
+      "Jabatan Pengawas dan Jabatan Fungsional",
       "Jabatan Pengawas, Jabatan Pelaksana, dan Jabatan Pimpinan Tinggi",
       "Jabatan Fungsional dan Jabatan Pelaksana",
       "Jabatan Pimpinan Tinggi Pratama dan Jabatan Fungsional",
-      "Jabatan Administrator dan Jabatan Pelaksana",
-      "Jabatan Pengawas dan Jabatan Fungsional"
+      "Jabatan Administrator dan Jabatan Pelaksana"
     ],
-    "kunci": 1,
-    "pembahasan": "UU No. 20 Tahun 2023 mengelompokkan Jabatan ASN menjadi Jabatan Manajerial — yakni Jabatan Pimpinan Tinggi (JPT Utama, Madya, Pratama), Administrator, dan Pengawas — serta Jabatan Nonmanajerial yang terdiri dari Jabatan Fungsional dan Jabatan Pelaksana (B).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "UU No. 20 Tahun 2023 mengelompokkan Jabatan ASN menjadi Jabatan Manajerial — yakni Jabatan Pimpinan Tinggi (JPT Utama, Madya, Pratama), Administrator, dan Pengawas — serta Jabatan Nonmanajerial yang terdiri dari Jabatan Fungsional dan Jabatan Pelaksana (C).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-03",
@@ -818,15 +820,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Core Values UU 20/2023",
     "soal": "Seorang Analis SDM Aparatur menemukan ketidaksesuaian prosedur mutasi pegawai di unit kerjanya dengan norma sistem merit, tetapi ia tetap memproses data secara objektif berdasarkan kualifikasi, kompetensi, dan kinerja serta melaporkan rekomendasinya secara transparan. Perilaku ini paling utama mencerminkan penerapan prinsip...",
     "opsi": [
-      "Diskresi administratif penuh untuk mempercepat rotasi pegawai senior",
       "Asas Desentralisasi dan otonomi pejabat pembina kepegawaian daerah",
-      "Sistem Merit dan nilai dasar Akuntabel pada Core Values ASN BerAKHLAK",
+      "Diskresi administratif penuh untuk mempercepat rotasi pegawai senior",
+      "Prinsip Loyalitas hierarkis di atas kepatuhan norma standar kepegawaian",
       "Pendekatan senioritas golongan ruang guna menghindari konflik antarunit",
-      "Prinsip Loyalitas hierarkis di atas kepatuhan norma standar kepegawaian"
+      "Sistem Merit dan nilai dasar Akuntabel pada Core Values ASN BerAKHLAK"
     ],
-    "kunci": 2,
-    "pembahasan": "Sistem Merit mensyaratkan kebijakan dan manajemen ASN berdasar kualifikasi, kompetensi, dan kinerja secara adil dan objektif; pelaksanaannya secara jujur dan bertanggung jawab mencerminkan nilai Akuntabel (C).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Sistem Merit mensyaratkan kebijakan dan manajemen ASN berdasar kualifikasi, kompetensi, dan kinerja secara adil dan objektif; pelaksanaannya secara jujur dan bertanggung jawab mencerminkan nilai Akuntabel (E).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-04",
@@ -835,15 +838,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Netralitas ASN",
     "soal": "Menjelang pemilihan kepala daerah, seorang PNS mengunggah foto bersama salah satu bakal calon di media sosial disertai simbol angka dukungan dan ajakan memilih di kolom komentar pada jam istirahat kerja. Dalam tinjauan analisis disiplin dan netralitas ASN menurut UU 20/2023 dan PP 94/2021, tindakan tersebut...",
     "opsi": [
-      "Diperbolehkan selama unggahan menggunakan akun pribadi dan tidak memakai fasilitas maupun seragam kedinasan",
-      "Menjadi kewenangan penuh panitia pengawas kecamatan tanpa dapat diproses hukuman disiplin kepegawaian",
-      "Hanya dikategorikan pelanggaran etika ringan jika belum terdapat laporan resmi dari Badan Pengawas Pemilu",
-      "Melanggar asas netralitas ASN karena memberikan dukungan terbuka kepada calon peserta pemilu/pilkada meski dilakukan di luar jam layanan loket",
-      "Diperbolehkan sepanjang tidak disertai penerimaan dana kampanye atau penyalahgunaan anggaran unit kerja"
+      "Dikategorikan pelanggaran etika ringan yang hanya diselesaikan Majelis Kode Etik bila ada laporan resmi Bawaslu",
+      "Diperbolehkan sepanjang unggahan memakai akun pribadi dan tidak menuliskan jabatan kedinasan ASN di profilnya",
+      "Diperbolehkan selama dilakukan di luar jam kerja layanan publik dan tidak memakai fasilitas maupun anggaran kantor",
+      "Melanggar asas netralitas ASN karena memberi dukungan terbuka kepada bakal calon meski dilakukan saat jam istirahat",
+      "Menjadi kewenangan penuh panitia pengawas pemilu daerah sehingga tidak dapat diproses sanksi kepegawaian"
     ],
     "kunci": 3,
     "pembahasan": "UU ASN No. 20/2023 dan PP 94/2021 mewajibkan ASN bebas dari keberpihakan politik kapan pun dan di mana pun, termasuk melalui media sosial, sehingga memberi dukungan simbol/ajakan merupakan pelanggaran netralitas ASN (D).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-05",
@@ -852,15 +856,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Fungsi & Peran ASN",
     "soal": "Berdasarkan UU No. 20 Tahun 2023, Pegawai ASN (PNS dan PPPK) memiliki tiga fungsi utama yang harus dijalankan secara seimbang. Ketiga fungsi tersebut adalah...",
     "opsi": [
+      "Perancang peraturan perundang-undangan, pengawas keuangan negara, dan penegak hukum",
+      "Pelaksana kebijakan publik, pelayan publik, serta perekat dan pemersatu bangsa",
       "Pelaksana tugas administratif, pemeriksa internal instansi, dan juru bicara kepala daerah",
       "Penggerak ekonomi daerah, pengelola APBN, dan fasilitator politik pemerintahan",
-      "Pengendali aset negara, perencana pembangunan nasional, dan pembina organisasi masyarakat",
-      "Perancang peraturan perundang-undangan, pengawas keuangan negara, dan penegak hukum",
-      "Pelaksana kebijakan publik, pelayan publik, serta perekat dan pemersatu bangsa"
+      "Pengendali aset negara, perencana pembangunan nasional, dan pembina organisasi masyarakat"
     ],
-    "kunci": 4,
-    "pembahasan": "Baik dalam UU 5/2014 maupun UU 20/2023, tiga fungsi utama pegawai ASN adalah pelaksana kebijakan publik, pelayan publik, serta perekat dan pemersatu bangsa (E).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Baik dalam UU 5/2014 maupun UU 20/2023, tiga fungsi utama pegawai ASN adalah pelaksana kebijakan publik, pelayan publik, serta perekat dan pemersatu bangsa (B).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-06",
@@ -869,15 +874,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Manajemen Talenta 9-Box",
     "soal": "Dalam penerapan Manajemen Talenta instansi pemerintah menggunakan pemetaan Nine-Box Grid (matriks sembilan kotak), dua sumbu utama yang menjadi dasar pengelompokan ASN ke dalam kotak rencana suksesi adalah...",
     "opsi": [
-      "Sumbu Kinerja (evaluasi SKP & perilaku) dan Sumbu Potensi/Kompetensi (hasil asesmen)",
-      "Sumbu Masa Kerja (MKG) dan Sumbu Pangkat/Golongan Ruang terakhir",
-      "Sumbu Usia Menjelang Pensiun dan Sumbu Riwayat Penghargaan Satyalancana",
-      "Sumbu Jumlah Jam Pelajaran (JP) Bangkom dan Sumbu Pendidikan Formal terakhir",
-      "Sumbu Kedekatan Lokasi Tugas dan Sumbu Rekomendasi Atasan Langsung semata"
+      "Sumbu Masa Kerja Golongan (MKG) dan Sumbu Pangkat/Golongan Ruang terakhir pegawai",
+      "Sumbu Kinerja (evaluasi hasil & perilaku) dan Sumbu Potensi (hasil asesmen kompetensi)",
+      "Sumbu Capaian Angka Kredit tahunan dan Sumbu Pendidikan Formal terakhir yang diakui",
+      "Sumbu Pengalaman Struktural sebelumnya dan Sumbu Penilaian Rekan Setingkat (360°)",
+      "Sumbu Jumlah Jam Pelajaran (JP) Bangkom dan Sumbu Prestasi Satyalancana Karya Satya"
     ],
-    "kunci": 0,
-    "pembahasan": "Manajemen Talenta ASN (PermenPANRB No. 3 Tahun 2020) memetakan talenta ke dalam 9 kotak berdasarkan dua dimensi utama: Kinerja (Sumbu Y) dan Potensi/Kompetensi (Sumbu X) (A).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Manajemen Talenta ASN (PermenPANRB No. 3 Tahun 2020) memetakan talenta ke dalam 9 kotak berdasarkan dua dimensi utama: Kinerja (Sumbu Y) dan Potensi/Kompetensi (Sumbu X) (B).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-07",
@@ -886,15 +892,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Penghargaan & Pengakuan UU 20/2023",
     "soal": "Salah satu pembaruan penting UU No. 20 Tahun 2023 mengenai kesetaraan penghargaan dan pengakuan ASN antara PNS dan PPPK adalah pemberian jaminan sosial dan fasilitas dalam kerangka...",
     "opsi": [
-      "Penghapusan batas waktu perjanjian kerja sejak hari pertama penandatanganan SK pengangkatan",
-      "Komponen penghargaan dan pengakuan ASN yang mencakup jaminan kesehatan, kecelakaan kerja, kematian, pensiun, dan hari tua sesuai sistem yang diatur pemerintah",
-      "Hak menerima Cuti di Luar Tanggungan Negara (CLTN) hingga empat tahun sejak tahun pertama kontrak",
-      "Konversi langsung seluruh PPPK menjadi PNS tanpa seleksi setelah masa kontrak tiga tahun berakhir",
-      "Pemberian pangkat golongan ruang IV/e dan tunjangan jabatan struktural otomatis bagi seluruh PPPK"
+      "Jaminan kesehatan, kecelakaan kerja, kematian, pensiun, dan hari tua yang diatur pemerintah",
+      "Hak cuti besar tiga bulan dan Cuti di Luar Tanggungan Negara (CLTN) setelah lima tahun kontrak",
+      "Penyetaraan otomatis pangkat/golongan ruang IV/e dan tunjangan jabatan struktural bagi PPPK",
+      "Pengangkatan langsung menjadi PNS tetap tanpa seleksi setelah masa kontrak lima tahun selesai",
+      "Pembayaran uang pesangon penuh setara pejabat pimpinan tinggi pada setiap akhir masa kontrak"
     ],
-    "kunci": 1,
-    "pembahasan": "UU No. 20 Tahun 2023 memperluas jaminan pensiun dan jaminan hari tua dalam kerangka komponen penghargaan dan pengakuan ASN bagi PNS maupun PPPK melalui skema iuran pasti yang diatur lanjut oleh PP (B).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "UU No. 20 Tahun 2023 memperluas jaminan pensiun dan jaminan hari tua dalam kerangka komponen penghargaan dan pengakuan ASN bagi PNS maupun PPPK melalui skema iuran pasti yang diatur lanjut oleh PP (A).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-08",
@@ -903,15 +910,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Penataan Non-ASN UU 20/2023",
     "soal": "Pasal 66 UU No. 20 Tahun 2023 mengatur secara tegas larangan bagi Pejabat Pembina Kepegawaian (PPK) dan pejabat lain di instansi pemerintah dalam hal rekrutmen pegawai, yaitu...",
     "opsi": [
-      "Dilarang memperpanjang kontrak PPPK yang berusia di atas empat puluh lima tahun",
-      "Dilarang mengangkat pejabat fungsional dari jalur CPNS formasi umum di instansi daerah",
-      "Dilarang mengangkat pegawai non-PNS dan/atau non-PPPK (tenaga honorer baru) untuk mengisi jabatan ASN",
-      "Dilarang menyelenggarakan pelatihan berbasis daring bagi pegawai baru di masa percobaan",
-      "Dilarang melakukan mutasi antarinstansi bagi PNS yang telah bekerja lebih dari sepuluh tahun"
+      "Menyetujui mutasi antarinstansi bagi PNS yang telah mengabdi lebih dari lima tahun sejak CPNS",
+      "Mengangkat pegawai non-PNS dan/atau non-PPPK (tenaga honorer baru) untuk mengisi jabatan ASN",
+      "Mengadakan pelatihan pengembangan kompetensi secara daring bagi CPNS pada masa percobaan",
+      "Mengangkat pejabat fungsional ahli pertama melalui jalur seleksi terbuka antarkementerian",
+      "Memperpanjang kontrak PPPK yang berusia di atas lima puluh lima tahun pada jabatan fungsional"
     ],
-    "kunci": 2,
-    "pembahasan": "Pasal 66 UU No. 20 Tahun 2023 mewajibkan penyelesaian penataan pegawai non-ASN serta melarang PPK maupun pejabat lain mengangkat pegawai non-ASN untuk mengisi jabatan ASN (C).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Pasal 66 UU No. 20 Tahun 2023 mewajibkan penyelesaian penataan pegawai non-ASN serta melarang PPK maupun pejabat lain mengangkat pegawai non-ASN untuk mengisi jabatan ASN (B).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-09",
@@ -920,15 +928,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pejabat Berwenang vs PPK",
     "soal": "Dalam manajemen ASN terdapat pembagian peran antara Pejabat Pembina Kepegawaian (PPK) dan Pejabat yang Berwenang (PyB). Manakah pernyataan yang tepat mengenai perbedaan keduanya di instansi daerah/provinsi?",
     "opsi": [
-      "PyB adalah kepala daerah yang menandatangani peraturan daerah, sedangkan PPK adalah Kepala BKD/BKPSDM",
-      "PPK hanya mengurusi pengelolaan PPPK paruh waktu, sementara PyB mengurusi seluruh PNS struktural",
-      "PPK bertugas menyusun soal seleksi CPNS nasional, sedangkan PyB menetapkan nilai ambang batas kelulusan",
-      "PPK (Gubernur/Bupati/Wali Kota) menetapkan pengangkatan, pemindahan, dan pemberhentian ASN; sedangkan PyB (Sekretaris Daerah) memproses secara administratif dan memberikan pertimbangan kepegawaian",
-      "PyB memiliki kewenangan tertinggi memberhentikan pejabat pimpinan tinggi tanpa pertimbangan apa pun"
+      "PPK melaksanakan seleksi terbuka JPT secara mandiri; PyB menerbitkan NIP/NI PPPK secara nasional",
+      "PyB (Kepala Daerah) menetapkan surat keputusan pensiun; PPK (Sekda) hanya menyusun pertimbangan teknis",
+      "PPK (Kepala Daerah) menetapkan pengangkatan/pemberhentian ASN; PyB (Sekda) memproses administratif kepegawaian",
+      "PPK hanya berwenang mengelola mutasi internal unit; PyB berwenang penuh memberhentikan JPT Pratama",
+      "PPK (Kepala BKD/BKPSDM) menandatangani SK CPNS; PyB (Gubernur/Bupati) melakukan verifikasi berkas awal"
     ],
-    "kunci": 3,
-    "pembahasan": "PPK (Menteri/Kepala Lembaga/Kepala Daerah) memegang kewenangan menetapkan pengangkatan, pemindahan, dan pemberhentian ASN, sedangkan PyB (Sekjen/Sekda/Sestama) memproses dan mengoordinasikan pertimbangan teknis manajemen ASN (D).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "PPK (Menteri/Kepala Lembaga/Kepala Daerah) memegang kewenangan menetapkan pengangkatan, pemindahan, dan pemberhentian ASN, sedangkan PyB (Sekjen/Sekda/Sestama) memproses dan mengoordinasikan pertimbangan teknis manajemen ASN (C).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-10",
@@ -937,15 +946,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Digitalisasi Manajemen ASN",
     "soal": "Dalam upaya mendukung efisiensi dan transparansi pengelolaan kepegawaian nasional yang terintegrasi antarinstansi, UU No. 20 Tahun 2023 dan peraturan turunannya menekankan digitalisasi Manajemen ASN melalui platform terpadu nasional yang dikelola oleh...",
     "opsi": [
+      "Badan Kepegawaian Negara (melalui ekosistem Sistem Informasi ASN / SIASN)",
       "Kementerian Komunikasi dan Digital sebagai penyelenggara seleksi mutasi internal",
       "Arsip Nasional Republik Indonesia sebagai pengelola tunggal data riwayat pangkat",
-      "Bappeda masing-masing provinsi secara terpisah tanpa koneksi antarinstansi",
       "Kementerian Keuangan melalui aplikasi penganggaran gaji daerah",
-      "Badan Kepegawaian Negara (melalui ekosistem Sistem Informasi ASN / SIASN)"
+      "Bappeda masing-masing provinsi secara terpisah tanpa koneksi antarinstansi"
     ],
-    "kunci": 4,
-    "pembahasan": "Sistem Informasi ASN (SIASN) yang terintegrasi secara nasional dikembangkan dan dikelola oleh Badan Kepegawaian Negara (BKN) untuk menjamin data kepegawaian tunggal yang akurat (E).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Sistem Informasi ASN (SIASN) yang terintegrasi secara nasional dikembangkan dan dikelola oleh Badan Kepegawaian Negara (BKN) untuk menjamin data kepegawaian tunggal yang akurat (A).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-11",
@@ -954,15 +964,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × PermenPANRB 37/2020",
     "soal": "Jabatan Fungsional Analis SDM Aparatur Ahli Pertama dibentuk berdasarkan PermenPANRB No. 37 Tahun 2020 (merupakan integrasi dan penyempurnaan dari Analis Kepegawaian). Kedudukan pangkat, golongan ruang, dan kelas jabatan untuk jenjang Ahli Pertama adalah...",
     "opsi": [
-      "Penata Muda (III/a) dan Penata Muda Tingkat I (III/b) pada Kategori Keahlian dengan Kelas Jabatan 8",
+      "Pembina (IV/a) hingga Pembina Utama Muda (IV/c) dengan Kelas Jabatan 12",
       "Pengatur Muda (II/a) dan Pengatur Tingkat I (II/d) pada Kategori Keterampilan dengan Kelas Jabatan 6",
       "Penata (III/c) dan Penata Tingkat I (III/d) pada Kategori Keahlian dengan Kelas Jabatan 10",
-      "Pembina (IV/a) hingga Pembina Utama Muda (IV/c) dengan Kelas Jabatan 12",
-      "Penata Muda (III/a) pada Kategori Keterampilan Pelaksana Lanjutan dengan Kelas Jabatan 7"
+      "Penata Muda (III/a) pada Kategori Keterampilan Pelaksana Lanjutan dengan Kelas Jabatan 7",
+      "Penata Muda (III/a) dan Penata Muda Tingkat I (III/b) pada Kategori Keahlian dengan Kelas Jabatan 8"
     ],
-    "kunci": 0,
-    "pembahasan": "Menurut PermenPANRB No. 37 Tahun 2020, Analis SDM Aparatur Ahli Pertama masuk Kategori Keahlian jenjang Ahli Pertama berpangkat III/a dan III/b dengan Kelas Jabatan 8 (A).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Menurut PermenPANRB No. 37 Tahun 2020, Analis SDM Aparatur Ahli Pertama masuk Kategori Keahlian jenjang Ahli Pertama berpangkat III/a dan III/b dengan Kelas Jabatan 8 (E).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-12",
@@ -971,15 +982,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pasal 7 PermenPANRB 37/2020",
     "soal": "Menurut Pasal 7 PermenPANRB No. 37 Tahun 2020, terdapat empat unsur kegiatan utama tugas Jabatan Fungsional Analis SDM Aparatur. Manakah keempat unsur tersebut?",
     "opsi": [
-      "Evaluasi Kinerja Keuangan; Manajemen Aset Daerah; Pelayanan Perizinan Terpadu; serta Kearsipan Digital",
-      "Sistem Manajemen ASN; Manajemen SDMA Strategik & Reformasi Birokrasi; Analisis & Rancangan Organisasi Publik; serta Proses & Analisis Kebijakan/Regulasi Bidang SDMA",
-      "Penyusunan APBD; Pengukuran Indeks Kepuasan Publik; Hukum Tata Negara; serta Perlindungan Konsumen",
-      "Rekrutmen Umum; Pendidikan Kedinasan; Pengamanan Arsip Negara; serta Hubungan Masyarakat Protokoler",
-      "Penggajian Keuangan Negara; Pengadaan Barang Jasa; Pengawasan Irjen; serta Audit Kepatuhan Daerah"
+      "Pengelolaan Keuangan Negara; Manajemen Aset Daerah; Pelayanan Perizinan; serta Kearsipan Elektronik",
+      "Perencanaan Anggaran Daerah; Audit Kepatuhan Internal; Hukum Tata Negara; serta Evaluasi Pengadaan",
+      "Penetapan Kebijakan Fiskal; Pengukuran Kepuasan Masyarakat; Diklat Teknis; serta Pengelolaan BMN",
+      "Sistem Manajemen ASN; SDMA Strategik & RB; Rancangan Organisasi Publik; serta Analisis Kebijakan SDMA",
+      "Administrasi Pensiun Nasional; Pengawasan Pemilu ASN; Tata Kelola Arsip; serta Kehumasan Protokoler"
     ],
-    "kunci": 1,
-    "pembahasan": "Pasal 7 PermenPANRB No. 37 Tahun 2020 menetapkan 4 unsur kegiatan JF Analis SDMA: (1) Sistem Manajemen ASN, (2) Manajemen SDMA Strategik & RB, (3) Analisis & Rancangan Organisasi Publik, dan (4) Proses & Analisis Kebijakan/Regulasi Bidang SDMA (B).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Pasal 7 PermenPANRB No. 37 Tahun 2020 menetapkan 4 unsur kegiatan JF Analis SDMA: (1) Sistem Manajemen ASN, (2) Manajemen SDMA Strategik & RB, (3) Analisis & Rancangan Organisasi Publik, dan (4) Proses & Analisis Kebijakan/Regulasi Bidang SDMA (D).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-13",
@@ -988,15 +1000,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR Hitungan Angka Kredit × PermenPANRB 1/2023",
     "soal": "Berdasarkan PermenPANRB Nomor 1 Tahun 2023 tentang Jabatan Fungsional, seorang Analis SDM Aparatur Ahli Pertama (koefisien tahunan 12,5) selama 3 tahun berturut-turut memperoleh predikat evaluasi kinerja: Tahun ke-1 \"Baik\", Tahun ke-2 \"Sangat Baik\", dan Tahun ke-3 \"Baik\". Berapakah total Angka Kredit yang dikumpulkannya dalam 3 tahun tersebut?",
     "opsi": [
+      "43,75 Angka Kredit",
       "50,00 Angka Kredit",
       "37,50 Angka Kredit",
-      "43,75 Angka Kredit",
-      "56,25 Angka Kredit",
-      "40,625 Angka Kredit"
+      "40,625 Angka Kredit",
+      "56,25 Angka Kredit"
     ],
-    "kunci": 2,
-    "pembahasan": "Konversi PermenPANRB 1/2023 untuk Ahli Pertama (koefisien 12,5): Baik = 100% × 12,5 = 12,5; Sangat Baik = 150% × 12,5 = 18,75. Total 3 tahun = 12,5 + 18,75 + 12,5 = 43,75 Angka Kredit (C).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Konversi PermenPANRB 1/2023 untuk Ahli Pertama (koefisien 12,5): Baik = 100% × 12,5 = 12,5; Sangat Baik = 150% × 12,5 = 18,75. Total 3 tahun = 12,5 + 18,75 + 12,5 = 43,75 Angka Kredit (A).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-14",
@@ -1005,15 +1018,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × PermenPANRB 1/2023 & PerBKN 3/2023",
     "soal": "Seorang Analis SDM Aparatur Ahli Pertama saat ini menduduki pangkat Penata Muda (III/a). Untuk dapat diusulkan naik pangkat menjadi Penata Muda Tk. I (III/b) dan kelak naik jenjang menjadi Ahli Muda, berapakah Angka Kredit kumulatif yang dibutuhkan secara berturut-turut?",
     "opsi": [
-      "25 Angka Kredit untuk kenaikan pangkat dan 50 Angka Kredit untuk kenaikan jenjang ke Ahli Muda",
-      "50 Angka Kredit untuk pangkat dan langsung otomatis menjadi Ahli Muda tanpa uji kompetensi",
-      "100 Angka Kredit untuk kenaikan pangkat III/a ke III/b dan 200 Angka Kredit untuk kenaikan jenjang",
-      "50 Angka Kredit untuk kenaikan pangkat setingkat dan 100 Angka Kredit kumulatif dari Ahli Pertama untuk kenaikan jenjang ke Ahli Muda",
-      "12,5 Angka Kredit untuk kenaikan pangkat dan 75 Angka Kredit untuk kenaikan jenjang ke Ahli Muda"
+      "37,5 Angka Kredit untuk kenaikan pangkat setingkat dan 75 AK kumulatif untuk kenaikan jenjang ke Ahli Muda",
+      "50 Angka Kredit untuk kenaikan pangkat setingkat dan 100 AK kumulatif untuk kenaikan jenjang ke Ahli Muda",
+      "50 Angka Kredit untuk kenaikan pangkat III/a ke III/b dan 150 AK kumulatif untuk jenjang Ahli Muda",
+      "25 Angka Kredit untuk kenaikan pangkat setingkat dan 50 AK kumulatif untuk kenaikan jenjang ke Ahli Muda",
+      "100 Angka Kredit untuk kenaikan pangkat setingkat dan 200 AK kumulatif untuk kenaikan jenjang ke Ahli Muda"
     ],
-    "kunci": 3,
-    "pembahasan": "Dalam lampiran PermenPANRB No. 1 Tahun 2023, jenjang Ahli Pertama membutuhkan 50 AK kumulatif untuk setiap kenaikan pangkat setingkat dan 100 AK kumulatif untuk kenaikan jenjang menjadi Ahli Muda (disertai ketersediaan formasi dan lulus uji kompetensi) (D).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Dalam lampiran PermenPANRB No. 1 Tahun 2023, jenjang Ahli Pertama membutuhkan 50 AK kumulatif untuk setiap kenaikan pangkat setingkat dan 100 AK kumulatif untuk kenaikan jenjang menjadi Ahli Muda (disertai ketersediaan formasi dan lulus uji kompetensi) (B).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-15",
@@ -1022,15 +1036,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Tugas Analis SDMA Ahli Pertama",
     "soal": "Dari beberapa aktivitas berikut, manakah yang merupakan kewenangan operasional tepat bagi seorang Analis SDM Aparatur Ahli Pertama di unit kepegawaian instansi?",
     "opsi": [
-      "Menggantikan tugas Panitia Seleksi Nasional dalam mengumumkan kelulusan akhir CPNS seluruh Indonesia",
-      "Menetapkan secara sepihak peraturan perubahan batas usia pensiun pejabat fungsional di daerah",
-      "Menerbitkan persetujuan teknis penetapan Nomor Induk Pegawai (NIP) bagi pelamar CPNS tingkat nasional",
       "Menandatangani Surat Keputusan (SK) Pemberhentian Tidak Dengan Hormat seorang Pejabat Pimpinan Tinggi Pratama",
-      "Mengolah data hasil analisis beban kerja (ABK), menyusun peta jabatan unit kerja, dan menyiapkan bahan rekomendasi penataan pegawai"
+      "Menerbitkan Pertimbangan Teknis dan menetapkan Nomor Induk Pegawai (NIP) CPNS daerah secara langsung",
+      "Menetapkan nilai ambang batas kelulusan SKD secara nasional bersama Panitia Seleksi Nasional CPNS",
+      "Mengesahkan peraturan tentang perubahan Batas Usia Pensiun pejabat fungsional di wilayah provinsinya",
+      "Mengolah data beban kerja (ABK), menyusun draf peta jabatan unit, dan menyiapkan bahan rekomendasi kepegawaian"
     ],
     "kunci": 4,
     "pembahasan": "Analis SDMA Ahli Pertama berfokus pada pengolahan data teknis, penyusunan rancangan dokumen kepegawaian (anjab/ABK, kebutuhan, karier), serta rekomendasi analitis — bukan penandatanganan SK pejabat tinggi (PPK) maupun penetapan NIP nasional (Kepala BKN) (E).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-16",
@@ -1039,15 +1054,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pembinaan Jabfung SDMA",
     "soal": "Instansi pembina yang bertanggung jawab menyusun pedoman, menyelenggarakan uji kompetensi kenaikan jenjang, dan membina Jabatan Fungsional Analis SDM Aparatur secara nasional adalah...",
     "opsi": [
-      "Badan Kepegawaian Negara (BKN)",
       "Lembaga Administrasi Negara (LAN)",
-      "Kementerian Dalam Negeri",
       "Arsip Nasional Republik Indonesia (ANRI)",
-      "Kementerian Keuangan"
+      "Badan Kepegawaian Negara (BKN)",
+      "Kementerian Keuangan",
+      "Kementerian Dalam Negeri"
     ],
-    "kunci": 0,
-    "pembahasan": "Sesuai PermenPANRB No. 37 Tahun 2020, Instansi Pembina Jabatan Fungsional Analis SDM Aparatur dan Pranata SDM Aparatur adalah Badan Kepegawaian Negara (BKN) (A).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Sesuai PermenPANRB No. 37 Tahun 2020, Instansi Pembina Jabatan Fungsional Analis SDM Aparatur dan Pranata SDM Aparatur adalah Badan Kepegawaian Negara (BKN) (C).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-17",
@@ -1056,15 +1072,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR Hitungan Angka Kredit × Konversi PermenPANRB 1/2023",
     "soal": "Dalam aturan baru PermenPANRB Nomor 1 Tahun 2023, jika seorang pejabat fungsional memperoleh predikat evaluasi kinerja tahunan \"Butuh Perbaikan\", maka persentase pengali terhadap koefisien Angka Kredit tahunannya adalah sebesar...",
     "opsi": [
+      "50% dari koefisien Angka Kredit tahunan jenjang jabatannya",
+      "100% dari koefisien Angka Kredit tahunan jenjang jabatannya",
       "0% karena predikat Butuh Perbaikan menggugurkan seluruh angka kredit tahun berjalan",
       "75% dari koefisien Angka Kredit tahunan jenjang jabatannya",
-      "25% dari koefisien Angka Kredit tahunan jenjang jabatannya",
-      "50% dari koefisien Angka Kredit tahunan jenjang jabatannya",
-      "100% dari koefisien Angka Kredit tahunan jenjang jabatannya"
+      "25% dari koefisien Angka Kredit tahunan jenjang jabatannya"
     ],
-    "kunci": 1,
-    "pembahasan": "Persentase konversi predikat kinerja PermenPANRB 1/2023: Sangat Baik = 150%, Baik = 100%, Cukup/Butuh Perbaikan = 75%, Kurang = 50%, dan Sangat Kurang = 25% (B).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Persentase konversi predikat kinerja PermenPANRB 1/2023: Sangat Baik = 150%, Baik = 100%, Cukup/Butuh Perbaikan = 75%, Kurang = 50%, dan Sangat Kurang = 25% (D).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-18",
@@ -1073,15 +1090,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Perubahan Daftar Usulan (DUPAK ke Evaluasi Kinerja)",
     "soal": "Perubahan paling mendasar dalam mekanisme penilaian dan perolehan Angka Kredit Jabatan Fungsional sejak berlakunya PermenPANRB No. 1 Tahun 2023 dibandingkan sistem lama adalah...",
     "opsi": [
-      "Penghapusan syarat uji kompetensi bagi seluruh pejabat fungsional yang akan naik ke jenjang lebih tinggi",
-      "Kewajiban mengumpulkan minimal seratus lembar bukti fisik kegiatan harian setiap bulan kepada tim penilai pusat",
-      "Penghapusan kewajiban menyusun daftar butir kegiatan (DUPAK) karena Angka Kredit langsung dikonversi dari predikat evaluasi kinerja tahunan yang ditetapkan atasan langsung",
-      "Angka Kredit hanya berlaku bagi pejabat pelaksana dan tidak lagi diterapkan pada jabatan keahlian",
-      "Kenaikan pangkat pejabat fungsional kini hanya didasarkan pada masa kerja golongan empat tahunan secara reguler"
+      "Penghapusan kewajiban menyusun DUPAK karena AK langsung dikonversi dari predikat kinerja tahunan",
+      "Kenaikan pangkat pejabat fungsional kini didasarkan penuh pada masa kerja reguler empat tahunan",
+      "Pengalihan penilaian butir kegiatan harian dari tim penilai instansi ke Panitia Seleksi Nasional",
+      "Penghapusan syarat uji kompetensi bagi seluruh pejabat fungsional yang akan naik jenjang jabatan",
+      "Penetapan Angka Kredit tahunan hanya dapat diproses setelah memperoleh rekomendasi tertulis BKN pusat"
     ],
-    "kunci": 2,
-    "pembahasan": "PermenPANRB No. 1 Tahun 2023 mereformasi Jabatan Fungsional dengan menghapus penyusunan DUPAK berbasis butir kegiatan rumit; Angka Kredit kini dikonversi langsung dari predikat kinerja periodik/tahunan oleh Pejabat Penilai Kinerja (C).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "PermenPANRB No. 1 Tahun 2023 mereformasi Jabatan Fungsional dengan menghapus penyusunan DUPAK berbasis butir kegiatan rumit; Angka Kredit kini dikonversi langsung dari predikat kinerja periodik/tahunan oleh Pejabat Penilai Kinerja (A).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-19",
@@ -1090,15 +1108,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Kenaikan Jenjang Jabfung",
     "soal": "Seorang Analis SDM Aparatur Ahli Pertama sudah mengumpulkan 105 Angka Kredit kumulatif pada golongan III/b dengan predikat kinerja terakhir \"Baik\". Namun usulan pengangkatannya ke jenjang Ahli Muda belum dapat diproses jika dua syarat krusial berikut belum terpenuhi, yaitu...",
     "opsi": [
-      "Izin tertulis dari kepala desa domisili dan surat keterangan sehat dari rumah sakit swasta internasional",
-      "Persetujuan langsung Presiden Republik Indonesia bagi setiap kenaikan jenjang ahli muda daerah",
-      "Kepemilikan ijazah doktor (S3) bidang manajemen dan pengalaman menjabat kepala dinas minimal dua tahun",
-      "Ketersediaan kebutuhan (formasi) jabatan jenjang Ahli Muda pada peta jabatan instansi dan kelulusan Uji Kompetensi kenaikan jenjang",
-      "Masa kerja minimal dua puluh tahun pada instansi pusat dan sertifikat bahasa asing tingkat mahir"
+      "Kelebihan Angka Kredit minimal 25 poin di atas batas 100 AK serta pengesahan PPK instansi lain",
+      "Ketersediaan lowongan kebutuhan jenjang Ahli Muda pada peta jabatan dan kelulusan Uji Kompetensi",
+      "Kepemilikan ijazah pascasarjana (S2) yang linier dan pernyataan lulus asesmen Center Tingkat Madya",
+      "Persetujuan tertulis Kepala BKN pusat atas kelebihan angka kredit dan sertifikat diklat kepemimpinan",
+      "Masa kerja minimal 8 tahun pada jenjang Ahli Pertama dan rekomendasi tertulis Komite Talenta Nasional"
     ],
-    "kunci": 3,
-    "pembahasan": "Selain memenuhi AK kumulatif 100 dan predikat kinerja minimal Baik dalam 1 tahun terakhir, kenaikan jenjang JF wajib memenuhi syarat ketersediaan formasi/lowongan kebutuhan pada peta jabatan dan lulus Uji Kompetensi (D).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Selain memenuhi AK kumulatif 100 dan predikat kinerja minimal Baik dalam 1 tahun terakhir, kenaikan jenjang JF wajib memenuhi syarat ketersediaan formasi/lowongan kebutuhan pada peta jabatan dan lulus Uji Kompetensi (B).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-20",
@@ -1107,15 +1126,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Evaluasi Jabatan & Peta Jabatan",
     "soal": "Ketika menyusun Analisis Jabatan (Anjab) dan Evaluasi Jabatan untuk menentukan Kelas Jabatan suatu unit kerja, Analis SDM Aparatur menilai bobot faktor jabatan (seperti pengetahuan, pengawasan, pedoman, kompleksitas, ruang lingkup, dan kondisi lingkungan). Pendekatan yang lazim dipakai dalam regulasi KemenPANRB (FES) menghasilkan...",
     "opsi": [
-      "Susunan tim pemeriksa pelanggaran disiplin pegawai dalam berita acara pengadilan tata usaha",
-      "Rincian pengadaan perlengkapan kantor serta penghapusan barang milik negara di gudang unit",
-      "Jadwal rotasi cuti tahunan seluruh staf pelaksana agar pelayanan loket tidak mengalami kekosongan",
-      "Daftar absensi lembur pegawai selama lima tahun anggaran untuk penetapan uang makan harian",
-      "Nilai jabatan (job value) dan kelas jabatan (job grade 1–17) sebagai dasar penentuan besaran tunjangan kinerja"
+      "Kategori tingkat pelanggaran disiplin berat sebagai dasar pemotongan tunjangan kinerja pegawai",
+      "Daftar susunan pejabat yang memenuhi syarat mengikuti seleksi terbuka JPT Pratama di instansi",
+      "Penetapan koefisien Angka Kredit tahunan serta batas kuota kenaikan pangkat pilihan fungsional",
+      "Rincian jumlah kebutuhan formasi CPNS dan PPPK tahunan dalam pengajuan e-Formasi KemenPANRB",
+      "Nilai jabatan (job value) dan kelas jabatan (grade 1–17) sebagai dasar penentuan tunjangan kinerja"
     ],
     "kunci": 4,
     "pembahasan": "Evaluasi jabatan menggunakan Factor Evaluation System (FES) mengukur faktor jabatan untuk menentukan nilai jabatan dan kelas jabatan (grade), yang menjadi landasan penetapan besaran tunjangan kinerja pegawai (E).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-21",
@@ -1125,14 +1145,15 @@ window.SKDApp.DATA_SKB_SDMA = [
     "soal": "Dalam penyusunan perencanaan kebutuhan ASN instansi pemerintah berdasarkan hasil Analisis Jabatan dan Analisis Beban Kerja (ABK), penetapan kebutuhan ASN secara nasional oleh Menteri PANRB ditetapkan untuk jangka waktu...",
     "opsi": [
       "5 (lima) tahun dan diperinci setiap 1 (satu) tahun berdasarkan prioritas kebutuhan instansi",
-      "1 (satu) tahun anggaran tanpa proyeksi kebutuhan jangka menengah lima tahunan",
-      "3 (tiga) tahun sekali menyesuaikan masa evaluasi rencana kerja kementerian",
-      "4 (empat) tahun sekali mengikuti siklus kenaikan pangkat reguler pegawai",
-      "10 (sepuluh) tahun sekali mengikuti dokumen rencana pembangunan jangka panjang"
+      "10 (sepuluh) tahun sekali mengikuti dokumen rencana pembangunan jangka menengah daerah",
+      "3 (tiga) tahun sekali menyesuaikan masa evaluasi rencana strategis dan renja kementerian",
+      "4 (empat) tahun sekali mengikuti siklus kenaikan pangkat reguler pegawai non-fungsional",
+      "1 (satu) tahun anggaran tanpa proyeksi kebutuhan jangka menengah lima tahunan instansi"
     ],
     "kunci": 0,
     "pembahasan": "Sesuai PP No. 11 Tahun 2017 jo. PP 17/2020 tentang Manajemen PNS, penyusunan dan penetapan kebutuhan jumlah dan jenis jabatan ASN dilakukan untuk jangka waktu 5 (lima) tahun yang diperinci per 1 (satu) tahun (A).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-22",
@@ -1141,15 +1162,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pengadaan PPPK (PP 49/2018)",
     "soal": "Seorang pelamar berusia 52 tahun ingin melamar formasi PPPK Analis SDM Aparatur Ahli Pertama yang memiliki Batas Usia Pensiun (BUP) 58 tahun. Mengacu ketentuan batas usia pengadaan PPPK dalam PP No. 49 Tahun 2018, bagaimanakah status pemenuhan syarat usia pelamar tersebut?",
     "opsi": [
-      "Tidak memenuhi syarat karena sisa masa kerja sebelum BUP kurang dari sepuluh tahun anggaran",
-      "Memenuhi syarat usia karena batas usia melamar PPPK paling rendah 20 tahun dan paling tinggi 1 tahun sebelum BUP jabatan yang dilamar (maksimal 57 tahun)",
-      "Memenuhi syarat hanya jika pelamar pernah menjabat sebagai pejabat pimpinan tinggi selama lima tahun",
-      "Tidak memenuhi syarat karena usia maksimal pelamar PPPK kategori keahlian ditetapkan paling tinggi 45 tahun",
-      "Tidak memenuhi syarat karena seluruh pelamar ASN baik CPNS maupun PPPK dibatasi maksimal 35 tahun"
+      "Tidak memenuhi syarat karena sisa masa pengabdian sebelum BUP kurang dari 10 tahun kerja",
+      "Memenuhi syarat usia karena batas melamar PPPK maksimal 1 tahun sebelum BUP jabatan (57 tahun)",
+      "Memenuhi syarat hanya apabila pelamar bersedia menandatangani kontrak tetap tanpa perpanjangan",
+      "Tidak memenuhi syarat karena batas usia maksimal pelamar formasi keahlian adalah 45 tahun",
+      "Tidak memenuhi syarat karena usia maksimal pelamar seluruh ASN baik CPNS maupun PPPK 35 tahun"
     ],
     "kunci": 1,
     "pembahasan": "PP No. 49 Tahun 2018 menetapkan usia melamar PPPK paling rendah 20 tahun dan paling tinggi 1 tahun sebelum batas usia tertentu pada jabatan yang dilamar. Karena BUP Ahli Pertama 58 tahun, batas maksimal pelamar adalah 57 tahun (B).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-23",
@@ -1158,15 +1180,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Masa Percobaan CPNS & Kontrak PPPK",
     "soal": "Calon PNS yang dinyatakan lulus seleksi dan memperoleh NIP wajib menjalani masa percobaan selama 1 (satu) tahun. Agar dapat diangkat secara resmi menjadi PNS penuh, dua syarat wajib tambahan selama masa prajabatan tersebut adalah...",
     "opsi": [
-      "Mencapai angka kredit minimal 50 poin dan lulus uji kompetensi ke jenjang Ahli Muda",
       "Memiliki sertifikat keahlian bahasa asing dan sudah mengambil cuti besar satu kali",
-      "Lulus pendidikan dan pelatihan dasar (Latsar CPNS) serta dinyatakan sehat jasmani dan rohani",
+      "Mencapai angka kredit minimal 50 poin dan lulus uji kompetensi ke jenjang Ahli Muda",
+      "Melaksanakan mutasi lintas provinsi minimal enam bulan dan bebas dari hukuman ringan",
       "Menyelesaikan program tugas belajar pascasarjana sebelum pengangkatan sumpah pegawai",
-      "Melaksanakan mutasi lintas provinsi minimal enam bulan dan bebas dari hukuman ringan"
+      "Lulus pendidikan dan pelatihan dasar (Latsar CPNS) serta dinyatakan sehat jasmani dan rohani"
     ],
-    "kunci": 2,
-    "pembahasan": "Berdasarkan PP No. 11 Tahun 2017, CPNS menjalani masa percobaan 1 tahun dan diangkat menjadi PNS setelah lulus pendidikan dan pelatihan (Latsar) serta sehat jasmani dan rohani oleh tim penguji kesehatan (C).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Berdasarkan PP No. 11 Tahun 2017, CPNS menjalani masa percobaan 1 tahun dan diangkat menjadi PNS setelah lulus pendidikan dan pelatihan (Latsar) serta sehat jasmani dan rohani oleh tim penguji kesehatan (E).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-24",
@@ -1177,13 +1200,14 @@ window.SKDApp.DATA_SKB_SDMA = [
     "opsi": [
       "8 (delapan) Jam Pelajaran (JP) dalam 1 (satu) tahun",
       "60 (enam puluh) Jam Pelajaran (JP) khusus jenjang ahli pertama",
-      "12 (dua belas) Jam Pelajaran (JP) dalam 1 (satu) semester",
+      "40 (empat puluh) Jam Pelajaran (JP) wajib klasikal tiap triwulan",
       "20 (dua puluh) Jam Pelajaran (JP) dalam 1 (satu) tahun",
-      "40 (empat puluh) Jam Pelajaran (JP) wajib klasikal tiap triwulan"
+      "12 (dua belas) Jam Pelajaran (JP) dalam 1 (satu) semester"
     ],
     "kunci": 3,
     "pembahasan": "Mengacu Pasal 203 PP No. 11 Tahun 2017 jo. PP No. 17 Tahun 2020 dan pedoman LAN, pengembangan kompetensi bagi setiap PNS dilakukan paling sedikit 20 Jam Pelajaran (JP) dalam 1 tahun (D).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-25",
@@ -1192,15 +1216,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Model Pembelajaran Corporate University (10-20-70)",
     "soal": "Dalam strategi pengembangan kompetensi ASN terintegrasi (ASN Corporate University / model 10-20-70), porsi pembelajaran paling besar (70%) dirancang dalam bentuk...",
     "opsi": [
-      "Ujian tertulis berkala terhadap seluruh teks undang-undang kepegawaian tanpa praktik",
-      "Seminar dan webinar seremonial tingkat nasional yang diikuti secara pasif oleh peserta",
-      "Pengumpulan sertifikat kehadiran daring mandiri tanpa keterkaitan dengan target SKP unit",
-      "Pelatihan klasikal tatap muka penuh di ruang kelas lembaga diklat selama berbulan-bulan",
-      "Pembelajaran berbasis pengalaman langsung di tempat kerja (experiential learning, penugasan khusus, rotasi kerja, dan pemagangan)"
+      "Pembelajaran berbasis pengalaman di tempat kerja (experiential learning, rotasi, penugasan khusus)",
+      "Pembelajaran sosial melalui sesi pendampingan (coaching dan mentoring) serta komunitas belajar unit",
+      "Pendidikan formal lanjutan program pascasarjana melalui skema tugas belajar dengan pembebasan tugas",
+      "Pembelajaran klasikal terstruktur melalui tatap muka penuh di ruang kelas lembaga diklat pemerintah",
+      "Pembelajaran mandiri berbasis modul elektronik (e-learning) dan seminar web tingkat nasional"
     ],
-    "kunci": 4,
-    "pembahasan": "Model 70:20:10 pada ASN Corporate University mengalokasikan 70% dari pengalaman/praktik kerja nyata (experiential learning), 20% pembelajaran sosial (coaching/mentoring), dan 10% pembelajaran terstruktur/klasikal (E).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Model 70:20:10 pada ASN Corporate University mengalokasikan 70% dari pengalaman/praktik kerja nyata (experiential learning), 20% pembelajaran sosial (coaching/mentoring), dan 10% pembelajaran terstruktur/klasikal (A).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-26",
@@ -1210,14 +1235,15 @@ window.SKDApp.DATA_SKB_SDMA = [
     "soal": "Dalam menghitung kebutuhan pegawai melalui Analisis Beban Kerja (ABK), seorang Analis SDM Aparatur mencatat bahwa suatu tugas verifikasi berkas memerlukan waktu penyelesaian rata-rata 30 menit per berkas dengan volume 4.800 berkas per tahun. Jika jam kerja efektif 1 orang ASN per tahun adalah 1.200 jam, berapakah jumlah kebutuhan pegawai untuk tugas tersebut?",
     "opsi": [
       "2 orang pegawai",
-      "4 orang pegawai",
-      "1 orang pegawai",
+      "6 orang pegawai",
       "3 orang pegawai",
-      "6 orang pegawai"
+      "4 orang pegawai",
+      "1 orang pegawai"
     ],
     "kunci": 0,
     "pembahasan": "Total beban kerja = 4.800 berkas × 0,5 jam = 2.400 jam per tahun. Jumlah kebutuhan pegawai = Total beban kerja ÷ Jam kerja efektif tahunan = 2.400 ÷ 1.200 = 2 orang pegawai (A).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-27",
@@ -1226,15 +1252,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Tugas Belajar (SE MenPANRB 28/2021)",
     "soal": "Berdasarkan pembaruan kebijakan pengembangan kompetensi melalui pendidikan tinggi (SE MenPANRB No. 28 Tahun 2021), mekanisme Izin Belajar disatukan menjadi Tugas Belajar yang terbagi menjadi dua skema, yaitu...",
     "opsi": [
-      "Tugas belajar jangka pendek di bawah 1 tahun dan cuti di luar tanggungan negara di atas 3 tahun",
-      "Tugas belajar dengan pembebasan sementara dari tugas jabatan dan tugas belajar tanpa pembebasan dari tugas jabatan (tetap bekerja)",
-      "Tugas belajar tatap muka untuk CPNS masa percobaan dan tugas belajar jarak jauh khusus PPPK kontrak",
-      "Tugas belajar biaya negara penuh untuk jabatan manajerial dan biaya pribadi tanpa persetujuan instansi untuk fungsional",
-      "Tugas belajar dalam negeri khusus golongan III dan tugas belajar luar negeri khusus golongan IV"
+      "Tugas belajar biaya APBN untuk jabatan manajerial dan biaya mandiri khusus pejabat fungsional",
+      "Tugas belajar dalam negeri untuk golongan III/a–III/d dan tugas belajar luar negeri untuk golongan IV",
+      "Tugas belajar dengan pembebasan sementara dari jabatan dan tanpa pembebasan dari tugas jabatan",
+      "Tugas belajar dengan pembebasan penuh selama 2 tahun dan cuti di luar tanggungan negara (CLTN)",
+      "Izin belajar non-gelar di bawah 1 tahun dan tugas belajar bergelar khusus masa percobaan CPNS"
     ],
-    "kunci": 1,
-    "pembahasan": "SE MenPANRB No. 28 Tahun 2021 menyeragamkan istilah pendidikan lanjutan ASN menjadi Tugas Belajar, yang dapat dilaksanakan dengan dibebaskan dari tugas jabatan maupun tidak dibebaskan dari tugas jabatan (menggantikan konsep lama Izin Belajar) (B).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "SE MenPANRB No. 28 Tahun 2021 menyeragamkan istilah pendidikan lanjutan ASN menjadi Tugas Belajar, yang dapat dilaksanakan dengan dibebaskan dari tugas jabatan maupun tidak dibebaskan dari tugas jabatan (menggantikan konsep lama Izin Belajar) (C).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-28",
@@ -1243,15 +1270,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Masa Kontrak PPPK (PP 49/2018)",
     "soal": "Seorang peserta lulus seleksi PPPK Analis SDM Aparatur pada pemerintah provinsi. Menurut PP No. 49 Tahun 2018, ketentuan paling tepat mengenai Masa Hubungan Perjanjian Kerja (MHPK) PPPK tersebut adalah...",
     "opsi": [
-      "Ditetapkan seragam tepat 2 tahun dan dilarang diperpanjang pada jabatan fungsional yang sama",
-      "Langsung berlaku seumur hidup sampai Batas Usia Pensiun tanpa evaluasi kinerja berkala",
-      "Ditetapkan paling singkat 1 (satu) tahun dan dapat diperpanjang sesuai kebutuhan instansi serta pencapaian penilaian kinerja",
-      "Minimal 10 tahun sejak pengangkatan tanpa boleh dilakukan pemutusan hubungan kerja apabila melanggar disiplin",
-      "Maksimal 3 tahun total seumur hidup sehingga setelah habis wajib berhenti dari instansi pemerintah"
+      "Ditetapkan seragam tepat 2 tahun dan otomatis berakhir tanpa mekanisme perpanjangan kontrak",
+      "Maksimal 3 tahun total kontrak pada instansi yang sama sebelum wajib mengikuti seleksi ulang",
+      "Ditetapkan paling singkat 1 tahun dan dapat diperpanjang sesuai kebutuhan instansi serta kinerja",
+      "Langsung berlaku hingga Batas Usia Pensiun (58 tahun) tanpa evaluasi kinerja periodik tahunan",
+      "Paling singkat 5 tahun sejak pengangkatan pertama tanpa pemutusan kontrak atas alasan kinerja"
     ],
     "kunci": 2,
     "pembahasan": "Pasal 37 PP No. 49 Tahun 2018 menetapkan Masa Hubungan Perjanjian Kerja bagi PPPK paling singkat 1 (satu) tahun dan dapat diperpanjang sesuai kebutuhan dan berdasarkan penilaian kinerja (C).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-29",
@@ -1260,15 +1288,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB Update × PermenPANRB No. 18 Tahun 2026",
     "soal": "Berdasarkan pembaruan aturan pengadaan ASN dalam PermenPANRB Nomor 18 Tahun 2026 (yang mencabut PermenPANRB 6/2024), berapakah batas minimal masa pengabdian bagi pelamar yang lulus seleksi sebelum diperbolehkan mengajukan pindah instansi, dan apa konsekuensi jika diajukan lebih cepat?",
     "opsi": [
-      "Minimal 10 tahun sejak TMT menjadi PNS; apabila mengajukan pindah sebelum 10 tahun cukup mendapat penundaan pangkat 1 tahun",
-      "Bebas mengajukan pindah antarinstansi kapan saja setelah menerima NIP sepanjang ada formasi kosong di instansi tujuan",
-      "Minimal 3 tahun sejak melamar di portal SSCASN dengan syarat wajib membayar ganti rugi biaya seleksi nasional",
-      "Minimal 5 tahun sejak diangkat sebagai CPNS; apabila mengajukan pindah sebelum masa tersebut terpenuhi, yang bersangkutan dianggap mengundurkan diri",
-      "Minimal 1 tahun masa percobaan setelah lulus Latsar CPNS tanpa konsekuensi pemberhentian apabila mendapat izin atasan langsung"
+      "Minimal 3 tahun sejak TMT CPNS; mengajukan pindah lebih cepat dikenai penundaan pangkat 1 tahun",
+      "Minimal 5 tahun sejak diangkat PNS penuh; pengajuan lebih awal hanya menunda kenaikan pangkatnya",
+      "Minimal 5 tahun sejak diangkat CPNS; mengajukan pindah lebih cepat dianggap mengundurkan diri",
+      "Minimal 10 tahun sejak TMT PNS; mengajukan pindah lebih cepat dikenai hukuman disiplin berat",
+      "Minimal 1 tahun setelah lulus Latsar CPNS selama formasi pada instansi tujuan telah disetujui BKN"
     ],
-    "kunci": 3,
-    "pembahasan": "PermenPANRB Nomor 18 Tahun 2026 (Pasal 55 & Pasal 66, menggantikan PermenPANRB 6/2024) memangkas masa wajib pengabdian dari 10 tahun menjadi paling singkat 5 tahun sejak diangkat sebagai CPNS; pengajuan pindah sebelumnya dianggap mengundurkan diri (D).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "PermenPANRB Nomor 18 Tahun 2026 (Pasal 55 & Pasal 66, menggantikan PermenPANRB 6/2024) memangkas masa wajib pengabdian dari 10 tahun menjadi paling singkat 5 tahun sejak diangkat sebagai CPNS; pengajuan pindah sebelumnya dianggap mengundurkan diri (C).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-30",
@@ -1277,15 +1306,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Perbedaan Mutasi, Rotasi & Promosi",
     "soal": "Dalam penataan karier ASN pada instansi pemerintah, perpindahan pegawai dari satu jabatan ke jabatan lain yang setara/selevel baik di dalam satu unit maupun antarunit kerja guna penyegaran kompetensi dan pencegahan kejenuhan kerja disebut...",
     "opsi": [
-      "Detasering / penugasan khusus ke organisasi internasional di luar negeri",
+      "Promosi jabatan ke jenjang struktural yang lebih tinggi",
       "Demosi atau penurunan jabatan akibat hukuman disiplin berat",
       "Pemberhentian dengan hormat atas permintaan sendiri sebelum usia pensiun",
-      "Promosi jabatan ke jenjang struktural yang lebih tinggi",
-      "Mutasi (atau rotasi horizontal pada jenjang yang setara)"
+      "Mutasi (atau rotasi horizontal pada jenjang yang setara)",
+      "Detasering / penugasan khusus ke organisasi internasional di luar negeri"
     ],
-    "kunci": 4,
-    "pembahasan": "Mutasi merupakan perpindahan tugas dan/atau lokasi dalam tingkat jabatan yang setara (horizontal), berbeda dengan Promosi yang bersifat kenaikan tingkat tanggung jawab/jenjang (E).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Mutasi merupakan perpindahan tugas dan/atau lokasi dalam tingkat jabatan yang setara (horizontal), berbeda dengan Promosi yang bersifat kenaikan tingkat tanggung jawab/jenjang (D).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-31",
@@ -1294,15 +1324,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Kuadran Kinerja PermenPANRB 6/2022",
     "soal": "Berdasarkan matriks Kuadran Kinerja Pegawai dalam PermenPANRB No. 6 Tahun 2022, seorang Analis SDM Aparatur berhasil menyelesaikan seluruh target kuantitas dan kualitas SKP \"Di Atas Ekspektasi\", namun catatan penilaian Perilaku Kerja (BerAKHLAK)-nya dinilai \"Di Bawah Ekspektasi\". Predikat kinerja tahunan yang tepat bagi pegawai tersebut adalah...",
     "opsi": [
-      "Kurang / Misconduct",
-      "Sangat Baik",
       "Baik",
+      "Sangat Baik",
       "Butuh Perbaikan",
-      "Sangat Kurang"
+      "Sangat Kurang",
+      "Kurang / Misconduct"
     ],
-    "kunci": 0,
-    "pembahasan": "Sesuai kuadran PermenPANRB No. 6 Tahun 2022: jika Rating Hasil Kerja \"Di Atas Ekspektasi\" atau \"Sesuai Ekspektasi\", tetapi Rating Perilaku Kerja \"Di Bawah Ekspektasi\", predikat kinerjanya adalah Kurang / Misconduct (A).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Sesuai kuadran PermenPANRB No. 6 Tahun 2022: jika Rating Hasil Kerja \"Di Atas Ekspektasi\" atau \"Sesuai Ekspektasi\", tetapi Rating Perilaku Kerja \"Di Bawah Ekspektasi\", predikat kinerjanya adalah Kurang / Misconduct (E).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-32",
@@ -1311,15 +1342,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pola Distribusi Organisasi PermenPANRB 6/2022",
     "soal": "Mengacu pada mekanisme evaluasi kinerja tahunan dalam PermenPANRB No. 6 Tahun 2022, sebelum Pejabat Penilai Kinerja menetapkan predikat kinerja masing-masing pegawai di akhir tahun, langkah wajib yang terlebih dahulu menentukan pola distribusi (kurva) predikat pegawai adalah...",
     "opsi": [
-      "Pembentukan tim pemeriksa pelanggaran disiplin tingkat berat oleh inspektorat",
-      "Penetapan predikat capaian kinerja organisasi/unit kerja (Istimewa, Baik, Butuh Perbaikan, Kurang, atau Sangat Kurang)",
-      "Penghitungan sisa anggaran perjalanan dinas unit kerja di bagian keuangan",
-      "Pemilihan pegawai teladan berdasarkan pemungutan suara informal di ruangan kerja",
-      "Pengisian daftar hadir apel pagi pegawai sepanjang bulan Januari hingga Desember"
+      "Penyelenggaraan asesmen potensi sembilan kotak (Nine-Box) oleh Komite Talenta Instansi",
+      "Penetapan predikat capaian kinerja organisasi/unit kerja guna membentuk pola distribusi pegawai",
+      "Penandatanganan perjanjian ulang Rencana Hasil Kerja (RHK) untuk tahun anggaran berikutnya",
+      "Verifikasi konversi angka kredit tahunan oleh tim penilai angka kredit internal instansi",
+      "Rekapitulasi kehadiran dan tingkat keterlambatan harian pegawai oleh bagian kepegawaian"
     ],
     "kunci": 1,
     "pembahasan": "PermenPANRB 6/2022 mengintegrasikan kinerja individu dan organisasi: capaian kinerja organisasi menetapkan pola distribusi (kurva) predikat kinerja pegawai di unit tersebut agar penilaian proporsional dan objektif (B).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-33",
@@ -1330,13 +1362,14 @@ window.SKDApp.DATA_SKB_SDMA = [
     "opsi": [
       "Menggunakan hak Cuti Karena Alasan Penting paling lama 1 bulan tanpa mengurangi hak cuti apa pun",
       "Menggunakan hak Cuti Melahirkan selama 3 bulan penuh serta tetap memperoleh Cuti Tahunan 12 hari kerja",
-      "Menggunakan hak Cuti Besar paling lama 3 bulan, dan hak Cuti Tahunannya pada tahun bersangkutan menjadi gugur",
       "Menggabungkan sisa Cuti Tahunan dua tahun terakhir ditambah Cuti Bersama hari raya nasional",
-      "Wajib mengajukan Cuti di Luar Tanggungan Negara (CLTN) tanpa menerima penghasilan dari negara"
+      "Wajib mengajukan Cuti di Luar Tanggungan Negara (CLTN) tanpa menerima penghasilan dari negara",
+      "Menggunakan hak Cuti Besar paling lama 3 bulan, dan hak Cuti Tahunannya pada tahun bersangkutan menjadi gugur"
     ],
-    "kunci": 2,
-    "pembahasan": "Cuti Melahirkan hanya diberikan untuk kelahiran anak ke-1 sampai ke-3; untuk anak ke-4 dan seterusnya PNS menggunakan Cuti Besar (syarat masa kerja ≥ 5 thn, durasi maks 3 bln). PNS yang memakai Cuti Besar tidak berhak atas Cuti Tahunan di tahun berjalan (C).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Cuti Melahirkan hanya diberikan untuk kelahiran anak ke-1 sampai ke-3; untuk anak ke-4 dan seterusnya PNS menggunakan Cuti Besar (syarat masa kerja ≥ 5 thn, durasi maks 3 bln). PNS yang memakai Cuti Besar tidak berhak atas Cuti Tahunan di tahun berjalan (E).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-34",
@@ -1345,15 +1378,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Perbandingan Cuti PNS vs PPPK (PP 49/2018)",
     "soal": "Manakah perbandingan yang PALING TEPAT antara hak cuti PNS (PP 11/2017 jo. PP 17/2020) dan hak cuti PPPK (PP 49/2018)?",
     "opsi": [
-      "PPPK berhak mengambil CLTN maksimal 3 tahun sejak tahun pertama perjanjian kerja tanpa pemutusan kontrak",
-      "Cuti Bersama memotong hak Cuti Tahunan PPPK tetapi tidak memotong hak Cuti Tahunan PNS",
-      "Baik PNS maupun PPPK sama-sama memiliki hak Cuti Besar selama 3 bulan setelah bekerja 2 tahun",
-      "PNS memiliki 7 jenis cuti termasuk Cuti Besar dan CLTN, sedangkan PPPK hanya memiliki 4 jenis cuti (Tahunan, Sakit, Melahirkan, Bersama) tanpa Cuti Besar maupun CLTN",
-      "PPPK tidak mendapatkan Cuti Melahirkan maupun Cuti Bersama sehingga hanya memiliki hak Cuti Sakit saja"
+      "PPPK hanya berhak atas Cuti Tahunan dan Cuti Sakit, sedangkan Cuti Melahirkan khusus berstatus PNS",
+      "Cuti Bersama memotong jatah Cuti Tahunan pada PPPK tetapi tidak memotong Cuti Tahunan pada PNS",
+      "PPPK berhak mengambil Cuti di Luar Tanggungan Negara maksimal 1 tahun sejak tahun pertama kontrak",
+      "PNS dan PPPK sama-sama memperoleh 7 jenis cuti termasuk Cuti Besar 3 bulan dan CLTN tanpa gaji",
+      "PNS memiliki 7 jenis cuti (termasuk Besar & CLTN), PPPK hanya 4 jenis (Tahunan, Sakit, Melahirkan, Bersama)"
     ],
-    "kunci": 3,
-    "pembahasan": "PP 49/2018 hanya mengatur 4 jenis cuti bagi PPPK (Tahunan, Sakit, Melahirkan, dan Cuti Bersama — catatan: cuti karena alasan penting/perjalanan tertentu diatur teknis kemudian), namun secara prinsip PPPK tidak berhak atas Cuti Besar dan CLTN seperti PNS (D).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "PP 49/2018 hanya mengatur 4 jenis cuti bagi PPPK (Tahunan, Sakit, Melahirkan, dan Cuti Bersama — catatan: cuti karena alasan penting/perjalanan tertentu diatur teknis kemudian), namun secara prinsip PPPK tidak berhak atas Cuti Besar dan CLTN seperti PNS (E).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-35",
@@ -1362,15 +1396,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × CLTN (PP 11/2017)",
     "soal": "Seorang PNS yang telah bekerja 7 tahun mengajukan Cuti di Luar Tanggungan Negara (CLTN) selama 2 tahun karena mendampingi pasangan yang mendapat tugas belajar di luar negeri. Dampak hukum kepegawaian selama PNS tersebut menjalani CLTN adalah...",
     "opsi": [
-      "Langsung diberhentikan dengan hormat tidak atas permintaan sendiri apabila masa CLTN melebihi 1 tahun",
-      "Masa CLTN tetap dihitung sebagai masa kerja penuh untuk kenaikan pangkat reguler empat tahunan",
-      "Cukup disetujui oleh kepala subbagian tata usaha tanpa perlu persetujuan teknis Kepala BKN",
-      "Tetap menerima gaji pokok 100% sementara tunjangan kinerja dibayarkan sebesar 50%",
-      "Tidak berhak menerima penghasilan (gaji/tunjangan) dari negara dan masa selama CLTN tidak diperhitungkan sebagai masa kerja PNS"
+      "Masa CLTN tetap dihitung penuh untuk kenaikan pangkat reguler tanpa pembayaran gaji bulanan",
+      "Tidak berhak menerima penghasilan negara dan masa CLTN tidak dihitung sebagai masa kerja PNS",
+      "Cukup ditetapkan melalui surat izin kepala unit kerja tanpa memerlukan persetujuan teknis BKN",
+      "Status PNS langsung diberhentikan dengan hormat karena masa tinggal di luar negeri lebih 1 tahun",
+      "Tetap menerima gaji pokok 80% tanpa tunjangan kinerja namun masa kerjanya tidak diperhitungkan"
     ],
-    "kunci": 4,
-    "pembahasan": "Selama menjalani CLTN (diberikan maks 3 thn + dapat diperpanjang maks 1 thn dengan persetujuan Kepala BKN), PNS diberhentikan sementara dari jabatannya, tidak menerima penghasilan dari negara, dan masanya tidak dihitung sebagai masa kerja (E).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Selama menjalani CLTN (diberikan maks 3 thn + dapat diperpanjang maks 1 thn dengan persetujuan Kepala BKN), PNS diberhentikan sementara dari jabatannya, tidak menerima penghasilan dari negara, dan masanya tidak dihitung sebagai masa kerja (B).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-36",
@@ -1379,15 +1414,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Cuti Karena Alasan Penting & Cuti Bersama",
     "soal": "Ketika Pemerintah menetapkan 4 hari Cuti Bersama Nasional menjelang Hari Raya Idulfitri, seorang Analis SDM Aparatur memberikan penjelasan kepada pegawai di unitnya mengenai sisa jatah Cuti Tahunan (12 hari kerja). Penjelasan yang benar adalah...",
     "opsi": [
-      "Cuti Bersama yang ditetapkan Presiden tidak mengurangi hak Cuti Tahunan PNS",
-      "Setiap 1 hari Cuti Bersama otomatis memotong 1 hari jatah Cuti Tahunan sehingga tersisa 8 hari kerja",
-      "Cuti Bersama hanya mengurangi hak Cuti Tahunan bagi CPNS dan Jabatan Pelaksana",
       "Pegawai yang tidak mengambil Cuti Tahunan selama Cuti Bersama wajib menggantinya pada hari Sabtu",
-      "Cuti Tahunan otomatis hangus jika pegawai menggunakan hak Cuti Bersama di awal tahun"
+      "Cuti Bersama yang ditetapkan Presiden tidak mengurangi hak Cuti Tahunan PNS",
+      "Cuti Tahunan otomatis hangus jika pegawai menggunakan hak Cuti Bersama di awal tahun",
+      "Setiap 1 hari Cuti Bersama otomatis memotong 1 hari jatah Cuti Tahunan sehingga tersisa 8 hari kerja",
+      "Cuti Bersama hanya mengurangi hak Cuti Tahunan bagi CPNS dan Jabatan Pelaksana"
     ],
-    "kunci": 0,
-    "pembahasan": "Dalam PP No. 11 Tahun 2017 jo. PP No. 17 Tahun 2020 ditegaskan bahwa Cuti Bersama yang ditetapkan melalui Keputusan Presiden TIDAK mengurangi hak Cuti Tahunan PNS (A).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Dalam PP No. 11 Tahun 2017 jo. PP No. 17 Tahun 2020 ditegaskan bahwa Cuti Bersama yang ditetapkan melalui Keputusan Presiden TIDAK mengurangi hak Cuti Tahunan PNS (B).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-37",
@@ -1397,14 +1433,15 @@ window.SKDApp.DATA_SKB_SDMA = [
     "soal": "Batas Usia Pensiun (BUP) bagi Pejabat Fungsional menurut regulasi manajemen PNS dan Pasal 55 UU ASN No. 20 Tahun 2023 dibedakan berdasarkan jenjang jabatannya (kecuali diatur lain oleh UU khusus). Urutan BUP untuk Ahli Pertama, Ahli Madya, dan Ahli Utama yang benar adalah...",
     "opsi": [
       "Ahli Pertama = 58 tahun; Ahli Madya = 65 tahun; Ahli Utama = 70 tahun",
-      "Ahli Pertama = 58 tahun; Ahli Madya = 60 tahun; Ahli Utama = 65 tahun",
-      "Seluruh jenjang jabatan fungsional baik Pertama, Muda, Madya, maupun Utama seragam pensiun di usia 58 tahun",
       "Ahli Pertama = 60 tahun; Ahli Madya = 62 tahun; Ahli Utama = 65 tahun",
-      "Ahli Pertama = 56 tahun; Ahli Madya = 58 tahun; Ahli Utama = 60 tahun"
+      "Ahli Pertama = 56 tahun; Ahli Madya = 58 tahun; Ahli Utama = 60 tahun",
+      "Seluruh jenjang jabatan fungsional baik Pertama, Muda, Madya, maupun Utama seragam pensiun di usia 58 tahun",
+      "Ahli Pertama = 58 tahun; Ahli Madya = 60 tahun; Ahli Utama = 65 tahun"
     ],
-    "kunci": 1,
-    "pembahasan": "Sesuai PP 11/2017 jo. UU 20/2023 (kecuali profesi dengan UU khusus seperti Guru/Dosen/Peneliti), Batas Usia Pensiun (BUP) Pejabat Pelaksana, Pengawas, Administrator, serta Jabatan Fungsional (JF) Keterampilan, Ahli Pertama, dan Ahli Muda adalah 58 tahun; Jabatan Pimpinan Tinggi (JPT) & Ahli Madya 60 tahun; serta Ahli Utama 65 tahun (B).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Sesuai PP 11/2017 jo. UU 20/2023 (kecuali profesi dengan UU khusus seperti Guru/Dosen/Peneliti), Batas Usia Pensiun (BUP) Pejabat Pelaksana, Pengawas, Administrator, serta Jabatan Fungsional (JF) Keterampilan, Ahli Pertama, dan Ahli Muda adalah 58 tahun; Jabatan Pimpinan Tinggi (JPT) & Ahli Madya 60 tahun; serta Ahli Utama 65 tahun (E).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-38",
@@ -1413,15 +1450,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Siklus & Feedback Kinerja PermenPANRB 6/2022",
     "soal": "Dalam PermenPANRB No. 6 Tahun 2022, evaluasi kinerja pegawai dilaksanakan secara periodik (bulanan/triwulanan) serta tahunan. Mengapa evaluasi periodik dan pemberian umpan balik berkelanjutan (ongoing feedback) ditekankan dalam siklus tersebut?",
     "opsi": [
-      "Supaya pejabat fungsional tetap menyusun dokumen DUPAK bulanan berisi minimal seratus bukti berkas fisik",
-      "Untuk memastikan setiap pegawai yang telambat satu menit langsung mendapat pemotongan tunjangan kinerja 25% secara otomatis",
-      "Agar pimpinan dapat melakukan pemantauan, pembinaan, coaching, dan perbaikan kinerja secara dini sepanjang tahun tanpa menunggu penilaian di akhir tahun",
-      "Untuk menggantikan peran inspektorat daerah dalam melakukan audit keuangan proyek pengadaan barang dan jasa",
-      "Agar instansi dapat memangkas jumlah hari cuti tahunan pegawai yang tidak mencapai target triwulan pertama"
+      "Agar pimpinan dapat memantau progres, membina, dan mengoreksi kendala kinerja secara dini",
+      "Sebagai syarat wajib penerbitan surat keputusan kenaikan pangkat reguler empat tahunan pegawai",
+      "Agar instansi dapat memotong langsung jatah cuti tahunan pegawai berkinerja Butuh Perbaikan",
+      "Agar pejabat fungsional tetap mengumpulkan dokumen bukti butir DUPAK setiap akhir triwulan",
+      "Untuk menggantikan peran Tim Pemeriksa dalam menjatuhkan sanksi disiplin pemotongan tukin"
     ],
-    "kunci": 2,
-    "pembahasan": "Filosofi PermenPANRB 6/2022 memandang pengelolaan kinerja bukan sekadar penilaian angka di akhir tahun, melainkan pembinaan berkelanjutan lewat dialog dan ongoing feedback sejak evaluasi periodik (C).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Filosofi PermenPANRB 6/2022 memandang pengelolaan kinerja bukan sekadar penilaian angka di akhir tahun, melainkan pembinaan berkelanjutan lewat dialog dan ongoing feedback sejak evaluasi periodik (A).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-39",
@@ -1430,15 +1468,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Kenaikan Pangkat PNS",
     "soal": "Selain Kenaikan Pangkat Pilihan bagi Pejabat Fungsional yang telah memenuhi Angka Kredit kumulatif, terdapat jenis Kenaikan Pangkat Reguler dalam sistem kepegawaian PNS. Untuk siapa dan setiap berapa tahun Kenaikan Pangkat Reguler diberikan?",
     "opsi": [
-      "Bagi seluruh Pejabat Pimpinan Tinggi Madya dan Pratama setiap 2 tahun sekali tanpa penilaian kinerja",
-      "Bagi CPNS di masa percobaan tahun pertama sesaat setelah selesai mengikuti Latsar",
-      "Bagi Pejabat Fungsional Ahli Utama setelah mengumpulkan 200 angka kredit tambahan dalam 1 tahun",
-      "Bagi PNS yang tidak menduduki jabatan struktural atau fungsional tertentu (Pelaksana) yang memenuhi syarat, diberikan setiap 4 (empat) tahun sekali hingga puncak jenjang pendidikannya",
-      "Bagi PPPK berkinerja Sangat Baik setiap 3 tahun sekali melalui mekanisme ujian dinas tingkat II"
+      "Bagi PPPK berkinerja Sangat Baik setiap 4 tahun sekali sepanjang kontrak MHPK masih aktif",
+      "Bagi seluruh Pejabat Pimpinan Tinggi Pratama dan Administrator setiap 2 tahun sekali",
+      "Bagi CPNS pada masa percobaan tahun pertama setelah dinyatakan lulus Pelatihan Dasar (Latsar)",
+      "Bagi Pejabat Fungsional kategori Keahlian yang belum memenuhi 50 Angka Kredit dalam 4 tahun",
+      "Bagi PNS yang tidak menduduki jabatan struktural/fungsional tertentu setiap 4 tahun sekali"
     ],
-    "kunci": 3,
-    "pembahasan": "Kenaikan Pangkat Reguler diberikan kepada PNS yang tidak menduduki jabatan struktural atau fungsional tertentu (yakni Pelaksana atau yang sedang tugas belajar/ditugaskan di luar) setiap 4 tahun sepanjang berkinerja baik dan tidak melampaui batas pangkat ijazahnya (D).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Kenaikan Pangkat Reguler diberikan kepada PNS yang tidak menduduki jabatan struktural atau fungsional tertentu (yakni Pelaksana atau yang sedang tugas belajar/ditugaskan di luar) setiap 4 tahun sepanjang berkinerja baik dan tidak melampaui batas pangkat ijazahnya (E).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-40",
@@ -1447,15 +1486,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Cuti Sakit Berkepanjangan (PP 11/2017)",
     "soal": "Seorang PNS mengalami kecelakaan berat sehingga harus dirawat intensif dan tidak dapat bekerja dalam waktu lama. Berdasarkan PP No. 11 Tahun 2017 tentang Manajemen PNS, jangka waktu maksimal pemberian Cuti Sakit sebelum dilakukan evaluasi kesehatan lebih lanjut adalah...",
     "opsi": [
-      "Paling lama 6 (enam) bulan dengan langsung menghentikan pembayaran gaji pokok sejak bulan kedua",
-      "Paling lama 3 (tiga) bulan tanpa perpanjangan apa pun meskipun atas rekomendasi dokter spesialis",
-      "Paling lama 5 (lima) tahun berturut-turut cukup dengan melampirkan surat keterangan dokter puskesmas",
-      "Paling lama 14 (empat belas) hari kerja lalu langsung diberhentikan dengan hormat sebagai PNS",
-      "Paling lama 1 (satu) tahun dan dapat ditambah paling lama 6 (enam) bulan berdasarkan surat keterangan Tim Penguji Kesehatan"
+      "Paling lama 6 bulan dan dapat ditambah paling lama 6 bulan berdasar surat dokter puskesmas",
+      "Paling lama 3 bulan tanpa perpanjangan apa pun sebelum dilakukan pemberhentian dengan hormat",
+      "Paling lama 2 tahun berturut-turut dan diperpanjang hingga 1 tahun oleh Pejabat Pembina Kepegawaian",
+      "Paling lama 1 tahun dan dapat ditambah paling lama 6 bulan berdasar Tim Penguji Kesehatan",
+      "Paling lama 14 hari kerja per tahun dengan penghentian tunjangan kinerja sejak hari ke-15"
     ],
-    "kunci": 4,
-    "pembahasan": "Sesuai PP No. 11 Tahun 2017, Cuti Sakit lebih dari 14 hari wajib melampirkan surat keterangan dokter yang ditunjuk Menteri Kesehatan/Tim Penguji Kesehatan dan diberikan paling lama 1 tahun, dapat ditambah paling lama 6 bulan (E).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Sesuai PP No. 11 Tahun 2017, Cuti Sakit lebih dari 14 hari wajib melampirkan surat keterangan dokter yang ditunjuk Menteri Kesehatan/Tim Penguji Kesehatan dan diberikan paling lama 1 tahun, dapat ditambah paling lama 6 bulan (D).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-41",
@@ -1465,14 +1505,15 @@ window.SKDApp.DATA_SKB_SDMA = [
     "soal": "Dari rekap presensi elektronik tahun berjalan, seorang staf pelaksana tercatat tidak masuk kerja tanpa alasan yang sah secara kumulatif sebanyak 8 (delapan) hari kerja. Sebagai Analis SDM Aparatur yang menyiapkan bahan telaah penegakan disiplin berdasarkan Pasal 9 PP No. 94 Tahun 2021, tingkat dan jenis hukuman disiplin yang tepat adalah...",
     "opsi": [
       "Hukuman Disiplin Ringan berupa Pernyataan Tidak Puas Secara Tertulis",
-      "Hukuman Disiplin Ringan berupa Teguran Tertulis",
       "Hukuman Disiplin Sedang berupa Pemotongan Tunjangan Kinerja 25% selama 6 bulan",
-      "Hukuman Disiplin Berat berupa Penurunan Jabatan setingkat lebih rendah selama 12 bulan",
-      "Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS)"
+      "Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS)",
+      "Hukuman Disiplin Ringan berupa Teguran Tertulis",
+      "Hukuman Disiplin Berat berupa Penurunan Jabatan setingkat lebih rendah selama 12 bulan"
     ],
     "kunci": 0,
     "pembahasan": "Pasal 9 huruf c PP No. 94 Tahun 2021 menetapkan bahwa PNS yang tidak masuk kerja tanpa alasan yang sah secara kumulatif 7 s.d. 10 hari kerja dalam 1 tahun dijatuhi Hukuman Disiplin Ringan berupa Pernyataan Tidak Puas Secara Tertulis (A).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-42",
@@ -1481,15 +1522,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR Wajib × Pasal 10 PP 94/2021",
     "soal": "Seorang PNS tercatat bolos tidak masuk kerja tanpa alasan yang sah secara kumulatif selama 15 (lima belas) hari kerja dalam satu tahun kalender (tidak berturut-turut). Mengacu Pasal 10 PP No. 94 Tahun 2021, sanksi yang tepat adalah...",
     "opsi": [
+      "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 6 bulan",
       "Hukuman Disiplin Berat berupa pembebasan dari jabatan menjadi jabatan pelaksana",
       "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 9 bulan",
-      "Hukuman Disiplin Ringan berupa pernyataan tidak puas secara tertulis",
       "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 12 bulan",
-      "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 6 bulan"
+      "Hukuman Disiplin Ringan berupa pernyataan tidak puas secara tertulis"
     ],
-    "kunci": 1,
-    "pembahasan": "Rentang Hukuman Disiplin Sedang (potong tukin 25%) Pasal 10 PP 94/2021: 11–13 hari = 6 bulan; 14–16 hari = 9 bulan; 17–20 hari = 12 bulan. Karena bolos kumulatif 15 hari, sanksinya adalah pemotongan tukin 25% selama 9 bulan (B).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Rentang Hukuman Disiplin Sedang (potong tukin 25%) Pasal 10 PP 94/2021: 11–13 hari = 6 bulan; 14–16 hari = 9 bulan; 17–20 hari = 12 bulan. Karena bolos kumulatif 15 hari, sanksinya adalah pemotongan tukin 25% selama 9 bulan (C).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-43",
@@ -1498,15 +1540,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR Jebakan Klasik × Pasal 11 & 15 PP 94/2021",
     "soal": "Bedakan kasus ini dengan cermat: Seorang PNS tidak masuk kerja tanpa alasan yang sah secara TERUS-MENERUS (berturut-turut) selama 10 (sepuluh) hari kerja. Menurut Pasal 11 ayat (2) huruf d dan Pasal 15 ayat (2) PP No. 94 Tahun 2021, akibat hukum bagi PNS tersebut adalah...",
     "opsi": [
-      "Dijatuhi Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 6 bulan",
-      "Dijatuhi Hukuman Disiplin Ringan berupa Pernyataan Tidak Puas Secara Tertulis karena jumlahnya belum mencapai 11 hari",
-      "Dijatuhi Hukuman Disiplin Berat berupa Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS) dan dihentikan pembayaran gajinya sejak bulan berikutnya",
-      "Diberikan perpanjangan masa pembinaan oleh atasan langsung selama 3 bulan tanpa penghentian gaji",
-      "Dijatuhi Hukuman Disiplin Berat berupa penurunan jabatan setingkat lebih rendah selama 12 bulan saja"
+      "Dijatuhi Hukuman Disiplin Sedang pemotongan Tukin 25% selama 12 bulan disertai BAP atasan",
+      "Dijatuhi Hukuman Disiplin Berat penurunan jabatan setingkat lebih rendah selama 12 bulan kerja",
+      "Dijatuhi Hukuman Disiplin Ringan Pernyataan Tidak Puas Secara Tertulis sesuai rentang 7–10 hari",
+      "Dijatuhi Hukuman Disiplin Sedang pemotongan Tukin 25% selama 6 bulan karena belum 11 hari",
+      "Dijatuhi Hukuman Disiplin Berat PDHTAPS dan dihentikan pembayaran gajinya sejak bulan berikutnya"
     ],
-    "kunci": 2,
-    "pembahasan": "Jangan tertukar! 7–10 hari KUMULATIF = Disiplin Ringan (pernyataan tidak puas). Namun 10 hari kerja TERUS-MENERUS tanpa alasan sah menurut Pasal 11 ayat (2) PP 94/2021 berujung PDHTAPS sekaligus penghentian pembayaran gaji sejak bulan berikutnya (Pasal 15 ayat 2) (C).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Jangan tertukar! 7–10 hari KUMULATIF = Disiplin Ringan (pernyataan tidak puas). Namun 10 hari kerja TERUS-MENERUS tanpa alasan sah menurut Pasal 11 ayat (2) PP 94/2021 berujung PDHTAPS sekaligus penghentian pembayaran gaji sejak bulan berikutnya (Pasal 15 ayat 2) (E).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-44",
@@ -1515,15 +1558,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pasal 11 PP 94/2021 (25–27 Hari)",
     "soal": "Seorang pejabat administrator tidak masuk kerja tanpa keterangan sah secara kumulatif (tersebar sepanjang tahun) sebanyak 26 hari kerja. Hukuman Disiplin Berat yang tepat dijatuhkan sesuai Pasal 11 PP No. 94 Tahun 2021 adalah...",
     "opsi": [
-      "Penurunan jabatan setingkat lebih rendah selama 12 bulan",
-      "Penundaan kenaikan pangkat dan gaji berkala selama 1 tahun anggaran",
-      "Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS)",
       "Pembebasan dari jabatannya menjadi jabatan pelaksana selama 12 bulan",
+      "Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS)",
+      "Penundaan kenaikan pangkat dan gaji berkala selama 1 tahun anggaran",
+      "Penurunan jabatan setingkat lebih rendah selama 12 bulan",
       "Pemotongan tunjangan kinerja sebesar 25% selama 12 bulan berturut-turut"
     ],
-    "kunci": 3,
-    "pembahasan": "Pasal 11 PP 94/2021 untuk pelanggaran kumulatif per tahun: 21–24 hari = Penurunan jabatan 12 bulan; 25–27 hari = Pembebasan dari jabatan menjadi jabatan pelaksana selama 12 bulan; ≥ 28 hari = PDHTAPS (D).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Pasal 11 PP 94/2021 untuk pelanggaran kumulatif per tahun: 21–24 hari = Penurunan jabatan 12 bulan; 25–27 hari = Pembebasan dari jabatan menjadi jabatan pelaksana selama 12 bulan; ≥ 28 hari = PDHTAPS (A).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-45",
@@ -1532,15 +1576,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × PP 94/2021 & PerBKN 6/2022",
     "soal": "Dalam PP No. 94 Tahun 2021, jenis Hukuman Disiplin Sedang berupa \"penundaan kenaikan gaji berkala selama 1 tahun\" dan \"penundaan kenaikan pangkat selama 1 tahun\" (sebagaimana di PP 53/2010 lama) telah dihapus dan digantikan sepenuhnya oleh...",
     "opsi": [
-      "Pernyataan tidak puas secara tertulis disertai teguran lisan terbuka",
       "Penurunan jabatan setingkat lebih rendah selama 6 bulan atau 12 bulan",
       "Pencabutan seluruh hak cuti tahunan selama 3 tahun anggaran berturut-turut",
+      "Pemotongan tunjangan kinerja sebesar 25% selama 6 bulan, 9 bulan, atau 12 bulan",
       "Pemotongan gaji pokok sebesar 50% selama masa pembinaan pimpinan unit",
-      "Pemotongan tunjangan kinerja sebesar 25% selama 6 bulan, 9 bulan, atau 12 bulan"
+      "Pernyataan tidak puas secara tertulis disertai teguran lisan terbuka"
     ],
-    "kunci": 4,
-    "pembahasan": "PP No. 94 Tahun 2021 mengganti seluruh jenis Hukuman Disiplin Sedang lama di PP 53/2010 — yaitu penundaan Kenaikan Gaji Berkala (KGB), Kenaikan Pangkat (KP), dan penurunan pangkat 1 tahun — menjadi pemotongan Tunjangan Kinerja (Tukin) sebesar 25% selama 6, 9, atau 12 bulan (E).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "PP No. 94 Tahun 2021 mengganti seluruh jenis Hukuman Disiplin Sedang lama di PP 53/2010 — yaitu penundaan Kenaikan Gaji Berkala (KGB), Kenaikan Pangkat (KP), dan penurunan pangkat 1 tahun — menjadi pemotongan Tunjangan Kinerja (Tukin) sebesar 25% selama 6, 9, atau 12 bulan (C).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-46",
@@ -1549,15 +1594,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Tata Cara Pemeriksaan Disiplin (PerBKN 6/2022)",
     "soal": "Mengacu tata cara penjatuhan hukuman disiplin dalam PP 94/2021 dan PerBKN No. 6 Tahun 2022, apabila seorang PNS yang diduga melakukan pelanggaran disiplin sedang/berat dipanggil secara tertulis dua kali oleh pejabat berwenang/tim pemeriksa namun tetap tidak hadir tanpa alasan sah pada panggilan kedua, langkah hukum yang dilakukan adalah...",
     "opsi": [
-      "Pejabat yang berwenang menghukum tetap menjatuhkan hukuman disiplin berdasarkan alat bukti dan keterangan yang ada tanpa dilakukan pemeriksaan terhadap PNS yang bersangkutan",
-      "Proses pemeriksaan wajib dibatalkan demi hukum karena tidak dihadiri langsung oleh terperiksa",
-      "Tim pemeriksa wajib menunggu paling lama dua tahun hingga PNS yang bersangkutan bersedia hadir",
-      "Pelanggaran langsung diturunkan kategorinya menjadi hukuman ringan berupa teguran lisan atasan",
-      "Berkas pelanggaran dilimpahkan ke pengadilan negeri untuk penerbitan surat penangkapan"
+      "Proses pemeriksaan gugur demi hukum dan status pelanggaran diturunkan menjadi sanksi kode etik",
+      "Pemeriksaan wajib ditunda dan dijadwalkan ulang hingga panggilan tertulis keempat oleh tim pemeriksa",
+      "Pejabat berwenang menghukum tetap menjatuhkan keputusan berdasar alat bukti tanpa memeriksa terperiksa",
+      "Pejabat yang berwenang menyerahkan pemeriksaan awal langsung kepada Badan Pertimbangan ASN (BPASN)",
+      "Penjatuhan hukuman ditangguhkan sampai terperiksa bersedia menandatangani Berita Acara Pemeriksaan"
     ],
-    "kunci": 0,
-    "pembahasan": "Pasal 27 PP 94/2021 & PerBKN 6/2022 menegaskan bahwa jika pada tanggal panggilan kedua PNS tetap tidak hadir tanpa alasan yang sah, pejabat yang berwenang menghukum menjatuhkan hukuman disiplin berdasarkan alat bukti dan keterangan yang ada tanpa pemeriksaan terperiksa (A).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Pasal 27 PP 94/2021 & PerBKN 6/2022 menegaskan bahwa jika pada tanggal panggilan kedua PNS tetap tidak hadir tanpa alasan yang sah, pejabat yang berwenang menghukum menjatuhkan hukuman disiplin berdasarkan alat bukti dan keterangan yang ada tanpa pemeriksaan terperiksa (C).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-47",
@@ -1566,15 +1612,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × PP 10/1983 jo. PP 45/1990",
     "soal": "Seorang PNS baru saja melangsungkan pernikahan pertama. Sesuai ketentuan PP No. 10 Tahun 1983 jo. PP No. 45 Tahun 1990 tentang Izin Perkawinan dan Perceraian bagi PNS, laporan perkawinan tertulis secara hierarki wajib disampaikan paling lambat...",
     "opsi": [
-      "Tidak wajib dilaporkan apabila pasangan bekerja di sektor swasta",
+      "3 (tiga) bulan sebelum jadwal pengajuan tunjangan keluarga di gaji",
+      "30 (tiga puluh) hari kalender sejak tanggal akad nikah dilangsungkan",
       "1 (satu) tahun terhitung sejak tanggal perkawinan dilangsungkan",
-      "5 (lima) tahun setelah memiliki anak pertama guna pengurusan kartu keluarga",
-      "3 (tiga) bulan sebelum jadwal pengajuan kenaikan pangkat periode berikutnya",
-      "1 (satu) minggu sebelum akad nikah berlangsung kepada Kepala BKN pusat"
+      "6 (enam) bulan terhitung sejak tanggal pencatatan akta perkawinan",
+      "14 (empat belas) hari kerja setelah menerima salinan buku nikah resmi"
     ],
-    "kunci": 1,
-    "pembahasan": "Berdasarkan Pasal 2 PP No. 10 Tahun 1983 jo. PP No. 45 Tahun 1990, PNS yang melangsungkan perkawinan pertama (serta janda/duda yang menikah lagi) wajib memberitahukannya secara tertulis kepada pejabat paling lambat 1 tahun sejak tanggal perkawinan (B).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Berdasarkan Pasal 2 PP No. 10 Tahun 1983 jo. PP No. 45 Tahun 1990, PNS yang melangsungkan perkawinan pertama (serta janda/duda yang menikah lagi) wajib memberitahukannya secara tertulis kepada pejabat paling lambat 1 tahun sejak tanggal perkawinan (C).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-48",
@@ -1583,15 +1630,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Larangan Istri Kedua & Perceraian PNS (PP 45/1990)",
     "soal": "Manakah pernyataan yang BENAR mengenai aturan perceraian dan perkawinan dalam PP No. 10 Tahun 1983 jo. PP No. 45 Tahun 1990 saat Analis SDM Aparatur memverifikasi berkas pengajuan kepegawaian?",
     "opsi": [
-      "PNS yang menjadi penggugat cerai cukup menyerahkan surat keterangan tanpa perlu izin Pejabat",
-      "PNS wanita diperbolehkan menjadi istri kedua sepanjang mendapat persetujuan tertulis dari istri pertama suaminya",
-      "PNS wanita dilarang menjadi istri kedua, ketiga, atau keempat; dan PNS yang bertindak sebagai penggugat cerai wajib memperoleh izin tertulis terlebih dahulu dari Pejabat",
-      "Pelanggaran terhadap larangan menjadi istri kedua hanya dijatuhi sanksi ringan teguran lisan",
-      "PNS pria beristri lebih dari satu bebas menikah kapan saja tanpa persetujuan pengadilan maupun izin atasan"
+      "PNS wanita dilarang menjadi istri ke-2/3/4; PNS penggugat cerai wajib izin tertulis Pejabat",
+      "PNS tergugat cerai wajib memperoleh izin tertulis PPK sebelum menghadiri sidang pertama",
+      "PNS wanita boleh menjadi istri kedua sepanjang mengantongi persetujuan tertulis istri pertama",
+      "PNS penggugat cerai cukup melampirkan surat keterangan atasan tanpa izin tertulis Pejabat",
+      "Pelanggaran larangan menjadi istri kedua hanya dijatuhi sanksi sedang pemotongan tukin 25%"
     ],
-    "kunci": 2,
-    "pembahasan": "PP 45 Tahun 1990 secara tegas melarang PNS wanita menjadi istri kedua/ketiga/keempat (ancaman Pemberhentian Dengan Hormat / Tidak Dengan Hormat — PDH/PTDH) serta mewajibkan PNS penggugat cerai memperoleh izin tertulis Pejabat (sedangkan PNS tergugat cukup memperoleh surat keterangan) (C).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "PP 45 Tahun 1990 secara tegas melarang PNS wanita menjadi istri kedua/ketiga/keempat (ancaman Pemberhentian Dengan Hormat / Tidak Dengan Hormat — PDH/PTDH) serta mewajibkan PNS penggugat cerai memperoleh izin tertulis Pejabat (sedangkan PNS tergugat cukup memperoleh surat keterangan) (A).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-49",
@@ -1600,15 +1648,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR Studi Kasus Pemberhentian × UU 20/2023 & PP 11/2017",
     "soal": "Seorang PNS terbukti berdasarkan putusan pengadilan yang telah berkekuatan hukum tetap (inkracht) melakukan tindak pidana kejahatan jabatan atau tindak pidana yang ada hubungannya dengan jabatan (misalnya korupsi). Menurut UU ASN dan PP Manajemen PNS, jenis pemberhentian yang wajib dijatuhkan oleh PPK adalah...",
     "opsi": [
+      "Mutasi ke unit pelaksana teknis di kabupaten terpencil dengan pemotongan tukin 25%",
       "Pemberhentian Dengan Hormat Atas Permintaan Sendiri tanpa kehilangan hak pensiun penuh",
       "Pemberian Cuti di Luar Tanggungan Negara selama masa menjalani hukuman pidana",
-      "Pembebasan sementara dari jabatan selama 12 bulan hingga masa hukuman percobaan berakhir",
       "Pemberhentian Tidak Dengan Hormat (PTDH) sebagai PNS",
-      "Mutasi ke unit pelaksana teknis di kabupaten terpencil dengan pemotongan tukin 25%"
+      "Pembebasan sementara dari jabatan selama 12 bulan hingga masa hukuman percobaan berakhir"
     ],
     "kunci": 3,
     "pembahasan": "Sesuai UU ASN (Pasal 52 UU 20/2023) dan PP 11/2017, PNS yang dihukum penjara atau kurungan berdasarkan putusan pengadilan yang telah berkekuatan hukum tetap karena melakukan tindak pidana kejahatan jabatan/berhubungan dengan jabatan diberhentikan TIDAK DENGAN HORMAT (PTDH) (D).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-50",
@@ -1617,15 +1666,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR Studi Kasus Upaya Administratif × PP 79/2021",
     "soal": "Seorang PNS dijatuhi hukuman disiplin sedang oleh Pejabat yang Berwenang Menghukum, namun merasa hukuman tersebut tidak sesuai bukti dan prosedur pemeriksaan. Jalur penyelesaian keberatan administratif sebelum menggugat ke Pengadilan Tata Usaha Negara (PTUN) yang sesuai ketentuan kepegawaian (PP No. 79 Tahun 2021 & PerBKN) adalah...",
     "opsi": [
-      "Meminta Panitia Seleksi Nasional mengubah hasil pemeriksaan disiplin melalui portal pendaftaran SSCASN",
-      "Mengajukan gugatan pidana ke kepolisian setempat terhadap atasan langsung sebelum mengajukan keberatan tertulis",
-      "Menolak menandatangani tanda terima SK sehingga SK hukuman dianggap otomatis batal dan tidak berlaku",
-      "Langsung memboikot pekerjaan di loket layanan sambil memviralkan SK hukuman di media sosial kantor",
-      "Mengajukan Upaya Administratif berupa Keberatan kepada atasan dari pejabat yang berwenang menghukum atau Banding Administratif ke Badan Pertimbangan ASN (BPASN) sesuai jenis hukumannya"
+      "Mengajukan langsung gugatan pembatalan SK ke PTUN tanpa menempuh upaya administratif internal",
+      "Menyampaikan aduan keberatan kepada Majelis Kode Etik untuk membatalkan Berita Acara Pemeriksaan",
+      "Mengajukan permohonan peninjauan kembali langsung kepada Badan Kepegawaian Negara (BKN)",
+      "Mengajukan Upaya Administratif berupa Keberatan kepada atasan pejabat penghukum atau Banding ke BPASN",
+      "Menolak menerima salinan SK hukuman disiplin agar masa keberlakuannya batal secara administratif"
     ],
-    "kunci": 4,
-    "pembahasan": "Sesuai PP No. 79 Tahun 2021 tentang Upaya Administratif dan Badan Pertimbangan ASN (BPASN), PNS yang berkeberatan atas keputusan kepegawaian/hukuman disiplin menempuh Upaya Administratif (keberatan tertulis dan/atau banding administratif ke BPASN) sesuai tenggat hukum (E).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Sesuai PP No. 79 Tahun 2021 tentang Upaya Administratif dan Badan Pertimbangan ASN (BPASN), PNS yang berkeberatan atas keputusan kepegawaian/hukuman disiplin menempuh Upaya Administratif (keberatan tertulis dan/atau banding administratif ke BPASN) sesuai tenggat hukum (D).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-51",
@@ -1634,15 +1684,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB HOTS × Sistem Merit UU 20/2023",
     "soal": "Salah satu indikator penerapan Sistem Merit paling krusial dalam pengisian Jabatan Pimpinan Tinggi (JPT) Pratama di instansi pemerintah adalah pelaksanaan seleksi terbuka dan kompetitif. Hal ini bertujuan agar pejabat terpilih ditetapkan berdasarkan...",
     "opsi": [
-      "Kualifikasi, kompetensi manajerial-teknis-sosial kultural, integritas, dan rekam jejak kinerja secara objektif dan transparan",
-      "Kedekatan politis dengan kepala daerah terpilih guna mempercepat konsolidasi anggaran daerah",
-      "Urutan Daftar Urut Kepangkatan (DUK) paling senior tanpa memperhatikan hasil asesmen kompetensi",
-      "Pertimbangan kesamaan latar belakang almamater pendidikan agar koordinasi internal lebih mudah",
-      "Penunjukan langsung oleh pejabat sebelumnya menjelang masa purnatugas tanpa panitia seleksi"
+      "Usulan mutasi antarinstansi oleh pejabat sebelumnya tanpa melalui penilaian panitia seleksi",
+      "Penunjukan langsung oleh Pejabat Pembina Kepegawaian (PPK) setelah pertimbangan Sekda",
+      "Kesamaan latar belakang unit kerja induk serta ijazah pascasarjana dari perguruan tinggi negeri",
+      "Urutan Daftar Urut Kepangkatan (DUK) paling senior dan masa kerja golongan terlama",
+      "Kualifikasi, kompetensi manajerial-teknis-sosial kultural, integritas, dan rekam jejak kinerja"
     ],
-    "kunci": 0,
-    "pembahasan": "Sistem Merit dalam UU 20/2023 mewajibkan pengisian JPT dilakukan secara terbuka dan kompetitif berdasarkan kesesuaian kualifikasi, kompetensi, dan kinerja secara adil tanpa diskriminasi (A).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Sistem Merit dalam UU 20/2023 mewajibkan pengisian JPT dilakukan secara terbuka dan kompetitif berdasarkan kesesuaian kualifikasi, kompetensi, dan kinerja secara adil tanpa diskriminasi (E).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-52",
@@ -1652,14 +1703,15 @@ window.SKDApp.DATA_SKB_SDMA = [
     "soal": "Dalam standar kompetensi jabatan ASN (PermenPANRB No. 38 Tahun 2017 & UU ASN), seorang Analis SDM Aparatur wajib memenuhi tiga komponen standar kompetensi jabatan, yaitu...",
     "opsi": [
       "Kompetensi Struktural, Kompetensi Senioritas, dan Kompetensi Administratif Daerah",
-      "Kompetensi Teknis, Kompetensi Manajerial, dan Kompetensi Sosial Kultural",
       "Kompetensi Hukum Pidana, Kompetensi Militer, dan Kompetensi Diplomasi Internasional",
       "Kompetensi Akademik, Kompetensi Politik Praktis, dan Kompetensi Finansial",
-      "Kompetensi Kearsipan, Kompetensi Protokoler, dan Kompetensi Pengadaan Barang"
+      "Kompetensi Kearsipan, Kompetensi Protokoler, dan Kompetensi Pengadaan Barang",
+      "Kompetensi Teknis, Kompetensi Manajerial, dan Kompetensi Sosial Kultural"
     ],
-    "kunci": 1,
-    "pembahasan": "Standar Kompetensi Jabatan ASN secara resmi selalu terdiri dari 3 komponen: Teknis, Manajerial, dan Sosial Kultural (B).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Standar Kompetensi Jabatan ASN secara resmi selalu terdiri dari 3 komponen: Teknis, Manajerial, dan Sosial Kultural (E).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-53",
@@ -1668,15 +1720,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Jabatan Manajerial vs Nonmanajerial",
     "soal": "Manakah pernyataan yang PALING TEPAT membedakan antara Jabatan Pimpinan Tinggi (JPT) dan Jabatan Administrator menurut struktur jabatan di UU No. 20 Tahun 2023?",
     "opsi": [
-      "Jabatan Administrator hanya dapat diisi melalui pengangkatan politik tanpa memperhatikan syarat kompetensi manajerial",
-      "JPT bertugas menjalankan tugas teknis fungsional tanpa tanggung jawab pengawasan unit kerja",
-      "Keduanya masuk klaster Jabatan Manajerial, namun JPT memimpin/memotivasi unit strategis lintas instansi (BUP 60 thn), sedangkan Administrator memimpin pelaksanaan seluruh kegiatan pelayanan publik serta administrasi pemerintahan (BUP 58 thn)",
-      "Administrator memiliki Batas Usia Pensiun 62 tahun sedangkan JPT Pratama pensiun pada usia 58 tahun",
-      "JPT termasuk Jabatan Manajerial sedangkan Administrator diklasifikasikan ke dalam Jabatan Nonmanajerial setara Pelaksana"
+      "Keduanya masuk Manajerial dengan Batas Usia Pensiun seragam yaitu 60 tahun setelah berlakunya UU 20/2023",
+      "Jabatan Administrator hanya dapat diisi melalui mekanisme pengangkatan politik tanpa syarat kompetensi",
+      "Keduanya Manajerial, namun JPT memimpin unit strategis (BUP 60 thn) dan Administrator pelaksana layanan (BUP 58 thn)",
+      "JPT termasuk Jabatan Manajerial (BUP 60 thn), sedangkan Administrator masuk Jabatan Nonmanajerial (BUP 58 thn)",
+      "Administrator memimpin kebijakan strategis lintas instansi (BUP 60 thn) sedangkan JPT memimpin seksi teknis"
     ],
     "kunci": 2,
     "pembahasan": "Baik JPT maupun Administrator termasuk Jabatan Manajerial (Pasal 14 & Pasal 55 UU 20/2023), dengan BUP JPT = 60 tahun dan BUP Administrator = 58 tahun (C).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-54",
@@ -1685,15 +1738,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Perlindungan Bantuan Hukum UU 20/2023",
     "soal": "Seorang pejabat pembuat komitmen berstatus ASN digugat secara perdata/tata usaha negara saat melaksanakan tugas pengadaan resmi yang sudah sesuai prosedur peraturan. Berdasarkan hak perlindungan pegawai dalam UU ASN No. 20 Tahun 2023, pemerintah wajib menyediakan perlindungan berupa...",
     "opsi": [
-      "Pembebasan seluruh kewajiban pelaporan pajak dan LHKPN seumur hidup",
-      "Pemindahan otomatis status ke luar negeri selama persidangan berlangsung di pengadilan setempat",
-      "Penggantian jabatan ke jenjang Pimpinan Tinggi Madya segera setelah surat panggilan diterima",
+      "Kenaikan pangkat penghargaan satu tingkat sebagai kompensasi atas risiko tugas kedinasan",
+      "Pengalihan otomatis status ke jabatan fungsional ahli utama sebelum persidangan dimulai",
       "Bantuan hukum dalam perkara yang dihadapi di pengadilan terkait pelaksanaan tugas kedinasannya",
-      "Kekebalan absolut dari seluruh proses penyidikan apabila terbukti menerima gratifikasi pribadi"
+      "Pembebasan dari segala tuntutan administratif maupun pemeriksaan badan pemeriksa selama bertugas",
+      "Cuti besar khusus berbayar penuh hingga putusan pengadilan tingkat kasasi berkekuatan hukum"
     ],
-    "kunci": 3,
-    "pembahasan": "UU ASN mengatur bahwa Pemerintah wajib memberikan perlindungan kepada ASN berupa jaminan kesehatan, JKK, JKM, serta bantuan hukum dalam perkara yang dihadapi di pengadilan terkait pelaksanaan tugasnya (D).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "UU ASN mengatur bahwa Pemerintah wajib memberikan perlindungan kepada ASN berupa jaminan kesehatan, JKK, JKM, serta bantuan hukum dalam perkara yang dihadapi di pengadilan terkait pelaksanaan tugasnya (C).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-55",
@@ -1702,15 +1756,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Perpindahan Wilayah Kerja ASN",
     "soal": "Untuk mendukung pemerataan kualitas birokrasi dan pengisian jabatan secara nasional dalam kerangka NKRI, UU No. 20 Tahun 2023 menegaskan bahwa setiap Pegawai ASN memiliki kewajiban dan kesiapan untuk...",
     "opsi": [
-      "Dibatasi masa kerjanya maksimal dua tahun di satu provinsi sebelum wajib pensiun dini",
-      "Menolak penugasan ke wilayah tertinggal, terdepan, dan terluar (3T) apabila bukan termasuk jabatan pimpinan tinggi",
-      "Hanya bekerja di kabupaten kelahiran masing-masing kecuali mendapat tunjangan khusus sepuluh kali lipat",
-      "Menetapkan sendiri lokasi penempatan kerja setelah masa percobaan satu tahun berakhir",
-      "Bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik Indonesia dan perwakilan RI di luar negeri sesuai kebutuhan organisasi"
+      "Mengajukan penentuan lokasi tugas secara mandiri segera setelah masa percobaan CPNS berakhir",
+      "Dibatasi mutasi lintas daerah maksimal dua kali selama sepuluh tahun masa kerja awalnya",
+      "Bersedia ditempatkan di seluruh wilayah NKRI dan perwakilan RI di luar negeri sesuai kebutuhan",
+      "Memilih penempatan pertama di provinsi asal domisili sesuai KTP saat melamar seleksi CPNS",
+      "Menolak penugasan sementara ke wilayah 3T apabila belum menduduki jabatan administrator/JPT"
     ],
-    "kunci": 4,
-    "pembahasan": "Sebagai perekat dan pemersatu bangsa, setiap Pegawai ASN wajib bersedia ditempatkan di seluruh wilayah NKRI dan perwakilan RI di luar negeri sesuai ketentuan UU 20/2023 (E).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Sebagai perekat dan pemersatu bangsa, setiap Pegawai ASN wajib bersedia ditempatkan di seluruh wilayah NKRI dan perwakilan RI di luar negeri sesuai ketentuan UU 20/2023 (C).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-56",
@@ -1720,14 +1775,15 @@ window.SKDApp.DATA_SKB_SDMA = [
     "soal": "Seorang Analis SDM Aparatur Ahli Muda (koefisien Angka Kredit tahunan = 25) memperoleh predikat evaluasi kinerja tahun 2024 \"Sangat Baik\" dan tahun 2025 \"Butuh Perbaikan\". Berapakah total Angka Kredit yang dikumpulkan dalam dua tahun tersebut?",
     "opsi": [
       "56,25 Angka Kredit",
-      "50,00 Angka Kredit",
       "62,50 Angka Kredit",
-      "43,75 Angka Kredit",
-      "37,50 Angka Kredit"
+      "50,00 Angka Kredit",
+      "37,50 Angka Kredit",
+      "43,75 Angka Kredit"
     ],
     "kunci": 0,
     "pembahasan": "Koefisien Ahli Muda = 25/tahun. Sangat Baik = 150% × 25 = 37,50; Butuh Perbaikan = 75% × 25 = 18,75. Total 2 tahun = 37,50 + 18,75 = 56,25 Angka Kredit (A).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-57",
@@ -1738,13 +1794,14 @@ window.SKDApp.DATA_SKB_SDMA = [
     "opsi": [
       "9,375 Angka Kredit",
       "6,25 Angka Kredit",
-      "18,75 Angka Kredit",
       "12,50 Angka Kredit",
+      "18,75 Angka Kredit",
       "3,125 Angka Kredit"
     ],
     "kunci": 1,
     "pembahasan": "Sesuai PerBKN No. 3 Tahun 2023, konversi periode kurang dari 1 tahun dihitung proporsional: (6/12) × 100% × 12,5 = 0,5 × 12,5 = 6,25 Angka Kredit (B).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-58",
@@ -1753,15 +1810,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pengangkatan Pertama vs Perpindahan Jabfung",
     "soal": "Dalam PermenPANRB No. 1 Tahun 2023 dan PermenPANRB No. 37 Tahun 2020, jalur pengangkatan ke dalam Jabatan Fungsional Analis SDM Aparatur dapat dilakukan melalui empat mekanisme berikut, KECUALI...",
     "opsi": [
-      "Penyesuaian (inpassing) pada saat penetapan kebutuhan organisasi atau perubahan regulasi jabatan",
       "Promosi melalui pola karier yang memenuhi capaian kinerja dan uji kompetensi",
-      "Penunjukan politik langsung tanpa seleksi dan tanpa mempertimbangkan kualifikasi pendidikan maupun uji kompetensi",
+      "Penyesuaian (inpassing) pada saat penetapan kebutuhan organisasi atau perubahan regulasi jabatan",
       "Perpindahan dari jabatan lain (seperti Pelaksana atau Administrator) dengan memenuhi syarat usia, pengalaman, dan lulus uji kompetensi",
+      "Penunjukan politik langsung tanpa seleksi dan tanpa mempertimbangkan kualifikasi pendidikan maupun uji kompetensi",
       "Pengangkatan pertama bagi calon PNS untuk mengisi kebutuhan JF pada jenjang Ahli Pertama"
     ],
-    "kunci": 2,
-    "pembahasan": "Pengangkatan ke dalam Jabatan Fungsional meliputi: Pengangkatan Pertama, Perpindahan dari Jabatan Lain, Penyesuaian (Inpassing), dan Promosi. Penunjukan politik tanpa syarat bertentangan dengan Sistem Merit (C).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Pengangkatan ke dalam Jabatan Fungsional meliputi: Pengangkatan Pertama, Perpindahan dari Jabatan Lain, Penyesuaian (Inpassing), dan Promosi. Penunjukan politik tanpa syarat bertentangan dengan Sistem Merit (D).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-59",
@@ -1770,15 +1828,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Faktor Evaluasi Jabatan (FES)",
     "soal": "Saat melakukan Evaluasi Jabatan menggunakan Factor Evaluation System (FES) di lingkungan pemerintahan, manakah sembilan komponen faktor yang lazim diukur untuk menentukan Nilai Jabatan dan Kelas Jabatan struktural/fungsional?",
     "opsi": [
-      "Kekayaan pribadi pegawai, masa kerja orang tua, jumlah anak tanggungan, lokasi rumah dinas, dan jarak tempuh kantor",
-      "Anggaran perjalanan dinas tahunan, luas ruang kantor kepala dinas, dan jumlah kendaraan operasional unit",
-      "Riwayat organisasi kemahasiswaan, status perkawinan pegawai, dan lama masa cuti bersama tahunan",
-      "Pengetahuan jabatan, pengawasan diterima, pedoman kerja, kompleksitas tugas, ruang lingkup/dampak, hubungan personal, tujuan hubungan, persyaratan fisik, dan lingkungan kerja",
-      "Tingkat kehadiran apel pagi, jumlah sertifikat seminar daring, serta nilai ujian bahasa daerah setempat"
+      "Jumlah bawahan struktural, besaran pagu anggaran unit kerja, luas wilayah layanan, dan jumlah berkas",
+      "Golongan ruang pegawai, masa kerja golongan, ijazah pendidikan formal, jumlah jam diklat, dan nilai SKP",
+      "Pengetahuan jabatan, pengawasan, pedoman, kompleksitas, ruang lingkup/dampak, hubungan, fisik & lingkungan",
+      "Tingkat risiko pelanggaran disiplin, riwayat mutasi jabatan, dan peringkat kotak manajemen talenta",
+      "Kualifikasi pengalaman kerja swasta, nilai hasil CAT SKD/SKB, dan sertifikat kompetensi manajerial"
     ],
-    "kunci": 3,
-    "pembahasan": "Evaluasi Jabatan dengan metode FES (PermenPANRB tentang Pedoman Evaluasi Jabatan) menilai 9 faktor teknis jabatan secara objektif untuk menetapkan Nilai Jabatan serta Kelas Jabatan (Grade 1–17) (D).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Evaluasi Jabatan dengan metode FES (PermenPANRB tentang Pedoman Evaluasi Jabatan) menilai 9 faktor teknis jabatan secara objektif untuk menetapkan Nilai Jabatan serta Kelas Jabatan (Grade 1–17) (C).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-60",
@@ -1787,15 +1846,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pranata vs Analis SDMA",
     "soal": "Selain Jabatan Fungsional Analis SDM Aparatur (Kategori Keahlian), BKN juga membina Jabatan Fungsional Pranata SDM Aparatur. Perbedaan mendasar di antara kedua jabatan fungsional tersebut terletak pada...",
     "opsi": [
-      "Pranata SDMA berpendidikan minimal doktor (S3) sedangkan Analis SDMA lulusan sekolah menengah atas",
-      "Pranata SDMA memiliki kewenangan lebih tinggi untuk menandatangani SK pemberhentian Pejabat Pimpinan Tinggi Pratama",
-      "Analis SDMA hanya bekerja di instansi daerah kabupaten/kota sedangkan Pranata SDMA khusus bertugas di kementerian pusat",
-      "Analis SDMA tidak memakai penilaian konversi angka kredit sedangkan Pranata SDMA memakai sistem DUPAK lama selamanya",
-      "Analis SDMA masuk Kategori Keahlian (S1/D-IV, III/a ke atas) dengan fokus analisis kebijakan/sistem; sedangkan Pranata SDMA masuk Kategori Keterampilan (D-III, II/c ke atas) dengan fokus dukungan teknis operasional administratif SDMA"
+      "Analis SDMA hanya dapat bekerja di instansi pusat, sedangkan Pranata SDMA khusus bertugas di daerah",
+      "Pranata SDMA masuk Kategori Keahlian (S1, III/a); Analis SDMA masuk Kategori Keterampilan (D-III, II/c)",
+      "Analis SDMA dibina langsung KemenPANRB pusat, sedangkan Pranata SDMA dibina oleh Lembaga Administrasi Negara",
+      "Analis SDMA memakai sistem konversi SKP baru, sedangkan Pranata SDMA tetap memakai DUPAK konvensional",
+      "Analis SDMA masuk Kategori Keahlian (min. S1, III/a); Pranata SDMA masuk Kategori Keterampilan (D-III, II/c)"
     ],
     "kunci": 4,
     "pembahasan": "PermenPANRB 37/2020 (Analis SDMA) mengatur JF Kategori Keahlian berfokus analitis/konseptual, sedangkan PermenPANRB 38/2020 (Pranata SDMA) mengatur JF Kategori Keterampilan berfokus teknis administratif kepegawaian (E).",
-    "paket": "paket1"
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-61",
@@ -1804,15 +1864,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR Hitungan ABK × Manajemen Kebutuhan",
     "soal": "Suatu unit pelayanan kepegawaian memproses layanan kenaikan pangkat rata-rata 3.000 berkas per tahun. Setiap berkas membutuhkan waktu kerja efektif rata-rata 45 menit (0,75 jam). Jika jam kerja efektif 1 ASN dalam setahun ditetapkan 1.250 jam, berapakah kebutuhan minimal pegawai pada tugas tersebut?",
     "opsi": [
-      "2 orang pegawai (hasil hitung 1,80 dibulatkan ke atas sesuai kebutuhan beban layanan penuh)",
-      "1 orang pegawai karena angka di bawah 2 selalu dihilangkan tanpa sisa beban kerja",
-      "3 orang pegawai untuk mengantisipasi lonjakan cuti bersama setiap bulan",
-      "4 orang pegawai sesuai standar minimal satu subbagian kepegawaian daerah",
-      "5 orang pegawai agar setiap seribu berkas ditangani dua verifikator"
+      "2 orang pegawai (hasil perhitungan 1,80 dibulatkan ke atas sesuai kebutuhan layanan penuh)",
+      "1 orang pegawai (hasil perhitungan 1,80 dibulatkan ke bawah apabila sisa kurang dari 2,00)",
+      "4 orang pegawai (pembulatan kelipatan genap standar layanan kepegawaian daerah)",
+      "1,5 orang pegawai karena sisa beban kerja 0,80 jam dikonversi menjadi kerja paruh waktu",
+      "3 orang pegawai (ditambah 1 pegawai cadangan wajib sesuai rumus ABK PermenPANRB 1/2020)"
     ],
     "kunci": 0,
     "pembahasan": "Total beban kerja = 3.000 × 0,75 jam = 2.250 jam/tahun. Kebutuhan pegawai = 2.250 ÷ 1.250 = 1,80 orang. Karena beban kerja melampaui kapasitas 1 orang (selisih > 0,50), kebutuhan riil dibulatkan menjadi 2 orang pegawai (A).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-62",
@@ -1821,15 +1882,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Peta Jabatan",
     "soal": "Dalam dokumen perencanaan SDM aparatur, instrumen visual yang menggambarkan susunan seluruh nama dan tingkat jabatan struktural, fungsional, serta pelaksana yang tergambar secara vertikal maupun horizontal sesuai struktur organisasi disebut...",
     "opsi": [
-      "Berita Acara Pemeriksaan (BAP)",
-      "Peta Jabatan",
       "Sasaran Kinerja Pegawai (SKP)",
-      "Daftar Urut Kepangkatan (DUK)",
-      "Surat Keterangan Penghentian Pembayaran (SKPP)"
+      "Surat Keterangan Penghentian Pembayaran (SKPP)",
+      "Peta Jabatan",
+      "Berita Acara Pemeriksaan (BAP)",
+      "Daftar Urut Kepangkatan (DUK)"
     ],
-    "kunci": 1,
-    "pembahasan": "Peta Jabatan adalah susunan nama dan tingkat jabatan struktural serta fungsional/pelaksana yang tergambar dalam struktur unit organisasi, lengkap dengan jumlah bezetting (isi) dan kekosongannya (B).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Peta Jabatan adalah susunan nama dan tingkat jabatan struktural serta fungsional/pelaksana yang tergambar dalam struktur unit organisasi, lengkap dengan jumlah bezetting (isi) dan kekosongannya (C).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-63",
@@ -1838,15 +1900,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Usia Pelamar CPNS Pengecualian 40 Tahun",
     "soal": "Menurut PP No. 11 Tahun 2017 tentang Manajemen PNS, batas usia pelamar CPNS secara umum paling rendah 18 tahun dan paling tinggi 35 tahun. Namun batas usia dapat dikecualikan hingga paling tinggi 40 (empat puluh) tahun bagi pelamar pada jabatan tertentu di bawah ini, KECUALI...",
     "opsi": [
+      "Dokter Pendidik Klinis pada rumah sakit pendidikan milik instansi pemerintah",
+      "Analis SDM Aparatur Ahli Pertama dan Pengadministrasi Perkantoran jalur umum",
       "Dosen, Peneliti, dan Perekayasa dengan kualifikasi pendidikan strata tiga (Doktor/S3)",
-      "Jabatan-jabatan strategis keahlian tinggi tertentu yang ditetapkan khusus oleh Presiden melalui Keputusan Presiden",
-      "Staf Pengadministrasi Perkantoran dan Analis SDM Aparatur Ahli Pertama jalur umum",
-      "Dokter Pendidik Klinis",
-      "Dokter dan Dokter Gigi dengan kualifikasi pendidikan dokter spesialis dan dokter gigi spesialis"
+      "Dokter dan Dokter Gigi dengan kualifikasi pendidikan dokter spesialis/subspesialis",
+      "Jabatan tertentu dengan keahlian khusus yang ditetapkan melalui Keputusan Presiden"
     ],
-    "kunci": 2,
-    "pembahasan": "Pasal 23 PP 11/2017 & Keppres terkait mengecualikan batas usia hingga 40 tahun khusus bagi Dokter/Dokter Gigi Spesialis, Dokter Pendidik Klinis, serta Dosen/Peneliti/Perekayasa berkualifikasi S3 — tidak berlaku untuk Analis SDMA Ahli Pertama maupun Pelaksana umum (C).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Pasal 23 PP 11/2017 & Keppres terkait mengecualikan batas usia hingga 40 tahun khusus bagi Dokter/Dokter Gigi Spesialis, Dokter Pendidik Klinis, serta Dosen/Peneliti/Perekayasa berkualifikasi S3 — tidak berlaku untuk Analis SDMA Ahli Pertama maupun Pelaksana umum (B).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-64",
@@ -1855,15 +1918,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pengguguran Kelulusan & Daftar Tunggu Pengadaan",
     "soal": "Apabila seorang peserta seleksi CPNS yang telah dinyatakan lulus tahap akhir mengundurkan diri sebelum penetapan Nomor Induk Pegawai (NIP), maka berdasarkan regulasi pengadaan ASN (PermenPANRB 18/2026 & 6/2024), Pejabat Pembina Kepegawaian (PPK) dapat...",
     "opsi": [
-      "Menunjuk langsung kerabat dari peserta yang mengundurkan diri tanpa mengikuti pemeringkatan nilai",
-      "Menunda seluruh pengangkatan peserta lain di instansi tersebut selama dua tahun anggaran penuh",
-      "Membatalkan nilai SKD seluruh peserta pada kelompok jabatan fungsional yang sama",
-      "Mengusulkan penggantian dari peserta pada peringkat terbaik berikutnya sesuai syarat formasi dan persetujuan Panselnas/BKN",
-      "Mengalihkan kursi formasi tersebut secara otomatis kepada tenaga non-ASN di ruangan tanpa tes ulang"
+      "Membatalkan seluruh hasil kelulusan peserta lain pada rumpun jabatan fungsional yang sama",
+      "Menghapus formasi lowong tersebut secara permanen hingga lima tahun penetapan kebutuhan berikutnya",
+      "Mengusulkan penggantian dari peserta peringkat terbaik berikutnya sesuai syarat formasi ke BKN",
+      "Menunjuk langsung tenaga non-ASN pada unit kerja terkait tanpa memperhitungkan peringkat CAT",
+      "Menggeser otomatis peserta yang tidak lolos ambang batas SKD dari instansi lain di provinsinya"
     ],
-    "kunci": 3,
-    "pembahasan": "Jika peserta lulus akhir mengundurkan diri atau tidak memenuhi syarat pemberkasan NIP, PPK dapat mengusulkan peserta urutan peringkat terbaik berikutnya pada kebutuhan jabatan yang sama sesuai ketentuan Panselnas/BKN (D).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Jika peserta lulus akhir mengundurkan diri atau tidak memenuhi syarat pemberkasan NIP, PPK dapat mengusulkan peserta urutan peringkat terbaik berikutnya pada kebutuhan jabatan yang sama sesuai ketentuan Panselnas/BKN (C).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-65",
@@ -1872,15 +1936,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pola Karier & Uji Kompetensi",
     "soal": "Manfaat utama penyusunan Pola Karier Instansional oleh Analis SDM Aparatur bagi pegawai dan organisasi adalah...",
     "opsi": [
-      "Menggantikan seluruh fungsi penilaian SKP tahunan oleh atasan langsung di instansi",
-      "Menghapus seluruh syarat uji kompetensi ketika berpindah dari jabatan pelaksana ke jabatan fungsional keahlian",
-      "Menjamin setiap pegawai pasti menjadi kepala dinas secara otomatis berdasar tahun kelulusan sarjana",
-      "Membatasi agar pegawai tidak pernah bisa dimutasi ke unit kerja lain sampai memasuki usia pensiun",
-      "Memberikan kejelasan alur perpindahan antarjabatan (horizontal, vertikal, maupun diagonal) yang selaras antara kebutuhan organisasi dan rencana pengembangan kompetensi individu"
+      "Membatasi perpindahan pegawai agar tetap bekerja pada satu unit organisasi hingga usia pensiun",
+      "Memberi kejelasan jalur mutasi horizontal, vertikal, dan diagonal selaras kompetensi serta kebutuhan unit",
+      "Menghapus kewajiban mengikuti Uji Kompetensi saat pejabat fungsional akan naik ke jenjang lebih tinggi",
+      "Menggantikan peran dokumen Analisis Beban Kerja dan Peta Jabatan dalam pengajuan e-Formasi",
+      "Menjamin seluruh PNS naik pangkat otomatis setiap dua tahun tanpa memperhitungkan predikat SKP"
     ],
-    "kunci": 4,
-    "pembahasan": "Pola Karier PNS adalah pola dasar urutan penempatan dan/atau perpindahan PNS dalam berbagai posisi jabatan secara horizontal, vertikal, atau diagonal berdasarkan kesesuaian potensi, kompetensi, kinerja, dan kebutuhan organisasi (E).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Pola Karier PNS adalah pola dasar urutan penempatan dan/atau perpindahan PNS dalam berbagai posisi jabatan secara horizontal, vertikal, atau diagonal berdasarkan kesesuaian potensi, kompetensi, kinerja, dan kebutuhan organisasi (B).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-66",
@@ -1889,15 +1954,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pengembangan Kompetensi 20% Coaching/Mentoring",
     "soal": "Dalam kerangka pembelajaran terintegrasi (ASN Corporate University 70:20:10), bentuk kegiatan pengembangan kompetensi yang termasuk dalam klaster porsi 20% (pembelajaran sosial) adalah...",
     "opsi": [
-      "Coaching (pembimbingan pencapaian target kerja) dan Mentoring (pendampingan transfer pengalaman oleh senior/ahli) serta komunitas belajar",
-      "Mengikuti seminar tatap muka di hotel selama dua hari penuh",
-      "Kuliah formal program pascasarjana di perguruan tinggi negeri",
-      "Membaca modul peraturan kepegawaian secara individu di ruang arsip",
-      "Pelaksanaan rotasi penugasan penuh waktu sebagai pelaksana tugas kepala seksi"
+      "Coaching, mentoring, dan keterlibatan aktif dalam komunitas belajar (Community of Practice)",
+      "Menempuh pendidikan formal pascasarjana melalui jalur tugas belajar dengan pembebasan jabatan",
+      "Membaca modul regulasi kepegawaian dan mengikuti kursus mandiri daring (e-learning) secara pasif",
+      "Mengikuti seminar klasikal tatap muka dan lokakarya terstruktur di lembaga diklat resmi",
+      "Pelaksanaan rotasi tugas dan penugasan penuh sebagai pelaksana harian (Plh.) di unit kerja baru"
     ],
     "kunci": 0,
     "pembahasan": "Dalam skema 70:20:10 ASN CorpU: 70% experiential learning (rotasi, penugasan kerja nyata), 20% social learning (coaching, mentoring, komunitas belajar/CoP), dan 10% structured/klasikal (diklat/kursus/seminar) (A).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-67",
@@ -1906,15 +1972,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Mutasi Lintas Instansi & Persetujuan Teknis BKN",
     "soal": "Seorang PNS yang telah memenuhi masa pengabdian mengajukan permohonan mutasi pindah antar-Pemerintah Kabupaten/Kota dalam satu provinsi. Selain surat usul masuk dari instansi penerima dan surat melepas dari PPK instansi asal, dokumen pengesahan penting dari BKN sebelum SK mutasi terbit adalah...",
     "opsi": [
-      "Sertifikat bebas utang dari seluruh lembaga perbankan swasta nasional",
-      "Pertimbangan Teknis (Pertek) mutasi dari Kepala BKN / Kepala Kantor Regional BKN",
       "Persetujuan pemungutan suara rekan satu unit kerja melalui rapat pleno kantor",
+      "Sertifikat bebas utang dari seluruh lembaga perbankan swasta nasional",
+      "Berita Acara Pemeriksaan pelanggaran disiplin tingkat berat oleh inspektorat",
       "Rekomendasi tertulis dari Dewan Perwakilan Rakyat Daerah provinsi setempat",
-      "Berita Acara Pemeriksaan pelanggaran disiplin tingkat berat oleh inspektorat"
+      "Pertimbangan Teknis (Pertek) mutasi dari Kepala BKN / Kepala Kantor Regional BKN"
     ],
-    "kunci": 1,
-    "pembahasan": "Mutasi PNS antardaerah/antarinstansi wajib memenuhi syarat persetujuan PPK asal & tujuan serta memperoleh Pertimbangan Teknis (Pertek) dari Kepala BKN/Kanreg BKN sesuai ketentuan PerBKN tentang Tata Cara Pelaksanaan Mutasi (B).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Mutasi PNS antardaerah/antarinstansi wajib memenuhi syarat persetujuan PPK asal & tujuan serta memperoleh Pertimbangan Teknis (Pertek) dari Kepala BKN/Kanreg BKN sesuai ketentuan PerBKN tentang Tata Cara Pelaksanaan Mutasi (E).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-68",
@@ -1923,15 +1990,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Penugasan Khusus ASN",
     "soal": "Ketika seorang PNS Ahli Madya di kementerian pusat ditugaskan sementara untuk melaksanakan tugas jabatan khusus di luar instansi induknya (misalnya pada komisi negara independen atau proyek prioritas lintas kementerian) dalam jangka waktu tertentu tanpa memutus status kepegawaiannya, mekanisme kepegawaian ini disebut...",
     "opsi": [
+      "Pemberhentian Dengan Hormat atas permintaan sendiri sebelum usia pensiun",
+      "Cuti di Luar Tanggungan Negara selama masa proyek prioritas berlangsung",
       "Pembebasan sementara akibat penjatuhan hukuman disiplin berat",
       "Mutasi permanen dengan menghapus seluruh riwayat kepangkatan lama",
-      "Penugasan ASN (Penugasan PNS pada instansi lain/di luar instansi induk)",
-      "Cuti di Luar Tanggungan Negara selama masa proyek prioritas berlangsung",
-      "Pemberhentian Dengan Hormat atas permintaan sendiri sebelum usia pensiun"
+      "Penugasan ASN (Penugasan PNS pada instansi lain/di luar instansi induk)"
     ],
-    "kunci": 2,
-    "pembahasan": "Penugasan adalah penempatan PNS untuk melaksanakan tugas jabatan tertentu pada instansi induknya maupun di luar instansi induk (instansi pemerintah lain/nonpemerintah) dalam jangka waktu tertentu sesuai PP 11/2017 (C).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Penugasan adalah penempatan PNS untuk melaksanakan tugas jabatan tertentu pada instansi induknya maupun di luar instansi induk (instansi pemerintah lain/nonpemerintah) dalam jangka waktu tertentu sesuai PP 11/2017 (E).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-69",
@@ -1940,15 +2008,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Jabatan Pelaksana & Klasifikasi Pendidikan",
     "soal": "Dalam penyusunan Anjab bagi Jabatan Pelaksana yang tidak menjalankan tugas fungsional keahlian maupun manajerial, penetapan kelas jabatan dan nomenklatur Jabatan Pelaksana saat ini mengacu pada PermenPANRB No. 45 Tahun 2022 yang menyederhanakan ribuan nomenklatur menjadi tiga klasifikasi besar, yaitu...",
     "opsi": [
-      "Analis Madya, Direktur Eksekutif, dan Koordinator Wilayah Khusus",
-      "Auditor Utama, Penyidik Pegawai Negeri Sipil, dan Jaksa Fungsional",
-      "Tenaga Honorer Harian, Pekerja Kontrak Paruh Waktu, dan Relawan Daerah",
-      "Klerek (pelayanan administratif/surat-menyurat), Operator (pengoperasian teknis alat/sistem/pengawasan lapangan), dan Teknisi (pemeliharaan/perbaikan teknis spesifik)",
-      "Kepala Seksi, Kepala Bidang, dan Sekretaris Daerah Kabupaten"
+      "Pegawai Kontrak Paruh Waktu, Tenaga Pendukung Harian, dan Staf Administrasi Khusus",
+      "Analis Muda, Koordinator Teknis, dan Pengawas Operasional Pelaksana Lapangan",
+      "Administratur Muda, Pranata Kearsipan, dan Tenaga Operasional Fungsional Terampil",
+      "Klerek (administratif), Operator (pengoperasian alat/sistem), dan Teknisi (pemeliharaan teknis)",
+      "Pemula, Terampil, Mahir, dan Penyelia sesuai jenjang Jabatan Fungsional Keterampilan"
     ],
     "kunci": 3,
     "pembahasan": "PermenPANRB No. 45 Tahun 2022 menyederhanakan nomenklatur Jabatan Pelaksana ASN ke dalam 3 klasifikasi utama: Klerek, Operator, dan Teknisi agar organisasi birokrasi lebih lincah (D).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-70",
@@ -1957,15 +2026,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Seleksi Kompetensi PPPK (PP 49/2018)",
     "soal": "Mengacu PP No. 49 Tahun 2018 dan peraturan pengadaan PPPK, tahapan seleksi kompetensi bagi pelamar PPPK terdiri atas empat komponen ujian terpadu, yaitu...",
     "opsi": [
+      "Seleksi Kompetensi Teknis, Kompetensi Manajerial, Kompetensi Sosial Kultural, dan Wawancara",
+      "Seleksi Administrasi, Uji Publik Masyarakat, Pemeriksaan BPK, dan Fit and Proper Test DPRD",
       "Tes Menggambar Matriks, Tes Mengetik Cepat, serta Evaluasi Dupak Tahunan",
       "Ujian Bahasa Asing, Tes Fisik Kesamaptaan, Tes Potensi Akademik, dan Tugas Belajar",
-      "Tes Wawasan Kebangsaan, Tes Intelegensia Umum, Tes Karakteristik Pribadi, dan Latsar",
-      "Seleksi Administrasi, Uji Publik Masyarakat, Pemeriksaan BPK, dan Fit and Proper Test DPRD",
-      "Seleksi Kompetensi Teknis, Kompetensi Manajerial, Kompetensi Sosial Kultural, dan Wawancara"
+      "Tes Wawasan Kebangsaan, Tes Intelegensia Umum, Tes Karakteristik Pribadi, dan Latsar"
     ],
-    "kunci": 4,
-    "pembahasan": "Berbeda dari CPNS (SKD+SKB), seleksi kompetensi PPPK terdiri dari Kompetensi Teknis, Kompetensi Manajerial, Kompetensi Sosial Kultural, dan Wawancara berbasis komputer (E).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Berbeda dari CPNS (SKD+SKB), seleksi kompetensi PPPK terdiri dari Kompetensi Teknis, Kompetensi Manajerial, Kompetensi Sosial Kultural, dan Wawancara berbasis komputer (A).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-71",
@@ -1974,15 +2044,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Kurva Pola Distribusi Kinerja PermenPANRB 6/2022",
     "soal": "Suatu unit organisasi memperoleh predikat Capaian Kinerja Organisasi \"Istimewa\" pada akhir tahun anggaran. Mengacu aturan pola distribusi predikat kinerja pegawai dalam PermenPANRB No. 6 Tahun 2022, implikasi paling tepat terhadap penilaian pegawainya adalah...",
     "opsi": [
-      "Proporsi pegawai yang berpeluang memperoleh predikat \"Sangat Baik\" paling besar dibandingkan kategori capaian organisasi lain, tetapi tetap dapat memetakan pegawai berkontribusi rendah pada predikat lebih rendah secara objektif",
-      "Seluruh pegawai tanpa kecuali wajib diberikan predikat Sangat Baik meskipun ada yang melanggar disiplin berat",
-      "Pimpinan dilarang memberikan predikat Sangat Baik agar anggaran tunjangan kinerja dapat dihemat",
-      "Pegawai berkinerja Baik otomatis diturunkan menjadi Butuh Perbaikan untuk menyeimbangkan kurva",
-      "Capaian kinerja organisasi tidak memiliki pengaruh apa pun terhadap distribusi predikat pegawai"
+      "Pegawai berpredikat Butuh Perbaikan dinaikkan otomatis menjadi Baik karena unitnya Istimewa",
+      "Kuota predikat Sangat Baik paling besar, namun individu berkinerja rendah tetap dinilai objektif",
+      "Capaian kinerja organisasi hanya memengaruhi tunjangan JPT dan tidak berdampak ke kurva pegawai",
+      "Seluruh pegawai pada unit tersebut otomatis mendapat predikat Sangat Baik tanpa pengecualian",
+      "Pimpinan wajib menyamakan persentase predikat Baik dan Sangat Baik agar kurva merata 50:50"
     ],
-    "kunci": 0,
-    "pembahasan": "PermenPANRB 6/2022 mengatur bahwa pola distribusi predikat mengikuti capaian organisasi (unit berpredikat Istimewa memiliki porsi maksimal Sangat Baik paling besar, namun penetapan tiap individu tetap mengacu bukti kinerja/perilaku masing-masing) (A).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "PermenPANRB 6/2022 mengatur bahwa pola distribusi predikat mengikuti capaian organisasi (unit berpredikat Istimewa memiliki porsi maksimal Sangat Baik paling besar, namun penetapan tiap individu tetap mengacu bukti kinerja/perilaku masing-masing) (B).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-72",
@@ -1991,15 +2062,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Dialog Kinerja & Klarifikasi Ekspektasi",
     "soal": "Pada awal tahun anggaran, Pejabat Penilai Kinerja (atasan) bersama pegawai mendiskusikan rencana kerja unit, peran strategis pegawai dalam mendukung target atasan, sumber daya yang dibutuhkan, serta perilaku BerAKHLAK yang diharapkan. Tahap pertama dalam PermenPANRB No. 6 Tahun 2022 ini disebut...",
     "opsi": [
-      "Pemberian sanksi administratif atas ketidaktercapaian target",
-      "Perencanaan Kinerja (penetapan dan klarifikasi ekspektasi melalui dialog kinerja)",
-      "Pengarsipan laporan pertanggungjawaban keuangan unit",
-      "Evaluasi Kinerja Periodik siklus pendek akhir triwulan",
-      "Penetapan konversi Angka Kredit tanpa dialog penyelarasan"
+      "Perencanaan Kinerja (klarifikasi ekspektasi melalui dialog kinerja awal tahun)",
+      "Penetapan Pola Distribusi Kinerja Organisasi berdasarkan indeks evaluasi kinerja unit",
+      "Evaluasi Kinerja Periodik (pengukuran capaian target pada siklus bulanan/triwulanan)",
+      "Pelaksanaan, Pemantauan, dan Pembinaan Kinerja (melalui ongoing feedback rutin)",
+      "Tindak Lanjut Kinerja (pemberian penghargaan serta penetapan angka kredit tahunan)"
     ],
-    "kunci": 1,
-    "pembahasan": "Tahap pertama siklus pengelolaan kinerja PermenPANRB 6/2022 adalah Perencanaan Kinerja berupa penetapan dan klarifikasi ekspektasi melalui dialog kinerja antara pimpinan dan pegawai (B).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Tahap pertama siklus pengelolaan kinerja PermenPANRB 6/2022 adalah Perencanaan Kinerja berupa penetapan dan klarifikasi ekspektasi melalui dialog kinerja antara pimpinan dan pegawai (A).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-73",
@@ -2008,15 +2080,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Akumulasi Cuti Tahunan (PP 11/2017 jo. PP 17/2020)",
     "soal": "Seorang PNS memiliki sisa hak Cuti Tahunan sebanyak 6 hari kerja pada tahun 2024 karena tidak diambil, dan kembali tidak menggunakan sebagian cutinya di tahun 2025 dengan sisa 6 hari kerja (bukan karena penangguhan PPK). Pada tahun 2026, berapakah maksimal hak Cuti Tahunan yang masih dapat diakumulasikan dan digunakan?",
     "opsi": [
-      "Otomatis dikonversi menjadi tambahan gaji bulan ke-13 pada akhir tahun berjalan",
-      "Hanya dapat digabungkan dengan Cuti Besar menjadi maksimal 15 hari kerja",
-      "Maksimal 24 hari kerja (12 hari jatah tahun berjalan + paling banyak 6 hari sisa tahun lalu + 6 hari sisa dua tahun sebelumnya apabila masih memenuhi ketentuan akumulasi sisa)",
-      "Akumulasi tidak terbatas hingga mencapai 60 hari kerja sekaligus dalam satu tahun anggaran",
-      "Hangus total seluruhnya setiap tanggal 31 Desember sehingga pada tahun berjalan selalu tepat 12 hari saja"
+      "Maksimal 36 hari kerja (3 × 12 hari) asalkan memperoleh persetujuan tertulis atasan langsung",
+      "Maksimal 24 hari kerja (12 hari tahun berjalan + sisa akumulasi maksimal sesuai ketentuan PP 11/2017)",
+      "Maksimal 12 hari kerja karena seluruh sisa cuti tahun lalu selalu hangus per 31 Desember",
+      "Maksimal 30 hari kerja karena seluruh sisa dua tahun digabungkan utuh tanpa batas maksimal",
+      "Maksimal 18 hari kerja (12 hari tahun berjalan + paling banyak 6 hari sisa tahun lalu saja)"
     ],
-    "kunci": 2,
-    "pembahasan": "Sesuai PP 11/2017 jo. PerBKN tentang Tata Cara Pemberian Cuti PNS, sisa cuti tahunan yang tidak digunakan pada tahun bersangkutan dapat digunakan pada tahun berikutnya paling banyak 6 hari (maks total 18 hari jika 1 tahun lalu, atau hingga 24 hari kerja jika sisa tahun-tahun sebelumnya terpenuhi/ditangguhkan dinas) (C).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Sesuai PP 11/2017 jo. PerBKN tentang Tata Cara Pemberian Cuti PNS, sisa cuti tahunan yang tidak digunakan pada tahun bersangkutan dapat digunakan pada tahun berikutnya paling banyak 6 hari (maks total 18 hari jika 1 tahun lalu, atau hingga 24 hari kerja jika sisa tahun-tahun sebelumnya terpenuhi/ditangguhkan dinas) (B).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-74",
@@ -2025,15 +2098,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Cuti Karena Alasan Penting (Laki-laki Istri Melahirkan)",
     "soal": "Seorang PNS laki-laki mendampingi istrinya yang menjalani persalinan operasi caesar di rumah sakit selama 7 hari kerja. Jenis cuti yang paling tepat diajukan oleh PNS laki-laki tersebut menurut PP No. 11 Tahun 2017 jo. PP No. 17 Tahun 2020 adalah...",
     "opsi": [
-      "Cuti Melahirkan selama 3 bulan penuh sama seperti hak PNS perempuan",
-      "Cuti Sakit karena yang bersangkutan menemani pasien di rumah sakit",
-      "Tidak berhak atas cuti apa pun selain memotong seluruh jatah cuti tahunan dua tahun ke depan",
-      "Cuti Karena Alasan Penting dengan melampirkan surat keterangan rawat inap dari unit pelayanan kesehatan",
-      "Cuti di Luar Tanggungan Negara (CLTN) tanpa menerima gaji selama sebulan penuh"
+      "Cuti Sakit karena pegawai bersangkutan mendampingi keluarga inti selama tindakan operasi",
+      "Cuti Melahirkan bagi pegawai pria selama paling lama satu bulan kalender penuh",
+      "Cuti Besar dengan syarat telah bekerja minimal dua tahun dan menggugurkan cuti tahunan",
+      "Cuti Karena Alasan Penting dengan melampirkan surat keterangan rawat inap dari rumah sakit",
+      "Cuti di Luar Tanggungan Negara (CLTN) sementara selama tujuh hari tanpa menerima tunjangan"
     ],
     "kunci": 3,
     "pembahasan": "Berdasarkan ketentuan teknis PP 11/2017 dan PerBKN Cuti PNS, PNS laki-laki yang istrinya melahirkan/operasi caesar berhak mengajukan Cuti Karena Alasan Penting dengan melampirkan surat keterangan rawat inap (D).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-75",
@@ -2042,15 +2116,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pemberhentian Dengan Hormat atas Permintaan Sendiri",
     "soal": "Seorang PNS yang telah mencapai usia 50 tahun dengan masa kerja pensiun 20 tahun mengajukan permohonan Pemberhentian Dengan Hormat Atas Permintaan Sendiri (pensiun dini / APS). Berdasarkan ketentuan jaminan pensiun PNS (UU 11/1969 jo. PP 11/2017), apakah hak pensiun pegawai tersebut masih dapat diberikan apabila usulannya disetujui PPK?",
     "opsi": [
-      "Pensiun dini hanya berlaku bagi CPNS pada masa percobaan tahun pertama",
-      "Langsung diberhentikan tidak dengan hormat karena dianggap menolak pengabdian kepada negara",
-      "Tidak berhak atas pensiun sama sekali hingga seluruh pegawai wajib menunggu usia tepat 58 tahun",
-      "Hak pensiun baru dibayarkan apabila pegawai tersebut melunasi seluruh gaji pokok selama 20 tahun terakhir",
-      "Ya, memenuhi syarat memperoleh hak pensiun (skema pensiun dini \"50-20\") apabila usul pemberhentian dengan hormat atas permintaan sendiri disetujui PPK dan tidak sedang menjalani pemeriksaan disiplin berat/pidana"
+      "Ya, namun pembayaran pensiun baru dimulai tujuh tahun kemudian setelah memasuki usia 57 tahun",
+      "Ya, berhak pensiun otomatis tanpa perlu persetujuan PPK karena telah bekerja genap 20 tahun",
+      "Ya, berhak menerima pensiun (skema \"50-20\") bila disetujui PPK dan bebas kasus berat/pidana",
+      "Tidak, pensiun atas permintaan sendiri baru berhak menerima dana pensiun pada usia minimal 58 tahun",
+      "Tidak, pengajuan pensiun sebelum BUP selalu berujung Pemberhentian Tidak Dengan Hormat (PTDH)"
     ],
-    "kunci": 4,
-    "pembahasan": "Sesuai regulasi pensiun PNS (UU 11/1969 jo. PP 11/2017), PNS yang diberhentikan dengan hormat atas permintaan sendiri yang telah mencapai usia sekurang-kurangnya 50 tahun dan masa kerja paling sedikit 20 tahun (\"50-20\") berhak atas jaminan pensiun (E).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Sesuai regulasi pensiun PNS (UU 11/1969 jo. PP 11/2017), PNS yang diberhentikan dengan hormat atas permintaan sendiri yang telah mencapai usia sekurang-kurangnya 50 tahun dan masa kerja paling sedikit 20 tahun (\"50-20\") berhak atas jaminan pensiun (C).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-76",
@@ -2059,15 +2134,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Klasifikasi Kewajiban vs Larangan PP 94/2021",
     "soal": "Dalam PP No. 94 Tahun 2021 tentang Disiplin PNS, aturan perilaku pegawai dipisahkan secara tegas menjadi Kewajiban (Pasal 3–4) dan Larangan (Pasal 5). Manakah di antara tindakan berikut yang termasuk dalam LARANGAN PNS di Pasal 5 PP 94/2021?",
     "opsi": [
-      "Menyalahgunakan wewenang serta menerima hadiah yang berhubungan dengan jabatan dan/atau pekerjaan",
-      "Melaksanakan kebijakan yang ditetapkan oleh pejabat pemerintah yang berwenang",
-      "Menaati ketentuan jam kerja dan masuk kerja secara tertib setiap hari",
-      "Melaporkan dengan segera kepada atasannya apabila mengetahui ada hal yang membahayakan keamanan negara",
-      "Menunjukkan integritas dan keteladanan dalam sikap, perilaku, ucapan, dan tindakan"
+      "Melaporkan secara berkala harta kekayaan penyelenggara negara (LHKPN) sesuai ketentuan",
+      "Melaksanakan kebijakan resmi yang ditetapkan oleh pejabat pemerintah yang berwenang",
+      "Menaati ketentuan jam kerja serta masuk kerja dan pulang sesuai jadwal kerja instansi",
+      "Melaporkan dengan segera kepada atasan bila mengetahui bahaya terhadap keamanan negara",
+      "Menyalahgunakan wewenang serta menerima hadiah yang berhubungan dengan jabatan/pekerjaan"
     ],
-    "kunci": 0,
-    "pembahasan": "Pasal 5 PP 94/2021 memuat daftar Larangan PNS, di antaranya menyalahgunakan wewenang, menjadi perantara mendapatkan keuntungan, memiliki/bekerja untuk perusahaan lain tanpa izin, dan menerima hadiah terkait jabatan/pekerjaan. Pilihan lain adalah Kewajiban (Pasal 3–4) (A).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Pasal 5 PP 94/2021 memuat daftar Larangan PNS, di antaranya menyalahgunakan wewenang, menjadi perantara mendapatkan keuntungan, memiliki/bekerja untuk perusahaan lain tanpa izin, dan menerima hadiah terkait jabatan/pekerjaan. Pilihan lain adalah Kewajiban (Pasal 3–4) (E).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-77",
@@ -2076,15 +2152,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Bolos 3 Hari Kerja (Pasal 9 PP 94/2021)",
     "soal": "Seorang staf PNS tidak masuk kerja tanpa alasan yang sah secara kumulatif sebanyak 3 (tiga) hari kerja dalam 1 tahun. Berdasarkan Pasal 9 PP No. 94 Tahun 2021, jenis hukuman disiplin yang dijatuhkan atasan langsung adalah...",
     "opsi": [
-      "Hukuman Disiplin Ringan berupa Pernyataan Tidak Puas Secara Tertulis",
       "Hukuman Disiplin Ringan berupa Teguran Lisan",
+      "Hukuman Disiplin Sedang berupa Pemotongan Tukin 25% selama 6 bulan",
       "Belum dapat dijatuhi hukuman disiplin apa pun karena batas minimal pelanggaran adalah 5 hari",
-      "Hukuman Disiplin Ringan berupa Teguran Tertulis",
-      "Hukuman Disiplin Sedang berupa Pemotongan Tukin 25% selama 6 bulan"
+      "Hukuman Disiplin Ringan berupa Pernyataan Tidak Puas Secara Tertulis",
+      "Hukuman Disiplin Ringan berupa Teguran Tertulis"
     ],
-    "kunci": 1,
-    "pembahasan": "Pasal 9 huruf a PP No. 94 Tahun 2021 menetapkan bahwa PNS yang tidak masuk kerja tanpa alasan sah secara kumulatif 3 hari kerja dalam 1 tahun dijatuhi Hukuman Disiplin Ringan berupa Teguran Lisan (B).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Pasal 9 huruf a PP No. 94 Tahun 2021 menetapkan bahwa PNS yang tidak masuk kerja tanpa alasan sah secara kumulatif 3 hari kerja dalam 1 tahun dijatuhi Hukuman Disiplin Ringan berupa Teguran Lisan (A).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-78",
@@ -2095,13 +2172,14 @@ window.SKDApp.DATA_SKB_SDMA = [
     "opsi": [
       "Hukuman Disiplin Berat berupa penurunan jabatan setingkat lebih rendah selama 12 bulan",
       "Hukuman Disiplin Ringan berupa pernyataan tidak puas secara tertulis",
-      "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 12 bulan",
+      "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 9 bulan",
       "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 6 bulan",
-      "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 9 bulan"
+      "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 12 bulan"
     ],
-    "kunci": 2,
-    "pembahasan": "Rentang Pasal 10 PP 94/2021 untuk pemotongan Tukin 25%: 11–13 hari = 6 bulan; 14–16 hari = 9 bulan; 17–20 hari = 12 bulan. Untuk 18 hari kerja kumulatif, sanksinya adalah pemotongan Tukin 25% selama 12 bulan (C).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Rentang Pasal 10 PP 94/2021 untuk pemotongan Tukin 25%: 11–13 hari = 6 bulan; 14–16 hari = 9 bulan; 17–20 hari = 12 bulan. Untuk 18 hari kerja kumulatif, sanksinya adalah pemotongan Tukin 25% selama 12 bulan (E).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-79",
@@ -2110,15 +2188,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Bolos 22 Hari Kerja (Pasal 11 PP 94/2021)",
     "soal": "Seorang Kepala Seksi (Jabatan Pengawas) tercatat tidak masuk kerja tanpa alasan sah secara kumulatif selama 22 (dua puluh dua) hari kerja sepanjang tahun. Menurut Pasal 11 PP No. 94 Tahun 2021, hukuman disiplin berat yang dijatuhkan adalah...",
     "opsi": [
-      "Pembebasan dari jabatannya menjadi jabatan pelaksana selama 12 bulan",
-      "Pemotongan tunjangan kinerja 25% selama 12 bulan berturut-turut",
-      "Pernyataan tidak puas secara tertulis di hadapan seluruh pimpinan unit",
+      "Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS)",
       "Penurunan jabatan setingkat lebih rendah selama 12 bulan",
-      "Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS)"
+      "Pemotongan tunjangan kinerja 25% selama 12 bulan berturut-turut",
+      "Pembebasan dari jabatannya menjadi jabatan pelaksana selama 12 bulan",
+      "Pernyataan tidak puas secara tertulis di hadapan seluruh pimpinan unit"
     ],
-    "kunci": 3,
-    "pembahasan": "Pasal 11 PP 94/2021 menetapkan bahwa pelanggaran bolos kumulatif 21–24 hari kerja dalam 1 tahun dijatuhi Hukuman Disiplin Berat berupa penurunan jabatan setingkat lebih rendah selama 12 bulan (D).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Pasal 11 PP 94/2021 menetapkan bahwa pelanggaran bolos kumulatif 21–24 hari kerja dalam 1 tahun dijatuhi Hukuman Disiplin Berat berupa penurunan jabatan setingkat lebih rendah selama 12 bulan (B).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-80",
@@ -2128,14 +2207,15 @@ window.SKDApp.DATA_SKB_SDMA = [
     "soal": "Menurut ketentuan teknis PerBKN No. 6 Tahun 2022 mengenai perhitungan keterlambatan masuk kerja dan/atau pulang lebih cepat, apabila keterlambatan pegawai dikonversi secara akumulatif hingga mencapai 7,5 jam (setara 1 hari kerja efektif), maka dalam catatan disiplin pegawai...",
     "opsi": [
       "Hanya menjadi catatan informal pembinaan yang tidak boleh masuk hitungan akumulasi hari kerja",
-      "Otomatis menggugurkan status PNS pegawai tersebut tanpa perlu pemeriksaan disiplin",
+      "Dihitung dan diakumulasikan setara dengan 1 (satu) hari tidak masuk kerja tanpa alasan yang sah",
       "Diabaikan selama pegawai tersebut tetap menandatangani daftar hadir pada hari berikutnya",
-      "Dikonversi menjadi pengurangan jatah cuti besar lima tahun mendatang",
-      "Dihitung dan diakumulasikan setara dengan 1 (satu) hari tidak masuk kerja tanpa alasan yang sah"
+      "Otomatis menggugurkan status PNS pegawai tersebut tanpa perlu pemeriksaan disiplin",
+      "Dikonversi menjadi pengurangan jatah cuti besar lima tahun mendatang"
     ],
-    "kunci": 4,
-    "pembahasan": "Sesuai PerBKN No. 6 Tahun 2022 tentang Ketentuan Pelaksanaan PP 94/2021, keterlambatan masuk kerja dan/atau pulang cepat dihitung secara kumulatif dan apabila mencapai 7,5 jam dikonversi setara dengan 1 hari tidak masuk kerja (E).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Sesuai PerBKN No. 6 Tahun 2022 tentang Ketentuan Pelaksanaan PP 94/2021, keterlambatan masuk kerja dan/atau pulang cepat dihitung secara kumulatif dan apabila mencapai 7,5 jam dikonversi setara dengan 1 hari tidak masuk kerja (B).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-81",
@@ -2144,15 +2224,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Tim Pemeriksa Hukuman Disiplin Berat",
     "soal": "Untuk dugaan pelanggaran disiplin dengan ancaman hukuman disiplin TINGKAT BERAT dalam PP No. 94 Tahun 2021 & PerBKN No. 6 Tahun 2022, pembentukan Tim Pemeriksa terdiri atas unsur berikut, yaitu...",
     "opsi": [
-      "Atasan langsung, unsur pengawasan (Inspektorat/APIP), dan unsur kepegawaian (SDM/BKPSDM)",
-      "Hanya satu orang teman sejawat di ruangan yang sama agar pemeriksaan berjalan santai",
-      "Ketua DPRD setempat bersama perwakilan organisasi masyarakat daerah",
-      "Petugas loket pelayanan bersama bagian rumah tangga dan pengamanan kantor",
-      "Kuasa hukum pribadi terperiksa secara tunggal tanpa kehadiran pimpinan unit"
+      "Unsur pengawasan (Inspektorat), panitia seleksi daerah, dan perwakilan Badan Pertimbangan ASN",
+      "Atasan langsung, dua rekan sejawat satu unit kerja, dan perwakilan serikat pegawai instansi",
+      "Atasan langsung, unsur pengawasan (APIP/Inspektorat), dan unsur kepegawaian (SDM/BKPSDM)",
+      "Sekretaris Daerah (PyB), kuasa hukum terperiksa, dan pejabat fungsional dari instansi lain",
+      "Pejabat Pembina Kepegawaian (PPK) secara tunggal tanpa didampingi unsur pengawasan internal"
     ],
-    "kunci": 0,
-    "pembahasan": "Berdasarkan PP 94/2021 jo. PerBKN 6/2022, Tim Pemeriksa hukuman disiplin tingkat berat (dan dapat pula untuk tingkat sedang) terdiri atas atasan langsung, unsur pengawasan, dan unsur kepegawaian (A).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Berdasarkan PP 94/2021 jo. PerBKN 6/2022, Tim Pemeriksa hukuman disiplin tingkat berat (dan dapat pula untuk tingkat sedang) terdiri atas atasan langsung, unsur pengawasan, dan unsur kepegawaian (C).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-82",
@@ -2161,15 +2242,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pejabat Berwenang Menghukum & Akibat Pensiun",
     "soal": "Apabila seorang PNS diduga melakukan pelanggaran disiplin namun telah memasuki Batas Usia Pensiun (BUP) sebelum keputusan hukuman disiplin dijatuhkan, bagaimanakah kelanjutan penjatuhan sanksi disiplin ringannya menurut prinsip kepegawaian?",
     "opsi": [
-      "Otomatis membatalkan seluruh hak gaji yang pernah diterima selama tiga puluh tahun bekerja",
-      "Tidak dapat lagi dijatuhi hukuman disiplin administratif kepegawaian karena statusnya telah berhenti sebagai PNS akibat mencapai BUP (kecuali kasus kerugian keuangan negara/pidana yang diproses hukum tersendiri)",
-      "Masa pensiun PNS tersebut ditunda paksa hingga lima tahun setelah hukuman ringan dijalankan",
-      "Tetap dijatuhi hukuman pemotongan tunjangan kinerja aktif selama dua belas bulan setelah pensiun",
-      "Dialihkan hukuman penurunannya kepada anak atau ahli waris yang masih berstatus ASN"
+      "Tidak dapat dijatuhi sanksi disiplin administratif karena status PNS-nya berhenti per BUP",
+      "Batas Usia Pensiun PNS tersebut ditunda otomatis hingga sanksi teguran tertulis dijalankan",
+      "Sanksi teguran tertulis tetap berlaku memotong uang pensiun bulanan sebesar 25% di Taspen",
+      "Pemeriksaan dilanjutkan oleh BPASN untuk menjatuhkan sanksi Pemberhentian Tidak Dengan Hormat",
+      "Sanksi disiplin administratif diubah menjadi penurunan pangkat pengabdian satu tingkat"
     ],
-    "kunci": 1,
-    "pembahasan": "Hukuman disiplin kepegawaian (PP 94/2021) hanya berlaku bagi PNS aktif; apabila yang bersangkutan telah berhenti karena BUP, sanksi disiplin kepegawaian gugur kecuali tanggung jawab hukum pidana/perdata/kerugian negara tetap berjalan (B).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Hukuman disiplin kepegawaian (PP 94/2021) hanya berlaku bagi PNS aktif; apabila yang bersangkutan telah berhenti karena BUP, sanksi disiplin kepegawaian gugur kecuali tanggung jawab hukum pidana/perdata/kerugian negara tetap berjalan (A).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-83",
@@ -2178,15 +2260,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Poligami PNS Pria (PP 10/1983 jo. PP 45/1990)",
     "soal": "Berdasarkan PP No. 10 Tahun 1983 jo. PP No. 45 Tahun 1990, seorang PNS pria yang hendak beristri lebih dari seorang wajib memenuhi syarat alternatif sekaligus syarat kumulatif yang sangat ketat sebelum menikah. Manakah yang merupakan syarat kumulatif wajib tersebut?",
     "opsi": [
-      "Menyerahkan separuh angka kredit fungsionalnya kepada bagian kepegawaian instansi",
-      "Berstatus CPNS pada masa percobaan tahun pertama dengan predikat kinerja Sangat Baik",
-      "Ada persetujuan tertulis dari istri pertama, penghasilan cukup untuk membiayai lebih dari satu istri dan anak-anaknya (dibuktikan pajak penghasilan), serta jaminan tertulis berlaku adil dan wajib mendapat izin tertulis Pejabat",
-      "Mendapat rekomendasi tertulis dari ketua RT domisili tanpa perlu sepengetahuan istri pertama maupun Pejabat",
-      "Cukup melaporkan pernikahan kedua selambat-lambatnya 1 tahun setelah akad nikah berlangsung secara siri"
+      "Persetujuan lisan atasan langsung dan kesediaan melepaskan hak tunjangan istri dan tunjangan anak",
+      "Sudah menduduki golongan ruang minimal IV/a dan memiliki masa kerja golongan lebih dari 20 tahun",
+      "Hanya membutuhkan surat pernyataan tertulis bermaterai dari istri pertama tanpa izin tertulis PPK",
+      "Cukup melampirkan surat keterangan pengadilan agama serta laporan tertulis maksimal 1 tahun pasca-akad",
+      "Persetujuan tertulis istri pertama, penghasilan cukup (bukti pajak), jaminan berlaku adil, dan izin Pejabat"
     ],
-    "kunci": 2,
-    "pembahasan": "Berdasarkan Pasal 10 PP 10/1983 jo. PP 45/1990, PNS pria yang akan beristri lebih dari satu wajib mendapat izin Pejabat dengan syarat alternatif (mis. istri tidak dapat menjalankan kewajiban/melahirkan keturunan/cacat tak tersembuhkan) DAN seluruh syarat kumulatif (persetujuan tertulis istri, penghasilan cukup, jaminan adil) (C).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Berdasarkan Pasal 10 PP 10/1983 jo. PP 45/1990, PNS pria yang akan beristri lebih dari satu wajib mendapat izin Pejabat dengan syarat alternatif (mis. istri tidak dapat menjalankan kewajiban/melahirkan keturunan/cacat tak tersembuhkan) DAN seluruh syarat kumulatif (persetujuan tertulis istri, penghasilan cukup, jaminan adil) (E).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-84",
@@ -2195,15 +2278,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Kasus Rangkap Hukuman Disiplin",
     "soal": "Jika dalam satu pemeriksaan sekaligus seorang PNS terbukti melakukan beberapa pelanggaran disiplin pada waktu yang hampir bersamaan (misal: menyalahgunakan jam kerja 15 hari sekaligus memalsukan tanda tangan izin cuti), bagaimanakah penjatuhan hukumannya menurut PP 94/2021?",
     "opsi": [
-      "Seluruh jenis hukuman dari yang ringan, sedang, sampai berat dijumlahkan bertumpuk sekaligus secara bersamaan",
-      "Pemeriksaan harus diulang terpisah untuk tiap jenis pelanggaran selama masing-masing dua tahun",
-      "Seluruh pelanggaran dihapus apabila pegawai bersedia meminta maaf secara lisan di apel Senin",
-      "Hanya dapat dijatuhi 1 (satu) jenis hukuman disiplin yang PALING BERAT di antara pelanggaran yang terbukti, setelah mempertimbangkan akumulasi dampak pelanggarannya",
-      "Pegawai diperbolehkan memilih sendiri hukuman mana yang paling ringan untuk dijalani terlebih dahulu"
+      "Pejabat berwenang memilih hukuman tingkat sedang sebagai titik tengah atas beberapa pelanggaran",
+      "Hanya dijatuhi 1 (satu) jenis hukuman disiplin yang PALING BERAT di antara pelanggaran terbukti",
+      "Pelanggaran ringan dianggap gugur otomatis tanpa dapat dijadikan pertimbangan pemberatan sanksi",
+      "Masing-masing pelanggaran diperiksa oleh tim terpisah dengan penerbitan tiga SK hukuman berbeda",
+      "Seluruh sanksi ringan, sedang, dan berat dijumlahkan kumulatif dan dijalani secara berurutan"
     ],
-    "kunci": 3,
-    "pembahasan": "Berdasarkan Pasal 29 PP No. 94 Tahun 2021, kepada PNS yang melakukan beberapa pelanggaran disiplin dalam waktu yang sama hanya dapat dijatuhi 1 (satu) jenis hukuman disiplin yang terberat (D).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Berdasarkan Pasal 29 PP No. 94 Tahun 2021, kepada PNS yang melakukan beberapa pelanggaran disiplin dalam waktu yang sama hanya dapat dijatuhi 1 (satu) jenis hukuman disiplin yang terberat (B).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-85",
@@ -2212,15 +2296,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pembagian Gaji Eks Istri Pasca Perceraian (PP 45/1990)",
     "soal": "Mengacu PP No. 10 Tahun 1983 jo. PP No. 45 Tahun 1990, apabila perceraian terjadi atas kehendak PNS pria (sebagai penggugat/pemohon cerai), bagaimanakah ketentuan pembagian gajinya jika memiliki anak dari perkawinan tersebut?",
     "opsi": [
-      "Pembagian gaji hanya berlaku sukarela jika mantan istri berstatus sebagai Pejabat Pimpinan Tinggi",
-      "Tidak ada kewajiban pembagian gaji sama sekali setelah putusan cerai diterbitkan pengadilan agama",
-      "Seluruh 100% gaji dan tunjangan kinerja otomatis ditahan oleh bendahara negara selamanya",
-      "Bekas istri memperoleh 100% gaji pokok hingga PNS pria bersangkutan mencapai batas usia pensiun",
-      "PNS pria wajib menyerahkan sebagian gajinya untuk penghidupan bekas istri dan anak-anaknya (yaitu 1/3 untuk PNS pria bersangkutan, 1/3 untuk bekas istri, dan 1/3 untuk anak-anaknya)"
+      "Membagikan 1/2 gaji pokok untuk PNS pria dan 1/2 lagi untuk bekas istri meski ada anak tanggungan",
+      "Tidak ada kewajiban pembagian gaji otomatis setelah akta cerai diterbitkan oleh pengadilan agama",
+      "Menyerahkan 2/3 gaji untuk bekas istri sementara anak-anak hanya ditanggung jika berusia di bawah 5 tahun",
+      "Menyerahkan sebagian gajinya dengan pembagian 1/3 untuk PNS pria, 1/3 bekas istri, dan 1/3 anak-anak",
+      "Menyerahkan seluruh tunjangan keluarga saja tanpa memotong komponen gaji pokok bulanan PNS pria"
     ],
-    "kunci": 4,
-    "pembahasan": "Pasal 8 PP 10/1983 jo. PP 45/1990 mengatur apabila perceraian terjadi atas kehendak PNS pria, ia wajib menyerahkan sebagian gajinya: 1/3 untuk dirinya, 1/3 untuk bekas istri, dan 1/3 untuk anak-anaknya (E).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Pasal 8 PP 10/1983 jo. PP 45/1990 mengatur apabila perceraian terjadi atas kehendak PNS pria, ia wajib menyerahkan sebagian gajinya: 1/3 untuk dirinya, 1/3 untuk bekas istri, dan 1/3 untuk anak-anaknya (D).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-86",
@@ -2229,15 +2314,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × PermenPANRB 19/2018 (Peta Proses Bisnis)",
     "soal": "Dalam penyusunan Peta Proses Bisnis Instansi Pemerintah berdasarkan PermenPANRB No. 19 Tahun 2018, aktivitas pengelolaan SDM Aparatur (kepegawaian), manajemen keuangan, logistik, dan teknologi informasi unit kerja diklasifikasikan ke dalam kelompok...",
     "opsi": [
-      "Proses Pendukung (Supporting Process)",
-      "Proses Utama (Core Process)",
       "Proses Lintas Sektoral Eksternal",
+      "Proses Utama (Core Process)",
       "Proses Politik dan Legitimasi Anggaran",
+      "Proses Pendukung (Supporting Process)",
       "Proses Pengawasan Yudikatif Nasional"
     ],
-    "kunci": 0,
-    "pembahasan": "PermenPANRB No. 19 Tahun 2018 membagi Peta Proses Bisnis menjadi Proses Utama (tugas/pelayanan inti), Proses Manajemen (kebijakan, perencanaan, pengawasan), dan Proses Pendukung (SDM/kepegawaian, keuangan, umum/TI) (A).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "PermenPANRB No. 19 Tahun 2018 membagi Peta Proses Bisnis menjadi Proses Utama (tugas/pelayanan inti), Proses Manajemen (kebijakan, perencanaan, pengawasan), dan Proses Pendukung (SDM/kepegawaian, keuangan, umum/TI) (D).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-87",
@@ -2246,15 +2332,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Hierarki Proses Bisnis vs SOP AP (PermenPANRB 35/2012)",
     "soal": "Seorang Analis SDM Aparatur diminta menata alur kerja layanan penerbitan izin cuti pegawai agar efisien dan tidak tumpang tindih dengan alur kerja unit keuangan. Hubungan antara Peta Proses Bisnis (PermenPANRB 19/2018) dan SOP Administrasi Pemerintahan (PermenPANRB 35/2012) yang paling tepat adalah...",
     "opsi": [
-      "Peta Proses Bisnis hanya berlaku bagi kementerian pusat sedangkan SOP AP khusus bagi perusahaan swasta",
-      "Peta Proses Bisnis menjadi kerangka makro lintas unit organisasi dari hulu ke hilir, yang kemudian dijabarkan ke tingkat operasional mikro menjadi dokumen langkah kerja baku berupa SOP AP",
-      "SOP AP bersifat rahasia negara sehingga tidak boleh diketahui oleh pegawai pelaksana di loket layanan",
-      "SOP AP disusun lebih dahulu secara terpisah tanpa perlu memperhatikan Peta Proses Bisnis instansi",
-      "Keduanya merupakan dokumen kepegawaian yang sama persis dengan menggantikan fungsi Sasaran Kinerja Pegawai"
+      "Peta Proses Bisnis menjadi kerangka makro lintas unit yang dijabarkan secara mikro menjadi SOP AP",
+      "SOP AP merupakan peta makro hubungan kerja instansi yang dirinci lagi ke dalam Peta Proses Bisnis",
+      "Peta Proses Bisnis hanya berlaku di kementerian pusat sedangkan SOP AP khusus di pemerintah daerah",
+      "Keduanya merupakan dokumen kepegawaian yang sama fungsinya untuk menilai capaian SKP individu",
+      "SOP AP disusun terlebih dahulu secara mandiri tanpa perlu merujuk pada Peta Proses Bisnis instansi"
     ],
-    "kunci": 1,
-    "pembahasan": "Dalam penataan tatalaksana pemerintahan, Peta Proses Bisnis (PermenPANRB 19/2018) adalah desain alur makro lintas unit, sementara SOP AP (PermenPANRB 35/2012) membakukan aktivitas mikro pada tiap unit pelaksana (B).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Dalam penataan tatalaksana pemerintahan, Peta Proses Bisnis (PermenPANRB 19/2018) adalah desain alur makro lintas unit, sementara SOP AP (PermenPANRB 35/2012) membakukan aktivitas mikro pada tiap unit pelaksana (A).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-88",
@@ -2263,15 +2350,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Prinsip SOP AP PermenPANRB 35/2012",
     "soal": "Dalam menyusun Standar Operasional Prosedur Administrasi Pemerintahan (SOP AP) menurut PermenPANRB No. 35 Tahun 2012, simbol diagram alir (flowchart) baku yang digunakan untuk menggambarkan aktivitas \"pengambilan keputusan / persetujuan ya atau tidak\" oleh pejabat berwenang adalah...",
     "opsi": [
-      "Panah penghubung berarah tunggal",
-      "Segitiga terbalik (Arsip offline manual)",
+      "Kapsul / Oval membulat (Terminator mulai-selesai)",
       "Belah ketupat (Diamond / Decision)",
+      "Panah penghubung berarah tunggal",
       "Persegi panjang (Proses / Aktivitas pelaksanaan)",
-      "Kapsul / Oval membulat (Terminator mulai-selesai)"
+      "Segitiga terbalik (Arsip offline manual)"
     ],
-    "kunci": 2,
-    "pembahasan": "Sesuai pedoman flowchart PermenPANRB 35/2012 tentang SOP AP (menggunakan 5 simbol dasar: Kapsul = mulai/selesai, Kotak = aktivitas/proses, Belah ketupat = pengambilan keputusan/percabangan, Panah = arah aliran, Segilima/Off-page connector = sambungan halaman) (C).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Sesuai pedoman flowchart PermenPANRB 35/2012 tentang SOP AP (menggunakan 5 simbol dasar: Kapsul = mulai/selesai, Kotak = aktivitas/proses, Belah ketupat = pengambilan keputusan/percabangan, Panah = arah aliran, Segilima/Off-page connector = sambungan halaman) (B).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-89",
@@ -2280,15 +2368,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Zona Integritas PermenPANRB 90/2021",
     "soal": "Dalam pembangunan Zona Integritas (ZI) menuju Wilayah Bebas dari Korupsi (WBK) dan Wilayah Birokrasi Bersih dan Melayani (WBBM) menurut PermenPANRB No. 90 Tahun 2021, terdapat 6 Area Perubahan pada Komponen Pengungkit. Manakah kelompok yang seluruhnya termasuk dalam 6 Area Perubahan ZI?",
     "opsi": [
-      "Ekspansi Pasar Ekspor, Pembentukan Partai Daerah, Pengelolaan Devisa Negara, dan Swasembada Pangan",
-      "Pembangunan Infrastruktur Jalan Tol, Pelaporan Saham Daerah, dan Pengelolaan Bank Perkreditan",
-      "Penunjukan Kepala Daerah Sementara, Evaluasi DUPAK Manual, dan Penetapan Upah Minimum Kabupaten",
-      "Manajemen Perubahan, Penataan Tatalaksana, Penataan Sistem Manajemen SDM, Penguatan Akuntabilitas Kinerja, Penguatan Pengawasan, dan Peningkatan Kualitas Pelayanan Publik",
-      "Pengadaan Alutsista Pertahanan, Pengawasan Pemilu, Penetapan Tarif Pajak Penghasilan, dan Hak Cipta"
+      "Perencanaan Anggaran, Pengadaan Barang Jasa, Sistem SDM, Audit BPK, Inovasi Digital, Kearsipan",
+      "Penataan Kelembagaan, Evaluasi DUPAK, Akuntabilitas Anggaran, Pengendalian Aset, Pelayanan Publik",
+      "Manajemen Perubahan, Reformasi Politik, Pembinaan Korps, Kesejahteraan Sosial, Pengawasan Eksternal",
+      "Manajemen Perubahan, Tatalaksana, Sistem SDM, Akuntabilitas Kinerja, Pengawasan, Pelayanan Publik",
+      "Pengelolaan BMN, Akuntabilitas Keuangan, Keterbukaan Pemilu, Sistem Merit, Kepuasan Pegawai"
     ],
     "kunci": 3,
     "pembahasan": "PermenPANRB 90/2021 menetapkan 6 Area Perubahan Pengungkit ZI: (1) Manajemen Perubahan, (2) Penataan Tatalaksana, (3) Penataan Sistem Manajemen SDM, (4) Penguatan Akuntabilitas, (5) Penguatan Pengawasan, dan (6) Peningkatan Kualitas Pelayanan Publik (D).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-90",
@@ -2297,15 +2386,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Area Penataan Sistem Manajemen SDM di ZI",
     "soal": "Seorang Analis SDM Aparatur berperan sentral pada Area ke-3 Zona Integritas (Penataan Sistem Manajemen SDM Aparatur). Kegiatan konkret berikut yang paling tepat menjadi bukti dukung utama area tersebut adalah...",
     "opsi": [
-      "Pengelolaan penerimaan pajak reklame dan retribusi pasar tradisional di tingkat kecamatan",
-      "Penghapusan seluruh mekanisme pelaporan gratifikasi karena semua pegawai dianggap sudah jujur",
-      "Pemasangan spanduk kampanye politik di halaman kantor agar partisipasi pemilu pegawai meningkat",
-      "Penentuan lokasi kantin pegawai dan penetapan jadwal piket kebersihan halaman parkir belakang",
-      "Penyusunan perencanaan kebutuhan berbasis Anjab-ABK, pola mutasi internal berbasis kompetensi, pengukuran kinerja individu selaras kinerja unit, pengembangan kompetensi, serta penegakan disiplin pegawai yang konsisten"
+      "Penyusunan dokumen Renstra lima tahunan pimpinan instansi tanpa mengaitkannya dengan SKP pegawai",
+      "Pelaksanaan audit keuangan tahunan oleh Badan Pemeriksa Keuangan terhadap belanja modal unit",
+      "Pengadaan aplikasi penganggaran keuangan daerah serta pelaporan aset barang milik negara",
+      "Penyusunan Anjab-ABK, mutasi berbasis kompetensi, evaluasi kinerja individu, bangkom, dan disiplin",
+      "Penerbitan peraturan daerah tentang standar retribusi layanan perizinan terpadu kabupaten"
     ],
-    "kunci": 4,
-    "pembahasan": "Penataan Sistem Manajemen SDM pada ZI (PermenPANRB 90/2021) menilai perencanaan kebutuhan, pola mutasi internal, pengembangan pegawai berbasis kompetensi, penetapan kinerja individu, penegakan aturan disiplin/kode etik, serta Sistem Informasi Kepegawaian (E).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Penataan Sistem Manajemen SDM pada ZI (PermenPANRB 90/2021) menilai perencanaan kebutuhan, pola mutasi internal, pengembangan pegawai berbasis kompetensi, penetapan kinerja individu, penegakan aturan disiplin/kode etik, serta Sistem Informasi Kepegawaian (D).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-91",
@@ -2314,15 +2404,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Penguatan Pengawasan ZI (SPIP & WBS)",
     "soal": "Dalam area Penguatan Pengawasan Zona Integritas (PermenPANRB 90/2021), mekanisme sistem pelaporan internal/eksternal yang memungkinkan pelapor menyampaikan dugaan pelanggaran atau tindak korupsi secara rahasia dan terlindungi disebut...",
     "opsi": [
-      "Whistleblowing System (WBS / Sistem Penanganan Pengaduan Internal Berbasis Perlindungan Pelapor)",
+      "Sistem Akuntabilitas Kinerja (SAKIP)",
       "Factor Evaluation System (FES)",
       "Nine-Box Talent Grid Matrix",
-      "Corporate University Learning Plan",
-      "Analisis Beban Kerja Kumulatif (ABK)"
+      "Analisis Beban Kerja (ABK)",
+      "Whistleblowing System (WBS)"
     ],
-    "kunci": 0,
-    "pembahasan": "Area Penguatan Pengawasan ZI mencakup pengendalian gratifikasi, penerapan SPIP, penanganan benturan kepentingan, kepatuhan LHKPN, dan Whistleblowing System (WBS) untuk menampung pengaduan dugaan pelanggaran secara aman (A).",
-    "paket": "paket1"
+    "kunci": 4,
+    "pembahasan": "Area Penguatan Pengawasan ZI mencakup pengendalian gratifikasi, penerapan SPIP, penanganan benturan kepentingan, kepatuhan LHKPN, dan Whistleblowing System (WBS) untuk menampung pengaduan dugaan pelanggaran secara aman (E).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-92",
@@ -2331,15 +2422,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Satyalancana Karya Satya (UU 20/2009)",
     "soal": "Seorang PNS telah mengabdi secara terus-menerus selama 21 tahun tanpa pernah dijatuhi hukuman disiplin tingkat sedang maupun berat serta menunjukkan kesetiaan, kejujuran, dan kecakapan kerja. Ketika diusulkan memperoleh tanda kehormatan Satyalancana Karya Satya sesuai masa kerja tersebut (jika belum menerimanya), jenis penghargaan dan warna medali yang tepat adalah...",
     "opsi": [
-      "Satyalancana Karya Satya 10 Tahun berwarna Perunggu karena belum genap 25 tahun kerja",
-      "Satyalancana Karya Satya 20 Tahun berwarna Perak (dengan kategori lengkapnya: 10 tahun Perunggu, 20 tahun Perak, 30 tahun Emas)",
-      "Satyalancana Karya Satya 30 Tahun berwarna Platinum otomatis menjelang pensiun",
-      "Satyalancana Karya Satya 20 Tahun berwarna Emas karena masa kerjanya telah melewati dua dekade",
-      "Bintang Mahaputera Utama yang diusulkan oleh kepala subbagian tata usaha daerah"
+      "Satyalancana Karya Satya 10 Tahun berwarna Perunggu karena belum mencapai masa kerja 25 tahun",
+      "Satyalancana Karya Satya 20 Tahun berwarna Emas karena telah melewati masa bakti dua dekade penuh",
+      "Satyalancana Karya Satya 20 Tahun berwarna Perak (kategori: 10 Perunggu, 20 Perak, 30 Emas)",
+      "Satyalancana Karya Satya 20 Tahun berwarna Perunggu disertai kenaikan pangkat pengabdian otomatis",
+      "Satyalancana Pembangunan berwarna Perak yang ditetapkan langsung oleh Pejabat Pembina Kepegawaian"
     ],
-    "kunci": 1,
-    "pembahasan": "Tanda kehormatan Satyalancana Karya Satya diberikan dalam tiga kategori masa kerja secara terus-menerus tanpa cacat disiplin sedang/berat: 10 tahun (Perunggu), 20 tahun (Perak), dan 30 tahun (Emas) (B).",
-    "paket": "paket1"
+    "kunci": 2,
+    "pembahasan": "Tanda kehormatan Satyalancana Karya Satya diberikan dalam tiga kategori masa kerja secara terus-menerus tanpa cacat disiplin sedang/berat: 10 tahun (Perunggu), 20 tahun (Perak), dan 30 tahun (Emas) (C).",
+    "paket": "paket1",
+    "to": "to1"
   },
   {
     "id": "SKB-SDMA-93",
@@ -2348,15 +2440,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Perlindungan JKK & JKM (PP 70/2015 jo. PP 66/2017)",
     "soal": "Berdasarkan PP No. 70 Tahun 2015 sebagaimana diubah dengan PP No. 66 Tahun 2017 tentang Jaminan Kecelakaan Kerja (JKK) dan Jaminan Kematian (JKM) bagi Pegawai ASN, apabila seorang PNS mengalami kecelakaan saat dalam perjalanan yang sah dari rumah menuju tempat kerja melalui jalur biasa/wajar, perlindungan yang berhak diperoleh mencakup...",
     "opsi": [
-      "Pemotongan tunjangan kinerja 25% selama enam bulan sebelum klaim asuransi kesehatan swasta dapat diajukan",
-      "Dihitung sebagai Cuti di Luar Tanggungan Negara tanpa hak pembayaran gaji bulanan keluarga",
-      "Manfaat JKK berupa perawatan kesehatan sampai sembuh, santunan cacat/sementara tidak mampu bekerja, serta santunan kematian kerja dan beasiswa anak jika meninggal dunia akibat kecelakaan kerja tersebut",
-      "Diberhentikan tidak dengan hormat karena tidak dapat langsung masuk kerja tepat pukul 07.30 WIB",
-      "Hanya pengobatan puskesmas maksimal tiga hari tanpa santunan apa pun karena terjadi di luar gedung kantor"
+      "Hanya ditanggung BPJS Kesehatan reguler tanpa santunan kecelakaan kerja karena terjadi di luar kantor",
+      "Diberikan penggantian biaya perawatan maksimal tiga bulan yang dikelola langsung oleh bendahara dinas",
+      "Manfaat JKK: perawatan hingga sembuh, santunan cacat/tidak mampu kerja, santunan kematian & beasiswa",
+      "Memperoleh manfaat Jaminan Kematian (JKM) penuh meski pegawai hanya mengalami cedera ringan saja",
+      "Dianggap cuti sakit biasa selama 14 hari dengan penghentian tunjangan kinerja sampai masuk kembali"
     ],
     "kunci": 2,
     "pembahasan": "PP 70/2015 jo. PP 66/2017 mendefinisikan kecelakaan kerja mencakup kecelakaan dalam perjalanan dari rumah ke tempat kerja (atau sebaliknya) melalui jalan yang biasa/wajar dilalui, sehingga ASN berhak atas manfaat penuh JKK yang dikelola PT Taspen (C).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-94",
@@ -2365,15 +2458,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Perbedaan Penggajian, Tukin & Penghargaan",
     "soal": "Berdasarkan konsep sistem penggajian dan tunjangan ASN (UU ASN & PP Manajemen PNS), perbedaan mendasar antara Gaji Pokok dengan Tunjangan Kinerja (Tukin) terletak pada dasar penentuannya, yaitu...",
     "opsi": [
-      "Tunjangan Kinerja sama rata untuk seluruh pegawai dari golongan II hingga IV tanpa memperhatikan kelas jabatan",
-      "Tunjangan Kinerja hanya diberikan kepada CPNS pada masa percobaan dan dihapus setelah diangkat menjadi PNS",
-      "Gaji Pokok bersumber dari iuran koperasi pegawai sedangkan Tunjangan Kinerja berasal dari dana pribadi pimpinan unit",
-      "Gaji Pokok ditentukan berdasarkan pangkat/golongan ruang dan masa kerja golongan (MKG), sedangkan Tunjangan Kinerja dibayarkan berdasarkan capaian kinerja serta Kelas Jabatan (hasil evaluasi bobot & tanggung jawab jabatan)",
-      "Gaji Pokok berubah naik atau turun setiap bulan mengikuti tingkat keterlambatan apel pagi lima menit"
+      "Gaji Pokok berubah setiap bulan mengikuti fluktuasi poin kinerja unit, sedangkan Tukin bersifat tetap",
+      "Gaji Pokok berdasarkan golongan ruang & MKG; Tukin berdasarkan Kelas Jabatan dan capaian kinerja",
+      "Tukin hanya diberikan kepada jabatan struktural manajerial sedangkan fungsional hanya menerima Gaji Pokok",
+      "Gaji Pokok berdasarkan Kelas Jabatan (FES); Tukin dibayarkan sama rata menurut golongan ruang II–IV",
+      "Gaji Pokok dan Tukin keduanya sama-sama dihitung tunggal dari predikat evaluasi kinerja tahunan SKP"
     ],
-    "kunci": 3,
-    "pembahasan": "Dalam manajemen kompensasi ASN, Gaji Pokok berbasis golongan ruang dan Masa Kerja Golongan (MKG), sedangkan Tunjangan Kinerja berbasis pada Kelas Jabatan (hasil Evaluasi Jabatan) serta pencapaian kinerja dan disiplin pegawai (D).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Dalam manajemen kompensasi ASN, Gaji Pokok berbasis golongan ruang dan Masa Kerja Golongan (MKG), sedangkan Tunjangan Kinerja berbasis pada Kelas Jabatan (hasil Evaluasi Jabatan) serta pencapaian kinerja dan disiplin pegawai (B).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-95",
@@ -2382,15 +2476,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Pengelolaan SAKIP & Akuntabilitas",
     "soal": "Keterkaitan paling strategis antara penyusunan Perjanjian Kinerja pimpinan instansi, Sasaran Kinerja Pegawai (SKP), dan Sistem Akuntabilitas Kinerja Instansi Pemerintah (SAKIP) adalah...",
     "opsi": [
-      "SAKIP berfungsi menggantikan seluruh laporan keuangan BPK sehingga audit laporan keuangan tidak diperlukan lagi",
-      "Perjanjian Kinerja cukup disusun pada akhir Desember setelah seluruh dana anggaran belanja habis diserap",
-      "SAKIP hanya berisi laporan penggunaan kertas alat tulis kantor tanpa keterkaitan dengan target SKP pegawai",
-      "Target SKP Analis SDMA berdiri terpisah dari indikator kinerja utama instansi agar mudah mendapat predikat Sangat Baik",
-      "Penyelarasan kinerja (cascading) memastikan sasaran strategis organisasi di dalam SAKIP dan Perjanjian Kinerja pimpinan diturunkan secara terukur menjadi target kerja individu seluruh ASN dalam SKP"
+      "Perjanjian Kinerja pimpinan cukup disusun di akhir tahun setelah seluruh predikat SKP individu dinilai",
+      "SAKIP hanya mencatat serapan anggaran belanja tahunan tanpa mengaitkan indikator kinerja ke SKP",
+      "Target SKP Analis SDMA disusun terpisah dari indikator kinerja unit agar tidak bergantung pada atasan",
+      "Cascading kinerja menurunkan sasaran strategis SAKIP dan Perjanjian Kinerja menjadi target SKP individu",
+      "SAKIP menggantikan sepenuhnya mekanisme evaluasi perilaku BerAKHLAK dalam PermenPANRB 6/2022"
     ],
-    "kunci": 4,
-    "pembahasan": "Cascading kinerja menghubungkan sasaran strategis pada Renstra & Perjanjian Kinerja instansi (SAKIP) langsung ke indikator SKP tiap jabatan dan individu pegawai sehingga kontribusi setiap ASN terukur (E).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Cascading kinerja menghubungkan sasaran strategis pada Renstra & Perjanjian Kinerja instansi (SAKIP) langsung ke indikator SKP tiap jabatan dan individu pegawai sehingga kontribusi setiap ASN terukur (D).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-96",
@@ -2399,15 +2494,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Hierarki PUU (UU No. 12/2011 jo. UU 13/2022)",
     "soal": "Dalam Unsur ke-4 tugas Analis SDM Aparatur (Proses & Analisis Kebijakan/Regulasi Bidang SDMA), pemahaman hierarki peraturan perundang-undangan menurut Pasal 7 ayat (1) UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022 adalah wajib. Manakah urutan hierarki dari tertinggi ke terendah yang PALING TEPAT?",
     "opsi": [
-      "UUD NRI 1945 → Ketetapan MPR → UU/Perppu → Peraturan Pemerintah (PP) → Peraturan Presiden (Perpres) → Perda Provinsi → Perda Kabupaten/Kota",
-      "UUD NRI 1945 → UU/Perppu → Ketetapan MPR → Peraturan Presiden → Peraturan Pemerintah → Peraturan Menteri PANRB",
-      "UUD NRI 1945 → Peraturan Pemerintah → UU/Perppu → Perpres → Peraturan BKN → Perda Provinsi",
-      "UUD NRI 1945 → Peraturan Menteri PANRB → Peraturan Pemerintah → UU/Perppu → Perda Kabupaten/Kota",
-      "Ketetapan MPR → UUD NRI 1945 → UU/Perppu → Perpres → PP → Keputusan Kepala BKD"
+      "Tap MPR → UUD NRI 1945 → UU/Perppu → Peraturan Pemerintah → Peraturan Presiden → Peraturan BKN → Perda Provinsi",
+      "UUD NRI 1945 → Tap MPR → UU/Perppu → Peraturan Pemerintah → PermenPANRB → Peraturan Presiden → Perda Provinsi",
+      "UUD NRI 1945 → UU/Perppu → Tap MPR → Peraturan Presiden → Peraturan Pemerintah → Perda Provinsi → Perda Kab/Kota",
+      "UUD NRI 1945 → Tap MPR → UU/Perppu → Peraturan Pemerintah → Peraturan Presiden → Perda Prov → Perda Kab/Kota",
+      "UUD NRI 1945 → Peraturan Pemerintah → UU/Perppu → Tap MPR → Peraturan Presiden → Perda Kab/Kota → Perda Provinsi"
     ],
-    "kunci": 0,
-    "pembahasan": "Pasal 7 ayat (1) UU 12/2011 jo. UU 13/2022 menetapkan urutan resmi: (1) UUD 1945, (2) Tap MPR, (3) UU/Perppu, (4) PP, (5) Perpres, (6) Perda Provinsi, (7) Perda Kabupaten/Kota. PermenPANRB/PerBKN diakui dalam Pasal 8 (A).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Pasal 7 ayat (1) UU 12/2011 jo. UU 13/2022 menetapkan urutan resmi: (1) UUD 1945, (2) Tap MPR, (3) UU/Perppu, (4) PP, (5) Perpres, (6) Perda Provinsi, (7) Perda Kabupaten/Kota. PermenPANRB/PerBKN diakui dalam Pasal 8 (D).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-97",
@@ -2416,15 +2512,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Regulatory Impact Assessment (RIA)",
     "soal": "Sebelum instansi menerbitkan Peraturan Daerah atau Peraturan Kepala Lembaga tentang kebijakan baru rotasi dan tunjangan kinerja ASN, seorang Analis SDMA menyarankan penggunaan metode Regulatory Impact Assessment (RIA). Tujuan utama penerapan RIA adalah...",
     "opsi": [
-      "Menggantikan kewenangan DPRD dan Kepala Daerah dalam mengesahkan peraturan daerah tingkat provinsi",
-      "Menilai secara objektif manfaat, biaya, risiko, dan dampak kebijakan terhadap pemangku kepentingan agar regulasi yang diterbitkan efektif, proporsional, dan tidak membebani birokrasi secara berlebihan",
-      "Memastikan seluruh peraturan lama tetap dipertahankan tanpa perubahan meskipun sudah bertentangan dengan UU ASN baru",
-      "Mempercepat penandatanganan peraturan dalam satu hari tanpa melibatkan uji publik maupun kajian data empiris",
-      "Menghitung besaran denda administratif bagi warga yang terlambat mengurus kartu keluarga"
+      "Mengukur nilai bobot sembilan faktor jabatan untuk menetapkan kelas tunjangan kinerja pada unit baru",
+      "Menganalisis pelanggaran disiplin pegawai sebagai bahan penyusunan Berita Acara Pemeriksaan (BAP) berat",
+      "Menggantikan kewenangan DPRD dan Pemerintah dalam menetapkan peraturan perundang-undangan secara formal",
+      "Menilai manfaat, biaya, risiko, dan dampak rancangan regulasi terhadap pemangku kepentingan sebelum disahkan",
+      "Mempercepat penerbitan peraturan kepala daerah tanpa perlu melewati uji publik maupun harmonisasi hukum"
     ],
-    "kunci": 1,
-    "pembahasan": "Regulatory Impact Assessment (RIA) adalah kerangka analisis sistematis berbasis bukti untuk membandingkan biaya, manfaat, dan dampak alternatif regulasi sebelum kebijakan ditetapkan (B).",
-    "paket": "paket1"
+    "kunci": 3,
+    "pembahasan": "Regulatory Impact Assessment (RIA) adalah kerangka analisis sistematis berbasis bukti untuk membandingkan biaya, manfaat, dan dampak alternatif regulasi sebelum kebijakan ditetapkan (D).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-98",
@@ -2433,15 +2530,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Telaahan Staf vs Policy Brief",
     "soal": "Sekretaris Daerah meminta Anda selaku Analis SDMA Ahli Pertama menyusun analisis cepat internal berisi uraian persoalan kekosongan pejabat fungsional, dasar hukum yang relevan, analisis alternatif solusi, serta saran keputusan praktis yang siap disetujui pimpinan dalam nota dinas. Bentuk naskah analisis yang paling sesuai adalah...",
     "opsi": [
-      "Surat Keterangan Penghentian Pembayaran (SKPP)",
-      "Sertifikat Akreditasi Lembaga Diklat Nasional",
       "Telaahan Staf kepegawaian",
-      "Daftar Usulan Penetapan Angka Kredit (DUPAK) bulanan",
-      "Berita Acara Pemeriksaan (BAP) disiplin berat"
+      "Sertifikat Akreditasi Lembaga Diklat Nasional",
+      "Surat Keterangan Penghentian Pembayaran (SKPP)",
+      "Berita Acara Pemeriksaan (BAP) disiplin berat",
+      "Daftar Usulan Penetapan Angka Kredit (DUPAK) bulanan"
     ],
-    "kunci": 2,
-    "pembahasan": "Telaahan Staf adalah naskah dinas/analisis internal ringkas dan sistematis (persoalan, praanggapan, fakta, analisis, simpulan, saran tindak lanjut) yang disiapkan staf/analis sebagai dasar keputusan pimpinan (C).",
-    "paket": "paket1"
+    "kunci": 0,
+    "pembahasan": "Telaahan Staf adalah naskah dinas/analisis internal ringkas dan sistematis (persoalan, praanggapan, fakta, analisis, simpulan, saran tindak lanjut) yang disiapkan staf/analis sebagai dasar keputusan pimpinan (A).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-99",
@@ -2450,15 +2548,16 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Penataan Kelembagaan Instansi Daerah",
     "soal": "Dalam penyusunan rancangan organisasi publik pada pemerintah daerah (berdasarkan PP No. 18 Tahun 2016 tentang Perangkat Daerah jo. PP 72/2019), prinsip utama pembentukan struktur perangkat daerah yang dianalisis agar efektif dan tepat ukuran (rightsizing) adalah...",
     "opsi": [
-      "Sebanyak mungkin membentuk dinas dan seksi baru agar seluruh pegawai senior dapat menduduki jabatan struktural",
-      "Menghapus seluruh jabatan fungsional keahlian dan menggantinya dengan kepala subbagian pelaksana",
-      "Membentuk badan kepegawaian terpisah untuk setiap satu kelurahan di tingkat kecamatan",
-      "Miskin struktur dan kaya fungsi, disusun sesuai kebutuhan nyata urusan pemerintahan wajib/pilihan, tipelogi beban kerja, dan kemampuan keuangan daerah",
-      "Menyeragamkan struktur organisasi dinas di seluruh kabupaten/kota menjadi seratus persen identik tanpa melihat potensi daerah"
+      "Memperbanyak struktur eselon III dan IV agar setiap jenjang golongan ruang senior mendapat jabatan",
+      "Menyeragamkan jumlah dinas dan badan di seluruh kabupaten/kota menjadi identik tanpa melihat tipelogi",
+      "Membentuk perangkat daerah pengelola kepegawaian terpisah hingga di setiap tingkat kecamatan dan kelurahan",
+      "Miskin struktur dan kaya fungsi sesuai urusan pemerintahan, tipelogi beban kerja, dan keuangan daerah",
+      "Menghapus seluruh jabatan fungsional di perangkat daerah dan menggantinya dengan kepala seksi pelaksana"
     ],
     "kunci": 3,
     "pembahasan": "Prinsip penataan kelembagaan modern (\"rightsizing / miskin struktur kaya fungsi\") menuntut organisasi dibentuk proporsional berbasis urusan wajib/pilihan, beban kerja nyata, serta mendorong perampingan struktur ke arah jabatan fungsional (D).",
-    "paket": "paket1"
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-100",
@@ -2467,818 +2566,865 @@ window.SKDApp.DATA_SKB_SDMA = [
     "sumber": "FR SKB × Siklus & Evaluasi Kebijakan SDMA",
     "soal": "Setelah kebijakan jam kerja fleksibel (Flexible Working Arrangement) bagi jabatan fungsional tertentu diterapkan selama enam bulan di instansi, Analis SDMA mengumpulkan data kepuasan pegawai, ketepatan waktu penyelesaian SKP, dan survei pengguna layanan publik. Aktivitas ini berada pada tahap...",
     "opsi": [
-      "Penetapan Anggaran Belanja Modal pembangunan gedung pelayanan baru",
-      "Penghapusan Tugas Pokok Fungsi unit kerja secara permanen",
-      "Penyusunan Agenda Masalah Awal sebelum kebijakan pernah diujicobakan",
-      "Pemeriksaan Pelanggaran Disiplin Berat oleh Tim Pemeriksa Inspektorat",
-      "Evaluasi Kebijakan (menilai efektivitas, dampak, serta dasar penyempurnaan kebijakan pasca-implementasi)"
+      "Penyusunan Agenda Kebijakan untuk memasukkan isu fleksibilitas kerja ke program prioritas tahunan",
+      "Evaluasi Kebijakan (menilai efektivitas, dampak, serta dasar penyempurnaan pasca-implementasi)",
+      "Formulasi dan Legitimasi Kebijakan pada tahap penandatanganan naskah peraturan kepala lembaga",
+      "Perumusan Masalah Kebijakan (Problem Structuring) sebelum alternatif solusi dirancang pimpinan",
+      "Analisis Beban Kerja awal guna menetapkan jumlah formasi CPNS pada lima tahun mendatang"
     ],
-    "kunci": 4,
-    "pembahasan": "Mengumpulkan bukti capaian kinerja dan dampak nyata setelah kebijakan diimplementasikan untuk menentukan apakah kebijakan dilanjutkan, direvisi, atau dihentikan merupakan tahap Evaluasi Kebijakan (E).",
-    "paket": "paket1"
+    "kunci": 1,
+    "pembahasan": "Mengumpulkan bukti capaian kinerja dan dampak nyata setelah kebijakan diimplementasikan untuk menentukan apakah kebijakan dilanjutkan, direvisi, atau dihentikan merupakan tahap Evaluasi Kebijakan (B).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-101",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR Bimbel & UU 20/2023 × Prinsip 3K Sistem Merit",
     "soal": "Dalam penerapan Sistem Merit pada manajemen ASN, seluruh keputusan rekrutmen, penempatan, promosi, hingga penggajian harus berpedoman pada tiga pilar utama tanpa diskriminasi suku, agama, ras, gender, maupun afiliasi politik. Ketiga pilar utama Sistem Merit tersebut adalah...",
     "opsi": [
-      "Kualifikasi, kompetensi, dan kinerja secara adil dan wajar",
+      "Peringkat universitas asal, golongan ruang awal, dan popularitas",
       "Senioritas masa kerja, kedekatan pimpinan, dan ijazah luar negeri",
-      "Kesamaan domisili daerah, usia produktif, dan rekomendasi fraksi",
       "Jumlah sertifikat diklat, lama masa kontrak, dan status keluarga",
-      "Peringkat universitas asal, golongan ruang awal, dan popularitas"
+      "Kualifikasi, kompetensi, dan kinerja secara adil dan wajar",
+      "Kesamaan domisili daerah, usia produktif, dan rekomendasi fraksi"
     ],
-    "kunci": 0,
-    "pembahasan": "Definisi resmi Sistem Merit dalam UU ASN (prinsip 3K) adalah kebijakan dan manajemen ASN berdasarkan Kualifikasi, Kompetensi, dan Kinerja secara adil dan wajar tanpa diskriminasi (A)."
+    "kunci": 3,
+    "pembahasan": "Definisi resmi Sistem Merit dalam UU ASN (prinsip 3K) adalah kebijakan dan manajemen ASN berdasarkan Kualifikasi, Kompetensi, dan Kinerja secara adil dan wajar tanpa diskriminasi (D).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-102",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR BKN × PermenPANRB 38/2017 Level Kompetensi",
     "soal": "Berdasarkan Kamus Kompetensi dalam PermenPANRB Nomor 38 Tahun 2017, standar tingkat kemahiran (level) minimal kompetensi manajerial dan sosial kultural bagi Jabatan Fungsional Ahli Pertama (seperti Analis SDM Aparatur Ahli Pertama) adalah...",
     "opsi": [
-      "Level 4 (kemampuan merancang kebijakan strategis lintas instansi nasional)",
       "Level 2 (kemampuan dasar mengimplementasikan dan mengembangkan pada kelompok kerja)",
+      "Level 4 (kemampuan merancang kebijakan strategis lintas instansi nasional)",
       "Tidak dipersyaratkan level kompetensi manajerial pada jabatan fungsional keahlian",
       "Level 1 (kemampuan pengenalan awal tanpa tanggung jawab kelompok kerja)",
       "Level 5 (kemampuan menjadi pelopor transformasi kebijakan tingkat kenegaraan)"
     ],
-    "kunci": 1,
-    "pembahasan": "Menurut PermenPANRB No. 38 Tahun 2017, standar kompetensi manajerial dan sosial kultural untuk Jabatan Fungsional Ahli Pertama (dan Pelaksana tertentu/Pengawas) umumnya berada pada Level 2 (B)."
+    "kunci": 0,
+    "pembahasan": "Menurut PermenPANRB No. 38 Tahun 2017, standar kompetensi manajerial dan sosial kultural untuk Jabatan Fungsional Ahli Pertama (dan Pelaksana tertentu/Pengawas) umumnya berada pada Level 2 (A).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-103",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR PermenPANRB 38/2017 × Kompetensi Sosial Kultural",
     "soal": "Dalam standar kompetensi jabatan ASN (PermenPANRB No. 38 Tahun 2017), selain 8 unsur kompetensi manajerial, terdapat satu jenis kompetensi sosial kultural tunggal yang wajib dimiliki seluruh ASN, yaitu...",
     "opsi": [
-      "Negosiasi Konflik Regional",
-      "Diplomasi Publik Internasional",
       "Perekat Bangsa",
+      "Negosiasi Konflik Regional",
       "Komunikasi Lintas Budaya",
-      "Wawasan Nusantara Strategis"
+      "Wawasan Nusantara Strategis",
+      "Diplomasi Publik Internasional"
     ],
-    "kunci": 2,
-    "pembahasan": "PermenPANRB No. 38 Tahun 2017 menetapkan tepat satu kompetensi sosial kultural bernama \"Perekat Bangsa\" (level 1–5), yakni kemampuan mempromosikan toleransi, keterbukaan, dan persatuan di tengah kemajemukan (C)."
+    "kunci": 0,
+    "pembahasan": "PermenPANRB No. 38 Tahun 2017 menetapkan tepat satu kompetensi sosial kultural bernama \"Perekat Bangsa\" (level 1–5), yakni kemampuan mempromosikan toleransi, keterbukaan, dan persatuan di tengah kemajemukan (A).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-104",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR UU 20/2023 × Kedudukan & Fungsi PPPK vs PNS",
     "soal": "Seorang PPPK Analis SDMA memiliki pertanyaan mengenai apakah dirinya dapat diberikan penugasan jabatan manajerial tertentu di instansi pemerintah menurut UU No. 20 Tahun 2023. Jawaban analisis regulasi yang tepat adalah...",
     "opsi": [
-      "Tidak sama sekali karena PPPK dilarang menduduki jabatan apa pun di luar staf kebersihan dan keamanan",
-      "PPPK otomatis berubah status menjadi PNS apabila ditunjuk sebagai ketua tim kerja",
-      "Hanya diperbolehkan mengisi jabatan manajerial setelah masa kontrak melebihi dua puluh lima tahun",
-      "Ya, UU No. 20 Tahun 2023 membuka kesempatan PPPK mengisi jabatan nonmanajerial maupun jabatan manajerial tertentu (JPT tertentu/kompetitif) sesuai kompetensi dan ketentuan perundang-undangan",
-      "Hanya dapat menduduki Jabatan Pimpinan Tinggi Utama secara otomatis tanpa seleksi"
+      "Ya, namun PPPK harus terlebih dahulu dialihkan statusnya menjadi PNS melalui seleksi penyesuaian",
+      "Ya, PPPK berpeluang mengisi jabatan nonmanajerial maupun jabatan manajerial tertentu sesuai kompetensi",
+      "Tidak, PPPK hanya dapat menduduki jabatan pelaksana teknis dan dilarang menduduki jabatan fungsional",
+      "Tidak, jabatan manajerial di seluruh instansi pemerintah tetap tertutup mutlak kecuali bagi PNS karier",
+      "Ya, namun khusus di lingkungan kementerian pusat dengan batas masa perjanjian kerja minimal 10 tahun"
     ],
-    "kunci": 3,
-    "pembahasan": "UU No. 20 Tahun 2023 mempertegas kesetaraan hak dan peluang karier ASN berbasis sistem merit, di mana baik PNS maupun PPPK dapat mengisi jabatan nonmanajerial serta jabatan manajerial tertentu sesuai syarat ketentuan pelaksana (D)."
+    "kunci": 1,
+    "pembahasan": "UU No. 20 Tahun 2023 mempertegas kesetaraan hak dan peluang karier ASN berbasis sistem merit, di mana baik PNS maupun PPPK dapat mengisi jabatan nonmanajerial serta jabatan manajerial tertentu sesuai syarat ketentuan pelaksana (B).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-105",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR HOTS × Konflik Kepentingan & Netralitas",
     "soal": "Pada masa pendaftaran calon kepala daerah, seorang PNS diminta oleh kerabat dekatnya menjadi anggota tim perumus visi-misi kampanye tanpa menerima honor dan hanya bekerja pada akhir pekan di rumah pribadi. Sikap yang wajib direkomendasikan Analis SDMA adalah...",
     "opsi": [
-      "Diperbolehkan karena hak pilih aktif ASN mencakup kebebasan menjadi pengurus tim pemenangan calon",
-      "Menyetujui selama mengambil cuti tahunan satu minggu menjelang hari pemungutan suara",
-      "Menyetujui sepanjang tidak menuliskan nama terang dan jabatan pada dokumen visi-misi yang beredar",
-      "Meminta izin lisan kepada kepala subbagian kepegawaian agar aktivitas tersebut dicatat sebagai lembur luar kantor",
-      "Menolak permintaan tersebut tegas karena ASN dilarang terlibat dalam kegiatan kampanye, tim sukses, atau penyusunan materi pemenangan peserta pemilu/pilkada meski di luar jam dinas dan tanpa bayaran"
+      "Menyerahkan persetujuan lisan kepada atasan langsung untuk dicatat sebagai kegiatan sosial kemasyarakatan",
+      "Menyetujui sepanjang aktivitas perumusan materi dilakukan di luar jam kerja dan tanpa menerima imbalan",
+      "Menyetujui asalkan mengajukan Cuti Tahunan atau Cuti di Luar Tanggungan Negara selama masa kampanye",
+      "Menolak permintaan tersebut karena ASN dilarang terlibat kampanye/tim sukses meski di luar jam dinas",
+      "Menyetujui dengan syarat tidak mencantumkan nama terang, NIP, maupun jabatan kedinasan pada dokumen"
     ],
-    "kunci": 4,
-    "pembahasan": "Larangan keterlibatan ASN dalam politik praktis bersifat penuh (tidak dibatasi jam kerja maupun ada-tidaknya bayaran), sehingga menjadi tim sukses/tim perumus kampanye melanggar asas netralitas ASN (E)."
+    "kunci": 3,
+    "pembahasan": "Larangan keterlibatan ASN dalam politik praktis bersifat penuh (tidak dibatasi jam kerja maupun ada-tidaknya bayaran), sehingga menjadi tim sukses/tim perumus kampanye melanggar asas netralitas ASN (D).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-106",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR UU 20/2023 × Nilai Dasar BerAKHLAK \"Kompeten\"",
     "soal": "Dalam Core Values ASN BerAKHLAK yang tercantum di UU No. 20 Tahun 2023, panduan perilaku utama nilai \"Kompeten\" bagi seorang Analis SDM Aparatur di antaranya adalah...",
     "opsi": [
-      "Meningkatkan kompetensi diri untuk menjawab tantangan yang selalu berubah, membantu orang lain belajar, dan melaksanakan tugas dengan kualitas terbaik",
-      "Menjaga rahasia jabatan dan memegang teguh ideologi Pancasila dalam rapat politik daerah",
-      "Memberikan senyum, sapa, salam saat menerima tamu di resepsionis kantor pelayanan",
-      "Membangun lingkungan kerja yang kondusif serta menghargai setiap perbedaan latar belakang",
-      "Menggerakkan pemanfaatan berbagai sumber daya lintas dinas untuk tujuan bersama"
+      "Menghargai setiap orang apa pun latar belakangnya serta membangun lingkungan kerja yang kondusif",
+      "Memegang teguh ideologi Pancasila, UUD 1945, setia kepada NKRI, serta menjaga rahasia jabatan/negara",
+      "Melaksanakan tugas dengan jujur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi",
+      "Memahami dan memenuhi kebutuhan masyarakat serta ramah, cekatan, solutif, dan dapat diandalkan",
+      "Meningkatkan kompetensi diri menjawab tantangan berubah, membantu orang belajar, dan tugas berkualitas"
     ],
-    "kunci": 0,
-    "pembahasan": "Tiga panduan perilaku nilai Kompeten adalah: (1) meningkatkan kompetensi diri, (2) membantu orang lain belajar, dan (3) melaksanakan tugas dengan kualitas terbaik (A)."
+    "kunci": 4,
+    "pembahasan": "Tiga panduan perilaku nilai Kompeten adalah: (1) meningkatkan kompetensi diri, (2) membantu orang lain belajar, dan (3) melaksanakan tugas dengan kualitas terbaik (E).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-107",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR × Pemberhentian Sementara PNS (PP 11/2017)",
     "soal": "Seorang PNS ditetapkan menjadi tersangka kasus tindak pidana korupsi dan resmi ditahan oleh penyidik untuk kepentingan penyidikan/penuntutan sebelum adanya putusan pengadilan yang berkekuatan hukum tetap. Status kepegawaian sementara yang wajib ditetapkan oleh PPK menurut PP 11/2017 adalah...",
     "opsi": [
-      "Tetap bekerja dan menerima tunjangan kinerja 100% dari balik rumah tahanan",
-      "Diberhentikan sementara sebagai PNS terhitung sejak ditahan sampai dibebaskan atau adanya putusan pengadilan inkracht",
-      "Dialihkan statusnya menjadi PPPK kontrak sementara sampai proses sidang selesai",
-      "Langsung diberhentikan tidak dengan hormat (PTDH) pada hari pertama penahanan tanpa menunggu putusan pengadilan",
-      "Diberikan Cuti Sakit selama masa penahanan berlangsung hingga maksimal lima tahun"
+      "Tetap berstatus PNS aktif dengan menerima gaji dan tunjangan kinerja penuh sampai putusan kasasi",
+      "Diberikan Cuti di Luar Tanggungan Negara (CLTN) secara paksa tanpa penghasilan selama masa penyidikan",
+      "Dialihkan sementara menjadi pegawai PPPK hingga proses pembuktian di pengadilan negeri berkekuatan tetap",
+      "Langsung dijatuhi Pemberhentian Tidak Dengan Hormat (PTDH) sejak surat penetapan tersangka diterbitkan",
+      "Diberhentikan sementara sebagai PNS terhitung sejak ditahan sampai dibebaskan atau putusan inkracht"
     ],
-    "kunci": 1,
-    "pembahasan": "Pasal 276 PP 11/2017 jo. UU ASN menetapkan PNS diberhentikan sementara apabila diangkat menjadi pejabat negara/komisioner lembaga negara, atau ditahan karena menjadi tersangka tindak pidana, sebelum ada putusan inkracht (B)."
+    "kunci": 4,
+    "pembahasan": "Pasal 276 PP 11/2017 jo. UU ASN menetapkan PNS diberhentikan sementara apabila diangkat menjadi pejabat negara/komisioner lembaga negara, atau ditahan karena menjadi tersangka tindak pidana, sebelum ada putusan inkracht (E).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-108",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR UU 20/2023 × Hak Pegawai ASN (7 Komponen Penghargaan)",
     "soal": "Pasal 21 UU No. 20 Tahun 2023 menyederhanakan konsep penghargaan dan pengakuan ASN menjadi tujuh komponen hak menyeluruh bagi PNS dan PPPK. Manakah yang termasuk ke dalam komponen tersebut selain penghasilan dan motivasi?",
     "opsi": [
-      "Hak cuti tidak terbatas sepanjang tahun dan kebebasan mutasi sebulan sekali",
-      "Tunjangan jabatan pimpinan tinggi bagi seluruh pegawai pelaksana yang baru diangkat",
-      "Tunjangan/fasilitas, jaminan sosial, lingkungan kerja, pengembangan diri, serta bantuan hukum",
-      "Rumah dinas mewah permanen, kendaraan pribadi, dan hak pensiun seumur hidup bagi tenaga kontrak harian",
-      "Saham kepemilikan BUMN, tunjangan kampanye daerah, dan pembebasan pajak properti"
+      "Kenaikan pangkat otomatis dua tahunan, jaminan hari tua ganda, serta pembebasan sanksi administratif",
+      "Tunjangan fungsional seragam, bonus akhir tahun mutlak, cuti besar tahunan, serta asuransi komersial",
+      "Tunjangan jabatan pimpinan tinggi, dana pensiun penuh, bebas mutasi daerah, serta perumahan dinas tetap",
+      "Fasilitas perjalanan dinas luar negeri, dana perumahan pegawai, serta hak pensiun bagi tenaga non-ASN",
+      "Tunjangan dan fasilitas, jaminan sosial, lingkungan kerja, pengembangan diri, serta bantuan hukum"
     ],
-    "kunci": 2,
-    "pembahasan": "Tujuh komponen penghargaan dan pengakuan ASN dalam Pasal 21 UU 20/2023 adalah: (1) penghasilan, (2) penghargaan bersifat motivasi, (3) tunjangan dan fasilitas, (4) jaminan sosial, (5) lingkungan kerja, (6) pengembangan diri, dan (7) bantuan hukum (C)."
+    "kunci": 4,
+    "pembahasan": "Tujuh komponen penghargaan dan pengakuan ASN dalam Pasal 21 UU 20/2023 adalah: (1) penghasilan, (2) penghargaan bersifat motivasi, (3) tunjangan dan fasilitas, (4) jaminan sosial, (5) lingkungan kerja, (6) pengembangan diri, dan (7) bantuan hukum (E).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-109",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR Kelembagaan × Peran Lembaga Pengelola ASN",
     "soal": "Dalam ekosistem kelembagaan manajemen ASN nasional, pembagian tugas antara KemenPANRB, BKN, dan Lembaga Administrasi Negara (LAN) yang paling tepat adalah...",
     "opsi": [
-      "LAN menetapkan NIP CPNS nasional, BKN menerbitkan undang-undang kepegawaian, dan KemenPANRB mengelola diklat Latsar",
-      "Ketiga lembaga berada di bawah kendali langsung DPRD provinsi masing-masing secara terpisah",
-      "LAN menggantikan seluruh fungsi PT Taspen dalam membayarkan santunan JKK dan pensiun bulanan",
-      "KemenPANRB merumuskan kebijakan/regulasi & penetapan kebutuhan; BKN menyelenggarakan manajemen teknis kepegawaian, SIASN, serta pengawasan NSPK; sedangkan LAN membina pengembangan kompetensi, diklat, dan kajian kebijakan administrasi negara",
-      "BKN hanya bertugas di pemerintah kabupaten, KemenPANRB di provinsi, dan LAN di kementerian pusat saja"
+      "BKN merumuskan kebijakan formasi; KemenPANRB menerbitkan NIP nasional; LAN mengawasi disiplin PNS",
+      "KemenPANRB kebijakan & kebutuhan; BKN manajemen teknis/SIASN/NSPK; LAN pembinaan diklat & kajian",
+      "LAN menyelenggarakan manajemen teknis SIASN; KemenPANRB mengampu diklat Latsar; BKN menerbitkan UU ASN",
+      "KemenPANRB menangani pensiun melalui Taspen; BKN menyusun APBN pegawai; LAN memeriksa banding BPASN",
+      "Ketiga lembaga berbagi wilayah yakni BKN khusus instansi daerah, KemenPANRB pusat, dan LAN BUMN/BUMD"
     ],
-    "kunci": 3,
-    "pembahasan": "Pembagian mandat nasional: KemenPANRB (kebijakan strategis, formasi, RB/kelembagaan), BKN (pelaksana teknis kepegawaian, database SIASN, pengawasan sistem merit/NSPK), dan LAN (pembinaan diklat/Latsar/CorpU dan kajian administrasi publik) (D)."
+    "kunci": 1,
+    "pembahasan": "Pembagian mandat nasional: KemenPANRB (kebijakan strategis, formasi, RB/kelembagaan), BKN (pelaksana teknis kepegawaian, database SIASN, pengawasan sistem merit/NSPK), dan LAN (pembinaan diklat/Latsar/CorpU dan kajian administrasi publik) (B).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-110",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR × Kode Etik & Perilaku ASN",
     "soal": "Ketika seorang Analis SDM Aparatur menghadapi tekanan dari pejabat senior untuk membocorkan nilai hasil asesmen kompetensi kandidat JPT lain sebelum diumumkan resmi, prinsip kode etik dan kode perilaku ASN mengharuskannya untuk...",
     "opsi": [
-      "Menunda seluruh proses seleksi terbuka hingga pejabat senior tersebut pensiun",
-      "Memenuhi permintaan pejabat senior tersebut sebagai wujud loyalitas mutlak tanpa syarat",
-      "Membocorkan skor secara lisan saja tanpa mengirimkan berkas digital agar tidak meninggalkan jejak",
-      "Mengunggah seluruh rekap nilai asesmen seluruh peserta ke media sosial agar transparan sejak dini",
-      "Menjaga kerahasiaan data asesmen yang menyangkut kebijakan negara/privasi kandidat dan menolak membocorkan hasil sebelum pengumuman resmi"
+      "Menunda seluruh tahapan seleksi terbuka hingga pejabat senior yang bersangkutan memasuki usia pensiun",
+      "Menjaga kerahasiaan data asesmen kandidat dan menolak membocorkan hasil sebelum pengumuman resmi",
+      "Mengumumkan seluruh rincian skor mentah psikologis peserta ke situs publik demi asas keterbukaan",
+      "Memberikan informasi skor secara lisan tanpa dokumen tertulis sebagai bentuk loyalitas kepada pimpinan",
+      "Meminta persetujuan tertulis Panitia Seleksi Nasional sebelum menyerahkan data pribadi peserta ke pejabat"
     ],
-    "kunci": 4,
-    "pembahasan": "Salah satu kode etik/kewajiban utama ASN dalam UU ASN adalah memegang teguh rahasia jabatan dan menjaga kerahasiaan data pribadi/asesmen sesuai ketentuan peraturan perundang-undangan (E)."
+    "kunci": 1,
+    "pembahasan": "Salah satu kode etik/kewajiban utama ASN dalam UU ASN adalah memegang teguh rahasia jabatan dan menjaga kerahasiaan data pribadi/asesmen sesuai ketentuan peraturan perundang-undangan (B).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-111",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR × Asas-Asas Penyelenggaraan Manajemen ASN",
     "soal": "Penyelenggaraan kebijakan dan manajemen ASN dalam UU No. 20 Tahun 2023 berlandaskan berbagai asas seperti kepastian hukum, profesionalitas, proporsionalitas, keterpaduan, pendelegasian, netralitas, akuntabilitas, serta...",
     "opsi": [
-      "Efektif dan efisien, keterbukaan, nondiskriminatif, persatuan dan kesatuan, keadilan dan kesetaraan, serta kesejahteraan",
-      "Sentralisasi mutlak, diskresi sepihak, kerahasiaan anggaran penuh, dan preferensi putra daerah",
-      "Eksklusivitas kelompok, senioritas usia mutlak, serta imunitas hukum total",
-      "Kompetisi komersial swasta, privatisasi layanan dasar, dan polarisasi politik",
-      "Otonomi daerah absolut tanpa standar norma nasional dari pemerintah pusat"
+      "Efisiensi fiskal tunggal, persaingan bebas swasta, kerahasiaan informasi formasi, dan keseragaman daerah",
+      "Desentralisasi penuh tanpa standar nasional, kepastian senioritas golongan, dan keluwesan aturan honorer",
+      "Efektif dan efisien, keterbukaan, nondiskriminatif, persatuan-kesatuan, keadilan-kesetaraan, kesejahteraan",
+      "Otonomi daerah absolut, pemrioritasan putra daerah setempat, kompetensi komersial, dan stabilitas politik",
+      "Sentralisasi mutlak, kerahasiaan kebijakan anggaran, diskresi bebas pimpinan, dan senioritas kepangkatan"
     ],
-    "kunci": 0,
-    "pembahasan": "Asas penyelenggaraan manajemen ASN mencakup kepastian hukum, profesionalitas, proporsionalitas, keterpaduan, delegasi, netralitas, akuntabilitas, efektif dan efisien, keterbukaan, nondiskriminatif, persatuan-kesatuan, keadilan-kesetaraan, dan kesejahteraan (A)."
+    "kunci": 2,
+    "pembahasan": "Asas penyelenggaraan manajemen ASN mencakup kepastian hukum, profesionalitas, proporsionalitas, keterpaduan, delegasi, netralitas, akuntabilitas, efektif dan efisien, keterbukaan, nondiskriminatif, persatuan-kesatuan, keadilan-kesetaraan, dan kesejahteraan (C).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-112",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR × PPK Daerah vs Menteri/Kepala Lembaga",
     "soal": "Di lingkungan kementerian negara, siapa yang bertindak sebagai Pejabat Pembina Kepegawaian (PPK) dan siapa yang bertindak sebagai Pejabat yang Berwenang (PyB)?",
     "opsi": [
-      "Presiden selalu bertindak sebagai PyB; sedangkan Menteri bertindak sebagai pegawai pelaksana",
       "Menteri bertindak sebagai PPK; sedangkan Sekretaris Jenderal bertindak sebagai PyB",
-      "Inspektur Jenderal sebagai PPK; sedangkan Direktur Jenderal Keuangan sebagai PyB",
       "Sekretaris Jenderal sebagai PPK; sedangkan Kepala Biro SDM sebagai PyB",
-      "Kepala BKN sebagai PPK seluruh kementerian; sedangkan Menteri bertindak sebagai pengawas eksternal"
+      "Kepala BKN sebagai PPK seluruh kementerian; sedangkan Menteri bertindak sebagai pengawas eksternal",
+      "Presiden selalu bertindak sebagai PyB; sedangkan Menteri bertindak sebagai pegawai pelaksana",
+      "Inspektur Jenderal sebagai PPK; sedangkan Direktur Jenderal Keuangan sebagai PyB"
     ],
-    "kunci": 1,
-    "pembahasan": "Sesuai struktur PP 11/2017 & UU ASN: pada Kementerian, PPK = Menteri dan PyB = Sekretaris Jenderal; pada LPNK, PPK = Kepala Lembaga dan PyB = Sestama; pada Pemda, PPK = Kepala Daerah dan PyB = Sekda (B)."
+    "kunci": 0,
+    "pembahasan": "Sesuai struktur PP 11/2017 & UU ASN: pada Kementerian, PPK = Menteri dan PyB = Sekretaris Jenderal; pada LPNK, PPK = Kepala Lembaga dan PyB = Sestama; pada Pemda, PPK = Kepala Daerah dan PyB = Sekda (A).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-113",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR × Pemberhentian Sementara Jabatan Negara",
     "soal": "Seorang PNS yang aktif di kementerian diangkat menjadi Komisioner lembaga negara independen (bukan jabatan karier ASN) untuk masa jabatan 5 tahun sesuai ketentuan undang-undang. Selama menduduki jabatan tersebut, PNS itu...",
     "opsi": [
-      "Diberikan Cuti Besar berturut-turut lima kali tanpa putus selama masa jabatan lima tahun",
-      "Diturunkan pangkatnya setingkat lebih rendah setelah kembali ke kementerian",
-      "Diberhentikan sementara dari jabatan negeri/PNS tanpa kehilangan status PNS-nya selama menjalankan tugas jabatan negara tersebut",
-      "Tetap merangkap menerima dua tunjangan kinerja sekaligus dari kementerian dan komisi",
-      "Dipecat tidak dengan hormat karena dianggap mengundurkan diri permanen"
+      "Diberhentikan tidak dengan hormat karena dianggap menduduki jabatan di luar struktur instansi induk",
+      "Diberhentikan dengan hormat sebagai PNS sehingga status kepegawaiannya putus secara permanen",
+      "Diberhentikan sementara dari jabatan negeri/PNS tanpa kehilangan status PNS selama masa jabatannya",
+      "Diberikan Cuti Besar berturut-turut setiap tahun agar tetap menerima gaji pokok PNS dan komisioner",
+      "Tetap aktif sebagai pejabat fungsional merangkap komisioner dengan menerima dua tunjangan kinerja"
     ],
     "kunci": 2,
-    "pembahasan": "Menurut PP No. 11 Tahun 2017 jo. UU ASN, PNS yang diangkat menjadi pejabat negara/komisioner/anggota lembaga nonstruktural tertentu diberhentikan sementara sebagai PNS (status PNS tidak hilang, namun dibebaskan dari jabatan ASN selama menjabat) (C)."
+    "pembahasan": "Menurut PP No. 11 Tahun 2017 jo. UU ASN, PNS yang diangkat menjadi pejabat negara/komisioner/anggota lembaga nonstruktural tertentu diberhentikan sementara sebagai PNS (status PNS tidak hilang, namun dibebaskan dari jabatan ASN selama menjabat) (C).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-114",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR × Integrasi Data MYASN / SIASN BKN",
     "soal": "Untuk memudahkan setiap ASN memeriksa profil kepegawaian pribadinya secara mandiri, mengajukan pemutakhiran data riwayat pendidikan/diklat/keluarga, dan memantau progres layanan kepegawaian berbasis ekosistem SIASN, layanan portal/aplikasi resmi BKN bagi individu ASN disebut...",
     "opsi": [
-      "Sistem Aplikasi Keuangan Tingkat Instansi (SAKTI)",
-      "Aplikasi Sistem Informasi Pemerintahan Daerah (SIPD) Kemendagri",
-      "Portal Layanan Aspirasi dan Pengaduan Online Rakyat (LAPOR)",
-      "MyASN (pembaruan dari MySAPK BKN) yang terhubung langsung dengan basis data SIASN instansi",
-      "E-Katalog Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (LKPP)"
+      "Sistem Aplikasi Keuangan Tingkat Instansi (SAKTI Kemenkeu)",
+      "Sistem Layanan Aspirasi dan Pengaduan Online Rakyat (LAPOR)",
+      "MyASN (pembaruan MySAPK BKN) yang terhubung dengan basis data SIASN",
+      "Sistem Informasi Pemerintahan Daerah (SIPD Kemendagri)",
+      "Portal Sistem Seleksi Calon Aparatur Sipil Negara (SSCASN BKN)"
     ],
-    "kunci": 3,
-    "pembahasan": "MyASN BKN merupakan aplikasi layanan individu pegawai ASN terintegrasi dengan SIASN yang memungkinkan PNS/PPPK melihat data kepegawaian, SK, layanan pensiun/pangkat, serta pemutakhiran profil mandiri (D)."
+    "kunci": 2,
+    "pembahasan": "MyASN BKN merupakan aplikasi layanan individu pegawai ASN terintegrasi dengan SIASN yang memungkinkan PNS/PPPK melihat data kepegawaian, SK, layanan pensiun/pangkat, serta pemutakhiran profil mandiri (C).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-115",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "UU 20/2023 & Sistem Merit",
     "sumber": "FR HOTS × Jaminan Pensiun PPPK dalam UU 20/2023",
     "soal": "Salah satu terobosan kebijakan pengakuan kesejahteraan dalam UU No. 20 Tahun 2023 dibandingkan UU No. 5 Tahun 2014 lama terkait Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) adalah...",
     "opsi": [
-      "Hak gaji PPPK tidak lagi bersumber dari APBN atau APBD melainkan dana swadaya koperasi",
-      "PNS dihapuskan seluruh hak pensiunnya dan diganti pembayaran gaji harian",
-      "PPPK dilarang mengikuti program BPJS Kesehatan dan Jaminan Kecelakaan Kerja",
-      "PPPK otomatis menjadi pejabat struktural eselon II segera setelah menandatangani kontrak tahun pertama",
-      "PPPK kini diberikan hak jaminan pensiun dan jaminan hari tua (dalam skema defined contribution/iuran pasti sesuai PP) bersama PNS sebagai bagian penghargaan ASN"
+      "PPPK diberikan hak jaminan pensiun dan jaminan hari tua dalam skema iuran pasti bersama PNS",
+      "PPPK memperoleh hak Cuti Besar dan Cuti di Luar Tanggungan Negara (CLTN) sama dengan ketentuan PNS",
+      "Seluruh PNS dan PPPK tidak lagi menerima jaminan pensiun bulanan melainkan pesangon satu kali",
+      "PPPK otomatis diangkat menjadi PNS tetap setelah melewati masa perjanjian kerja lima tahun penuh",
+      "Gaji pokok PPPK disesuaikan otomatis dengan kelas jabatan tanpa melihat kualifikasi maupun masa kerja"
     ],
-    "kunci": 4,
-    "pembahasan": "Perubahan signifikan UU No. 20 Tahun 2023 Pasal 21 adalah masuknya jaminan pensiun dan jaminan hari tua sebagai komponen penghargaan yang juga menjadi hak PPPK (melalui sistem jaminan sosial nasional/iuran pasti yang diatur lanjut dalam PP) (E)."
+    "kunci": 0,
+    "pembahasan": "Perubahan signifikan UU No. 20 Tahun 2023 Pasal 21 adalah masuknya jaminan pensiun dan jaminan hari tua sebagai komponen penghargaan yang juga menjadi hak PPPK (melalui sistem jaminan sosial nasional/iuran pasti yang diatur lanjut dalam PP) (A).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-116",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR Hitungan AK × PermenPANRB 1/2023 (Predikat Kurang)",
     "soal": "Seorang Analis SDM Aparatur Ahli Pertama (koefisien 12,5 per tahun) pada tahun pertama mendapat predikat \"Baik\" (100%), tahun kedua mendapat \"Kurang\" (50%), dan tahun ketiga mendapat \"Sangat Baik\" (150%). Berapakah akumulasi Angka Kreditnya selama 3 tahun tersebut?",
     "opsi": [
+      "50,00 Angka Kredit",
+      "31,25 Angka Kredit",
       "37,50 Angka Kredit",
       "43,75 Angka Kredit",
-      "31,25 Angka Kredit",
-      "50,00 Angka Kredit",
       "25,00 Angka Kredit"
     ],
-    "kunci": 0,
-    "pembahasan": "Perhitungan (koefisien 12,5): Thn 1 (Baik 100%) = 12,50; Thn 2 (Kurang 50%) = 6,25; Thn 3 (Sangat Baik 150%) = 18,75. Total = 12,50 + 6,25 + 18,75 = 37,50 Angka Kredit (A)."
+    "kunci": 2,
+    "pembahasan": "Perhitungan (koefisien 12,5): Thn 1 (Baik 100%) = 12,50; Thn 2 (Kurang 50%) = 6,25; Thn 3 (Sangat Baik 150%) = 18,75. Total = 12,50 + 6,25 + 18,75 = 37,50 Angka Kredit (C).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-117",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR Hitungan AK × Lama Waktu Naik Jenjang Ahli Pertama → Muda",
     "soal": "Seorang Analis SDM Aparatur Ahli Pertama baru diangkat dari CPNS di golongan III/a. Jika ia konsisten memperoleh predikat kinerja tahunan \"Sangat Baik\" (150% dari koefisien 12,5 = 18,75 AK/tahun) sejak tahun pertama menjadi pejabat fungsional, minimal berapa tahun ia dapat memenuhi syarat Angka Kredit kumulatif 100 AK untuk naik jenjang ke Ahli Muda?",
     "opsi": [
-      "5 tahun tepat (5 × 18,75 = 100,00 AK pas)",
-      "6 tahun (5 tahun menghasilkan 93,75 AK sehingga belum genap 100; pada tahun ke-6 mencapai 112,50 AK — selain syarat formasi & lulus Ukom)",
-      "2 tahun saja karena predikat Sangat Baik otomatis menggandakan AK menjadi 50/tahun",
-      "4 tahun (4 × 18,75 = 75 AK sudah langsung cukup naik jenjang ke Ahli Muda)",
-      "8 tahun minimal sama dengan batas kenaikan pangkat reguler pelaksana"
+      "3 tahun penuh karena predikat Sangat Baik memperoleh pengali 200% pada tahun berikutnya",
+      "4 tahun penuh (4 × 18,75 AK ditambah bonus kinerja tahunan telah cukup naik ke Ahli Muda)",
+      "6 tahun (5 tahun menghasilkan 93,75 AK sehingga baru melewati 100 AK pada tahun ke-6)",
+      "5 tahun tepat (5 × 18,75 AK sudah memenuhi genap 100,00 AK kumulatif naik jenjang)",
+      "8 tahun minimal menyesuaikan siklus kenaikan pangkat reguler pegawai pemerintah daerah"
     ],
-    "kunci": 1,
-    "pembahasan": "Dengan 18,75 AK/tahun: 5 tahun = 93,75 AK (< 100), sedangkan 6 tahun = 112,50 AK (≥ 100 AK; kelebihan 12,5 tidak hangus atau sesuai aturan sisa AK berjenjang). Jadi dibutuhkan minimal 6 tahun penuh (atau 5 tahun + proporsional bulan ke-4 di tahun ke-6: 4/12 × 18,75 = 6,25 → 93,75 + 6,25 = 100) (B)."
+    "kunci": 2,
+    "pembahasan": "Dengan 18,75 AK/tahun: 5 tahun = 93,75 AK (< 100), sedangkan 6 tahun = 112,50 AK (≥ 100 AK; kelebihan 12,5 tidak hangus atau sesuai aturan sisa AK berjenjang). Jadi dibutuhkan minimal 6 tahun penuh (atau 5 tahun + proporsional bulan ke-4 di tahun ke-6: 4/12 × 18,75 = 6,25 → 93,75 + 6,25 = 100) (C).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-118",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR Hitungan AK × Peningkatan Pendidikan (Ijazah Lebih Tinggi)",
     "soal": "Mengacu PermenPANRB No. 1 Tahun 2023 (Pasal 39) dan PerBKN No. 3 Tahun 2023, apabila seorang Pejabat Fungsional Ahli Pertama yang telah memiliki pangkat sesuai ijazah S1 lulus pendidikan S2 yang linier dan diakui secara kedinasan, tambahan Angka Kredit dari peningkatan pendidikan formal diberikan sebesar...",
     "opsi": [
-      "Tidak diberikan tambahan Angka Kredit sama sekali untuk seluruh ijazah S2/S3 selamanya",
-      "Langsung menaikkan jenjang jabatan dari Ahli Pertama ke Ahli Madya tanpa uji kompetensi",
-      "25% dari kebutuhan Angka Kredit kenaikan pangkat setingkat (khusus jika memperoleh predikat kinerja minimal Baik dan ijazah diakui sesuai ketentuan BKN)",
-      "50% dari koefisien tahunan jabatan pelaksana tingkat dasar",
-      "100 Angka Kredit penuh otomatis tanpa memperhatikan predikat kinerja tahunan"
+      "12,5 poin tetap sebagai tambahan koefisien tahunan pada tahun kelulusan ijazah pendidikan S2",
+      "25% dari kebutuhan AK kenaikan pangkat setingkat bila predikat kinerja minimal Baik dan linier",
+      "Tidak diberikan tambahan AK karena konversi hanya dihitung dari evaluasi kinerja tahunan SKP",
+      "50% dari kebutuhan AK kenaikan pangkat setingkat tanpa memperhatikan predikat kinerja tahunan",
+      "100% dari kebutuhan AK kenaikan jenjang jabatan langsung apabila ijazah linier terakreditasi"
     ],
-    "kunci": 2,
-    "pembahasan": "Pasal 39 PermenPANRB 1/2023 & PerBKN 3/2023 mengatur pemberian Angka Kredit sebesar 25% dari kebutuhan kenaikan pangkat setingkat bagi pejabat fungsional yang memperoleh ijazah pendidikan formal lebih tinggi sepanjang predikat kinerja minimal Baik dan belum berada di puncak pangkat (C)."
+    "kunci": 1,
+    "pembahasan": "Pasal 39 PermenPANRB 1/2023 & PerBKN 3/2023 mengatur pemberian Angka Kredit sebesar 25% dari kebutuhan kenaikan pangkat setingkat bagi pejabat fungsional yang memperoleh ijazah pendidikan formal lebih tinggi sepanjang predikat kinerja minimal Baik dan belum berada di puncak pangkat (B).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-119",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR PermenPANRB 37/2020 × Hasil Kerja Jenjang Ahli Pertama",
     "soal": "Sesuai rincian tugas Jabatan Fungsional Analis SDM Aparatur dalam PermenPANRB No. 37 Tahun 2020, manakah paket hasil kerja teknis berikut yang paling identik dikerjakan oleh jenjang Ahli Pertama (bukan Madya/Utama)?",
     "opsi": [
-      "Dokumen penetapan arah kebijakan grand design reformasi birokrasi nasional lintas 34 kementerian",
-      "Putusan banding administratif tingkat akhir atas pemecatan pejabat eselon I pusat",
-      "Naskah pengesahan undang-undang kepegawaian bersama Dewan Perwakilan Rakyat RI",
-      "Dokumen hasil olahan data perencanaan kebutuhan ASN, draft analisis jabatan/beban kerja, bahan pemetaan karier, serta laporan teknis evaluasi kinerja awal unit kerja",
-      "Keputusan Presiden tentang perubahan skala gaji pokok aparatur negara seluruh Indonesia"
+      "Pengesahan peraturan perundang-undangan kepegawaian bersama pimpinan lembaga legislatif nasional",
+      "Putusan tingkat banding administratif atas sanksi pemberhentian pejabat struktural instansi pusat",
+      "Penetapan grand design kebijakan Reformasi Birokrasi nasional lintas 34 kementerian dan lembaga",
+      "Olahan data kebutuhan ASN, draf Anjab/ABK, bahan pemetaan karier, dan evaluasi kinerja unit awal",
+      "Penetapan perubahan tabel skala gaji pokok dan tunjangan kemahalan PNS seluruh Indonesia"
     ],
     "kunci": 3,
-    "pembahasan": "Jenjang Ahli Pertama berperan menyiapkan bahan, mengolah data awal, serta menyusun rancangan teknis dasar manajemen SDM (kebutuhan, anjab/ABK, karier, kinerja, disiplin), sedangkan perumusan strategis makro dikerjakan Madya/Utama (D)."
+    "pembahasan": "Jenjang Ahli Pertama berperan menyiapkan bahan, mengolah data awal, serta menyusun rancangan teknis dasar manajemen SDM (kebutuhan, anjab/ABK, karier, kinerja, disiplin), sedangkan perumusan strategis makro dikerjakan Madya/Utama (D).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-120",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR × Pemberhentian dari Jabatan Fungsional",
     "soal": "Berdasarkan PermenPANRB No. 1 Tahun 2023, seorang pejabat fungsional dapat diberhentikan dari Jabatan Fungsionalnya apabila mengalami salah satu kondisi berikut, KECUALI...",
     "opsi": [
-      "Menjalani tugas belajar lebih dari 6 (enam) bulan dengan pembebasan sementara dari tugas jabatan",
-      "Diberhentikan sementara sebagai PNS atau menjalani Cuti di Luar Tanggungan Negara (CLTN)",
+      "Mengikuti pelatihan pengembangan kompetensi teknis selama 20 jam pelajaran dalam setahun",
       "Mengundurkan diri dari jabatan fungsional yang bersangkutan sesuai alasan yang diterima PPK",
+      "Diberhentikan sementara sebagai PNS atau menjalani Cuti di Luar Tanggungan Negara (CLTN)",
       "Ditugaskan secara penuh pada Jabatan Pimpinan Tinggi, Jabatan Administrator, atau Jabatan Pengawas",
-      "Mengikuti pelatihan pengembangan kompetensi teknis selama 20 jam pelajaran dalam setahun"
+      "Menjalani tugas belajar lebih dari 6 (enam) bulan dengan pembebasan sementara dari tugas jabatan"
     ],
-    "kunci": 4,
-    "pembahasan": "PermenPANRB 1/2023 mencantumkan pemberhentian dari JF jika mengundurkan diri, diberhentikan sementara sbg PNS, CLTN, tugas belajar >6 bulan (dibebaskan dari tugas), ditugaskan penuh di jabatan manajerial, atau tidak memenuhi syarat jabatan. Ikut diklat 20 JP justru kewajiban kompetensi (E)."
+    "kunci": 0,
+    "pembahasan": "PermenPANRB 1/2023 mencantumkan pemberhentian dari JF jika mengundurkan diri, diberhentikan sementara sbg PNS, CLTN, tugas belajar >6 bulan (dibebaskan dari tugas), ditugaskan penuh di jabatan manajerial, atau tidak memenuhi syarat jabatan. Ikut diklat 20 JP justru kewajiban kompetensi (A).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-121",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR × Pejabat Penilai Kinerja vs Tim Penilai Lama",
     "soal": "Setelah PermenPANRB No. 1 Tahun 2023 menghapus keharusan penilaian DUPAK oleh Tim Penilai Angka Kredit konvensional, siapakah pihak yang langsung menetapkan konversi predikat kinerja menjadi Angka Kredit seorang Analis SDM Aparatur?",
     "opsi": [
-      "Pejabat Penilai Kinerja (atasan langsung pegawai pada unit kerja bersangkutan)",
-      "Tim Penilai Angka Kredit Nasional di Kementerian Keuangan pusat",
-      "Ketua Panitia Seleksi Pengadaan CPNS Daerah",
-      "Badan Pemeriksa Keuangan (BPK) melalui audit tahunan kas daerah",
-      "Komite Pemilihan Pimpinan Tinggi Utama secara berkala"
+      "Tim Penilai Angka Kredit Pusat di Kementerian PANRB / BKN",
+      "Pejabat Penilai Kinerja (atasan langsung pegawai di unit kerja)",
+      "Pejabat yang Berwenang (Sekretaris Daerah) melalui sidang kepegawaian",
+      "Tim Pemeriksa Disiplin dan Inspektorat Jenderal kementerian",
+      "Komite Talenta Nasional pada akhir periode evaluasi tahunan"
     ],
-    "kunci": 0,
-    "pembahasan": "Dalam PermenPANRB 1/2023 & PerBKN 3/2023, kewenangan mengevaluasi kinerja dan mengonversi predikat kinerja menjadi Angka Kredit berada pada Pejabat Penilai Kinerja (atasan langsung) (A)."
+    "kunci": 1,
+    "pembahasan": "Dalam PermenPANRB 1/2023 & PerBKN 3/2023, kewenangan mengevaluasi kinerja dan mengonversi predikat kinerja menjadi Angka Kredit berada pada Pejabat Penilai Kinerja (atasan langsung) (B).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-122",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR × Kelebihan Angka Kredit saat Naik Jenjang",
     "soal": "Seorang Analis SDM Aparatur Ahli Pertama (III/b) mengumpulkan 118,75 Angka Kredit kumulatif sebelum lulus Uji Kompetensi dan naik ke jenjang Ahli Muda (III/c). Menurut ketentuan transisi/konversi PermenPANRB No. 1 Tahun 2023 (Pasal 45), bagaimana status Angka Kredit pada jenjang baru Ahli Muda?",
     "opsi": [
-      "Hanya sisa 18,75 AK yang wajib hangus jika pangkatnya diturunkan ke III/a",
-      "Dimulai dari nol (0) pada jenjang jabatan yang baru (kelebihan Angka Kredit dari jenjang sebelumnya tidak lagi diperhitungkan setelah naik jenjang, berbeda dari mekanisme dalam jenjang yang sama saat naik pangkat)",
-      "Angka kredit dibekukan selama 4 tahun pertama setelah pelantikan Ahli Muda",
-      "Seluruh 118,75 AK dijumlahkan penuh ditambah bonus 100 AK menjadi 218,75 AK di Ahli Muda",
-      "Pegawai langsung naik otomatis dari III/c ke IV/b tanpa evaluasi kinerja lagi"
+      "Separuh kelebihan AK (50%) dikonversi menjadi saldo awal guna kenaikan pangkat III/d",
+      "Seluruh 118,75 AK tetap diakumulasikan ditambah bonus 50 AK saat pelantikan Ahli Muda",
+      "Kelebihan 18,75 AK otomatis dibawa penuh sebagai tabungan awal pada jenjang Ahli Muda",
+      "Kelebihan AK dibekukan selama 4 tahun sebelum dapat diajukan untuk kenaikan jenjang Madya",
+      "Dimulai dari nol (0) pada jenjang baru karena kelebihan AK tidak dibawa saat naik jenjang"
     ],
-    "kunci": 1,
-    "pembahasan": "Berdasarkan ketentuan PermenPANRB No. 1 Tahun 2023 & PerBKN 3/2023, kelebihan AK hanya dapat diperhitungkan untuk kenaikan pangkat dalam jenjang yang sama; saat naik jenjang ke jabatan fungsional lebih tinggi, perolehan AK dihitung mulai dari 0 kembali (B)."
+    "kunci": 4,
+    "pembahasan": "Berdasarkan ketentuan PermenPANRB No. 1 Tahun 2023 & PerBKN 3/2023, kelebihan AK hanya dapat diperhitungkan untuk kenaikan pangkat dalam jenjang yang sama; saat naik jenjang ke jabatan fungsional lebih tinggi, perolehan AK dihitung mulai dari 0 kembali (E).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-123",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR × Jenjang Jabatan Fungsional Kategori Keahlian",
     "soal": "Urutan lengkap empat jenjang Jabatan Fungsional Kategori Keahlian (termasuk JF Analis SDM Aparatur) beserta batas pangkat/golongan ruangnya secara berurutan adalah...",
     "opsi": [
-      "Pelaksana (I/d–II/d) → Ahli Pertama (III/a–III/c) → Ahli Utama (IV/a–IV/e)",
-      "Ahli Pratama (III/a–III/d) → Ahli Madya (IV/a–IV/b) → Ahli Paripurna (IV/c–IV/e)",
+      "Pemula (II/a) → Terampil (II/b–II/d) → Mahir (III/a–III/b) → Penyelia (III/c–III/d)",
       "Ahli Pertama (III/a–III/b) → Ahli Muda (III/c–III/d) → Ahli Madya (IV/a–IV/c) → Ahli Utama (IV/d–IV/e)",
-      "Ahli Pertama (III/a) → Ahli Madya (III/b–III/d) → Ahli Muda (IV/a–IV/b) → Ahli Utama (IV/c–IV/e)",
-      "Pemula (II/a) → Terampil (II/b–II/d) → Mahir (III/a–III/b) → Penyelia (III/c–III/d)"
+      "Ahli Pratama (III/a–III/b) → Ahli Muda (III/c–IV/a) → Ahli Madya (IV/b–IV/c) → Ahli Utama (IV/d–IV/e)",
+      "Ahli Pertama (III/a) → Ahli Muda (III/b–III/c) → Ahli Madya (III/d–IV/b) → Ahli Utama (IV/c–IV/e)",
+      "Ahli Pertama (III/a–III/c) → Ahli Muda (III/d–IV/a) → Ahli Madya (IV/b–IV/d) → Ahli Utama (IV/e)"
     ],
-    "kunci": 2,
-    "pembahasan": "Kategori Keahlian terdiri dari 4 jenjang resmi: Ahli Pertama (III/a–III/b), Ahli Muda (III/c–III/d), Ahli Madya (IV/a–IV/c), dan Ahli Utama (IV/d–IV/e) (C)."
+    "kunci": 1,
+    "pembahasan": "Kategori Keahlian terdiri dari 4 jenjang resmi: Ahli Pertama (III/a–III/b), Ahli Muda (III/c–III/d), Ahli Madya (IV/a–IV/c), dan Ahli Utama (IV/d–IV/e) (B).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-124",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR × Pengangkatan Kembali ke Jabatan Fungsional",
     "soal": "Seorang Analis SDM Aparatur yang sebelumnya diberhentikan sementara dari JF karena menjalani Tugas Belajar dengan pembebasan selama 2 tahun telah selesai studi dan aktif bekerja kembali. Pengangkatannya kembali ke JF dilaksanakan dengan mekanisme...",
     "opsi": [
-      "Harus mendaftar ulang CPNS dari awal melalui seleksi SKD dan SKB nasional",
-      "Otomatis langsung dinaikkan dua tingkat ke Ahli Utama tanpa mempertimbangkan peta jabatan",
-      "Tidak diperbolehkan lagi menduduki Jabatan Fungsional Analis SDMA seumur hidup",
-      "Pengangkatan kembali ke jenjang jabatan terakhirnya sesuai formasi kebutuhan yang tersedia dan menggunakan Angka Kredit terakhir yang pernah dimiliki (serta konversi ijazah/kinerja sesuai aturan)",
-      "Seluruh pangkat sebelumnya dihapus dan dimulai dari golongan II/c keterampilan"
+      "Memulai pengumpulan Angka Kredit dari nol dengan pangkat diturunkan satu golongan ruang",
+      "Ditempatkan sementara pada Jabatan Pelaksana tingkat dasar selama dua tahun pembinaan",
+      "Mengikuti seleksi ulang pengangkatan pertama CPNS melalui portal SSCASN secara terbuka",
+      "Diangkat kembali ke jenjang terakhir sesuai formasi tersedia dengan memakai AK terakhir",
+      "Dinaikkan langsung satu jenjang ke Ahli Muda secara otomatis berkat ijazah kelulusan"
     ],
     "kunci": 3,
-    "pembahasan": "Sesuai PermenPANRB 1/2023, pejabat fungsional yang dibebaskan karena tugas belajar/CLTN/ditugaskan di JPT/Administrator/Pengawas dapat diangkat kembali ke JF pada jenjang terakhir sesuai ketersediaan kebutuhan dengan AK terakhir yang dimiliki (D)."
+    "pembahasan": "Sesuai PermenPANRB 1/2023, pejabat fungsional yang dibebaskan karena tugas belajar/CLTN/ditugaskan di JPT/Administrator/Pengawas dapat diangkat kembali ke JF pada jenjang terakhir sesuai ketersediaan kebutuhan dengan AK terakhir yang dimiliki (D).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-125",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR × Nilai Jabatan & Kelas Jabatan (Grade 8)",
     "soal": "Jabatan Analis SDM Aparatur Ahli Pertama berada pada Kelas Jabatan 8. Apabila instansi melakukan penataan kelas jabatan agar selaras dengan KemenPANRB, penetapan Kelas Jabatan tersebut menentukan langsung besaran komponen penghasilan...",
     "opsi": [
-      "Batas Usia Pensiun pegawai yang otomatis bertambah setiap naik satu kelas jabatan",
-      "Besaran potongan iuran BPJS Kesehatan anggota keluarga tanggungan",
-      "Gaji Pokok bulanan nasional di seluruh instansi tanpa melihat golongan ruang",
-      "Jumlah hari Cuti Tahunan yang bertambah seiring naiknya kelas jabatan",
-      "Tunjangan Kinerja (Tukin) atau Tambahan Penghasilan Pegawai (TPP) sesuai kelas beban dan tanggung jawab jabatannya"
+      "Tunjangan Kinerja (Tukin) atau Tambahan Penghasilan Pegawai (TPP) unit kerja",
+      "Besaran Gaji Pokok bulanan nasional tanpa mempertimbangkan Masa Kerja Golongan",
+      "Jumlah jatah hak Cuti Tahunan dan besaran iuran wajib Jaminan Kecelakaan Kerja",
+      "Koefisien Angka Kredit tahunan pada konversi evaluasi kinerja di atas ekspektasi",
+      "Batas Usia Pensiun pegawai sesuai kelompok Jabatan Fungsional atau Manajerial"
     ],
-    "kunci": 4,
-    "pembahasan": "Kelas Jabatan (Job Grade 1–17) merupakan output langsung Evaluasi Jabatan (FES) yang menjadi dasar penentuan besaran Tunjangan Kinerja (Tukin) / TPP, sedangkan Gaji Pokok berdasar golongan ruang dan masa kerja golongan (E)."
+    "kunci": 0,
+    "pembahasan": "Kelas Jabatan (Job Grade 1–17) merupakan output langsung Evaluasi Jabatan (FES) yang menjadi dasar penentuan besaran Tunjangan Kinerja (Tukin) / TPP, sedangkan Gaji Pokok berdasar golongan ruang dan masa kerja golongan (A).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-126",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR × Sub-unsur Layanan Administrasi kepegawaian SDMA",
     "soal": "Dalam pelaksanaan Unsur Sistem Manajemen ASN oleh Analis SDMA Ahli Pertama, ketika melakukan verifikasi usul penetapan pensiun batas usia, dokumen kunci kepegawaian yang wajib dipastikan kelengkapan akurasinya bersama data SIASN adalah...",
     "opsi": [
-      "Data Perorangan Calon Penerima Pensiun (DPCP), SK CPNS, SK PNS, SK pangkat/KGB terakhir, daftar susunan keluarga, serta bebas kasus disiplin berat/pidana",
-      "Sertifikat tanah pribadi pegawai dan bukti pelunasan kredit kendaraan bermotor",
-      "Daftar hasil pemungutan suara pemilihan umum terakhir di kecamatan domisili",
-      "Nota belanja alat tulis kantor dan laporan perjalanan dinas seluruh anggota unit",
-      "Surat izin mengemudi internasional dan paspor dinas yang masih berlaku"
+      "DPCP, SK CPNS/PNS, SK pangkat & KGB terakhir, daftar keluarga, serta bebas disiplin berat",
+      "Surat keterangan bebas utang bank daerah serta berita acara serah terima barang milik negara",
+      "SKP lima tahun terakhir, dokumen Analisis Beban Kerja unit, serta peta jabatan instansi",
+      "Salinan ijazah sekolah dasar hingga sarjana, sertifikat 20 JP diklat, dan laporan LHKPN",
+      "Sertifikat lulus Latsar, piagam Satyalancana Karya Satya, dan kartu peserta asuransi swasta"
     ],
     "kunci": 0,
-    "pembahasan": "Verifikasi layanan administrasi pensiun kepegawaian (layanan mutasi/pemberhentian pada SIASN) memastikan kesesuaian DPCP, riwayat SK CPNS/PNS/pangkat terakhir, SKP terakhir, serta daftar keluarga ahli waris (A)."
+    "pembahasan": "Verifikasi layanan administrasi pensiun kepegawaian (layanan mutasi/pemberhentian pada SIASN) memastikan kesesuaian DPCP, riwayat SK CPNS/PNS/pangkat terakhir, SKP terakhir, serta daftar keluarga ahli waris (A).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-127",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR × Uji Kompetensi Jabatan Fungsional SDMA",
     "soal": "Siapakah pihak yang wajib lulus Uji Kompetensi yang diselenggarakan atau difasilitasi oleh BKN selaku Instansi Pembina JF Analis SDM Aparatur?",
     "opsi": [
-      "Pegawai yang mengajukan Cuti Sakit kurang dari tiga hari dengan surat dokter puskesmas",
-      "Pejabat Fungsional yang akan naik jenjang (mis. Pertama → Muda) serta PNS dari jabatan lain yang akan berpindah masuk ke JF Analis SDM Aparatur",
-      "Tenaga pengemudi dan petugas keamanan alih daya instansi pemerintah daerah",
-      "Pelamar umum lulusan SMA sebelum mengikuti Seleksi Kompetensi Dasar CPNS",
-      "Pejabat yang akan memasuki masa pensiun Batas Usia Pensiun enam bulan ke depan"
+      "Seluruh pegawai yang mendapat predikat kinerja Butuh Perbaikan pada evaluasi triwulan",
+      "Pejabat Pelaksana yang telah bekerja empat tahun untuk pengajuan Kenaikan Pangkat Reguler",
+      "Pejabat Fungsional yang akan naik jenjang serta PNS jabatan lain yang berpindah ke JF SDMA",
+      "Calon PNS formasi JF Analis SDMA saat hendak mengikuti Pelatihan Dasar di tahun pertama",
+      "Pejabat Fungsional Ahli Pertama yang akan mengajukan kenaikan pangkat dari III/a ke III/b"
     ],
-    "kunci": 1,
-    "pembahasan": "Sesuai PermenPANRB 37/2020 & 1/2023, Uji Kompetensi JF wajib diikuti untuk kenaikan jenjang jabatan setingkat lebih tinggi dan bagi PNS yang berpindah dari jabatan lain ke JF Analis SDMA (B)."
+    "kunci": 2,
+    "pembahasan": "Sesuai PermenPANRB 37/2020 & 1/2023, Uji Kompetensi JF wajib diikuti untuk kenaikan jenjang jabatan setingkat lebih tinggi dan bagi PNS yang berpindah dari jabatan lain ke JF Analis SDMA (C).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-128",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR Hitungan AK × Ahli Madya (Koefisien 37,5)",
     "soal": "Jika seorang Analis SDM Aparatur Ahli Madya (koefisien Angka Kredit tahunan = 37,5) meraih predikat evaluasi kinerja \"Sangat Baik\" selama 2 tahun berturut-turut, berapakah total Angka Kredit yang dikumpulkannya?",
     "opsi": [
       "150,00 Angka Kredit",
-      "56,25 Angka Kredit",
       "112,50 Angka Kredit",
+      "75,00 Angka Kredit",
       "93,75 Angka Kredit",
-      "75,00 Angka Kredit"
+      "56,25 Angka Kredit"
     ],
-    "kunci": 2,
-    "pembahasan": "Ahli Madya (koefisien 37,5): Sangat Baik = 150% × 37,5 = 56,25 AK per tahun. Selama 2 tahun = 2 × 56,25 = 112,50 Angka Kredit (C)."
+    "kunci": 1,
+    "pembahasan": "Ahli Madya (koefisien 37,5): Sangat Baik = 150% × 37,5 = 56,25 AK per tahun. Selama 2 tahun = 2 × 56,25 = 112,50 Angka Kredit (B).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-129",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR × Kinerja Kurang & Pemeliharaan Kompetensi JF",
     "soal": "Apa konsekuensi bagi seorang Pejabat Fungsional apabila dua tahun berturut-turut memperoleh predikat evaluasi kinerja \"Kurang\" atau \"Sangat Kurang\" menurut PermenPANRB No. 6 Tahun 2022 jo. PP Disiplin / Manajemen PNS?",
     "opsi": [
-      "Otomatis dinaikkan pangkatnya agar termotivasi bekerja lebih rajin di jabatan lebih tinggi",
-      "Tetap memperoleh 150% koefisien Angka Kredit agar tidak menghambat kenaikan jenjang",
-      "Langsung dipindahkan ke Jabatan Pimpinan Tinggi Pratama tanpa seleksi terbuka",
-      "Selain perolehan Angka Kredit rendah (50% / 25%), pimpinan wajib melakukan pembinaan intensif dan apabila tidak menunjukkan perbaikan kinerja yang disyaratkan dapat dikenakan sanksi hingga pemberhentian sesuai peraturan disiplin/kepegawaian",
-      "Diberikan hadiah tanda kehormatan Satyalancana Karya Satya lebih awal dari jadwal"
+      "Selain AK rendah (50%/25%), wajib pembinaan intensif hingga sanksi pemberhentian sesuai aturan",
+      "Hanya ditunda kenaikan pangkat regulernya selama 1 tahun sambil menunggu perbaikan sukarela",
+      "Otomatis dipindahkan ke Jabatan Pelaksana tanpa melalui evaluasi dan pembinaan dari atasan",
+      "Tetap memperoleh 100% koefisien AK tahunan selama masih aktif menandatangani target SKP",
+      "Diberikan Cuti di Luar Tanggungan Negara wajib selama 6 bulan guna peningkatan kompetensi"
     ],
-    "kunci": 3,
-    "pembahasan": "Kinerja di bawah standar menuntut pembinaan (remedial coaching/perjanjian perbaikan); dalam aturan disiplin/kinerja, kegagalan mencapai target kinerja yang berkelanjutan dapat berujung pada mutasi/penurunan/pemberhentian sesuai ketentuan perundangan (D)."
+    "kunci": 0,
+    "pembahasan": "Kinerja di bawah standar menuntut pembinaan (remedial coaching/perjanjian perbaikan); dalam aturan disiplin/kinerja, kegagalan mencapai target kinerja yang berkelanjutan dapat berujung pada mutasi/penurunan/pemberhentian sesuai ketentuan perundangan (A).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-130",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Jabfung SDMA & Angka Kredit",
     "sumber": "FR × Kebutuhan Formasi pada Peta Jabatan",
     "soal": "Suatu instansi daerah memiliki 4 Analis SDM Aparatur Ahli Pertama dengan AK kumulatif di atas 100 dan telah lulus Ukom, tetapi pada Peta Jabatan hanya tersedia 2 formasi lowong Ahli Muda. Sebagai Analis SDMA yang menyusun usulan kenaikan jenjang, langkah yang paling sesuai prinsip merit dan PermenPANRB 1/2023 adalah...",
     "opsi": [
-      "Menghitung ulang menggunakan sistem DUPAK lama sampai empat pegawai lain pensiun",
-      "Membatalkan hasil kelulusan Uji Kompetensi keempat pegawai agar tidak ada yang dipromosikan",
-      "Melantik keempatnya sekaligus secara ilegal di atas kuota peta jabatan yang ditetapkan Menteri PANRB",
-      "Memberhentikan 2 pegawai di antaranya agar tidak terjadi kelebihan jumlah pelamar",
-      "Mengusulkan pengisian 2 formasi Ahli Muda secara objektif (berdasar peringkat kinerja, hasil Ukom, dan kompetensi) serta mengusulkan revisi/penyesuaian kebutuhan peta jabatan ke KemenPANRB bila beban kerja unit memang membutuhkan tambahan formasi Ahli Muda"
+      "Membatalkan kelulusan Uji Kompetensi keempat pegawai dan mengulang seleksi dua tahun lagi",
+      "Menetapkan dua pegawai berdasarkan urutan usia tertua (DUK) tanpa melihat peringkat nilai Ukom",
+      "Menghitung ulang menggunakan metode DUPAK lama agar hanya dua pegawai yang mencapai 100 AK",
+      "Melantik keempatnya sekaligus sebagai Ahli Muda terlebih dahulu sambil menunggu izin BKN",
+      "Mengisi 2 formasi berdasar peringkat objektif kinerja/Ukom serta mengusulkan revisi peta jabatan"
     ],
     "kunci": 4,
-    "pembahasan": "Kenaikan jenjang JF mutlak mensyaratkan ketersediaan lowongan kebutuhan pada peta jabatan; jika kandidat melebihi lowongan, seleksi dilakukan objektif berdasar kinerja/kompetensi sembari dapat mengusulkan revisi kebutuhan bila didukung ABK valid (E)."
+    "pembahasan": "Kenaikan jenjang JF mutlak mensyaratkan ketersediaan lowongan kebutuhan pada peta jabatan; jika kandidat melebihi lowongan, seleksi dilakukan objektif berdasar kinerja/kompetensi sembari dapat mengusulkan revisi kebutuhan bila didukung ABK valid (E).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-131",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR PermenPANRB 1/2020 × 8 Komponen Informasi Jabatan",
     "soal": "Hasil akhir kegiatan Analisis Jabatan (Anjab) berdasarkan PermenPANRB No. 1 Tahun 2020 dituangkan ke dalam dokumen Informasi Jabatan. Manakah di antara poin berikut yang merupakan unsur wajib dalam dokumen Informasi Jabatan?",
     "opsi": [
-      "Identitas Jabatan, Ikhtisar Jabatan, Uraian Tugas, Bahan/Perangkat Kerja, Hasil Kerja, Tanggung Jawab, Wewenang, Korelasi Jabatan, Kondisi Lingkungan & Risiko Bahaya, serta Syarat Jabatan",
-      "Rincian rekening pribadi pegawai, alamat rumah keluarga, dan daftar aset kendaraan",
-      "Rekap absensi harian apel pagi selama lima tahun berturut-turut",
-      "Daftar nama calon pejabat pimpinan tinggi yang akan dilantik tahun depan",
-      "Jadwal pembagian uang lembur dan jadwal piket kebersihan akhir pekan"
+      "Rekap realisasi anggaran belanja pegawai, jumlah hari cuti, serta nilai predikat SKP tahunan",
+      "Target capaian indeks Reformasi Birokrasi, skor survei kepuasan publik, dan laporan audit BPK",
+      "Identitas, Ikhtisar, Uraian Tugas, Bahan/Alat, Hasil Kerja, Tanggung Jawab, Wewenang & Syarat",
+      "Daftar Urut Kepangkatan, catatan riwayat hukuman disiplin, besaran gaji pokok, dan nomor NIP",
+      "Susunan anggota tim pemeriksa pelanggaran disiplin serta jadwal pembinaan berkala pegawai"
     ],
-    "kunci": 0,
-    "pembahasan": "PermenPANRB No. 1 Tahun 2020 merinci komponen baku Informasi Jabatan sebagai luaran Anjab mencakup Identitas, Ikhtisar, Uraian Tugas, Bahan/Perangkat Kerja, Hasil Kerja, Tanggung Jawab, Wewenang, Korelasi Jabatan, Kondisi Lingkungan/Risiko Bahaya, dan Syarat Jabatan (A)."
+    "kunci": 2,
+    "pembahasan": "PermenPANRB No. 1 Tahun 2020 merinci komponen baku Informasi Jabatan sebagai luaran Anjab mencakup Identitas, Ikhtisar, Uraian Tugas, Bahan/Perangkat Kerja, Hasil Kerja, Tanggung Jawab, Wewenang, Korelasi Jabatan, Kondisi Lingkungan/Risiko Bahaya, dan Syarat Jabatan (C).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-132",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR PermenPANRB 1/2020 × Urutan Penyusunan Kebutuhan",
     "soal": "Manakah urutan alur kerja penyusunan kebutuhan ASN yang PALING TEPAT dari hulu ke hilir berdasarkan PermenPANRB No. 1 Tahun 2020 dan PP No. 11 Tahun 2017?",
     "opsi": [
-      "Analisis Beban Kerja → Pengangkatan Pejabat → Penyusunan Uraian Tugas → Pensiun Pegawai",
-      "Analisis Jabatan (Anjab) → Informasi Jabatan → Peta Jabatan → Analisis Beban Kerja (ABK) → Usulan Kebutuhan ASN",
-      "Penerbitan NIP → Informasi Jabatan → Seleksi Administrasi → Penetapan Peta Jabatan",
-      "Pengadaan Seleksi SKD → Analisis Beban Kerja → Pembuatan Peta Jabatan → Pelantikan PNS",
-      "Usulan Formasi ke BKN → Pembuatan SKPP → Analisis Jabatan → Evaluasi Kinerja"
+      "Usulan Kebutuhan → Penetapan NIP BKN → Informasi Jabatan → Peta Jabatan → Analisis Beban Kerja",
+      "Informasi Jabatan → Peta Jabatan → Seleksi Pengadaan → Analisis Jabatan → Analisis Beban Kerja",
+      "Analisis Jabatan → Informasi Jabatan → Peta Jabatan → Analisis Beban Kerja → Usulan Kebutuhan",
+      "Analisis Beban Kerja → Usulan Formasi → Analisis Jabatan → Informasi Jabatan → Peta Jabatan",
+      "Peta Jabatan → Analisis Beban Kerja → Usulan Kebutuhan → Informasi Jabatan → Analisis Jabatan"
     ],
-    "kunci": 1,
-    "pembahasan": "Alur sistematis penyusunan kebutuhan ASN menurut PermenPANRB 1/2020: Anjab menghasilkan Informasi Jabatan → disusun menjadi Peta Jabatan → dihitung lewat ABK → menghasilkan usulan kebutuhan riil formasi ASN (B)."
+    "kunci": 2,
+    "pembahasan": "Alur sistematis penyusunan kebutuhan ASN menurut PermenPANRB 1/2020: Anjab menghasilkan Informasi Jabatan → disusun menjadi Peta Jabatan → dihitung lewat ABK → menghasilkan usulan kebutuhan riil formasi ASN (C).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-133",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR Hitungan ABK × Jam Kerja Efektif 1.250 Jam",
     "soal": "Tugas analisis data disiplin di BKPSDM berjumlah 500 laporan kasus per tahun, dengan norma waktu pengerjaan rata-rata 5 jam per laporan. Dengan standar jam kerja efektif tahunan 1.250 jam per pegawai, berapakah kebutuhan pegawai ideal untuk tugas tersebut?",
     "opsi": [
-      "4 orang pegawai",
+      "3 orang pegawai",
+      "1 orang pegawai",
       "5 orang pegawai",
       "2 orang pegawai",
-      "3 orang pegawai",
-      "1 orang pegawai"
+      "4 orang pegawai"
     ],
-    "kunci": 2,
-    "pembahasan": "Total beban kerja = 500 laporan × 5 jam = 2.500 jam/tahun. Kebutuhan pegawai = 2.500 jam ÷ 1.250 jam = 2 orang pegawai (C)."
+    "kunci": 3,
+    "pembahasan": "Total beban kerja = 500 laporan × 5 jam = 2.500 jam/tahun. Kebutuhan pegawai = 2.500 jam ÷ 1.250 jam = 2 orang pegawai (D).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-134",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR PermenPANRB 3/2020 × Kotak 7, 8, dan 9 Manajemen Talenta",
     "soal": "Berdasarkan PermenPANRB No. 3 Tahun 2020 tentang Manajemen Talenta ASN, pegawai yang dipetakan berada pada kotak mana sajakah di matriks Nine-Box yang berhak masuk ke dalam Kelompok Rencana Suksesi (KRS) Instansi, dan kotak mana yang masuk KRS Nasional?",
     "opsi": [
-      "Hanya Kotak 1, Kotak 2, dan Kotak 3 masuk KRS Instansi sebagai pegawai berkinerja rendah",
-      "Seluruh pegawai dari Kotak 1 sampai Kotak 9 tanpa terkecuali masuk Kelompok Rencana Suksesi Nasional",
-      "Hanya pejabat struktural eselon II yang boleh dipetakan di Kotak 7 dan Kotak 8",
-      "Kotak 7, Kotak 8, dan Kotak 9 masuk KRS Instansi; khusus Kotak 9 (Kinerja di atas ekspektasi & Potensi Tinggi) masuk KRS Nasional",
-      "Kotak 4 dan Kotak 5 menjadi prioritas utama pengisian JPT Utama tingkat nasional"
+      "Kotak 7, Kotak 8, dan Kotak 9 masuk KRS Instansi; khusus Kotak 9 masuk KRS Nasional",
+      "Kotak 5, Kotak 6, dan Kotak 9 masuk KRS Instansi; Kotak 7 dan Kotak 8 masuk KRS Nasional",
+      "Kotak 1, Kotak 2, dan Kotak 3 masuk KRS Instansi untuk pembinaan khusus sebelum promosi JPT",
+      "Seluruh kotak 4 hingga 9 masuk KRS Nasional asalkan pegawai sudah berpangkat minimal IV/a",
+      "Hanya Kotak 9 yang masuk KRS Instansi maupun KRS Nasional karena kinerja dan potensi tinggi"
     ],
-    "kunci": 3,
-    "pembahasan": "PermenPANRB 3/2020 menetapkan Kotak 7 (Kinerja tinggi-Potensi menengah), Kotak 8 (Kinerja menengah-Potensi tinggi), dan Kotak 9 (Kinerja tinggi-Potensi tinggi) masuk KRS Instansi; sedangkan Kotak 9 dihimpun masuk KRS Nasional (D)."
+    "kunci": 0,
+    "pembahasan": "PermenPANRB 3/2020 menetapkan Kotak 7 (Kinerja tinggi-Potensi menengah), Kotak 8 (Kinerja menengah-Potensi tinggi), dan Kotak 9 (Kinerja tinggi-Potensi tinggi) masuk KRS Instansi; sedangkan Kotak 9 dihimpun masuk KRS Nasional (A).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-135",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR PermenPANRB 3/2020 × Tugas Komite Talenta",
     "soal": "Dalam penyelenggaraan Manajemen Talenta ASN di instansi pemerintah menurut PermenPANRB No. 3 Tahun 2020, manakah yang merupakan tugas utama Komite Talenta Instansi?",
     "opsi": [
-      "Menggantikan tugas Panitia Pengawas Pemilu dalam mengawasi kampanye partai politik",
-      "Menetapkan besaran gaji pokok dan kenaikan iuran BPJS kesehatan secara nasional",
-      "Menjatuhkan sanksi Pemberhentian Tidak Dengan Hormat kepada pegawai tanpa pemeriksaan BAP",
-      "Mengelola anggaran pengadaan gedung kantor dan kendaraan operasional bupati/wali kota",
-      "Memverifikasi pemeringkatan kinerja dan hasil asesmen potensi, menetapkan kotak manajemen talenta (1–9), serta merekomendasikan kelompok rencana suksesi dan penempatan suksesor kepada PPK"
+      "Menjatuhkan hukuman disiplin tingkat berat terhadap pegawai yang menolak mutasi daerah",
+      "Mengesahkan kenaikan pangkat pilihan pejabat fungsional tanpa melalui konversi angka kredit",
+      "Menyelenggarakan seleksi penerimaan CPNS daerah dan menetapkan Nomor Induk Pegawai (NIP)",
+      "Memverifikasi pemeringkatan, menetapkan Kotak 1–9, dan merekomendasikan suksesor kepada PPK",
+      "Menyusun tabel besaran tunjangan kinerja nasional serta menyetujui anggaran belanja pegawai"
     ],
-    "kunci": 4,
-    "pembahasan": "Komite Talenta Instansi bertugas memverifikasi data kinerja dan potensi, menetapkan pemetaan Kotak 1–9, serta merekomendasikan Kelompok Rencana Suksesi dan strategi pengembangan/penempatan suksesor kepada PPK (E)."
+    "kunci": 3,
+    "pembahasan": "Komite Talenta Instansi bertugas memverifikasi data kinerja dan potensi, menetapkan pemetaan Kotak 1–9, serta merekomendasikan Kelompok Rencana Suksesi dan strategi pengembangan/penempatan suksesor kepada PPK (D).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-136",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR PermenPANRB 18/2026 × Keberlakuan Surut Masa Pengabdian 5 Tahun",
     "soal": "Seorang PNS yang lulus seleksi CPNS formasi tahun 2024 baru saja diangkat menjadi PNS penuh tahun 2025 dengan surat pernyataan awal siap mengabdi 10 tahun sesuai aturan saat mendaftar. Setelah PermenPANRB Nomor 18 Tahun 2026 berlaku, menurut ketentuan peralihannya (Pasal 66), bagaimana status batas masa pengabdian baginya untuk dapat mengajukan pindah instansi?",
     "opsi": [
-      "Mengikuti ketentuan baru paling singkat 5 tahun sejak diangkat sebagai CPNS (berlaku surut bagi pengadaan sebelumnya), dengan tetap wajib mendapat persetujuan PPK instansi asal dan tujuan",
-      "Wajib menunggu genap 15 tahun karena setiap peraturan baru memperberat syarat lama",
-      "Otomatis boleh langsung pindah tanpa izin PPK asal pada hari berikutnya",
-      "Dibatalkan status PNS-nya apabila pernah menandatangani surat pernyataan lama",
-      "Tetap dilarang pindah selamanya hingga Batas Usia Pensiun"
+      "Dihitung menjadi 5 tahun sejak pengangkatan menjadi PNS penuh bukan terhitung sejak CPNS",
+      "Diperpanjang otomatis menjadi 8 tahun apabila sebelumnya mengambil formasi khusus daerah",
+      "Tetap wajib mengabdi penuh 10 tahun sesuai bunyi surat pernyataan awal saat pendaftaran",
+      "Mengikuti batas baru minimal 5 tahun sejak CPNS (berlaku surut) dengan persetujuan PPK",
+      "Langsung dibebaskan dari ikatan dinas kapan pun asalkan telah lulus Pelatihan Dasar (Latsar)"
     ],
-    "kunci": 0,
-    "pembahasan": "Pasal 66 PermenPANRB No. 18 Tahun 2026 menegaskan ketentuan masa pengabdian 5 tahun sejak diangkat CPNS juga berlaku bagi CPNS/PNS dari pengadaan sebelumnya, tentu mutasi tetap membutuhkan persetujuan PPK asal/tujuan dan Pertek BKN (A)."
+    "kunci": 3,
+    "pembahasan": "Pasal 66 PermenPANRB No. 18 Tahun 2026 menegaskan ketentuan masa pengabdian 5 tahun sejak diangkat CPNS juga berlaku bagi CPNS/PNS dari pengadaan sebelumnya, tentu mutasi tetap membutuhkan persetujuan PPK asal/tujuan dan Pertek BKN (D).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-137",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Syarat Pelamar CPNS Umum (PP 11/2017 & PermenPANRB)",
     "soal": "Dalam verifikasi administrasi pengadaan CPNS, manakah kondisi pelamar berikut yang langsung dinyatakan Tidak Memenuhi Syarat (TMS) secara mutlak menurut peraturan pengadaan ASN?",
     "opsi": [
-      "Berusia 29 tahun pada saat melamar formasi Jabatan Fungsional Ahli Pertama",
-      "Pernah diberhentikan tidak dengan hormat sebagai PNS, PPPK, prajurit TNI, anggota Polri, atau pegawai swasta; serta menjadi anggota/pengurus partai politik",
-      "Berdomisili KTP di provinsi yang berbeda dengan lokasi unit penempatan yang dilamar",
-      "Memiliki kualifikasi pendidikan sarjana dari perguruan tinggi swasta terakreditasi resmi BAN-PT",
-      "Sudah menikah sebelum melamar pada formasi umum kementerian pusat"
+      "Lulusan program studi terakreditasi perguruan tinggi swasta namun tidak berasal dari daerah 3T",
+      "Pernah di-PTDH (PNS/PPPK/TNI/Polri/swasta) serta menjadi anggota atau pengurus partai politik",
+      "Berusia 33 tahun saat mendaftar formasi umum Analis SDM Aparatur Ahli Pertama di kementerian",
+      "Sudah berkeluarga dan memiliki dua anak sebelum melamar seleksi kompetensi dasar CPNS",
+      "Memiliki KTP domisili di luar wilayah provinsi instansi pemerintah daerah yang dilamar"
     ],
     "kunci": 1,
-    "pembahasan": "Persyaratan umum pelamar CPNS secara tegas melarang pelamar yang pernah diberhentikan tidak dengan hormat (PNS/PPPK/TNI/Polri/swasta), berstatus anggota/pengurus parpol, atau pernah dipidana penjara ≥ 2 tahun atas putusan inkracht (B)."
+    "pembahasan": "Persyaratan umum pelamar CPNS secara tegas melarang pelamar yang pernah diberhentikan tidak dengan hormat (PNS/PPPK/TNI/Polri/swasta), berstatus anggota/pengurus parpol, atau pernah dipidana penjara ≥ 2 tahun atas putusan inkracht (B).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-138",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Latsar CPNS & Konsekuensi Tidak Lulus",
     "soal": "Selama menjalani masa percobaan 1 tahun sebagai Calon PNS, seorang CPNS gagal lulus Pelatihan Dasar (Latsar) CPNS setelah diberikan kesempatan perbaikan/ujian ulang sesuai ketentuan LAN, atau dinyatakan tidak sehat jasmani/rohani untuk tugas jabatan oleh tim penguji kesehatan. Konsekuensi kepegawaiannya menurut PP No. 11 Tahun 2017 adalah...",
     "opsi": [
-      "Diwajibkan membayar ganti rugi lalu otomatis diangkat menjadi pejabat administrator",
-      "Masa percobaan CPNS diperpanjang secara otomatis hingga sepuluh tahun tanpa gaji",
-      "Diberhentikan sebagai Calon PNS (CPNS) karena gagal memenuhi syarat pengangkatan menjadi PNS",
-      "Diturunkan menjadi pegawai honorer harian lepas pada instansi yang sama",
-      "Langsung diangkat menjadi PNS penuh dengan golongan ruang dinaikkan setingkat"
+      "Diberikan hukuman disiplin sedang pemotongan tunjangan kinerja 25% selama enam bulan penuh",
+      "Masa percobaan CPNS diperpanjang satu tahun tambahan dengan pengurangan gaji menjadi 50%",
+      "Dialihkan statusnya menjadi Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) selama 1 tahun",
+      "Diberhentikan sebagai Calon PNS (CPNS) karena tidak memenuhi syarat pengangkatan PNS",
+      "Tetap diangkat menjadi PNS dengan syarat mengikuti ulang diklat Latsar dalam dua tahun"
     ],
-    "kunci": 2,
-    "pembahasan": "Pasal 34–37 PP 11/2017 menetapkan CPNS yang tidak memenuhi syarat lulus Latsar dan sehat jasmani/rohani dalam masa percobaan 1 tahun wajib diberhentikan sebagai CPNS (C)."
+    "kunci": 3,
+    "pembahasan": "Pasal 34–37 PP 11/2017 menetapkan CPNS yang tidak memenuhi syarat lulus Latsar dan sehat jasmani/rohani dalam masa percobaan 1 tahun wajib diberhentikan sebagai CPNS (D).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-139",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Bangkom PPPK (PP 49/2018)",
     "soal": "Selain PNS, apakah Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) juga berhak memperoleh pengembangan kompetensi menurut PP No. 49 Tahun 2018 dan UU No. 20 Tahun 2023?",
     "opsi": [
-      "Tidak sama sekali karena PPPK dilarang mengikuti pelatihan atau seminar jenis apa pun di kantor",
-      "Pengembangan kompetensi PPPK hanya berupa Latsar CPNS selama dua tahun penuh",
-      "Hanya PPPK yang berasal dari daerah ibu kota negara yang berhak mengikuti pelatihan",
-      "Ya, PPPK diberikan kesempatan pengayaan pengetahuan/pengembangan kompetensi maksimal 24 Jam Pelajaran (JP) dalam 1 tahun masa perjanjian kerja sesuai PP 49/2018 (serta diarahkan setara lewat sistem pembelajaran terintegrasi UU 20/2023)",
-      "PPPK wajib mengikuti diklat minimal 500 jam per bulan dengan biaya mandiri"
+      "Tidak, PPPK hanya mengikuti orientasi awal karena pengembangan kompetensi khusus untuk PNS",
+      "Ya, PPPK wajib memenuhi minimal 40 Jam Pelajaran setiap tahun sejak bulan pertama kontrak",
+      "Tidak, pengembangan kompetensi PPPK dibiayai mandiri tanpa pengakuan JP dalam sistem BKN",
+      "Ya, namun hanya bagi PPPK di instansi pusat yang telah memperpanjang kontrak di atas 5 tahun",
+      "Ya, PPPK memperoleh kesempatan bangkom maksimal 24 Jam Pelajaran dalam 1 tahun kontrak"
     ],
-    "kunci": 3,
-    "pembahasan": "Pasal 39–40 PP No. 49 Tahun 2018 mengatur bahwa PPPK diberikan kesempatan pengembangan kompetensi sesuai hasil penilaian kinerja dan perencanaan instansi, dilaksanakan paling lama 24 JP dalam 1 tahun masa perjanjian kerja (dan dikuatkan hak belajar di UU 20/2023) (D)."
+    "kunci": 4,
+    "pembahasan": "Pasal 39–40 PP No. 49 Tahun 2018 mengatur bahwa PPPK diberikan kesempatan pengembangan kompetensi sesuai hasil penilaian kinerja dan perencanaan instansi, dilaksanakan paling lama 24 JP dalam 1 tahun masa perjanjian kerja (dan dikuatkan hak belajar di UU 20/2023) (E).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-140",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Asesmen Kompetensi (Assessment Center)",
     "soal": "Metode evaluasi terstandar yang menggunakan beragam simulasi (seperti in-tray, diskusi kelompok tanpa pemimpin, studi kasus, dan wawancara kompetensi berbasis perilaku) untuk memotret potensi dan profil kompetensi ASN disebut...",
     "opsi": [
-      "Survey Kepuasan Masyarakat (SKM)",
-      "Berita Acara Pemeriksaan Disiplin (BAP)",
-      "Analisis Beban Kerja Kumulatif (ABK)",
       "Factor Evaluation System (FES)",
-      "Assessment Center (Pusat Penilaian Kompetensi ASN)"
+      "Training Needs Analysis (TNA)",
+      "Analisis Beban Kerja (ABK)",
+      "Assessment Center",
+      "Survey Kepuasan Masyarakat"
     ],
-    "kunci": 4,
-    "pembahasan": "Assessment Center adalah metode terstandar menggunakan multi-simulasi dan multi-asesor untuk memotret profil kompetensi manajerial/sosial kultural dan potensi ASN secara objektif guna mendukung sistem merit & manajemen talenta (E)."
+    "kunci": 3,
+    "pembahasan": "Assessment Center adalah metode terstandar menggunakan multi-simulasi dan multi-asesor untuk memotret profil kompetensi manajerial/sosial kultural dan potensi ASN secara objektif guna mendukung sistem merit & manajemen talenta (D).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-141",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Jenis Pengembangan Kompetensi Nonklasikal",
     "soal": "Sebagai Analis SDMA yang menyusun rencana pengembangan kompetensi 20 JP bagi rekan unit kerja dengan anggaran diklat terbatas, bentuk pengembangan kompetensi NONKLASIKAL berikut yang sah diakui konversi Jam Pelajarannya menurut Peraturan LAN adalah...",
     "opsi": [
-      "Coaching, mentoring, magang (internship), detasering, belajar mandiri terstruktur (e-learning), dan komunitas belajar (Community of Practice)",
-      "Hanya kuliah S3 di luar negeri dengan biaya penuh APBN selama empat tahun",
-      "Rekreasi keluarga besar kantor pada hari libur nasional tanpa agenda pembelajaran",
-      "Rapat koordinasi rutin mingguan membahas menu makan siang pegawai",
-      "Pemotongan jam kerja harian tanpa penugasan dan tanpa bukti laporan hasil belajar"
+      "Coaching, mentoring, magang, detasering, e-learning, serta komunitas belajar",
+      "Pelatihan kepemimpinan nasional klasikal tatap muka penuh di ruang lembaga diklat",
+      "Penilaian angka kredit tahunan dari hasil kerja rutin tanpa pendampingan kompetensi",
+      "Studi lanjut pendidikan formal S2 dengan pembebasan penuh dari tugas jabatan",
+      "Rapat koordinasi rutin evaluasi serapan anggaran belanja pegawai akhir triwulan"
     ],
     "kunci": 0,
-    "pembahasan": "Peraturan LAN tentang Pengembangan Kompetensi PNS mengakui ragam jalur nonklasikal (coaching, mentoring, e-learning, magang, patok banding, komunitas belajar, penugasan khusus) sehingga pemenuhan 20 JP tetap efektif meski anggaran klasikal terbatas (A)."
+    "pembahasan": "Peraturan LAN tentang Pengembangan Kompetensi PNS mengakui ragam jalur nonklasikal (coaching, mentoring, e-learning, magang, patok banding, komunitas belajar, penugasan khusus) sehingga pemenuhan 20 JP tetap efektif meski anggaran klasikal terbatas (A).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-142",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Promosi Jabatan (Vertikal vs Diagonal)",
     "soal": "Seorang Analis SDM Aparatur Ahli Madya (IV/b, Jabatan Nonmanajerial) yang memiliki potensi/kompetensi teruji dan memenuhi syarat kualifikasi berhasil lulus seleksi terbuka dan diangkat menjadi Kepala Biro SDM (JPT Pratama, Jabatan Manajerial). Pola perpindahan karier semacam ini disebut...",
     "opsi": [
-      "Pemberhentian sementara sebagai pejabat negara non-karier",
-      "Perpindahan karier diagonal (perpindahan antar kelompok jabatan fungsional/nonmanajerial ke jabatan manajerial atau sebaliknya yang lebih tinggi/setara)",
-      "Pengangkatan pertama calon PNS dari jalur pelamar umum",
-      "Demosi penurunan tingkat jabatan akibat pelanggaran disiplin sedang",
-      "Rotasi horizontal murni antar unit dalam jabatan yang persis sama"
+      "Penugasan pelaksana harian (Plh.) sementara sambil menunggu pejabat definitif dilantik",
+      "Pola karier vertikal (kenaikan jenjang dalam satu kelompok jabatan fungsional yang sama)",
+      "Pola karier diagonal (perpindahan lintas kelompok jabatan nonmanajerial ke manajerial)",
+      "Pola karier horizontal (mutasi rotasi setara pada jabatan dalam satu rumpun yang sama)",
+      "Pengangkatan penyesuaian/inpassing akibat penyederhanaan struktur birokrasi instansi"
     ],
-    "kunci": 1,
-    "pembahasan": "Dalam pola karier ASN dikenal tiga arah perpindahan: Horizontal (jabatan setara), Vertikal (naik jenjang dalam kelompok jabatan sama), dan Diagonal (berpindah melintasi kelompok jabatan, mis. JF Madya ke JPT Pratama/Administrator) (B)."
+    "kunci": 2,
+    "pembahasan": "Dalam pola karier ASN dikenal tiga arah perpindahan: Horizontal (jabatan setara), Vertikal (naik jenjang dalam kelompok jabatan sama), dan Diagonal (berpindah melintasi kelompok jabatan, mis. JF Madya ke JPT Pratama/Administrator) (C).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-143",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Formasi Khusus Pengadaan CPNS",
     "soal": "Dalam kebijakan pengadaan CPNS secara nasional, pemerintah menyediakan alokasi formasi khusus untuk mewujudkan keadilan dan inklusivitas. Kelompok yang lazim memperoleh alokasi penetapan kebutuhan khusus pengadaan CPNS meliputi...",
     "opsi": [
-      "Pegawai swasta yang pernah diberhentikan tidak dengan hormat akibat pelanggaran etika",
-      "Pengurus harian partai politik pemenang pemilu legislatif terakhir",
-      "Lulusan terbaik berpredikat pujian (Cum Laude), Penyandang Disabilitas, Putra/Putri Papua, Putra/Putri Kalimantan (IKN), serta Diaspora",
-      "Pelamar yang berusia di atas 55 tahun dengan ijazah sekolah dasar",
-      "Hanya anggota keluarga inti pejabat pimpinan tinggi madya di kementerian terkait"
+      "Lulusan SLTA unggulan, mantan pengurus partai politik nonaktif, dan putra daerah kabupaten",
+      "Pejabat struktural daerah yang mengundurkan diri dan peserta cadangan ujian tahun sebelumnya",
+      "Tenaga harian lepas tanpa batas usia maksimal, pelamar jalur mutasi swasta, dan keluarga ASN",
+      "Lulusan Cum Laude, Penyandang Disabilitas, Putra/Putri Papua, Kalimantan (IKN), & Diaspora",
+      "Pelamar berusia di atas 45 tahun untuk seluruh jabatan pelaksana dan analis kepegawaian"
     ],
-    "kunci": 2,
-    "pembahasan": "Regulasi pengadaan CPNS KemenPANRB menyediakan kebutuhan khusus di luar kebutuhan umum, yaitu untuk Cum Laude, Diaspora, Penyandang Disabilitas, Putra/Putri Papua, serta kebutuhan khusus tertentu seperti Kalimantan/IKN (C)."
+    "kunci": 3,
+    "pembahasan": "Regulasi pengadaan CPNS KemenPANRB menyediakan kebutuhan khusus di luar kebutuhan umum, yaitu untuk Cum Laude, Diaspora, Penyandang Disabilitas, Putra/Putri Papua, serta kebutuhan khusus tertentu seperti Kalimantan/IKN (D).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-144",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Rekomendasi Analisis Kebutuhan Diklat (AKD / TNA)",
     "soal": "Sebelum menyusun program pelatihan tahunan bagi seluruh Analis SDMA di instansi, langkah diagnostik awal yang dilakukan untuk memetakan kesenjangan antara standar kompetensi jabatan saat ini dan kompetensi riil pegawai disebut...",
     "opsi": [
-      "Penetapan Batas Usia Pensiun Dini (50-20)",
-      "Penyusunan Daftar Urut Kepangkatan (DUK)",
-      "Pemeriksaan Berita Acara Pelanggaran Disiplin Berat (BAP)",
-      "Analisis Kebutuhan Pengembangan Kompetensi / Training Needs Analysis (TNA / AKD)",
-      "Evaluasi Faktor Kelas Jabatan (FES)"
+      "Evaluasi Faktor Jabatan (Factor Evaluation System / FES)",
+      "Penyusunan Peta Jabatan dan Analisis Beban Kerja (ABK)",
+      "Analisis Kebutuhan Pengembangan Kompetensi (TNA / AKD)",
+      "Pemetaan Kelompok Rencana Suksesi (Nine-Box Talent Grid)",
+      "Penetapan Penilaian Kinerja Periodik (SKP PermenPANRB 6/2022)"
     ],
-    "kunci": 3,
-    "pembahasan": "Training Needs Analysis (TNA) atau Analisis Kebutuhan Pengembangan Kompetensi (AKD) memetakan gap kompetensi pegawai agar pelatihan yang dirancang tepat sasaran dan berdampak pada kinerja organisasi (D)."
+    "kunci": 2,
+    "pembahasan": "Training Needs Analysis (TNA) atau Analisis Kebutuhan Pengembangan Kompetensi (AKD) memetakan gap kompetensi pegawai agar pelatihan yang dirancang tepat sasaran dan berdampak pada kinerja organisasi (C).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-145",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Tugas Belajar Tanpa Pembebasan Jabatan",
     "soal": "Seorang Analis SDMA Ahli Pertama melanjutkan studi S2 Manajemen SDM di akhir pekan dan sore hari tanpa meninggalkan pekerjaan kantor sehari-hari dengan biaya mandiri serta izin resmi PPK. Berdasarkan SE MenPANRB No. 28 Tahun 2021, status pengembangan pendidikannya termasuk...",
     "opsi": [
-      "Program pengayaan nonklasikal yang tidak boleh mencantumkan gelar akademik selamanya",
-      "Tugas Belajar Dengan Pembebasan Sementara dan pemecatan dari Jabatan Fungsional",
-      "Cuti di Luar Tanggungan Negara (CLTN) dengan penghentian gaji pokok bulanan",
-      "Pelanggaran disiplin sedang karena belajar tanpa cuti besar selama dua tahun",
-      "Tugas Belajar Tanpa Pembebasan dari Tugas Jabatan (menggantikan istilah lama \"Izin Belajar\")"
+      "Program pengembangan kompetensi nonklasikal komunitas belajar tingkat pascasarjana",
+      "Tugas Belajar Dengan Pembebasan Sementara dari Tugas Jabatan di instansi induk",
+      "Cuti di Luar Tanggungan Negara (CLTN) karena menempuh studi di luar jam kerja kantor",
+      "Kenaikan pangkat penyesuaian ijazah otomatis tanpa verifikasi linieritas kompetensi",
+      "Tugas Belajar Tanpa Pembebasan dari Tugas Jabatan (pengganti istilah Izin Belajar)"
     ],
     "kunci": 4,
-    "pembahasan": "SE MenPANRB No. 28 Tahun 2021 menyatukan sistem lama menjadi Tugas Belajar dengan pembebasan dari tugas jabatan atau Tugas Belajar tanpa pembebasan dari tugas jabatan (pengganti Izin Belajar lama) (E)."
+    "pembahasan": "SE MenPANRB No. 28 Tahun 2021 menyatukan sistem lama menjadi Tugas Belajar dengan pembebasan dari tugas jabatan atau Tugas Belajar tanpa pembebasan dari tugas jabatan (pengganti Izin Belajar lama) (E).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-146",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Pelaksana Tugas (Plt.) vs Pelaksana Harian (Plh.)",
     "soal": "Kepala Dinas sedang menunaikan ibadah haji (Cuti Besar 40 hari), sementara jabatan definitifnya belum kosong permanen. Pejabat yang ditunjuk untuk menjalankan tugas rutinnya selama masa cuti tersebut berstatus...",
     "opsi": [
-      "Pelaksana Harian (Plh.) karena pejabat definitifnya hanya berhalangan sementara, bukan lowong permanen seperti pada Pelaksana Tugas (Plt.)",
-      "Pelaksana Tugas (Plt.) selamanya yang memiliki hak mengambil alih seluruh pangkat dan BUP",
-      "Pejabat Fungsional Ahli Utama yang diangkat permanen tanpa seleksi terbuka",
-      "Ketua Komite Talenta Nasional sementara dengan hak menandatangani Peraturan Daerah",
-      "Pengganti Antarwaktu (PAW) yang dilantik melalui pemilihan kepala daerah ulang"
+      "Pejabat yang Berwenang (PyB) otomatis tanpa memerlukan surat perintah penunjukan dari atasan",
+      "Penjabat Sementara (Pjs.) yang diangkat oleh Menteri Dalam Negeri selama cuti ibadah haji",
+      "Pelaksana Tugas (Plt.) karena seluruh jabatan kosong sementara lebih dari 30 hari memakai Plt.",
+      "Pejabat Fungsional Ahli Utama yang merangkap kewenangan penuh menetapkan SK mutasi pegawai",
+      "Pelaksana Harian (Plh.) karena pejabat definitif hanya berhalangan sementara"
     ],
-    "kunci": 0,
-    "pembahasan": "Mengacu SE BKN No. 2/SE/VII/2019 (dan UU Administrasi Pemerintahan), Plh. ditunjuk jika pejabat definitif berhalangan SEMENTARA (cuti/dinas luar/sakit), sedangkan Plt. ditunjuk jika pejabat definitif berhalangan TETAP (pensiun/meninggal/pindah/diberhentikan) (A)."
+    "kunci": 4,
+    "pembahasan": "Mengacu SE BKN No. 2/SE/VII/2019 (dan UU Administrasi Pemerintahan), Plh. ditunjuk jika pejabat definitif berhalangan SEMENTARA (cuti/dinas luar/sakit), sedangkan Plt. ditunjuk jika pejabat definitif berhalangan TETAP (pensiun/meninggal/pindah/diberhentikan) (E).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-147",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Pengadaan PPPK Paruh Waktu / Penataan Non-ASN",
     "soal": "Dalam kebijakan penyelesaian penataan tenaga non-ASN (implementasi Pasal 66 UU No. 20 Tahun 2023 dan regulasi KemenPANRB terbaru), pemerintah menyiapkan mekanisme pengangkatan PPPK Penuh Waktu maupun skema fleksibel bagi pelamar terdata di pangkalan data BKN yang belum mendapat formasi penuh, yang dikenal sebagai...",
     "opsi": [
-      "Pegawai Tetap Harian Swasta yang digaji sepenuhnya dari iuran sukarela masyarakat",
-      "PPPK Paruh Waktu untuk menghindari PHK massal sembari menjaga prinsip anggaran dan penataan bertahap ke penuh waktu sesuai kemampuan fiskal instansi",
-      "CPNS bebas tes seumur hidup tanpa perlu penetapan Nomor Induk Pegawai",
-      "Tenaga Honorer K3 permanen tanpa batas usia dan tanpa kontrak kerja tertulis",
-      "Jabatan Pimpinan Tinggi Madya khusus daerah terpencil tanpa asesmen kompetensi"
+      "CPNS Masa Percobaan Khusus yang dibebaskan dari ujian SKD dan SKB berbasis CAT",
+      "PPPK Paruh Waktu untuk menampung non-ASN terdata BKN guna mencegah PHK massal",
+      "PPPK Penuh Waktu tanpa perjanjian kerja dan tanpa evaluasi kinerja tahunan instansi",
+      "Tenaga Honorer Daerah K2 permanen dengan perpanjangan kontrak otomatis tanpa seleksi",
+      "Pegawai Kontrak Alih Daya Swasta untuk mengisi seluruh jabatan analis kepegawaian"
     ],
     "kunci": 1,
-    "pembahasan": "Sesuai kebijakan penataan non-ASN KemenPANRB (Pasal 66 UU 20/2023), tenaga non-ASN di database BKN yang mengikuti seleksi namun belum masuk formasi penuh ditata melalui skema PPPK Paruh Waktu agar tidak terjadi pemberhentian massal (B)."
+    "pembahasan": "Sesuai kebijakan penataan non-ASN KemenPANRB (Pasal 66 UU 20/2023), tenaga non-ASN di database BKN yang mengikuti seleksi namun belum masuk formasi penuh ditata melalui skema PPPK Paruh Waktu agar tidak terjadi pemberhentian massal (B).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-148",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Penetapan NIP CPNS & NI PPPK",
@@ -3287,894 +3433,948 @@ window.SKDApp.DATA_SKB_SDMA = [
       "Komisi Pemberantasan Korupsi (KPK)",
       "Arsip Nasional Republik Indonesia (ANRI)",
       "Badan Kepegawaian Negara (BKN)",
-      "Kementerian Keuangan Republik Indonesia",
-      "Lembaga Administrasi Negara (LAN)"
+      "Lembaga Administrasi Negara (LAN)",
+      "Kementerian Keuangan Republik Indonesia"
     ],
     "kunci": 2,
-    "pembahasan": "Penetapan Pertimbangan Teknis NIP CPNS dan NI PPPK secara nasional berada di bawah kewenangan Badan Kepegawaian Negara (BKN), yang selanjutnya menjadi dasar PPK menerbitkan SK pengangkatan (C)."
+    "pembahasan": "Penetapan Pertimbangan Teknis NIP CPNS dan NI PPPK secara nasional berada di bawah kewenangan Badan Kepegawaian Negara (BKN), yang selanjutnya menjadi dasar PPK menerbitkan SK pengangkatan (C).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-149",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Pemutakhiran Peta Jabatan Organisasi Baru",
     "soal": "Apabila pemerintah daerah melakukan penyederhanaan struktur birokrasi (menghapus beberapa jabatan pengawas/eselon IV dan mengalihkannya menjadi Jabatan Fungsional), langkah teknis pertama yang wajib dilakukan Analis SDM Aparatur pada unit tata laksana/kepegawaian adalah...",
     "opsi": [
-      "Langsung menghapus seluruh tunjangan kinerja pegawai eselon IV sebelum ada persetujuan penyesuaian jabatan",
-      "Menghentikan sementara pembayaran gaji pokok seluruh staf di dinas terkait",
-      "Menetapkan sendiri nama jabatan fungsional lokal di luar kamus jabatan nasional KemenPANRB",
-      "Melakukan revisi Analisis Jabatan (Anjab), Analisis Beban Kerja (ABK), Evaluasi Jabatan, serta pemutakhiran Peta Jabatan agar nomenklatur jabatan fungsional baru tercatat sah dan diajukan ke KemenPANRB/BKN",
-      "Membiarkan peta jabatan lama tetap dipakai selama sepuluh tahun meski unit kerjanya sudah berubah"
+      "Menetapkan sendiri nomenklatur jabatan fungsional baru di luar kamus jabatan KemenPANRB",
+      "Menghentikan sementara layanan kepegawaian pada unit tersebut selama proses penyederhanaan",
+      "Melakukan revisi Anjab, ABK, Evaluasi Jabatan, serta memutakhirkan Peta Jabatan unit kerja",
+      "Menghapus seluruh tunjangan kinerja pegawai terdampak hingga revisi APBD tahun berikutnya",
+      "Langsung memindahkan pejabat struktural tanpa memetakan kelas jabatan fungsional baru"
     ],
-    "kunci": 3,
-    "pembahasan": "Perubahan struktur organisasi menuntut pembaruan Anjab, ABK, Evaluasi Jabatan, dan Peta Jabatan sebagai dasar hukum penyesuaian/penyetaraan jabatan kepegawaian pada instansi (D)."
+    "kunci": 2,
+    "pembahasan": "Perubahan struktur organisasi menuntut pembaruan Anjab, ABK, Evaluasi Jabatan, dan Peta Jabatan sebagai dasar hukum penyesuaian/penyetaraan jabatan kepegawaian pada instansi (C).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-150",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kebutuhan, Pengadaan & Bangkom",
     "sumber": "FR × Masa Kerja Golongan (MKG) saat Pengangkatan CPNS",
     "soal": "Calon PNS yang telah memiliki pengalaman kerja sebelumnya yang sesuai dan diakui secara sah dapat memperoleh peninjauan Masa Kerja Golongan (MKG). Namun bagi pelamar baru murni jalur CPNS tanpa pengalaman kerja diakui, penghitungan gaji pokok awal selama berstatus CPNS (golongan III/a) dibayarkan sebesar...",
     "opsi": [
-      "Tidak menerima gaji sama sekali selama satu tahun masa percobaan prajabatan",
-      "100% gaji pokok ditambah bonus kenaikan pangkat dua tingkat sejak hari pertama",
-      "50% dari tunjangan jabatan pimpinan tinggi pratama daerah",
-      "25% dari upah minimum regional tanpa tunjangan keluarga dan beras",
-      "80% dari gaji pokok golongan III/a hingga dinyatakan lulus masa percobaan dan resmi diangkat menjadi PNS penuh (100%)"
+      "80% dari gaji pokok golongan II/c sampai mengikuti diklat Pelatihan Dasar (Latsar)",
+      "90% dari gaji pokok golongan III/a dan baru naik 100% setelah bekerja genap lima tahun",
+      "100% dari gaji pokok golongan III/a sejak terbitnya surat penetapan NIP sebagai CPNS",
+      "80% dari gaji pokok golongan III/a hingga dinyatakan lulus masa percobaan menjadi PNS",
+      "75% dari gaji pokok golongan III/a dengan pengurangan tunjangan kinerja sebesar 50%"
     ],
-    "kunci": 4,
-    "pembahasan": "Sesuai PP Penggajian PNS (PP 7/1977 jo. perubahannya / PP 5/2024 & PP 11/2017), selama menjalani masa percobaan sebagai CPNS, pegawai menerima penghasilan gaji pokok sebesar 80%, yang kemudian disesuaikan menjadi 100% setelah diangkat menjadi PNS penuh (E)."
+    "kunci": 3,
+    "pembahasan": "Sesuai PP Penggajian PNS (PP 7/1977 jo. perubahannya / PP 5/2024 & PP 11/2017), selama menjalani masa percobaan sebagai CPNS, pegawai menerima penghasilan gaji pokok sebesar 80%, yang kemudian disesuaikan menjadi 100% setelah diangkat menjadi PNS penuh (D).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-151",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR PermenPANRB 6/2022 × Matriks Kuadran (Di Bawah Ekspektasi + Sesuai Ekspektasi)",
     "soal": "Pada evaluasi kinerja tahunan menurut PermenPANRB No. 6 Tahun 2022, seorang pegawai dinilai memiliki Rating Hasil Kerja \"Di Bawah Ekspektasi\" (target banyak tidak tercapai), namun Rating Perilaku Kerjanya \"Sesuai Ekspektasi\" (tetap ramah, disiplin, dan kooperatif). Predikat kinerja yang tepat baginya adalah...",
     "opsi": [
-      "Butuh Perbaikan",
-      "Baik",
-      "Kurang / Misconduct",
       "Sangat Kurang",
-      "Sangat Baik"
+      "Kurang / Misconduct",
+      "Sangat Baik",
+      "Baik",
+      "Butuh Perbaikan"
     ],
-    "kunci": 0,
-    "pembahasan": "Mengacu Matriks Kuadran Kinerja PermenPANRB 6/2022: Hasil Kerja \"Di Bawah Ekspektasi\" + Perilaku \"Sesuai Ekspektasi\" (atau \"Di Atas Ekspektasi\") menghasilkan predikat \"Butuh Perbaikan\". (\"Sangat Kurang\" hanya jika keduanya Di Bawah Ekspektasi) (A)."
+    "kunci": 4,
+    "pembahasan": "Mengacu Matriks Kuadran Kinerja PermenPANRB 6/2022: Hasil Kerja \"Di Bawah Ekspektasi\" + Perilaku \"Sesuai Ekspektasi\" (atau \"Di Atas Ekspektasi\") menghasilkan predikat \"Butuh Perbaikan\". (\"Sangat Kurang\" hanya jika keduanya Di Bawah Ekspektasi) (E).",
+    "paket": "paket1",
+    "to": "to2"
   },
   {
     "id": "SKB-SDMA-152",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR PermenPANRB 6/2022 × Jenis Ekspektasi & Umpan Balik",
     "soal": "Dalam dokumen SKP model baru (PermenPANRB No. 6 Tahun 2022), selain daftar Rencana Hasil Kerja (RHK) pegawai dan indikator kinerjanya, apa unsur wajib lain yang harus tercantum dan disepakati bersama pimpinan sejak awal tahun?",
     "opsi": [
-      "Rincian butir kegiatan angka kredit manual berjumlah minimal seratus baris",
-      "Ekspektasi khusus pimpinan terhadap Perilaku Kerja ASN BerAKHLAK pegawai yang bersangkutan",
-      "Surat pernyataan bersedia tidak mengambil cuti tahunan selama dua tahun",
-      "Bukti kuitansi seluruh belanja pribadi pegawai selama satu tahun anggaran",
-      "Daftar nama rekan kerja yang berpotensi melanggar jam kerja bulanan"
+      "Surat pernyataan kesediaan menerima sanksi potong tukin bila target triwulan tidak tercapai",
+      "Rincian jadwal cuti tahunan serta batas keterlambatan pegawai dalam satu tahun anggaran",
+      "Ekspektasi khusus pimpinan terhadap Perilaku Kerja ASN BerAKHLAK pegawai tersebut",
+      "Daftar butir kegiatan Angka Kredit manual yang disepakati bersama tim penilai pusat",
+      "Rekapitulasi nilai asesmen potensi Nine-Box dan rekomendasi promosi dari Komite Talenta"
     ],
-    "kunci": 1,
-    "pembahasan": "Format SKP berdasarkan PermenPANRB No. 6 Tahun 2022 mencakup dua komponen inti: Rencana Hasil Kerja (beserta aspek/indikator/target) dan Perilaku Kerja BerAKHLAK lengkap dengan Ekspektasi Khusus Pimpinan (B)."
+    "kunci": 2,
+    "pembahasan": "Format SKP berdasarkan PermenPANRB No. 6 Tahun 2022 mencakup dua komponen inti: Rencana Hasil Kerja (beserta aspek/indikator/target) dan Perilaku Kerja BerAKHLAK lengkap dengan Ekspektasi Khusus Pimpinan (C).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-153",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Penilaian Kinerja Tugas Tambahan & Kreativitas",
     "soal": "Seorang Analis SDM Aparatur Ahli Pertama menerima tugas tambahan resmi dari pimpinan sebagai Ketua Tim Kerja Pembangunan Zona Integritas unit dan berhasil membawa instansi meraih predikat WBK. Dalam pengelolaan kinerja PermenPANRB 6/2022, bagaimana pencatatan capaian tersebut pada evaluasi kinerjanya?",
     "opsi": [
-      "Diganti otomatis dengan pemotongan jumlah hari kerja wajib menjadi tiga hari seminggu",
-      "Diubah menjadi tambahan jatah Cuti Besar selama enam bulan di luar tanggungan",
-      "Dimasukkan ke dalam Rencana Hasil Kerja Tambahan pada SKP serta menjadi bukti dukung pertimbangan pimpinan untuk meningkatkan rating Hasil Kerja \"Di Atas Ekspektasi\"",
-      "Tidak boleh dinilai sama sekali karena bukan bagian uraian tugas pokok loket harian",
-      "Dihitung secara terpisah di aplikasi DUPAK lama bernilai tetap 50 Angka Kredit otomatis"
+      "Tidak dapat dinilai pada SKP karena hanya tugas pokok jabatan fungsional yang diakui",
+      "Dikonversi otomatis menjadi tambahan hak Cuti Tahunan dan bebas hadir selama 12 hari",
+      "Dihitung terpisah sebagai nilai DUPAK tambahan sebesar 25 Angka Kredit secara langsung",
+      "Hanya dicatat sebagai penghargaan moral tanpa berdampak pada evaluasi kinerja tahunan",
+      "Dimasukkan sebagai RHK Tugas Tambahan pada SKP dan pertimbangan rating Hasil Kerja"
     ],
-    "kunci": 2,
-    "pembahasan": "PermenPANRB 6/2022 mengakomodasi Tugas Tambahan dalam struktur SKP; capaian istimewa yang melampaui target utama menjadi bahan objektif pimpinan memberi rating Hasil Kerja \"Di Atas Ekspektasi\" (C)."
+    "kunci": 4,
+    "pembahasan": "PermenPANRB 6/2022 mengakomodasi Tugas Tambahan dalam struktur SKP; capaian istimewa yang melampaui target utama menjadi bahan objektif pimpinan memberi rating Hasil Kerja \"Di Atas Ekspektasi\" (E).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-154",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Cuti Sakit Gugur Kandungan & Rawat Singkat",
     "soal": "Berdasarkan PP No. 11 Tahun 2017 jo. PP No. 17 Tahun 2020 dan Peraturan BKN tentang Tata Cara Pemberian Cuti PNS, seorang PNS perempuan yang mengalami gugur kandungan berhak mengajukan Cuti Sakit untuk paling lama...",
     "opsi": [
       "3 (tiga) hari kerja dan sisanya wajib dipotong dari jatah Cuti Tahunan",
-      "6 (enam) tahun berturut-turut dengan berstatus CLTN tanpa penghasilan",
-      "14 (empat belas) hari kerja dengan syarat keputusan Presiden Republik Indonesia",
+      "3 (tiga) bulan penuh menggunakan jatah Cuti Melahirkan anak pertama",
       "1,5 (satu setengah) bulan dengan melampirkan surat keterangan dokter atau bidan",
-      "3 (tiga) bulan penuh menggunakan jatah Cuti Melahirkan anak pertama"
+      "14 (empat belas) hari kerja dengan syarat keputusan Presiden Republik Indonesia",
+      "6 (enam) tahun berturut-turut dengan berstatus CLTN tanpa penghasilan"
     ],
-    "kunci": 3,
-    "pembahasan": "Menurut PP No. 11 Tahun 2017 tentang Manajemen PNS (Bagian Cuti Sakit), PNS wanita yang mengalami gugur kandungan berhak atas Cuti Sakit untuk paling lama 1,5 (satu setengah) bulan dibuktikan dengan surat keterangan dokter atau bidan (D)."
+    "kunci": 2,
+    "pembahasan": "Menurut PP No. 11 Tahun 2017 tentang Manajemen PNS (Bagian Cuti Sakit), PNS wanita yang mengalami gugur kandungan berhak atas Cuti Sakit untuk paling lama 1,5 (satu setengah) bulan dibuktikan dengan surat keterangan dokter atau bidan (C).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-155",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Cuti Besar untuk Ibadah Haji Pertama Kali",
     "soal": "Seorang PNS baru bekerja 3 tahun secara terus-menerus (belum memenuhi syarat 5 tahun masa kerja reguler), namun mendapat panggilan keberangkatan menunaikan ibadah haji untuk pertama kalinya. Menurut ketentuan pengecualian dalam PP No. 11 Tahun 2017 jo. PP No. 17 Tahun 2020, apakah ia dapat diberikan Cuti Besar?",
     "opsi": [
-      "Cukup mengambil Cuti Bersama nasional sepanjang bulan Syawal dan Zulhijah",
-      "Wajib menunggu hingga genap 5 tahun kerja sambil melepaskan hak keberangkatan hajinya",
-      "Tidak dapat diberikan cuti apa pun dan wajib mengundurkan diri sebagai PNS terlebih dahulu",
-      "Harus mengambil Cuti di Luar Tanggungan Negara (CLTN) tanpa menerima gaji selama dua tahun",
-      "Dapat diberikan Cuti Besar meskipun masa kerja belum 5 tahun, khusus untuk memenuhi kewajiban agama (seperti ibadah haji pertama kali), dan Cuti Besar untuk kepentingan agama ini tidak boleh ditangguhkan PPK"
+      "Dapat diberikan Cuti Besar khusus ibadah haji pertama kali dan tidak boleh ditangguhkan",
+      "Dapat diberikan Cuti Besar hanya jika PPK menyetujui penangguhan hingga tahun kelima kerja",
+      "Wajib mengambil Cuti di Luar Tanggungan Negara (CLTN) tanpa menerima gaji selama berangkat",
+      "Tidak dapat diberikan Cuti Besar karena syarat masa kerja minimal 5 tahun bersifat mutlak",
+      "Cukup memakai Cuti Karena Alasan Penting paling lama 1 bulan ditambah sisa cuti tahunan"
     ],
-    "kunci": 4,
-    "pembahasan": "PP No. 11 Tahun 2017 mengecualikan syarat masa kerja 5 tahun pada Cuti Besar khusus bagi PNS yang menggunakannya untuk kepentingan keagamaan (mis. menunaikan ibadah haji pertama kali), dan hak ini tidak dapat ditangguhkan oleh PPK (E)."
+    "kunci": 0,
+    "pembahasan": "PP No. 11 Tahun 2017 mengecualikan syarat masa kerja 5 tahun pada Cuti Besar khusus bagi PNS yang menggunakannya untuk kepentingan keagamaan (mis. menunaikan ibadah haji pertama kali), dan hak ini tidak dapat ditangguhkan oleh PPK (A).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-156",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Cuti Alasan Penting Bencana Alam & Panggilan Hukum",
     "soal": "Rumah tinggal seorang PNS terendam banjir bandang akibat bencana alam sehingga harus menyelamatkan keluarga dan dokumen kependudukan selama 10 hari kerja. Dengan melampirkan surat keterangan dari pejabat berwenang/Ketua RT/Kelurahan setempat, jenis cuti paling tepat yang dapat diberikan PPK adalah...",
     "opsi": [
+      "Cuti di Luar Tanggungan Negara (CLTN)",
       "Cuti Karena Alasan Penting",
       "Cuti Besar (3 bulan penuh)",
       "Cuti Sakit dari Tim Penguji Kesehatan",
-      "Cuti di Luar Tanggungan Negara (CLTN)",
       "Cuti Melahirkan darurat"
     ],
-    "kunci": 0,
-    "pembahasan": "Berdasarkan PP No. 11 Tahun 2017 dan PerBKN tentang Cuti PNS, PNS yang mengalami musibah kebakaran rumah atau bencana alam berhak mengajukan Cuti Karena Alasan Penting paling lama 1 bulan (disesuaikan kebutuhan) dengan surat keterangan RT/pejabat setempat (A)."
+    "kunci": 1,
+    "pembahasan": "Berdasarkan PP No. 11 Tahun 2017 dan PerBKN tentang Cuti PNS, PNS yang mengalami musibah kebakaran rumah atau bencana alam berhak mengajukan Cuti Karena Alasan Penting paling lama 1 bulan (disesuaikan kebutuhan) dengan surat keterangan RT/pejabat setempat (B).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-157",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Perpanjangan CLTN & Kewajiban Lapor Kembali",
     "soal": "Seorang PNS yang telah selesai menjalani masa Cuti di Luar Tanggungan Negara (CLTN) selama 3 tahun di luar negeri wajib melaporkan diri secara tertulis kepada instansi induknya. Apa risiko hukum kepegawaian apabila ia TIDAK melaporkan diri kembali setelah masa CLTN habis dan tidak mengajukan perpanjangan yang sah?",
     "opsi": [
-      "Tetap menerima gaji pokok 100% sampai yang bersangkutan bersedia hadir ke kantor",
-      "Diberhentikan dengan hormat sebagai PNS apabila tidak melapor kembali dalam jangka waktu yang ditentukan (sesuai ketentuan PP 11/2017 jo. PerBKN)",
-      "Hanya dikenai teguran lisan lalu langsung diaktifkan jabatannya kembali kapan pun datang",
-      "Masa CLTN otomatis diperpanjang selamanya menjadi sepuluh tahun tanpa batas akhir",
-      "Langsung dipromosikan ke Jabatan Pimpinan Tinggi Madya di ibu kota negara"
+      "Diberhentikan dengan hormat sebagai PNS apabila tidak melapor kembali sesuai ketentuan",
+      "Dijatuhi hukuman disiplin sedang pemotongan tunjangan kinerja 25% selama 12 bulan kerja",
+      "Dinyatakan diberhentikan tidak dengan hormat karena dianggap melakukan kejahatan jabatan",
+      "Hanya dikenai teguran tertulis dan tetap diaktifkan kembali kapan saja pegawai hadir",
+      "Masa CLTN otomatis diperpanjang hingga satu tahun lagi tanpa surat pengajuan pegawai"
     ],
-    "kunci": 1,
-    "pembahasan": "Berdasarkan PP 11/2017 jo. PP 17/2020, PNS yang telah habis masa CLTN-nya wajib melapor secara tertulis paling lama 1 bulan setelah masa berakhir; apabila tidak melapor tanpa alasan sah, PNS tersebut diberhentikan dengan hormat (B)."
+    "kunci": 0,
+    "pembahasan": "Berdasarkan PP 11/2017 jo. PP 17/2020, PNS yang telah habis masa CLTN-nya wajib melapor secara tertulis paling lama 1 bulan setelah masa berakhir; apabila tidak melapor tanpa alasan sah, PNS tersebut diberhentikan dengan hormat (A).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-158",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Batas Usia Pensiun Khusus Guru, Dosen & Peneliti",
     "soal": "Meskipun Pasal 55 UU No. 20 Tahun 2023 dan PP No. 11 Tahun 2017 mengatur BUP umum JF Ahli Pertama/Muda (58 thn) dan Ahli Madya (60 thn), untuk jabatan fungsional yang diatur dalam undang-undang khusus berlaku ketentuan tersendiri. Berapakah BUP Guru, Dosen, dan Guru Besar (Profesor)?",
     "opsi": [
-      "Guru = 65 tahun; Dosen = 70 tahun; dan Profesor = 75 tahun",
-      "Guru = 58 tahun; Dosen = 60 tahun; dan Profesor = 65 tahun",
-      "Guru = 60 tahun; Dosen = 65 tahun; dan Profesor / Guru Besar = 70 tahun (UU Guru dan Dosen)",
-      "Seluruh Guru dan Dosen pensiun seragam tepat pada usia 58 tahun seperti Jabatan Pelaksana",
-      "Guru = 56 tahun; Dosen = 58 tahun; dan Profesor = 60 tahun"
+      "Guru = 65 tahun; Dosen = 65 tahun; dan Profesor / Guru Besar = 70 tahun",
+      "Guru = 60 tahun; Dosen = 65 tahun; dan Profesor / Guru Besar = 70 tahun",
+      "Guru = 60 tahun; Dosen = 62 tahun; dan Profesor / Guru Besar = 65 tahun",
+      "Guru = 58 tahun; Dosen = 65 tahun; dan Profesor / Guru Besar = 68 tahun",
+      "Guru = 58 tahun; Dosen = 60 tahun; dan Profesor / Guru Besar = 65 tahun"
     ],
-    "kunci": 2,
-    "pembahasan": "UU No. 14 Tahun 2005 tentang Guru dan Dosen menetapkan pengecualian BUP khusus: Guru (semua jenjang termasuk Pertama/Muda/Madya) pensiun pada usia 60 tahun, Dosen 65 tahun, dan Profesor/Guru Besar 70 tahun (C)."
+    "kunci": 1,
+    "pembahasan": "UU No. 14 Tahun 2005 tentang Guru dan Dosen menetapkan pengecualian BUP khusus: Guru (semua jenjang termasuk Pertama/Muda/Madya) pensiun pada usia 60 tahun, Dosen 65 tahun, dan Profesor/Guru Besar 70 tahun (B).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-159",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Kenaikan Pangkat Pengabdian (Pensiun BUP)",
     "soal": "Seorang PNS yang berpangkat Penata Muda Tk. I (III/b) akan mencapai Batas Usia Pensiun (BUP) dan selama masa kerjanya tidak pernah dijatuhi hukuman disiplin tingkat sedang atau berat (dengan penilaian kinerja minimal baik dalam 1 tahun terakhir serta masa kerja golongan minimal terpenuhi). Penghargaan pangkat yang dapat diberikan saat memasuki pensiun BUP adalah...",
     "opsi": [
-      "Kenaikan pangkat dua tingkat sekaligus menjadi Pembina Utama (IV/e) sejak lima tahun sebelumnya",
-      "Pengalihan jabatan ke Pejabat Pimpinan Tinggi Pratama selama satu tahun masa pensiun",
-      "Pemberian tambahan Cuti Tahunan 60 hari kerja sebelum SK pensiun diterbitkan",
-      "Kenaikan Pangkat Pengabdian setingkat lebih tinggi (ke III/c) terhitung sejak 1 bulan sebelum yang bersangkutan pensiun (jika memenuhi syarat MKG PP 99/2000 jo. PP 12/2002 & masa kerja PNS)",
-      "Penghapusan seluruh masa kerja golongan demi efisiensi anggaran dana pensiun PT Taspen"
+      "Kenaikan Pangkat Luar Biasa dua tingkat lebih tinggi yang berlaku efektif saat SK pensiun",
+      "Kenaikan Pangkat Reguler otomatis ke golongan III/d meski masa kerja pangkat belum cukup",
+      "Kenaikan Pangkat Pilihan berbasis konversi 50 Angka Kredit tanpa memperhitungkan disiplin",
+      "Penyetaraan otomatis ke golongan IV/a bagi seluruh pelaksana menjelang Batas Usia Pensiun",
+      "Kenaikan Pangkat Pengabdian setingkat lebih tinggi (ke III/c) 1 bulan sebelum pensiun"
     ],
-    "kunci": 3,
-    "pembahasan": "Kenaikan Pangkat Pengabdian diberikan 1 tingkat lebih tinggi kepada PNS yang akan pensiun BUP (atau meninggal dunia / cacat karena dinas) dengan syarat kinerja minimal baik dan tidak pernah dijatuhi hukuman disiplin sedang/berat dalam 1 tahun terakhir serta syarat masa kerja golongan terpenuhi (D)."
+    "kunci": 4,
+    "pembahasan": "Kenaikan Pangkat Pengabdian diberikan 1 tingkat lebih tinggi kepada PNS yang akan pensiun BUP (atau meninggal dunia / cacat karena dinas) dengan syarat kinerja minimal baik dan tidak pernah dijatuhi hukuman disiplin sedang/berat dalam 1 tahun terakhir serta syarat masa kerja golongan terpenuhi (E).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-160",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Penilaian Perilaku Kerja 360 Derajat (Multi-Rater)",
     "soal": "Dalam PermenPANRB No. 6 Tahun 2022, untuk menjaga objektivitas penilaian Perilaku Kerja (Core Values BerAKHLAK) agar tidak semata bergantung pada sudut pandang atasan langsung, Pejabat Penilai Kinerja dapat memanfaatkan umpan balik dari pihak lain (atasan, rekan kerja setingkat, maupun bawahan/penerima layanan). Pendekatan ini dikenal sebagai...",
     "opsi": [
-      "Pemungutan Suara Terbuka Unit Kerja",
-      "Evaluasi Faktor Jabatan Tunggal (FES)",
-      "Daftar Urut Kepangkatan Vertikal (DUK)",
-      "Audit Kepatuhan Keuangan Eksternal (BPK)",
-      "Umpan balik 360 derajat (Multi-Rater Feedback)"
+      "Evaluasi Kinerja Periodik Satu Arah (Top-Down)",
+      "Factor Evaluation System (FES Sembilan Faktor)",
+      "Umpan balik 360 derajat (Multi-Rater Feedback)",
+      "Pemetaan Nine-Box Talent Grid (Kinerja × Potensi)",
+      "Sistem Pengendalian Intern Pemerintah (SPIP)"
     ],
-    "kunci": 4,
-    "pembahasan": "PermenPANRB No. 6 Tahun 2022 memperbolehkan Pejabat Penilai Kinerja mempertimbangkan umpan balik perilaku dari atasan, rekan sejawat, dan bawahan/pemangku kepentingan (pendekatan 360 derajat) dalam menetapkan rating Perilaku Kerja (E)."
+    "kunci": 2,
+    "pembahasan": "PermenPANRB No. 6 Tahun 2022 memperbolehkan Pejabat Penilai Kinerja mempertimbangkan umpan balik perilaku dari atasan, rekan sejawat, dan bawahan/pemangku kepentingan (pendekatan 360 derajat) dalam menetapkan rating Perilaku Kerja (C).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-161",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Hak Penghasilan Saat Menjalani Cuti Besar vs Cuti Sakit",
     "soal": "Bagaimana status penerimaan penghasilan pegawai (Gaji Pokok dan Tunjangan) selama PNS menjalani Cuti Tahunan, Cuti Besar, Cuti Sakit (≤ 1 tahun), Cuti Melahirkan, maupun Cuti Karena Alasan Penting menurut PP No. 11 Tahun 2017?",
     "opsi": [
-      "Tetap berhak menerima penghasilan (gaji pokok dan tunjangan sesuai ketentuan tunjangan instansi; hanya Cuti di Luar Tanggungan Negara / CLTN yang tidak menerima penghasilan dari negara)",
-      "Hanya Cuti Tahunan yang mendapat gaji, sedangkan Cuti Melahirkan dan Cuti Sakit otomatis dihentikan seluruh gajinya",
-      "Seluruh jenis cuti memotong 50% gaji pokok selama pegawai tidak hadir di kantor",
-      "Cuti Bersama menghentikan pembayaran gaji pokok selama hari libur berlangsung",
-      "PNS yang mengambil Cuti Besar wajib mengembalikan seluruh gaji tiga bulan sebelumnya ke kas negara"
+      "Hanya Cuti Tahunan dan Cuti Bersama yang menerima gaji, sisanya memotong gaji pokok 25%",
+      "Seluruh jenis cuti di atas 14 hari kerja wajib menghentikan sementara gaji pegawai",
+      "Cuti Besar dan Cuti Sakit di atas 3 bulan menghentikan seluruh gaji pokok dan tunjangan",
+      "Cuti Melahirkan anak ke-3 tidak lagi menerima tunjangan kinerja maupun gaji bulanan",
+      "Tetap menerima penghasilan; hanya CLTN yang menghentikan penghasilan dari negara"
     ],
-    "kunci": 0,
-    "pembahasan": "Pasal 340 PP No. 11 Tahun 2017 menegaskan bahwa PNS yang sedang menggunakan hak cuti tahunan, cuti besar, cuti sakit, cuti melahirkan, dan cuti karena alasan penting tetap berhak atas penghasilan; hanya CLTN yang menghentikan penghasilan (A)."
+    "kunci": 4,
+    "pembahasan": "Pasal 340 PP No. 11 Tahun 2017 menegaskan bahwa PNS yang sedang menggunakan hak cuti tahunan, cuti besar, cuti sakit, cuti melahirkan, dan cuti karena alasan penting tetap berhak atas penghasilan; hanya CLTN yang menghentikan penghasilan (E).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-162",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Cuti PPPK Melahirkan Anak ke-4",
     "soal": "Seorang PPPK perempuan dengan masa kontrak 3 tahun berencana melahirkan anak keempatnya. Mengacu hak cuti PPPK dalam PP No. 49 Tahun 2018 (hanya mengenal Cuti Tahunan, Cuti Sakit, Cuti Melahirkan anak ke-1 s.d. ke-3, dan Cuti Bersama — tanpa hak Cuti Besar), bagaimana ketentuan yang berlaku apabila ia melahirkan anak keempat?",
     "opsi": [
-      "Langsung mengajukan Cuti di Luar Tanggungan Negara selama 4 tahun penuh",
-      "Karena Cuti Melahirkan dibatasi untuk anak ke-1 s.d. ke-3 dan PPPK tidak memiliki Cuti Besar, penanganannya dapat menggunakan hak Cuti Tahunan/mekanisme teknis instansi sesuai ketentuan BKN terkait izin sakit/persalinan",
-      "Berhak atas Cuti Melahirkan tambahan selama 12 bulan berturut-turut dibiayai APBN",
-      "Otomatis mendapat Cuti Besar selama 3 bulan berturut-turut sama persis seperti PNS golongan III/c",
-      "Kontrak PPPK langsung diputus tidak dengan hormat karena melahirkan lebih dari tiga anak"
+      "Wajib mengambil Cuti di Luar Tanggungan Negara (CLTN) tanpa gaji hingga selesai nifas",
+      "Memakai hak Cuti Tahunan/mekanisme izin sakit/persalinan instansi sesuai ketentuan BKN",
+      "Hubungan perjanjian kerja MHPK otomatis diakhiri karena melahirkan melebihi anak ke-3",
+      "Mengajukan hak Cuti Besar selama 3 bulan berturut-turut seperti mekanisme bagi PNS",
+      "Otomatis memperoleh Cuti Melahirkan ke-4 penuh selama 3 bulan dari PP No. 49/2018"
     ],
     "kunci": 1,
-    "pembahasan": "Dalam PP 49/2018, Cuti Melahirkan PPPK diberikan bagi kelahiran anak pertama s.d. ketiga dan PPPK belum memiliki hak Cuti Besar/CLTN (pada PerBKN 7/2022, untuk pemulihan persalinan anak ke-4 dst PPPK diatur melalui ketentuan teknis cuti sakit/cuti tahunan sesuai kebutuhan) (B)."
+    "pembahasan": "Dalam PP 49/2018, Cuti Melahirkan PPPK diberikan bagi kelahiran anak pertama s.d. ketiga dan PPPK belum memiliki hak Cuti Besar/CLTN (pada PerBKN 7/2022, untuk pemulihan persalinan anak ke-4 dst PPPK diatur melalui ketentuan teknis cuti sakit/cuti tahunan sesuai kebutuhan) (B).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-163",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Jaminan Pensiun Janda/Duda PNS Meninggal Dunia",
     "soal": "Apabila seorang PNS aktif meninggal dunia sebelum memasuki Batas Usia Pensiun (memenuhi masa kerja/syarat kepegawaian), hak jaminan pensiun dan perlindungan yang diterima oleh pasangan sah atau ahli warisnya (anak) adalah...",
     "opsi": [
-      "Pasangan wajib menggantikan almarhum bekerja di kantor tanpa gaji selama lima tahun",
-      "Dana tabungan hari tua baru dapat dicairkan seratus tahun setelah tanggal wafat",
-      "Pensiun Janda/Duda (atau Pensiun Yatim-Piatu jika tidak ada janda/duda) ditambah manfaat Jaminan Kematian (JKM) — atau JKK jika meninggal akibat kecelakaan kerja — dari PT Taspen",
-      "Hanya menerima ucapan belasungkawa tertulis tanpa santunan uang duka maupun pensiun terusan",
-      "Seluruh hak pensiun dan iuran negara hangus sepenuhnya pada hari meninggal dunia"
+      "Hanya diberikan pengembalian iuran pribadi tanpa hak pensiun bulanan bagi ahli waris",
+      "Pensiun Janda/Duda (atau Yatim-Piatu) ditambah manfaat JKM/JKK sesuai aturan Taspen",
+      "Pasangan wajib menggantikan status kontrak kerja pegawai sampai Batas Usia Pensiun",
+      "Ahli waris hanya menerima uang duka wafat tanpa hak pensiun terusan maupun beasiswa",
+      "Dana Jaminan Hari Tua baru dapat dicairkan saat ahli waris mencapai usia 58 tahun"
     ],
-    "kunci": 2,
-    "pembahasan": "PNS aktif yang meninggal dunia mewariskan hak pensiun terusan/pensiun janda/duda/yatim-piatu (UU 11/1969 jo. PP 11/2017) serta manfaat Jaminan Kematian (JKM) atau JKK apabila wafat dalam/karena dinas (PP 70/2015 jo. PP 66/2017) (C)."
+    "kunci": 1,
+    "pembahasan": "PNS aktif yang meninggal dunia mewariskan hak pensiun terusan/pensiun janda/duda/yatim-piatu (UU 11/1969 jo. PP 11/2017) serta manfaat Jaminan Kematian (JKM) atau JKK apabila wafat dalam/karena dinas (PP 70/2015 jo. PP 66/2017) (B).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-164",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Penangguhan Cuti Tahunan oleh PPK",
     "soal": "Karena unit kerja menghadapi tenggat penyusunan kebutuhan ASN nasional yang sangat mendesak, Pejabat yang Berwenang memberikan cuti menangguhkan permohonan Cuti Tahunan seorang pegawai pada akhir tahun. Menurut PP No. 11 Tahun 2017, berapa lama maksimal hak Cuti Tahunan dapat ditangguhkan oleh PPK/Pejabat berwenang?",
     "opsi": [
-      "Dapat ditangguhkan sampai 10 tahun dan sisa hari cuti menjadi hangus selamanya",
-      "Otomatis dibatalkan oleh kepala subbagian tanpa boleh diganti di tahun berikutnya",
-      "Dikonversi menjadi pemotongan gaji pokok 10% agar tidak perlu diberikan cuti",
-      "Paling lama 1 (satu) tahun karena alasan kepentingan dinas yang mendesak, dan pada tahun berikutnya pegawai dapat mengambil cuti hingga paling lama 24 hari kerja (termasuk sisa tahun sebelumnya)",
-      "Hanya boleh ditangguhkan selama 2 hari kerja saja meskipun kantor dalam kondisi darurat"
+      "Paling lama 3 tahun asalkan pegawai menerima kompensasi penggantian uang lembur dinas",
+      "Paling lama 6 bulan dan jika melewati tahun berjalan seluruh sisa cuti menjadi hangus",
+      "Paling lama 2 tahun berturut-turut sehingga pada tahun ketiga dapat diambil total 36 hari",
+      "Paling lama 1 tahun karena alasan dinas mendesak, sehingga tahun berikutnya maks 24 hari",
+      "Tidak boleh ditangguhkan lebih dari 14 hari kerja oleh atasan langsung maupun PPK"
     ],
     "kunci": 3,
-    "pembahasan": "PP No. 11 Tahun 2017 menetapkan hak cuti tahunan dapat ditangguhkan oleh pejabat yang berwenang paling lama 1 tahun untuk kepentingan dinas mendesak, dan jatah cuti yang ditangguhkan tetap berlaku untuk digunakan penuh hingga maksimal 24 hari kerja pada tahun berikutnya (D)."
+    "pembahasan": "PP No. 11 Tahun 2017 menetapkan hak cuti tahunan dapat ditangguhkan oleh pejabat yang berwenang paling lama 1 tahun untuk kepentingan dinas mendesak, dan jatah cuti yang ditangguhkan tetap berlaku untuk digunakan penuh hingga maksimal 24 hari kerja pada tahun berikutnya (D).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-165",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Kinerja, Cuti & Pensiun",
     "sumber": "FR × Kenaikan Pangkat Luar Biasa",
     "soal": "Seorang PNS menemukan inovasi sistem manajemen kepegawaian tingkat nasional yang sangat luar biasa dan diakui oleh pimpinan negara/lembaga terkait sehingga berdampak masif pada efisiensi pelayanan publik. Penghargaan karier yang dimungkinkan diberikan dalam sistem kepegawaian adalah...",
     "opsi": [
-      "Pembebasan seluruh aturan disiplin PNS PP No. 94 Tahun 2021 selamanya",
-      "Penetapan masa kontrak seumur hidup sebagai tenaga honorer non-ASN",
-      "Pembebasan kewajiban masuk kerja setiap hari selama sepuluh tahun ke depan",
-      "Pengalihan langsung menjadi Ketua Mahkamah Agung tanpa pendidikan hukum",
-      "Kenaikan Pangkat Luar Biasa atas prestasi kerja luar biasa baiknya (dengan syarat penilaian kinerja minimal 1 tahun terakhir amat baik/sangat baik dan penetapan tim uji prestasi instansi/BKN)"
+      "Pembebasan kewajiban evaluasi kinerja SKP selama lima tahun berturut-turut ke depan",
+      "Kenaikan Pangkat Reguler otomatis setiap 2 tahun tanpa batas jenjang pendidikan",
+      "Pemberian hak Cuti Besar tahunan tanpa menunggu syarat lima tahun masa kerja aktif",
+      "Kenaikan Pangkat Luar Biasa atas prestasi kerja luar biasa baiknya yang terbukti nyata",
+      "Pengangkatan langsung menjadi Jabatan Pimpinan Tinggi Utama tanpa seleksi terbuka"
     ],
-    "kunci": 4,
-    "pembahasan": "Dalam manajemen PNS (PP 99/2000 jo. PP 12/2002 & PP 11/2017), Kenaikan Pangkat Pilihan jenis \"Prestasi Kerja Luar Biasa Baiknya\" dapat diberikan kepada PNS yang menunjukkan prestasi kerja luar biasa yang dibuktikan secara objektif oleh tim/pejabat berwenang (E)."
+    "kunci": 3,
+    "pembahasan": "Dalam manajemen PNS (PP 99/2000 jo. PP 12/2002 & PP 11/2017), Kenaikan Pangkat Pilihan jenis \"Prestasi Kerja Luar Biasa Baiknya\" dapat diberikan kepada PNS yang menunjukkan prestasi kerja luar biasa yang dibuktikan secara objektif oleh tim/pejabat berwenang (D).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-166",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR PP 94/2021 × Bolos 5 Hari Kerja (Pasal 9)",
     "soal": "Seorang pegawai fungsional tercatat tidak masuk kerja tanpa alasan yang sah selama 5 (lima) hari kerja secara kumulatif dalam 1 tahun anggaran. Sesuai Pasal 9 huruf b PP No. 94 Tahun 2021, jenis Hukuman Disiplin Ringan yang tepat adalah...",
     "opsi": [
-      "Teguran Tertulis",
-      "Teguran Lisan",
       "Pernyataan Tidak Puas Secara Tertulis",
       "Pemotongan Tunjangan Kinerja 25% selama 6 bulan",
+      "Teguran Tertulis",
+      "Teguran Lisan",
       "Penurunan jabatan setingkat lebih rendah selama 12 bulan"
     ],
-    "kunci": 0,
-    "pembahasan": "Skala Hukuman Disiplin Ringan (Pasal 9 PP 94/2021): 3 hari = Teguran Lisan; 4–6 hari = Teguran Tertulis; 7–10 hari = Pernyataan Tidak Puas Secara Tertulis. Untuk 5 hari kerja kumulatif, sanksinya adalah Teguran Tertulis (A)."
+    "kunci": 2,
+    "pembahasan": "Skala Hukuman Disiplin Ringan (Pasal 9 PP 94/2021): 3 hari = Teguran Lisan; 4–6 hari = Teguran Tertulis; 7–10 hari = Pernyataan Tidak Puas Secara Tertulis. Untuk 5 hari kerja kumulatif, sanksinya adalah Teguran Tertulis (C).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-167",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR PP 94/2021 × Bolos 12 Hari Kerja (Pasal 10)",
     "soal": "Dalam rapat tim kepegawaian, atasan langsung menyerahkan rekapitulasi absensi seorang pelaksana yang bolos tanpa alasan sah secara kumulatif selama 12 (dua belas) hari kerja dalam 1 tahun. Rekomendasi hukum disiplin sesuai Pasal 10 PP No. 94 Tahun 2021 adalah...",
     "opsi": [
-      "Hukuman Disiplin Ringan berupa pernyataan tidak puas secara tertulis",
       "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 6 bulan",
       "Hukuman Disiplin Berat berupa Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri",
+      "Hukuman Disiplin Ringan berupa pernyataan tidak puas secara tertulis",
       "Hukuman Disiplin Sedang berupa pemotongan tunjangan kinerja sebesar 25% selama 9 bulan",
       "Hukuman Disiplin Berat berupa pembebasan dari jabatan pelaksana selama 12 bulan"
     ],
-    "kunci": 1,
-    "pembahasan": "Pasal 10 PP 94/2021 menetapkan bolos kumulatif 11–13 hari kerja dalam 1 tahun dijatuhi Hukuman Disiplin Sedang berupa pemotongan Tukin 25% selama 6 bulan (B)."
+    "kunci": 0,
+    "pembahasan": "Pasal 10 PP 94/2021 menetapkan bolos kumulatif 11–13 hari kerja dalam 1 tahun dijatuhi Hukuman Disiplin Sedang berupa pemotongan Tukin 25% selama 6 bulan (A).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-168",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR PP 94/2021 × Bolos ≥28 Hari Kumulatif (Pasal 11)",
     "soal": "Seorang PNS tercatat bolos tidak masuk kerja tanpa alasan sah secara kumulatif tersebar sebanyak 30 (tiga puluh) hari kerja dalam 1 tahun berjalan. Berdasarkan Pasal 11 PP No. 94 Tahun 2021, jenis hukuman disiplin berat yang dijatuhkan adalah...",
     "opsi": [
-      "Pemotongan tunjangan kinerja 25% selama 12 bulan",
-      "Pernyataan tidak puas secara tertulis dari kepala dinas",
-      "Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS) sebagai PNS",
-      "Pembebasan dari jabatan menjadi jabatan pelaksana selama 12 bulan",
-      "Penurunan jabatan setingkat lebih rendah selama 12 bulan"
+      "Pemberhentian Tidak Dengan Hormat (PTDH) dengan pencabutan hak pensiun",
+      "Penurunan jabatan setingkat lebih rendah selama 12 bulan kerja",
+      "Pemotongan tunjangan kinerja sebesar 25% selama 12 bulan",
+      "Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS)",
+      "Pembebasan dari jabatannya menjadi jabatan pelaksana selama 12 bulan"
     ],
-    "kunci": 2,
-    "pembahasan": "Pasal 11 huruf d angka 3 PP No. 94 Tahun 2021 menetapkan PNS yang tidak masuk kerja tanpa alasan sah secara kumulatif 28 hari kerja atau lebih dalam 1 tahun dijatuhi hukuman disiplin berat berupa PDHTAPS (C)."
+    "kunci": 3,
+    "pembahasan": "Pasal 11 huruf d angka 3 PP No. 94 Tahun 2021 menetapkan PNS yang tidak masuk kerja tanpa alasan sah secara kumulatif 28 hari kerja atau lebih dalam 1 tahun dijatuhi hukuman disiplin berat berupa PDHTAPS (D).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-169",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR PP 94/2021 × Jenis Hukuman Bagi Jabatan Tanpa Jabatan di Bawahnya (Pelaksana)",
     "soal": "Menurut aturan pelaksanaan PP No. 94 Tahun 2021 dan PerBKN No. 6 Tahun 2022, apabila seorang PNS menduduki Jabatan Pelaksana (golongan paling bawah tanpa jenjang jabatan di bawahnya lagi) melakukan pelanggaran yang seharusnya dijatuhi hukuman penurunan jabatan setingkat lebih rendah atau pembebasan jabatan (misal bolos 22 hari), bagaimanakah bentuk penjatuhan hukumannya?",
     "opsi": [
-      "Otomatis dibebaskan dari segala sanksi karena tidak punya bawahan untuk diturunkan",
-      "Diganti menjadi hukuman pidana kurungan badan selama dua belas tahun di pengadilan negeri",
-      "Cukup diminta menyapu halaman kantor selama seminggu sebagai pengganti sanksi",
-      "Diberlakukan ketentuan penyesuaian hukuman disiplin sesuai PerBKN 6/2022 / Pasal terkait bagi pejabat fungsional/pelaksana yang tidak memiliki jabatan lebih rendah di bawahnya (yakni pemotongan tunjangan atau penurunan kelas jabatan/ketentuan setara dalam aturan BKN, bukan membiarkan bebas hukuman)",
-      "Langsung dinaikkan jabatannya dahulu ke Administrator baru diturunkan kembali keesokan harinya"
+      "Diterapkan penyesuaian sanksi sesuai PerBKN 6/2022 (seperti pemotongan tukin/penyetaraan)",
+      "Sanksinya diganti cukup berupa Teguran Tertulis dari kepala unit kerja selama enam bulan",
+      "Diturunkan ke golongan I/a atau dialihkan statusnya menjadi pekerja kontrak paruh waktu",
+      "Dibebaskan dari hukuman penurunan jabatan karena tidak ada jenjang lebih rendah di bawahnya",
+      "Langsung dinaikkan hukumannya menjadi Pemberhentian Tidak Dengan Hormat (PTDH) otomatis"
     ],
-    "kunci": 3,
-    "pembahasan": "PerBKN No. 6 Tahun 2022 mengatur secara rinci konversi penerapan sanksi disiplin berat penurunan/pembebasan jabatan bagi Jabatan Pelaksana atau JF Ahli Pertama agar keadilan penegakan disiplin tetap berjalan sesuai ketentuan (D)."
+    "kunci": 0,
+    "pembahasan": "PerBKN No. 6 Tahun 2022 mengatur secara rinci konversi penerapan sanksi disiplin berat penurunan/pembebasan jabatan bagi Jabatan Pelaksana atau JF Ahli Pertama agar keadilan penegakan disiplin tetap berjalan sesuai ketentuan (A).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-170",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR PP 94/2021 × Pendelegasian Kewenangan Menghukum Atasan Langsung",
     "soal": "Dalam tata cara penjatuhan hukuman disiplin menurut PP No. 94 Tahun 2021, atasan langsung yang secara sengaja membiarkan atau tidak menjatuhkan hukuman disiplin terhadap bawahannya yang terbukti bolos tanpa alasan sah dapat dikenakan konsekuensi...",
     "opsi": [
-      "Berkas pelanggaran bawahan otomatis dianggap kadaluwarsa setelah tujuh hari",
-      "Atasan langsung dibebaskan dari tanggung jawab pembinaan pegawai selama lima tahun",
-      "Atasan langsung mendapat penghargaan karena dianggap memiliki rasa empati tinggi",
-      "Bawahan dan atasan sama-sama mendapat kenaikan gaji berkala lebih awal",
-      "Atasan langsung tersebut dianggap melanggar kewajiban disiplin dan dijatuhi hukuman disiplin yang sama dengan hukuman yang seharusnya dijatuhkan kepada bawahannya itu (Pasal 24 PP 94/2021)"
+      "Atasan langsung cukup menandatangani surat pernyataan tidak mengulangi kelalaian pembinaan",
+      "Berkas pelanggaran bawahan otomatis gugur setelah melampaui 14 hari kerja tanpa tindakan",
+      "Atasan langsung hanya diberikan teguran lisan kode etik karena pelanggaran dilakukan stafnya",
+      "Atasan langsung dijatuhi hukuman disiplin yang sama beratnya dengan hukuman bawahannya",
+      "Wewenang pemeriksaan dialihkan ke BKN pusat sementara atasan bebas dari tanggung jawab"
     ],
-    "kunci": 4,
-    "pembahasan": "Pasal 24 PP No. 94 Tahun 2021 tegas mengatur bahwa Pejabat yang Berwenang Menghukum (atasan langsung) yang tidak menjatuhkan hukuman disiplin terhadap PNS bawahannya yang terbukti melanggar dijatuhi hukuman disiplin yang sama beratnya (E)."
+    "kunci": 3,
+    "pembahasan": "Pasal 24 PP No. 94 Tahun 2021 tegas mengatur bahwa Pejabat yang Berwenang Menghukum (atasan langsung) yang tidak menjatuhkan hukuman disiplin terhadap PNS bawahannya yang terbukti melanggar dijatuhi hukuman disiplin yang sama beratnya (D).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-171",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR PP 94/2021 × Pelanggaran Berat Gratifikasi / Pungli / Penyalahgunaan Wewenang",
     "soal": "Seorang petugas verifikasi izin kepegawaian tertangkap tangan menerima uang pelicin Rp500.000 dari seorang pemohon agar mempercepat penerbitan rekomendasi di luar prosedur resmi. Selain potensi tindak pidana korupsi, secara disiplin PP No. 94 Tahun 2021 perbuatan tersebut melanggar larangan berat...",
     "opsi": [
-      "Menerima hadiah atau suatu pemberian apa saja dari siapa pun juga yang berhubungan dengan jabatan dan/atau pekerjaannya (Pasal 5 huruf f jo. hukuman disiplin berat)",
-      "Tidak memakai tanda pengenal saat berada di kantin kantor pada jam makan siang",
-      "Mengajukan permohonan cuti karena alasan penting saat orang tua dirawat di rumah sakit",
-      "Melakukan diskusi kelompok komunitas belajar setelah jam operasional loket tutup",
-      "Mengirimkan berkas digital usulan pangkat melalui sistem aplikasi resmi SIASN BKN"
+      "Menyampaikan data rahasia kepegawaian SIASN kepada pimpinan langsung tanpa berita acara",
+      "Mengajukan cuti alasan penting mendadak sebelum memperoleh persetujuan tertulis PPK",
+      "Menerima hadiah atau pemberian dari siapa pun yang berhubungan dengan jabatan/pekerjaan",
+      "Terlambat masuk kerja tanpa alasan sah secara akumulatif sebanyak 7 hari kerja dalam setahun",
+      "Melakukan mutasi horizontal internal tanpa melampirkan hasil asesmen sembilan kotak"
     ],
-    "kunci": 0,
-    "pembahasan": "Pasal 5 PP 94/2021 melarang keras PNS menyalahgunakan wewenang serta meminta/menerima hadiah apa pun yang berhubungan dengan jabatan/pekerjaannya; dampaknya pada negara/masyarakat masuk klaster pelanggaran berat (A)."
+    "kunci": 2,
+    "pembahasan": "Pasal 5 PP 94/2021 melarang keras PNS menyalahgunakan wewenang serta meminta/menerima hadiah apa pun yang berhubungan dengan jabatan/pekerjaannya; dampaknya pada negara/masyarakat masuk klaster pelanggaran berat (C).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-172",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR PP 79/2021 × Batas Waktu Pengajuan Keberatan & Banding BPASN",
     "soal": "Berdasarkan PP No. 79 Tahun 2021 tentang Upaya Administratif dan Badan Pertimbangan ASN (BPASN), berapakah tenggang waktu pengajuan Keberatan atau Banding Administratif terhitung sejak tanggal keputusan hukuman disiplin/pemberhentian diterima oleh PNS?",
     "opsi": [
-      "Maksimal 2 (dua) jam sejak pengumuman keputusan dibacakan di apel pagi",
-      "Paling lama 14 (empat belas) hari kerja untuk pengajuan Banding Administratif ke BPASN atau Keberatan kepada atasan pejabat yang berwenang menghukum",
-      "Tidak memiliki tenggat waktu sehingga boleh diajukan setelah pegawai meninggal dunia",
-      "Paling lama 5 (lima) tahun kalender tanpa batas penyerahan dokumen bukti",
-      "Minimal 1 (satu) tahun menunggu persetujuan panitia seleksi daerah"
+      "Paling lama 7 hari kerja setelah mendapat rekomendasi tertulis dari Majelis Kode Etik",
+      "Paling lama 6 hari kerja sejak surat panggilan pemeriksaan disiplin pertama disampaikan",
+      "Paling lama 90 hari kalender sejak SK hukuman mulai berlaku pada hari ke-15 penyampaian",
+      "Paling lama 30 hari kalender terhitung sejak tanggal Berita Acara Pemeriksaan ditandatangani",
+      "Paling lama 14 hari kerja sejak tanggal keputusan hukuman disiplin/pemberhentian diterima"
     ],
-    "kunci": 1,
-    "pembahasan": "PP No. 79 Tahun 2021 menetapkan tenggang waktu pengajuan Keberatan kepada atasan pejabat atau Banding Administratif ke BPASN adalah 14 (empat belas) hari kerja sejak keputusan diterima oleh ASN (B)."
+    "kunci": 4,
+    "pembahasan": "PP No. 79 Tahun 2021 menetapkan tenggang waktu pengajuan Keberatan kepada atasan pejabat atau Banding Administratif ke BPASN adalah 14 (empat belas) hari kerja sejak keputusan diterima oleh ASN (E).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-173",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR PerBKN 6/2022 × Jenis Hukuman yang Dapat Diajukan Keberatan vs Banding BPASN",
     "soal": "Perbedaan jalur Upaya Administratif dalam PP No. 79 Tahun 2021 antara Hukuman Disiplin Sedang dengan Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS) / PTDH adalah...",
     "opsi": [
-      "Keputusan teguran lisan wajib disidangkan di BPASN selama dua tahun anggaran",
-      "Hukuman disiplin sedang tidak boleh diajukan keberatan administratif oleh pegawai yang bersangkutan",
-      "Keputusan hukuman disiplin selain pemberhentian diajukan Keberatan kepada atasan pejabat yang berwenang menghukum; sedangkan keputusan pemberhentian (PDHTAPS / PTDH oleh selain Presiden) diajukan Banding Administratif kepada BPASN",
-      "PNS yang dijatuhi PDHTAPS hanya boleh meminta maaf kepada kepala seksi tanpa hak banding",
-      "Semua hukuman ringan maupun berat langsung diajukan ke Mahkamah Konstitusi tanpa melewati atasan"
+      "Keberatan dan Banding Administratif keduanya diputus langsung oleh Badan Kepegawaian Negara",
+      "Sanksi selain pemberhentian diajukan Keberatan ke atasan penghukum; PDHTAPS/PTDH ke BPASN",
+      "Seluruh sanksi disiplin ringan, sedang, maupun berat langsung diajukan banding ke BPASN",
+      "Keputusan pemotongan tukin 25% diajukan ke PTUN, sedangkan PDHTAPS ke atasan langsung",
+      "Hukuman disiplin sedang tidak memiliki upaya administratif dan langsung berlaku final"
     ],
-    "kunci": 2,
-    "pembahasan": "Sesuai PP 79/2021: (1) Keberatan diajukan ke atasan pejabat yang menetapkan keputusan (untuk sanksi selain pemberhentian, kecuali ditetapkan PPK/Presiden), sedangkan (2) Banding Administratif diajukan ke BPASN khusus untuk sanksi pemberhentian (PDHTAPS/PTDH) selain oleh Presiden (C)."
+    "kunci": 1,
+    "pembahasan": "Sesuai PP 79/2021: (1) Keberatan diajukan ke atasan pejabat yang menetapkan keputusan (untuk sanksi selain pemberhentian, kecuali ditetapkan PPK/Presiden), sedangkan (2) Banding Administratif diajukan ke BPASN khusus untuk sanksi pemberhentian (PDHTAPS/PTDH) selain oleh Presiden (B).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-174",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR Studi Kasus × Pembentukan Jiwa Korps & Kode Etik (PP 42/2004)",
     "soal": "Ketika terdapat indikasi pelanggaran kode etik antarrekan kerja yang tidak termasuk dalam pelanggaran jam kerja maupun pidana berat (misalnya ujaran tidak sopan merendahkan martabat sejawat di rapat internal), penegakan pembinaan jiwa korps dan kode etik PNS menurut PP No. 42 Tahun 2004 dilakukan melalui...",
     "opsi": [
-      "Pemecatan langsung oleh petugas keamanan kantor tanpa berita acara klarifikasi",
-      "Pelaporan langsung ke pengadilan tinggi tata usaha negara tanpa pembinaan instansi",
-      "Pembubaran seluruh unit kerja terkait akibat perselisihan komunikasi dua pegawai",
-      "Majelis Kode Etik instansi yang memeriksa dan merekomendasikan sanksi moral (pernyataan tertutup/terbuka) atau rekomendasi tindakan administratif kepada Pejabat yang Berwenang",
-      "Pemotongan tunjangan kinerja 25% selama dua belas bulan otomatis tanpa surat keputusan"
+      "Pengadilan Tata Usaha Negara (PTUN) sebelum pimpinan instansi melakukan pembinaan internal",
+      "Komite Talenta Instansi dengan langsung menurunkan pegawai ke Kotak 1 pada Nine-Box Grid",
+      "Majelis Kode Etik instansi yang dapat menjatuhkan sanksi moral tertutup ataupun terbuka",
+      "Badan Pertimbangan ASN (BPASN) melalui persidangan banding administratif di tingkat pusat",
+      "Tim Pemeriksa Disiplin Berat dengan langsung menjatuhkan penurunan jabatan selama 12 bulan"
     ],
-    "kunci": 3,
-    "pembahasan": "PP No. 42 Tahun 2004 tentang Pembinaan Jiwa Korps dan Kode Etik PNS mengatur pembentukan Majelis Kode Etik instansi untuk memeriksa dugaan pelanggaran etika profesi/organisasi dan menjatuhkan sanksi moral serta rekomendasi pembinaan (D)."
+    "kunci": 2,
+    "pembahasan": "PP No. 42 Tahun 2004 tentang Pembinaan Jiwa Korps dan Kode Etik PNS mengatur pembentukan Majelis Kode Etik instansi untuk memeriksa dugaan pelanggaran etika profesi/organisasi dan menjatuhkan sanksi moral serta rekomendasi pembinaan (C).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-175",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR Studi Kasus × Penyampaian Keputusan Hukuman Disiplin",
     "soal": "Surat Keputusan penjatuhan hukuman disiplin telah ditetapkan PPK, namun PNS terperiksa menolak menandatangani tanda terima atau tidak hadir saat pemanggilan penyampaian SK hukuman disiplin secara tertutup. Menurut PP 94/2021 & PerBKN 6/2022, kapan hukuman disiplin tersebut mulai berlaku?",
     "opsi": [
-      "Harus diulang pemeriksaannya dari awal oleh panitia seleksi nasional CPNS",
-      "Baru boleh berlaku sepuluh tahun kemudian setelah mendapat izin tertulis dari ahli waris pegawai",
-      "Keputusan menjadi batal selamanya apabila pegawai menolak menandatangani surat tanda terima",
-      "Berlaku seketika pada saat rumor keputusan tersebut tersebar di grup pesan kantor",
-      "Jika tidak hadir saat penyampaian, keputusan hukuman dikirimkan kepada PNS bersangkutan dan berlaku mulai pada hari ke-15 (kelima belas) sejak diterimanya keputusan (atau tanggal seharusnya diterima sesuai berita acara penyampaian)"
+      "Pejabat yang berwenang menunggu 30 hari kalender tambahan sebelum mencatat sanksi ke sistem I-Dis",
+      "Keputusan dikirimkan ke terperiksa dan berlaku mulai hari ke-15 sejak diterima/seharusnya diterima",
+      "Hukuman langsung dinaikkan satu tingkat lebih berat terhitung seketika pada hari penolakan tanda terima",
+      "Hukuman baru dapat berlaku setelah terperiksa bersedia menandatangani berita acara penerimaan SK",
+      "Keputusan hukuman disiplin menjadi batal demi hukum dan pemeriksaan wajib diulang dari awal"
     ],
-    "kunci": 4,
-    "pembahasan": "Berdasarkan Pasal 39–40 PP No. 94 Tahun 2021: hukuman disiplin berlaku pada hari ke-15 sejak diterima apabila pegawai mengajukan/tidak mengajukan keberatan/banding sesuai aturan, dan jika tidak hadir pada saat penyampaian SK maka SK dikirimkan ke alamat terdaftar dengan dibuatkan berita acara (E)."
+    "kunci": 1,
+    "pembahasan": "Berdasarkan Pasal 39–40 PP No. 94 Tahun 2021: hukuman disiplin berlaku pada hari ke-15 sejak diterima apabila pegawai mengajukan/tidak mengajukan keberatan/banding sesuai aturan, dan jika tidak hadir pada saat penyampaian SK maka SK dikirimkan ke alamat terdaftar dengan dibuatkan berita acara (B).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-176",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR × Masa Berlaku & Dokumentasi Hukuman Disiplin di SIASN",
     "soal": "Setelah Surat Keputusan Hukuman Disiplin resmi ditetapkan dan berlaku, tugas administratif wajib seorang Analis SDM Aparatur di unit pengelola kepegawaian adalah...",
     "opsi": [
-      "Mencatat dan memutakhirkan data riwayat hukuman disiplin tersebut ke dalam Sistem Informasi ASN (SIASN) / aplikasi I-Dis BKN serta mengarsipkan BAP secara rahasia dan tertib",
-      "Menempelkan salinan lengkap Berita Acara Pemeriksaan (BAP) di papan pengumuman ruang tunggu publik",
-      "Menghapus seluruh riwayat pendidikan dan angka kredit pegawai dari sistem nasional",
-      "Membagikan salinan SK hukuman ke seluruh grup media sosial kabupaten agar memberi efek jera publik",
-      "Menyimpan fisik SK hukuman hanya di laci meja pribadi tanpa diinput ke sistem kepegawaian"
+      "Mengumumkan salinan lengkap Berita Acara Pemeriksaan (BAP) di papan informasi layanan publik",
+      "Mencatat riwayat disiplin secara rahasia pada aplikasi I-Dis / SIASN BKN dan mengarsipkan BAP",
+      "Menyerahkan berkas fisik BAP kepada pegawai terperiksa tanpa mencatatnya ke dalam basis data BKN",
+      "Mengirimkan rekap rincian pelanggaran pribadi pegawai ke media massa lokal sebagai efek jera",
+      "Menghapus seluruh angka kredit fungsional dan menunda hak cuti tahunan pegawai selama 5 tahun"
     ],
-    "kunci": 0,
-    "pembahasan": "PerBKN No. 6 Tahun 2022 mengintegrasikan pelaporan hukuman disiplin melalui sistem informasi terpadu (I-Dis/SIASN BKN) secara tertutup dan tertib administrasi kepegawaian untuk akurasi layanan karier & pensiun (A)."
+    "kunci": 1,
+    "pembahasan": "PerBKN No. 6 Tahun 2022 mengintegrasikan pelaporan hukuman disiplin melalui sistem informasi terpadu (I-Dis/SIASN BKN) secara tertutup dan tertib administrasi kepegawaian untuk akurasi layanan karier & pensiun (B).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-177",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR Studi Kasus × PNS Meninggalkan Tugas Saat Proses Cerai Tanpa Izin",
     "soal": "Seorang PNS menggugat cerai pasangannya langsung ke Pengadilan Agama tanpa terlebih dahulu memperoleh Izin Tertulis dari Pejabat sesuai PP No. 10 Tahun 1983 jo. PP No. 45 Tahun 1990. Apa konsekuensi disiplin kepegawaian yang dapat dijatuhkan menurut PP tersebut?",
     "opsi": [
-      "Cukup melaporkan perceraiannya maksimal lima tahun setelah berpisah secara lisan",
-      "Dijatuhi salah satu hukuman disiplin berat berdasarkan peraturan disiplin PNS karena melakukan perceraian tanpa memperoleh izin pejabat lebih dahulu",
-      "Diberhentikan dengan hormat atas permintaan sendiri disertai kenaikan pangkat pengabdian",
-      "Tidak dikenai sanksi apa pun selama pengadilan agama telah menerbitkan akta cerai resmi",
-      "Otomatis mendapat keringanan berupa Teguran Lisan karena berstatus penggugat cerai"
+      "Dijatuhi salah satu hukuman disiplin berat menurut aturan disiplin PNS karena tanpa izin Pejabat",
+      "Dijatuhi sanksi moral tertutup oleh Majelis Kode Etik tanpa memengaruhi status karier atau tukin",
+      "Dianggap sah secara kepegawaian sepanjang telah mendapatkan putusan resmi dari Pengadilan Agama",
+      "Diberikan hukuman ringan berupa teguran tertulis karena proses cerai merupakan ranah privat keluarga",
+      "Cukup menyampaikan surat laporan perceraian paling lambat 6 hari kerja setelah akta cerai terbit"
     ],
-    "kunci": 1,
-    "pembahasan": "Berdasarkan Pasal 16 PP 45 Tahun 1990 jo. PP 94/2021, PNS yang melakukan perceraian tanpa memperoleh izin tertulis terlebih dahulu dari Pejabat (saat bertindak sebagai penggugat) dijatuhi salah satu jenis hukuman disiplin berat (B)."
+    "kunci": 0,
+    "pembahasan": "Berdasarkan Pasal 16 PP 45 Tahun 1990 jo. PP 94/2021, PNS yang melakukan perceraian tanpa memperoleh izin tertulis terlebih dahulu dari Pejabat (saat bertindak sebagai penggugat) dijatuhi salah satu jenis hukuman disiplin berat (A).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-178",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR Studi Kasus × Pemberian Izin Cerai untuk PNS Tergugat",
     "soal": "Seorang PNS perempuan digugat cerai oleh suaminya (status PNS tersebut adalah TERGUGAT). Mengacu PP No. 10 Tahun 1983 jo. PP No. 45 Tahun 1990, dokumen kepegawaian apa yang wajib diurusnya dan berapa hari batas waktu wajib melapor menerima gugatan kepada atasannya?",
     "opsi": [
-      "Wajib mengundurkan diri sebagai PNS sebelum menghadiri panggilan sidang pertama",
-      "Wajib mengajukan Cuti di Luar Tanggungan Negara selama proses persidangan perceraian berlangsung",
-      "Wajib memberitahukan adanya gugatan tersebut secara tertulis melalui saluran hierarki kepada Pejabat dalam waktu selambat-lambatnya 6 (enam) hari kerja setelah menerima gugatan untuk memperoleh Surat Keterangan",
-      "Tidak wajib melapor kepada siapa pun karena posisinya bukan penggugat cerai",
-      "Wajib mengajukan Izin Tertulis poligami maksimal 1 tahun setelah sidang putusan pengadilan"
+      "Cukup memberitahukan secara lisan kepada kepala seksi karena berstatus tergugat bukan penggugat",
+      "Menyerahkan akta cerai paling lambat 1 tahun pasca-putusan tanpa kewajiban melapor saat digugat",
+      "Mengajukan Cuti di Luar Tanggungan Negara selama proses persidangan di pengadilan berlangsung",
+      "Mengajukan permohonan Izin Tertulis Pejabat paling lama 14 hari kerja sebelum sidang pertama",
+      "Melapor tertulis secara hierarki paling lama 6 hari kerja guna memperoleh Surat Keterangan"
     ],
-    "kunci": 2,
-    "pembahasan": "Pasal 3 ayat (2) PP No. 45 Tahun 1990 menegaskan PNS yang berkedudukan sebagai tergugat wajib memberitahukan adanya gugatan secara tertulis melalui saluran hierarki dalam waktu selambat-lambatnya 6 hari kerja setelah menerima gugatan guna memperoleh Surat Keterangan (C)."
+    "kunci": 4,
+    "pembahasan": "Pasal 3 ayat (2) PP No. 45 Tahun 1990 menegaskan PNS yang berkedudukan sebagai tergugat wajib memberitahukan adanya gugatan secara tertulis melalui saluran hierarki dalam waktu selambat-lambatnya 6 hari kerja setelah menerima gugatan guna memperoleh Surat Keterangan (E).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-179",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR Studi Kasus × Penyelesaian Laporan Hasil Pemeriksaan (LHP)",
     "soal": "Tim pemeriksa menemukan bahwa seorang pelaksana yang dituduh melanggar disiplin ternyata memiliki bukti rekam medis rawat inap darurat resmi di rumah sakit yang tidak sempat disampaikan keluarganya tepat waktu selama 12 hari ketidakhadirannya. Kesimpulan analisis yang tepat bagi Analis SDMA adalah...",
     "opsi": [
-      "Tetap dijatuhi hukuman potong Tukin 25% selama 6 bulan karena sudah melewati 11 hari kalender",
-      "Menolak surat rawat inap rumah sakit karena semua absensi hanya melihat mesin sidik jari",
-      "Mengurangi jatah Cuti Besar pegawai sebanyak dua tahun kerja berturut-turut",
-      "Ketidakhadiran tersebut memiliki alasan yang sah (sakit rawat inap), sehingga diproses secara administratif sebagai Cuti Sakit sesuai ketentuan dan tidak dijatuhi hukuman disiplin bolos tanpa alasan sah",
-      "Langsung diberhentikan tidak dengan hormat karena tidak menelepon atasan pada jam 07.30 WIB"
+      "Dianggap mengundurkan diri sementara sampai Tim Penguji Kesehatan menerbitkan surat keterangan sehat",
+      "Dipotong jatah Cuti Tahunannya sebanyak 12 hari kerja dan tetap diberi Teguran Tertulis atasan",
+      "Tetap dijatuhi hukuman disiplin sedang pemotongan tukin 25% selama 6 bulan (skala 11–13 hari)",
+      "Memiliki alasan sah sehingga diproses sebagai Cuti Sakit, bukan hukuman disiplin bolos kerja",
+      "Dijatuhi PDHTAPS karena tidak masuk kerja 10 hari kerja berturut-turut tanpa kabar pada hari pertama"
     ],
     "kunci": 3,
-    "pembahasan": "Unsur pelanggaran disiplin PP 94/2021 adalah tidak masuk kerja \"tanpa alasan yang sah\". Apabila terdapat bukti alasan sah yang terverifikasi seperti sakit rawat inap rumah sakit, pegawai berhak diproses sebagai Cuti Sakit, bukan hukuman disiplin bolos (D)."
+    "pembahasan": "Unsur pelanggaran disiplin PP 94/2021 adalah tidak masuk kerja \"tanpa alasan yang sah\". Apabila terdapat bukti alasan sah yang terverifikasi seperti sakit rawat inap rumah sakit, pegawai berhak diproses sebagai Cuti Sakit, bukan hukuman disiplin bolos (D).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-180",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR × Disiplin PPPK (PP 49/2018 & UU 20/2023)",
     "soal": "Apabila seorang Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) melakukan pelanggaran disiplin berat atau tidak mencapai target kinerja yang telah disepakati dalam perjanjian kerja, dasar penegakan disiplin dan pemutusan hubungan kerjanya merujuk pada...",
     "opsi": [
-      "Sanksi maksimal PPPK hanyalah teguran lisan seumur masa perjanjian kerja",
-      "PPPK kebal terhadap segala sanksi pemutusan hubungan perjanjian kerja sebelum usia 58 tahun",
-      "Aturan adat setempat tanpa perlu surat keputusan tertulis dari Pejabat Pembina Kepegawaian",
-      "Hanya dapat diberhentikan melalui persetujuan tertulis seluruh warga desa penempatan",
-      "Ketentuan disiplin yang diatur oleh instansi dengan mengacu pada peraturan perundang-undangan tentang disiplin PNS / manajemen PPPK (PP 49/2018 jo. perjanjian kerja MHPK serta UU 20/2023)"
+      "Pengurangan jangka waktu kontrak tanpa kewajiban menilai target kinerja maupun prosedur klarifikasi",
+      "Aturan pemutusan kontrak otomatis oleh kepala unit tanpa melalui mekanisme pemeriksaan bukti",
+      "Sanksi moral saja karena PPPK tidak terikat oleh peraturan disiplin pegawai negeri maupun MHPK",
+      "Keputusan langsung Badan Pertimbangan ASN (BPASN) meski untuk pelanggaran disiplin ringan 3 hari",
+      "Ketentuan disiplin instansi yang mengacu peraturan disiplin PNS serta isi perjanjian kerja PPPK"
     ],
     "kunci": 4,
-    "pembahasan": "Berdasarkan Pasal 51–53 PP No. 49 Tahun 2018, tiap instansi menetapkan ketentuan disiplin PPPK yang mengacu ketentuan disiplin PNS, dan pelanggaran disiplin tingkat berat maupun kegagalan target kinerja menjadi alasan sah pemutusan hubungan perjanjian kerja (E)."
+    "pembahasan": "Berdasarkan Pasal 51–53 PP No. 49 Tahun 2018, tiap instansi menetapkan ketentuan disiplin PPPK yang mengacu ketentuan disiplin PNS, dan pelanggaran disiplin tingkat berat maupun kegagalan target kinerja menjadi alasan sah pemutusan hubungan perjanjian kerja (E).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-181",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR × Dampak Hukuman Disiplin Terhadap Mutasi & Kenaikan Pangkat",
     "soal": "Seorang PNS sedang menjalani masa hukuman disiplin tingkat SEDANG (pemotongan tunjangan kinerja 25% selama 9 bulan). Pada periode tersebut ia mendaftar seleksi terbuka JPT atau mengusulkan pindah mutasi antarinstansi. Bagaimana status persyaratannya menurut ketentuan kepegawaian?",
     "opsi": [
-      "Tidak memenuhi syarat (gugur syarat integritas/rekam jejak disiplin) karena sedang menjalani atau belum bebas dari hukuman disiplin tingkat sedang/berat",
-      "Tetap wajib diprioritaskan menang seleksi terbuka sebagai kompensasi pemotongan tukinnya",
-      "Boleh mengajukan pindah mutasi agar hukuman disiplinnya langsung hangus di instansi lama",
-      "Otomatis bebas dari hukuman disiplin begitu mendaftarkan akun di portal seleksi jabatan",
-      "Diberikan tambahan Angka Kredit 150% selama menjalani sembilan bulan hukuman sedang"
+      "Hanya gugur syarat untuk pengangkatan JPT Madya namun tetap sah mengikuti mutasi daerah lain",
+      "Tetap memenuhi syarat mendaftar seleksi terbuka JPT asalkan memperoleh izin tertulis atasan langsung",
+      "Boleh mengikuti seleksi terbuka JPT dengan syarat pemotongan tunjangan kinerjanya ditambah menjadi 50%",
+      "Tidak memenuhi syarat (gugur syarat rekam jejak disiplin) selama masih menjalani hukuman sedang",
+      "Diperbolehkan mutasi antarinstansi agar sisa masa pemotongan tunjangan kinerja selesai lebih cepat"
     ],
-    "kunci": 0,
-    "pembahasan": "Syarat mutasi, promosi, maupun seleksi JPT dalam manajemen ASN mewajibkan PNS tidak sedang dalam proses pemeriksaan maupun tidak sedang menjalani hukuman disiplin tingkat sedang/berat (A)."
+    "kunci": 3,
+    "pembahasan": "Syarat mutasi, promosi, maupun seleksi JPT dalam manajemen ASN mewajibkan PNS tidak sedang dalam proses pemeriksaan maupun tidak sedang menjalani hukuman disiplin tingkat sedang/berat (D).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-182",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR × Pemberhentian Karena Mencapai BUP vs Meninggal vs Cacat",
     "soal": "Manakah di antara alasan pemberhentian PNS berikut dalam UU No. 20 Tahun 2023 dan PP No. 11 Tahun 2017 yang dikategorikan sebagai Pemberhentian Dengan Hormat?",
     "opsi": [
-      "Dipidana penjara inkracht karena tindak pidana kejahatan jabatan seperti penyuapan",
-      "Mencapai Batas Usia Pensiun (BUP), meninggal dunia, perampingan organisasi yang tidak dapat disalurkan kembali, tidak cakap jasmani/rohani, atau atas permintaan sendiri",
-      "Mengajukan ijazah palsu saat seleksi CPNS yang baru terungkap setelah bekerja tiga tahun",
-      "Melakukan penyelewengan terhadap Pancasila dan Undang-Undang Dasar NRI Tahun 1945",
-      "Menjadi anggota dan/atau pengurus aktif partai politik peserta pemilihan umum"
+      "Mencapai BUP, meninggal dunia, perampingan organisasi, tidak cakap jasmani/rohani, atau APS",
+      "Melakukan penyelewengan terhadap dasar negara Pancasila dan Undang-Undang Dasar Tahun 1945",
+      "Dipidana penjara minimal 2 tahun inkracht karena melakukan tindak pidana kejahatan jabatan",
+      "Menjadi anggota atau pengurus aktif partai politik peserta pemilihan umum tanpa pengunduran diri",
+      "Terbukti menggunakan ijazah palsu saat melamar seleksi Calon PNS pada tahap pemberkasan NIP"
     ],
-    "kunci": 1,
-    "pembahasan": "BUP, meninggal dunia, permintaan sendiri, perampingan organisasi, dan tidak cakap jasmani/rohani merupakan Pemberhentian Dengan Hormat; sedangkan penyelewengan Pancasila/UUD, kejahatan jabatan inkracht, pengurus parpol, dan pemalsuan berkas berujung PTDH (B)."
+    "kunci": 0,
+    "pembahasan": "BUP, meninggal dunia, permintaan sendiri, perampingan organisasi, dan tidak cakap jasmani/rohani merupakan Pemberhentian Dengan Hormat; sedangkan penyelewengan Pancasila/UUD, kejahatan jabatan inkracht, pengurus parpol, dan pemalsuan berkas berujung PTDH (A).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-183",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR Studi Kasus × Tidak Melaporkan Kekayaan (LHKPN / LHKASN)",
     "soal": "Kewajiban melaporkan harta kekayaan kepada pejabat berwenang merupakan bagian penting pencegahan KKN pada PP No. 94 Tahun 2021 (Pasal 4 huruf e). Jika seorang pejabat wajib lapor LHKPN berulang kali mengabaikan kewajiban pelaporan harta kekayaannya, ia dapat dikenai...",
     "opsi": [
-      "Pemberian Cuti Besar selama tiga bulan untuk menyelesaikan perhitungan aset pribadi",
-      "Pengalihan langsung ke Jabatan Fungsional Ahli Utama tanpa uji kompetensi",
-      "Hukuman disiplin tingkat sedang atau berat sesuai ketentuan PP No. 94 Tahun 2021 serta penundaan pencairan tunjangan kinerja internal bila diatur peraturan instansi",
-      "Penghapusan kewajiban membayar pajak penghasilan tahunan pribadi",
-      "Kenaikan pangkat pengabdian satu tingkat lebih tinggi pada bulan berikutnya"
+      "Hukuman disiplin tingkat sedang atau berat menurut PP 94/2021 serta penundaan tukin sesuai aturan",
+      "Hanya pembinaan moral oleh Majelis Kode Etik tanpa berdampak pada tunjangan kinerja maupun karier",
+      "Dihapuskan hak Cuti Tahunannya selama dua tahun berturut-turut hingga LHKPN selesai dilaporkan",
+      "Dialihkan sementara dari Jabatan Fungsional ke Jabatan Pelaksana tanpa pengurangan tunjangan",
+      "Pembebasan sementara dari kewajiban pelaporan harta kekayaan apabila tidak memiliki aset baru"
     ],
-    "kunci": 2,
-    "pembahasan": "Pasal 4 huruf e PP 94/2021 mewajibkan PNS melaporkan harta kekayaan kepada pejabat berwenang; pelanggarannya dapat dijatuhi hukuman disiplin sedang atau berat (Pasal 13–14 PP 94/2021) sesuai dampak pelanggarannya (C)."
+    "kunci": 0,
+    "pembahasan": "Pasal 4 huruf e PP 94/2021 mewajibkan PNS melaporkan harta kekayaan kepada pejabat berwenang; pelanggarannya dapat dijatuhi hukuman disiplin sedang atau berat (Pasal 13–14 PP 94/2021) sesuai dampak pelanggarannya (A).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-184",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR × Tindak Pidana Umum Berencana (Bukan Jabatan)",
     "soal": "Seorang PNS divonis pidana penjara 3 (tiga) tahun yang telah berkekuatan hukum tetap (inkracht) karena terbukti melakukan tindak pidana umum berencana (bukan kejahatan jabatan, ancaman minimal ≥ 2 tahun dan berencana). Sesuai UU ASN dan PP No. 11 Tahun 2017 (Pasal 250–251), jenis pemberhentian yang tepat adalah...",
     "opsi": [
-      "Tetap dipertahankan menjadi PNS aktif dengan bekerja secara daring dari lembaga pemasyarakatan",
-      "Diberikan Cuti Tahunan berkepanjangan selama tiga tahun hukuman berlangsung",
-      "Diberhentikan Dengan Hormat disertai Kenaikan Pangkat Pengabdian otomatis",
-      "Pemberhentian Tidak Dengan Hormat (PTDH) karena dipidana penjara minimal 2 tahun berdasarkan putusan inkracht atas tindak pidana yang dilakukan dengan berencana",
-      "Cukup dijatuhi Hukuman Disiplin Ringan berupa teguran tertulis oleh kepala seksi"
+      "Pemberhentian Dengan Hormat Tidak Atas Permintaan Sendiri (PDHTAPS) karena bukan korupsi jabatan",
+      "Pemberhentian Dengan Hormat Atas Permintaan Sendiri disertai hak Kenaikan Pangkat Pengabdian",
+      "Pemberhentian Tidak Dengan Hormat (PTDH) karena pidana penjara ≥ 2 tahun atas tindak pidana berencana",
+      "Hukuman Disiplin Berat penurunan jabatan 12 bulan dengan tetap mempertahankan status kepegawaian",
+      "Pemberhentian Sementara diperpanjang hingga seluruh masa hukuman penjara 3 tahun selesai dijalani"
     ],
-    "kunci": 3,
-    "pembahasan": "Pasal 87 UU 5/2014 jo. Pasal 52 UU 20/2023 & Pasal 250 PP 11/2017 menegaskan PNS diberhentikan tidak dengan hormat (PTDH) jika dipidana penjara minimal 2 tahun atas putusan inkracht dengan tindak pidana dilakukan secara berencana (sedangkan jika TIDAK berencana min 2 tahun & bukan kejahatan jabatan -> PDHTAPS) (D)."
+    "kunci": 2,
+    "pembahasan": "Pasal 87 UU 5/2014 jo. Pasal 52 UU 20/2023 & Pasal 250 PP 11/2017 menegaskan PNS diberhentikan tidak dengan hormat (PTDH) jika dipidana penjara minimal 2 tahun atas putusan inkracht dengan tindak pidana dilakukan secara berencana (sedangkan jika TIDAK berencana min 2 tahun & bukan kejahatan jabatan -> PDHTAPS) (C).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-185",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Disiplin PNS & Studi Kasus",
     "sumber": "FR × Kewajiban Atasan Melaporkan Dugaan Pelanggaran Berat",
     "soal": "Apabila pejabat pemeriksa di tingkat seksi menemukan dugaan pelanggaran disiplin yang ancamannya melebihi kewenangannya (masuk kategori Hukuman Disiplin Berat wewenang PPK), langkah prosedural yang benar menurut PP 94/2021 & PerBKN 6/2022 adalah...",
     "opsi": [
-      "Mengumumkan status tersangka administratif tersebut melalui siaran radio lokal",
-      "Menyimpan berkas pelanggaran selamanya di laci agar nama baik unit kerja tidak tercoreng",
-      "Menurunkan sendiri hukumannya menjadi teguran lisan agar dapat diputus sendiri di level seksi",
-      "Langsung memerintahkan bendahara memotong seluruh gaji pokok pegawai secara lisan",
-      "Melaporkan secara hierarki disertai berita acara pemeriksaan awal/data dukung kepada pejabat yang berwenang menghukum lebih tinggi (PPK) untuk pembentukan Tim Pemeriksa"
+      "Menyerahkan berkas pemeriksaan langsung ke PTUN untuk memperoleh penetapan hukuman disiplin berat",
+      "Menghentikan pemeriksaan di tingkat seksi karena keterbatasan wewenang pejabat penilai langsung",
+      "Meminta terperiksa menandatangani surat pernyataan pengunduran diri tanpa proses pemeriksaan BAP",
+      "Menjatuhkan sendiri sanksi tingkat sedang sebagai langkah awal sebelum diajukan ke PPK",
+      "Melaporkan secara hierarki dengan berita acara awal kepada PPK untuk pembentukan Tim Pemeriksa"
     ],
     "kunci": 4,
-    "pembahasan": "PP 94/2021 mewajibkan pejabat yang berwenang bila menduga pelanggaran berada di luar kewenangannya (tingkat berat) untuk melaporkan secara hierarki disertai hasil pemeriksaan/bukti kepada atasan atau PPK pembentuk Tim Pemeriksa (E)."
+    "pembahasan": "PP 94/2021 mewajibkan pejabat yang berwenang bila menduga pelanggaran berada di luar kewenangannya (tingkat berat) untuk melaporkan secara hierarki disertai hasil pemeriksaan/bukti kepada atasan atau PPK pembentuk Tim Pemeriksa (E).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-186",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR PermenPANRB 90/2021 × Perbedaan Predikat WBK vs WBBM",
     "soal": "Dalam evaluasi pembangunan Zona Integritas menurut PermenPANRB No. 90 Tahun 2021, sebuah unit kerja telah menyandang predikat Wilayah Bebas dari Korupsi (WBK) dan kini bersiap menuju Wilayah Birokrasi Bersih dan Melayani (WBBM). Kriteria nilai hasil survei dan inovasi paling menonjol yang menjadi pembeda peningkatan dari WBK ke WBBM adalah...",
     "opsi": [
-      "Peningkatan lebih tinggi pada indikator Kualitas Pelayanan Publik yang Prima dan Berkelanjutan (disertai inovasi pelayanan berdampak nyata serta nilai minimal survei integritas & persepsi kualitas pelayanan lebih ketat dari WBK)",
-      "Pengurangan jam buka loket pelayanan menjadi dua hari dalam seminggu saja",
-      "Penghapusan seluruh standar pelayanan publik tertulis agar petugas lebih fleksibel",
-      "Penambahan jumlah pejabat eselon baru di seluruh unit pelayanan teknis daerah",
-      "Penggantian seluruh pegawai tetap menjadi tenaga alih daya harian tanpa SOP AP"
+      "Pengurangan jam layanan tatap muka agar seluruh permohonan dialihkan ke antrean berkas manual",
+      "Penambahan jumlah pejabat struktural eselon III dan IV guna mempercepat kendali pengawasan loket",
+      "Peningkatan standar kualitas pelayanan publik prima, inovasi berkelanjutan, dan ambang survei lebih tinggi",
+      "Penyusunan ulang Peta Proses Bisnis tanpa kewajiban menjaga keberlanjutan nilai survei integritas",
+      "Fokus tunggal pada pembersihan administrasi keuangan tanpa perlu penilaian kualitas layanan publik"
     ],
-    "kunci": 0,
-    "pembahasan": "Dalam PermenPANRB 90/2021, WBK fokus utama pada terwujudnya pemerintahan bersih dan akuntabel (anti-KKN), sedangkan WBBM menuntut pemenuhan syarat WBK ditambah standar skor hasil kualitas pelayanan publik prima serta inovasi pelayanan berkelanjutan yang lebih tinggi (A)."
+    "kunci": 2,
+    "pembahasan": "Dalam PermenPANRB 90/2021, WBK fokus utama pada terwujudnya pemerintahan bersih dan akuntabel (anti-KKN), sedangkan WBBM menuntut pemenuhan syarat WBK ditambah standar skor hasil kualitas pelayanan publik prima serta inovasi pelayanan berkelanjutan yang lebih tinggi (C).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-187",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR PermenPANRB 19/2018 × Proses Manajemen dalam Peta Proses Bisnis",
     "soal": "Dalam penyusunan Peta Proses Bisnis instansi pemerintah (PermenPANRB No. 19 Tahun 2018), kegiatan penyusunan rencana strategis (Renstra), perumusan kebijakan pimpinan, pengendalian mutu, dan audit pengawasan internal dikelompokkan sebagai...",
     "opsi": [
-      "Proses Utama Pelayanan Langsung (Core Process)",
-      "Proses Manajemen (Management Process)",
-      "Proses Pengadaan Fisik Lapangan",
       "Proses Pendukung (Supporting Process)",
+      "Proses Utama Pelayanan Langsung (Core Process)",
+      "Proses Pengadaan Fisik Lapangan",
+      "Proses Manajemen (Management Process)",
       "Proses Administrasi Kearsipan Rutin"
     ],
-    "kunci": 1,
-    "pembahasan": "Tiga klaster Peta Proses Bisnis PermenPANRB 19/2018: Proses Utama (tugas inti pelayanan publik/misi utama), Proses Manajemen (perencanaan, perumusan kebijakan strategis, pengendalian, pengawasan), dan Proses Pendukung (SDM, keuangan, logistik, TI) (B)."
+    "kunci": 3,
+    "pembahasan": "Tiga klaster Peta Proses Bisnis PermenPANRB 19/2018: Proses Utama (tugas inti pelayanan publik/misi utama), Proses Manajemen (perencanaan, perumusan kebijakan strategis, pengendalian, pengawasan), dan Proses Pendukung (SDM, keuangan, logistik, TI) (D).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-188",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR PermenPANRB 35/2012 × Unsur Anatomi Dokumen SOP AP",
     "soal": "Sesuai pedoman PermenPANRB No. 35 Tahun 2012 tentang SOP Administrasi Pemerintahan, agar sebuah dokumen SOP AP layanan kepegawaian sah dan siap dijalankan di lapangan, bagian identitas SOP wajib memuat komponen berikut, KECUALI...",
     "opsi": [
       "Peralatan/perlengkapan yang dibutuhkan dan peringatan jika SOP tidak dilaksanakan",
+      "Nomor SOP, tanggal pembuatan/revisi/efektif, pengesahan pejabat berwenang, nama SOP, serta dasar hukum",
       "Pencatatan dan pendataan (mutu baku: kelengkapan, waktu penyelesaian, dan output)",
-      "Daftar kekayaan pribadi dan afiliasi organisasi seluruh pelaksana layanan di unit tersebut",
       "Keterkaitan dengan SOP lain dan kualifikasi pelaksana yang menjalankan prosedur",
-      "Nomor SOP, tanggal pembuatan/revisi/efektif, pengesahan pejabat berwenang, nama SOP, serta dasar hukum"
+      "Daftar kekayaan pribadi dan afiliasi organisasi seluruh pelaksana layanan di unit tersebut"
     ],
-    "kunci": 2,
-    "pembahasan": "Anatomi SOP AP dalam PermenPANRB 35/2012 terdiri dari Bagian Identitas (nomor, tanggal, pengesahan, dasar hukum, kualifikasi pelaksana, keterkaitan, peralatan, peringatan, pencatatan) dan Bagian Flowchart (pelaksana, mutu baku waktu/output, uraian aktivitas) (C)."
+    "kunci": 4,
+    "pembahasan": "Anatomi SOP AP dalam PermenPANRB 35/2012 terdiri dari Bagian Identitas (nomor, tanggal, pengesahan, dasar hukum, kualifikasi pelaksana, keterkaitan, peralatan, peringatan, pencatatan) dan Bagian Flowchart (pelaksana, mutu baku waktu/output, uraian aktivitas) (E).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-189",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × Budaya Pelayanan Prima (Maklumat & Standar Pelayanan UU 25/2009)",
     "soal": "Pada Area ke-6 Zona Integritas (Peningkatan Kualitas Pelayanan Publik), setiap unit penyelenggara layanan wajib menyusun Standar Pelayanan (UU No. 25 Tahun 2009) disertai satu dokumen pernyataan kesanggupan tertulis penyelenggara untuk melaksanakan pelayanan sesuai standar serta siap menerima sanksi apabila tidak menepatinya, yang disebut...",
     "opsi": [
-      "Berita Acara Pemeriksaan (BAP)",
       "Daftar Usulan Angka Kredit (DUPAK)",
       "Telaahan Staf Kebijakan",
-      "Maklumat Pelayanan",
-      "Peta Jabatan Fungsional"
+      "Peta Jabatan Fungsional",
+      "Berita Acara Pemeriksaan (BAP)",
+      "Maklumat Pelayanan"
     ],
-    "kunci": 3,
-    "pembahasan": "Pasal 22 UU No. 25 Tahun 2009 dan pedoman Zona Integritas mewajibkan penyelenggara pelayanan menyusun serta memublikasikan Maklumat Pelayanan sebagai janji tertulis kesanggupan melayani sesuai standar yang ditetapkan (D)."
+    "kunci": 4,
+    "pembahasan": "Pasal 22 UU No. 25 Tahun 2009 dan pedoman Zona Integritas mewajibkan penyelenggara pelayanan menyusun serta memublikasikan Maklumat Pelayanan sebagai janji tertulis kesanggupan melayani sesuai standar yang ditetapkan (E).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-190",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × PP 60/2008 SPIP (4 Unsur Pengendalian Intern)",
     "soal": "Penguatan Pengawasan pada Area ke-5 Zona Integritas menuntut penerapan Sistem Pengendalian Intern Pemerintah (SPIP) berdasarkan PP No. 60 Tahun 2008. Lima unsur SPIP yang terintegrasi meliputi Lingkungan Pengendalian, Penilaian Risiko, Kegiatan Pengendalian, Informasi & Komunikasi, serta...",
     "opsi": [
-      "Penghapusan Seluruh SOP Operasional",
-      "Pemungutan Suara Pejabat Daerah",
       "Pemotongan Tunjangan Kinerja Massal",
+      "Pemantauan Pengendalian Intern",
+      "Pemungutan Suara Pejabat Daerah",
       "Pengangkatan Tenaga Kontrak Non-ASN",
-      "Pemantauan Pengendalian Intern"
+      "Penghapusan Seluruh SOP Operasional"
     ],
-    "kunci": 4,
-    "pembahasan": "PP No. 60 Tahun 2008 menetapkan 5 unsur SPIP: (1) Lingkungan Pengendalian, (2) Penilaian Risiko, (3) Kegiatan Pengendalian, (4) Informasi dan Komunikasi, dan (5) Pemantauan Pengendalian Intern (E)."
+    "kunci": 1,
+    "pembahasan": "PP No. 60 Tahun 2008 menetapkan 5 unsur SPIP: (1) Lingkungan Pengendalian, (2) Penilaian Risiko, (3) Kegiatan Pengendalian, (4) Informasi dan Komunikasi, dan (5) Pemantauan Pengendalian Intern (B).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-191",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × Syarat Penerimaan Satyalancana Karya Satya (Penghitungan Hukuman)",
     "soal": "Seorang PNS telah memiliki masa kerja 14 tahun sejak pengangkatan CPNS, tetapi pada tahun ke-8 masa kerjanya ia pernah dijatuhi Hukuman Disiplin tingkat SEDANG berupa pemotongan tukin 25% selama 6 bulan. Berdasarkan aturan penganugerahan Satyalancana Karya Satya (PP 35/2010), bagaimana kelayakan pengusulan Satyalancana Karya Satya 10 Tahun baginya saat ini?",
     "opsi": [
-      "Belum dapat diberikan karena selama masa bakti 10 tahun tersebut terdapat cacat hukuman disiplin tingkat sedang; penghitungan masa kerja terus-menerus yang bersih dimulai kembali setelah selesai menjalani hukuman disiplin sedang/berat",
-      "Tetap berhak mendapat medali Perunggu 10 Tahun ditambah langsung medali Emas 30 Tahun",
-      "Dapat diusulkan otomatis karena hukuman disiplin sedang di bawah sepuluh hari kerja tidak dihitung",
-      "Diganti menjadi penghargaan Satyalancana Pembangunan tanpa persetujuan Presiden",
-      "Cukup meminta surat keterangan maaf dari kepala subbagian untuk memutihkan riwayat hukumannya"
+      "Belum dapat diberikan karena hitungan 10 tahun bersih dimulai ulang setelah hukuman sedang selesai",
+      "Tetap dapat diberikan asalkan hukuman disiplin tersebut hanya berupa pemotongan tukin selama 6 bulan",
+      "Hukuman sedang hanya menunda pengusulan selama 1 tahun sehingga pada tahun ke-14 sudah memenuhi syarat",
+      "Sudah dapat diusulkan memperoleh medali Perunggu 10 Tahun karena total masa kerjanya telah 14 tahun",
+      "Diganti sementara dengan piagam penghargaan dari PPK daerah hingga genap 20 tahun medali Perak"
     ],
     "kunci": 0,
-    "pembahasan": "Berdasarkan PP No. 35 Tahun 2010 tentang Pelaksanaan UU 20/2009, penerima Satyalancana Karya Satya wajib menunjukkan pengabdian secara terus-menerus tanpa pernah dijatuhi hukuman disiplin sedang/berat; jika pernah dihukum sedang/berat, penghitungan 10 tahun dihitung ulang mulai setelah selesai menjalani hukuman (A)."
+    "pembahasan": "Berdasarkan PP No. 35 Tahun 2010 tentang Pelaksanaan UU 20/2009, penerima Satyalancana Karya Satya wajib menunjukkan pengabdian secara terus-menerus tanpa pernah dijatuhi hukuman disiplin sedang/berat; jika pernah dihukum sedang/berat, penghitungan 10 tahun dihitung ulang mulai setelah selesai menjalani hukuman (A).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-192",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × JKK Penyakit Akibat Kerja & Batas Waktu Laporan",
     "soal": "Selain kecelakaan lalu lintas saat menuju/pulang kerja, Jaminan Kecelakaan Kerja (JKK) bagi ASN dalam PP No. 70 Tahun 2015 jo. PP No. 66 Tahun 2017 juga melindungi pegawai terhadap Penyakit Akibat Kerja (PAK). Bila ASN meninggal dunia karena kecelakaan kerja dan memiliki anak usia sekolah, salah satu manfaat penting tambahannya adalah...",
     "opsi": [
-      "Pembebasan kewajiban pelaporan SPT tahunan bagi seluruh pegawai instansi tersebut",
-      "Santunan kematian kerja sekaligus bantuan beasiswa pendidikan untuk paling banyak 2 (dua) orang anak peserta yang masih sekolah (sesuai besaran aturan PP 66/2017)",
-      "Pencairan penuh seluruh APBD daerah penempatan untuk keluarga ahli waris",
-      "Kenaikan gaji berkala sepuluh tingkat bagi tetangga satu ruangan kerja",
-      "Pengangkatan otomatis seluruh anak ahli waris menjadi pejabat struktural eselon III tanpa tes"
+      "Santunan kematian kerja serta bantuan beasiswa pendidikan maksimal untuk 2 orang anak peserta",
+      "Beasiswa pendidikan bagi seluruh anak ahli waris tanpa pembatasan jumlah maupun jenjang sekolah",
+      "Penggantian tunjangan kinerja selama 36 bulan yang dibayarkan langsung dari kas anggaran unit kerja",
+      "Santunan Jaminan Kematian biasa saja karena santunan beasiswa hanya berlaku bagi pekerja swasta",
+      "Pensiun terusan selama lima tahun penuh diikuti pengangkatan otomatis satu anak menjadi CPNS"
     ],
-    "kunci": 1,
-    "pembahasan": "PP No. 70 Tahun 2015 jo. PP No. 66 Tahun 2017 meningkatkan manfaat JKK/JKM termasuk santunan sekaligus, uang duka wafat, biaya pemakaman, serta bantuan beasiswa pendidikan bagi anak peserta (maks 2 anak) yang meninggal akibat kecelakaan kerja atau kematian dengan syarat masa iur tertentu (B)."
+    "kunci": 0,
+    "pembahasan": "PP No. 70 Tahun 2015 jo. PP No. 66 Tahun 2017 meningkatkan manfaat JKK/JKM termasuk santunan sekaligus, uang duka wafat, biaya pemakaman, serta bantuan beasiswa pendidikan bagi anak peserta (maks 2 anak) yang meninggal akibat kecelakaan kerja atau kematian dengan syarat masa iur tertentu (A).",
+    "paket": "paket2",
+    "to": "to3"
   },
   {
     "id": "SKB-SDMA-193",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × Policy Brief vs Naskah Akademik dalam Kebijakan SDMA",
     "soal": "Menteri PANRB/Pimpinan Instansi membutuhkan dokumen ringkas (umumnya 2–4 halaman) yang tajam, berbasis data empiris, membandingkan pro-kontra opsi kebijakan penerapan kerja fleksibel ASN, dan memuat rekomendasi aksi yang mudah dibaca cepat oleh pengambil keputusan. Produk kebijakan yang paling tepat disusun Analis SDMA adalah...",
     "opsi": [
-      "Surat Keputusan Pemberhentian Dengan Hormat",
-      "Formulir Analisis Beban Kerja Individu Harian",
-      "Policy Brief (Risalah Kebijakan)",
       "Daftar Hadir Rapat Pleno Bulanan",
+      "Formulir Analisis Beban Kerja Individu Harian",
+      "Surat Keputusan Pemberhentian Dengan Hormat",
+      "Policy Brief (Risalah Kebijakan)",
       "Naskah Akademik lengkap ratusan halaman untuk rancangan undang-undang"
     ],
-    "kunci": 2,
-    "pembahasan": "Policy Brief (Risalah Kebijakan) adalah dokumen ringkas, padat bukti, dan persuasif bagi pengambil keputusan eksekutif untuk memilih opsi kebijakan terbaik dengan cepat; berbeda dengan Naskah Akademik yang bersifat kajian ilmiah/hukum mendalam bagi penyusunan UU/Perda (C)."
+    "kunci": 3,
+    "pembahasan": "Policy Brief (Risalah Kebijakan) adalah dokumen ringkas, padat bukti, dan persuasif bagi pengambil keputusan eksekutif untuk memilih opsi kebijakan terbaik dengan cepat; berbeda dengan Naskah Akademik yang bersifat kajian ilmiah/hukum mendalam bagi penyusunan UU/Perda (D).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-194",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × Asas Lex Superior Derogat Legi Inferiori (Hierarki PUU)",
     "soal": "Seorang Analis SDM Aparatur menemukan ketentuan dalam Peraturan Kepala Daerah yang melarang PPPK mengambil Cuti Melahirkan anak kedua, padahal PP No. 49 Tahun 2018 secara tegas menjamin hak tersebut. Berdasarkan asas hukum pembentukan peraturan perundang-undangan (UU 12/2011 jo. UU 13/2022), prinsip penyelesaian yang tepat adalah...",
     "opsi": [
-      "Peraturan Kepala Daerah selalu mengalahkan Peraturan Pemerintah di wilayah kabupaten/kota terkait",
-      "Kedua aturan dianggap sama-sama batal dan pegawai harus mengundurkan diri",
-      "Analis SDMA wajib membiarkan aturan daerah bertentangan karena bukan wewenang biro SDM",
-      "Lex superior derogat legi inferiori — Peraturan yang lebih tinggi (PP 49/2018) mengesampingkan peraturan yang lebih rendah (Perkada), sehingga Perkada tersebut wajib direvisi/dicabut dan hak Cuti Melahirkan tetap diberikan",
-      "PPPK dilarang mengajukan cuti melahirkan sampai masa kontrak habis tiga tahun ke depan"
+      "Kedua peraturan tetap berlaku paralel sehingga PPPK hanya mendapat cuti sakit selama 14 hari kerja",
+      "Lex superior derogat legi inferiori — Peraturan lebih tinggi mengesampingkan Perkada sehingga wajib direvisi",
+      "Hak cuti PPPK ditangguhkan sementara sambil menunggu persetujuan revisi APBD oleh DPRD setempat",
+      "Perkada tetap dijalankan oleh BKD sampai Mahkamah Agung membatalkannya melalui putusan uji materi",
+      "Lex specialis derogat legi generali — Peraturan Kepala Daerah berlaku khusus di wilayah otonom daerahnya"
     ],
-    "kunci": 3,
-    "pembahasan": "Berdasarkan asas Lex superior derogat legi inferiori dan hierarki UU No. 12 Tahun 2011, peraturan lebih rendah tidak boleh bertentangan dengan peraturan lebih tinggi; Analis SDMA merekomendasikan penyesuaian Perkada sambil tetap menjunjung PP 49/2018 (D)."
+    "kunci": 1,
+    "pembahasan": "Berdasarkan asas Lex superior derogat legi inferiori dan hierarki UU No. 12 Tahun 2011, peraturan lebih rendah tidak boleh bertentangan dengan peraturan lebih tinggi; Analis SDMA merekomendasikan penyesuaian Perkada sambil tetap menjunjung PP 49/2018 (B).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-195",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × Perumusan Masalah Kebijakan (Problem Structuring)",
     "soal": "Pada tahap awal proses penyusunan kebijakan internal penanganan tingginya tingkat mutasi keluar pegawai bertalenta di suatu instansi, kesalahan fatal yang sering terjadi adalah langsung menetapkan aturan sanksi tanpa memeriksa penyebab akar masalahnya. Tahap diagnostik awal yang wajib dilakukan Analis SDMA adalah...",
     "opsi": [
-      "Menutup akses portal sistem informasi kepegawaian SIASN selama tiga bulan penuh",
-      "Mengubah warna seragam kerja harian seluruh unit pelaksana daerah",
-      "Langsung menerbitkan peraturan larangan cuti tanpa berkonsultasi dengan pimpinan maupun pegawai",
-      "Melaksanakan lelang pengadaan kendaraan dinas baru menjelang akhir tahun anggaran",
-      "Perumusan Masalah Kebijakan (Problem Identification & Structuring) berbasis data exit interview, beban kerja, serta survei kepuasan pegawai agar solusi kebijakan tepat sasaran"
+      "Legitimasi dan pengesahan peraturan baru oleh PPK agar implementasi di unit kerja segera berjalan",
+      "Pemetaan sembilan kotak manajemen talenta khusus bagi pegawai yang sudah mengajukan pindah instansi",
+      "Formulasi sanksi administratif mutasi sepihak untuk langsung menurunkan angka keluarnya pegawai",
+      "Perumusan Masalah Kebijakan (Problem Structuring) berdasar data exit interview, beban kerja, dan survei",
+      "Evaluasi dampak kebijakan sebelum alternatif solusi maupun rancangan regulasi disusun pimpinan"
     ],
-    "kunci": 4,
-    "pembahasan": "Dalam siklus analisis kebijakan publik/SDMA, kesalahan merumuskan masalah (\"error of the third type\") menyebabkan solusi keliru; sebab itu Problem Structuring berbasis data empiris menjadi fondasi wajib tahap awal penyusunan kebijakan (E)."
+    "kunci": 3,
+    "pembahasan": "Dalam siklus analisis kebijakan publik/SDMA, kesalahan merumuskan masalah (\"error of the third type\") menyebabkan solusi keliru; sebab itu Problem Structuring berbasis data empiris menjadi fondasi wajib tahap awal penyusunan kebijakan (D).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-196",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × Penanganan Benturan Kepentingan (Conflict of Interest)",
     "soal": "Salah satu indikator penting Penguatan Pengawasan dalam Zona Integritas dan tata kelola SDM yang bersih adalah pengelolaan Benturan Kepentingan (PermenPANRB No. 37 Tahun 2012). Apabila seorang pejabat penilai kinerja/panitia seleksi memiliki hubungan keluarga inti (suami/istri/anak) dengan salah satu kandidat yang sedang dinilai, langkah wajibnya adalah...",
     "opsi": [
-      "Mendeklarasikan adanya potensi benturan kepentingan secara tertulis kepada pimpinan/ketua panitia dan mengundurkan diri (recuse) dari proses penilaian/pengambilan keputusan terhadap kandidat tersebut",
-      "Tetap menilai secara diam-diam dengan memberikan skor tertinggi demi keharmonisan keluarga",
-      "Membatalkan pendaftaran kandidat tersebut meskipun ia memiliki kompetensi terbaik nasional",
-      "Meminta uang jasa konsultasi kepada keluarga lain sebagai kompensasi netralitas",
-      "Mengabaikan hubungan keluarga selama alamat KTP berbeda kecamatan"
+      "Tetap menilai secara profesional tanpa perlu deklarasi tertulis sepanjang menggunakan rubrik angka resmi",
+      "Menyerahkan formulir penilaian kandidat kepada rekan satu tim secara lisan tanpa dicatat berita acara",
+      "Membatalkan keikutsertaan kandidat keluarga tersebut agar panitia seleksi terhindar dari isu nepotisme",
+      "Mengalihkan posisi anggota keluarga tersebut ke jabatan lain tanpa melewati tahapan seleksi terbuka",
+      "Mendeklarasikan benturan kepentingan secara tertulis dan mengundurkan diri (recuse) dari penilaian kandidat"
     ],
-    "kunci": 0,
-    "pembahasan": "Pedoman Penanganan Benturan Kepentingan (PermenPANRB 37/2012 & area Penguatan Pengawasan ZI) mewajibkan deklarasi terbuka (disclosure) serta pengunduran diri dari pengambilan keputusan pada objek yang mengandung benturan kepentingan pribadi/keluarga (A)."
+    "kunci": 4,
+    "pembahasan": "Pedoman Penanganan Benturan Kepentingan (PermenPANRB 37/2012 & area Penguatan Pengawasan ZI) mewajibkan deklarasi terbuka (disclosure) serta pengunduran diri dari pengambilan keputusan pada objek yang mengandung benturan kepentingan pribadi/keluarga (E).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-197",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × Sistem Pemerintahan Berbasis Elektronik (SPBE) & Tatalaksana SDM",
     "soal": "Integrasi antara area Penataan Tatalaksana, Manajemen SDM, dan Sistem Pemerintahan Berbasis Elektronik (SPBE — Perpres No. 95 Tahun 2018) di unit kerja kepegawaian paling nyata diwujudkan melalui...",
     "opsi": [
-      "Mewajibkan pemohon datang mengantre fisik sejak pukul lima pagi tanpa nomor antrean elektronik",
-      "Transformasi layanan kepegawaian manual berulang menjadi layanan digital terpadu berbasis tanda tangan elektronik, interoperabilitas data SIASN, serta proses bisnis ringkas dan terukur",
-      "Menghapus seluruh sistem cadangan (backup) elektronik demi menghemat ruang penyimpanan",
-      "Mencetak seluruh arsip kepegawaian ke dalam lima rangkap kertas untuk dikirim via pos setiap minggu",
-      "Membuat aplikasi lokal yang sengaja tidak dapat bertukar data dengan server nasional BKN"
+      "Layanan kepegawaian digital terpadu berbasis tanda tangan elektronik dan interoperabilitas ke SIASN",
+      "Pengisian daftar hadir tatap muka manual yang diperiksa ulang setiap akhir tahun anggaran oleh BKD",
+      "Pembuatan sistem informasi internal instansi yang terpisah tertutup dari integrasi data BKN pusat",
+      "Penyelenggaraan ujian kompetensi jabatan secara tertulis menggunakan lembar jawab kertas konvensional",
+      "Pencetakan seluruh berkas usulan mutasi dan kenaikan pangkat ke arsip fisik rangkap untuk verifikasi"
     ],
-    "kunci": 1,
-    "pembahasan": "SPBE (Perpres 95/2018) dan Penataan Tatalaksana ZI mendorong integrasi proses bisnis elektronik yang efisien, pemanfaatan tanda tangan elektronik, dan interoperabilitas data antar sistem instansi dengan SIASN BKN (B)."
+    "kunci": 0,
+    "pembahasan": "SPBE (Perpres 95/2018) dan Penataan Tatalaksana ZI mendorong integrasi proses bisnis elektronik yang efisien, pemanfaatan tanda tangan elektronik, dan interoperabilitas data antar sistem instansi dengan SIASN BKN (A).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-198",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × Indeks Sistem Merit & Indeks BerAKHLAK / Survei Budaya Kerja",
     "soal": "Untuk mengevaluasi tingkat keberhasilan implementasi nilai dasar BerAKHLAK dan manajemen ASN di seluruh instansi pusat maupun daerah, Kementerian PANRB dan BKN melakukan pemantauan/pengukuran melalui instrumen indeks terukur berupa...",
     "opsi": [
-      "Total konsumsi rapat tahunan pada setiap dinas ketahanan pangan kabupaten",
-      "Persentase pegawai yang mengambil cuti di luar tanggungan negara setiap triwulan",
-      "Indeks Penerapan Sistem Merit, Indeks BerAKHLAK (Survei Budaya Kerja & Employer Branding ASN), serta Indeks Kualitas Pengisian Jabatan / Manajemen ASN dalam evaluasi Reformasi Birokrasi",
-      "Jumlah pengikut akun hiburan media sosial pejabat pimpinan tinggi daerah",
-      "Indeks Pembangunan Jalan Raya Antarprovinsi dan Volume Ekspor Komoditas Tambang"
+      "Jumlah pegawai yang menyelesaikan pendidikan pascasarjana melalui izin belajar biaya mandiri",
+      "Total surat keputusan hukuman disiplin tingkat ringan yang diterbitkan tiap kementerian/lembaga",
+      "Rasio perbandingan jumlah pegawai pelaksana dengan pejabat pimpinan tinggi di setiap instansi",
+      "Persentase serapan anggaran belanja perjalanan dinas dan pengadaan sarana perkantoran unit",
+      "Indeks Sistem Merit, Indeks BerAKHLAK, serta Indeks Kualitas Manajemen / Profesionalitas ASN"
     ],
-    "kunci": 2,
-    "pembahasan": "Dalam evaluasi Reformasi Birokrasi nasional (PermenPANRB 3/2023 tentang Roadmap RB & Sistem Merit), pengelolaan SDM Aparatur diukur melalui Indeks Sistem Merit, Indeks BerAKHLAK, serta indeks profesionalitas ASN (C)."
+    "kunci": 4,
+    "pembahasan": "Dalam evaluasi Reformasi Birokrasi nasional (PermenPANRB 3/2023 tentang Roadmap RB & Sistem Merit), pengelolaan SDM Aparatur diukur melalui Indeks Sistem Merit, Indeks BerAKHLAK, serta indeks profesionalitas ASN (E).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-199",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × Kebijakan Gaji Ke-13 & THR ASN",
     "soal": "Sebagai wujud penghargaan dan dukungan kesejahteraan aparatur serta pensiunan dalam sistem penggajian ASN, pemerintah setiap tahun menerbitkan PP tentang pemberian Tunjangan Hari Raya (THR) dan Gaji Ketiga Belas yang bersumber dari APBN/APBD. Penerima sah fasilitas ini meliputi...",
     "opsi": [
-      "Hanya pejabat eselon I dan II pusat yang berusia di atas lima puluh lima tahun",
-      "Pegawai swasta multinasional yang berkantor di sekitar kawasan kementerian",
-      "Seluruh PNS yang sedang menjalani Cuti di Luar Tanggungan Negara (CLTN) aktif",
-      "PNS, Calon PNS, PPPK, Prajurit TNI, Anggota Polri, Pejabat Negara, serta Pensiunan / Penerima Pensiun / Penerima Tunjangan sesuai peraturan pemerintah tahun berjalan",
-      "Hanya CPNS masa percobaan yang belum pernah mengambil cuti sakit sehari pun"
+      "Hanya PNS aktif berpangkat minimal III/a dan pensiunan, sedangkan CPNS dan PPPK belum menerimanya",
+      "Seluruh ASN aktif termasuk PNS yang sedang menjalani Cuti di Luar Tanggungan Negara (CLTN)",
+      "Seluruh pejabat manajerial dan fungsional aktif kecuali CPNS yang masih menjalani masa percobaan 80%",
+      "PNS, CPNS, PPPK, TNI, Polri, Pejabat Negara, dan Pensiunan (TIDAK bagi PNS sedang menjalani CLTN)",
+      "PNS, PPPK, dan seluruh tenaga kontrak swasta harian yang membantu operasional kebersihan instansi"
     ],
     "kunci": 3,
-    "pembahasan": "PP tentang Pemberian THR dan Gaji ke-13 setiap tahun mencakup PNS, CPNS, PPPK, TNI, Polri, Pejabat Negara, dan Pensiunan/Penerima Pensiun — sementara PNS yang sedang CLTN atau ditugaskan di luar instansi pemerintah (yang gajinya dibayar lembaga tujuan) tidak menerima dari APBN/APBD instansi asal (D)."
+    "pembahasan": "PP tentang Pemberian THR dan Gaji ke-13 setiap tahun mencakup PNS, CPNS, PPPK, TNI, Polri, Pejabat Negara, dan Pensiunan/Penerima Pensiun — sementara PNS yang sedang CLTN atau ditugaskan di luar instansi pemerintah (yang gajinya dibayar lembaga tujuan) tidak menerima dari APBN/APBD instansi asal (D).",
+    "paket": "paket2",
+    "to": "to4"
   },
   {
     "id": "SKB-SDMA-200",
-    "paket": "paket2",
     "kategori": "SKB-SDMA",
     "subtopik": "Tata Laksana, ZI, Penghargaan & Kebijakan",
     "sumber": "FR × Keterbukaan Informasi Publik di Manajemen SDMA (UU 14/2008 KIP)",
     "soal": "Dalam penataan tatalaksana dan pelayanan publik, instansi kepegawaian terikat UU No. 14 Tahun 2008 tentang Keterbukaan Informasi Publik (KIP) serta UU Pelindungan Data Pribadi (UU 27/2022). Informasi mana di bawah ini yang dikategorikan WAJIB DIUMUMKAN terbuka vs DIKECUALIKAN (rahasia) bagi pengelola SDMA?",
     "opsi": [
-      "Data nomor rekening bank pribadi seluruh ASN dapat dibagikan bebas kepada vendor komersial",
-      "Syarat pendaftaran CPNS dan daftar formasi dirahasiakan hingga seleksi selesai dilaksanakan",
-      "Seluruh Nomor Induk Kependudukan dan rekam medis pegawai wajib dipajang di situs web depan kantor",
-      "Semua berita acara pemeriksaan pelanggaran disiplin pribadi wajib disiarkan langsung di televisi lokal",
-      "Pengumuman formasi lowongan, syarat seleksi, dan rekap hasil kelulusan wajib terbuka bagi publik; sedangkan NIK/NPWP lengkap, rekam medis kesehatan pegawai, serta rincian hasil pemeriksaan psikologis/disiplin tertutup dikecualikan untuk melindungi data pribadi"
+      "Rekap kelulusan, rincian nomor rekening gaji, serta berita acara pemeriksaan disiplin terbuka untuk publik",
+      "Formasi lowongan, syarat seleksi & rekap kelulusan terbuka; NIK/NPWP utuh, rekam medis & BAP rahasia",
+      "Daftar penerima penghargaan serta hasil nilai psikotes individu seluruh peserta seleksi dipublikasikan utuh",
+      "Seluruh data pribadi pegawai dalam SIASN wajib diakses publik termasuk NIK dan riwayat pemeriksaan medis",
+      "Syarat pendaftaran CPNS dan daftar formasi dirahasiakan sampai seluruh penetapan NIP selesai diterbitkan"
     ],
-    "kunci": 4,
-    "pembahasan": "Prinsip KIP (UU 14/2008) & UU PDP (UU 27/2022) memisahkan informasi publik wajib berkala/serta-merta (kebijakan, SOP, pengumuman formasi/hasil seleksi) dari informasi dikecualikan/data pribadi spesifik (NIK, nomor rekening, rekam medis, dokumen BAP tertutup) (E)."
+    "kunci": 1,
+    "pembahasan": "Prinsip KIP (UU 14/2008) & UU PDP (UU 27/2022) memisahkan informasi publik wajib berkala/serta-merta (kebijakan, SOP, pengumuman formasi/hasil seleksi) dari informasi dikecualikan/data pribadi spesifik (NIK, nomor rekening, rekam medis, dokumen BAP tertutup) (B).",
+    "paket": "paket2",
+    "to": "to4"
   }
 ];

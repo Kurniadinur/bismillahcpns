@@ -355,7 +355,7 @@
         </div>
         <div class="panel-body">
           <p class="calc-desc-sm">
-            Data riil hasil PDF resmi CPNS 2024 dari <strong>Pemerintah Aceh, KemenPUPR (Aceh &amp; Sumatera I), Kemenkes (UPT Aceh), Kemdikbudristek/Kemendikdasmen/Kemdiktisaintek (UTU, Unsam, BGP Aceh), Aceh Barat, Aceh Besar, Simeulue, Banda Aceh</strong> (Integrasi SKD+SKB), serta <strong>Kab. Pidie</strong> (Tahap SKD). Skor Anda di atas otomatis dibandingkan secara langsung.
+            Data riil hasil PDF resmi CPNS 2024 dari <strong>Pemerintah Aceh, KemenPUPR (Aceh &amp; Sumatera I), Kemenkes (UPT Aceh), Kemdikbudristek/Kemendikdasmen/Kemdiktisaintek (UTU, Unsam, BGP Aceh), Kementerian ATR/BPN (Aceh), Aceh Barat, Aceh Besar, Simeulue, Banda Aceh</strong> (Integrasi SKD+SKB), serta <strong>Kab. Pidie</strong> (Tahap SKD). Skor Anda di atas otomatis dibandingkan secara langsung.
           </p>
 
           <!-- Ringkasan Posisi Skor Anda vs Data 2024 -->
@@ -363,12 +363,12 @@
             <div class="calc-bench-stat">
               <span class="calc-bench-label">Posisi vs Peserta Gagal 2024</span>
               <strong id="bench-beat-failed">-</strong>
-              <small id="bench-beat-failed-sub">Dari 81 peserta gagal integrasi</small>
+              <small id="bench-beat-failed-sub">Dari 109 peserta gagal integrasi</small>
             </div>
             <div class="calc-bench-stat">
               <span class="calc-bench-label">Posisi vs Peserta Lulus 2024</span>
               <strong id="bench-beat-passed">-</strong>
-              <small id="bench-beat-passed-sub">Dari 134 peserta lulus integrasi</small>
+              <small id="bench-beat-passed-sub">Dari 146 peserta lulus integrasi</small>
             </div>
             <div class="calc-bench-stat">
               <span class="calc-bench-label">Median Gagal (SKD / SKB / Akhir)</span>
@@ -385,7 +385,7 @@
           <!-- Filter Bar -->
           <div class="calc-bench-controls">
             <div class="calc-bench-tabs" role="group" aria-label="Pilih sumber data CPNS 2024">
-              <button type="button" class="seg-btn active" id="btn-ds-integrasi" data-bench-dataset="integrasi">Integrasi SKD+SKB (215)</button>
+              <button type="button" class="seg-btn active" id="btn-ds-integrasi" data-bench-dataset="integrasi">Integrasi SKD+SKB (255)</button>
               <button type="button" class="seg-btn" id="btn-ds-pidie" data-bench-dataset="skdPidie">Tahap SKD Pidie (175 Gagal)</button>
             </div>
             <div class="calc-bench-quick">
@@ -461,10 +461,159 @@
         </div>
       </section>
 
+      <!-- PANEL BANK DATA SKD 2024: 38 JURUSAN -->
+      <section class="panel-box calc-bench-panel" aria-labelledby="heading-skd38-2024">
+        <div class="panel-title-bar panel-title-bar-light">
+          <span class="step-heading" id="heading-skd38-2024">7. Bank Data Skor SKD CPNS 2024 (38 Jurusan IT, Elektro, MIPA, Geodesi &amp; DKV)</span>
+          <span id="skd38-live-badge" class="badge badge-blue">Memuat 4.000 data...</span>
+        </div>
+        <div class="panel-body">
+          <p class="calc-desc-sm">
+            Dataset <strong>4.000 kandidat unik</strong> lintas <strong>38 prodi D-IV/S-1</strong> dari PDF SKD murni (<strong>Kemenkes, BKN, Pidie, Aceh Besar</strong>) serta skor SKD finalis SKB/Integrasi (<strong>PUPR, Kemendikbud, ATR/BPN, Pemprov Aceh, Aceh Barat, Simeulue, Banda Aceh</strong>). Nilai SKD Anda pada Panel 1 otomatis dibandingkan di bawah ini.
+          </p>
+
+          <!-- 4 KPI Ringkasan Posisi SKD Kamu -->
+          <div class="calc-bench-summary" id="skd38-summary-cards">
+            <div class="calc-bench-stat">
+              <span class="calc-bench-label">Posisi vs Pelamar SKD Murni</span>
+              <strong id="skd38-beat-skd">-</strong>
+              <small id="skd38-beat-skd-sub">Dari 1.781 peserta hadir SKD 2024</small>
+            </div>
+            <div class="calc-bench-stat">
+              <span class="calc-bench-label">Posisi vs Finalis Lolos SKB</span>
+              <strong id="skd38-beat-skb">-</strong>
+              <small id="skd38-beat-skb-sub">Dari peserta lolos tahap SKB</small>
+            </div>
+            <div class="calc-bench-stat">
+              <span class="calc-bench-label">Posisi Subset Aceh &amp; Sumatera I</span>
+              <strong id="skd38-beat-aceh">-</strong>
+              <small id="skd38-beat-aceh-sub">SKD murni Aceh vs Lolos SKB Aceh</small>
+            </div>
+            <div class="calc-bench-stat">
+              <span class="calc-bench-label">Median Nasional (SKD Murni / SKB)</span>
+              <strong id="skd38-med-nat">347 / 396</strong>
+              <small id="skd38-med-nat-diff">-</small>
+            </div>
+          </div>
+
+          <!-- Tabs & Toggles -->
+          <div class="calc-bench-controls">
+            <div class="calc-bench-tabs" role="group" aria-label="Pilih tampilan dataset SKD 38 jurusan">
+              <button type="button" class="seg-btn active" id="btn-skd38-all" data-skd38-tab="all">Semua (3.564)</button>
+              <button type="button" class="seg-btn" id="btn-skd38-skd" data-skd38-tab="S">SKD Murni (1.888)</button>
+              <button type="button" class="seg-btn" id="btn-skd38-skb" data-skd38-tab="I">Lolos SKB (1.676)</button>
+              <button type="button" class="seg-btn" id="btn-skd38-majors" data-skd38-tab="majors">Rekap 38 Jurusan</button>
+            </div>
+            <div class="calc-bench-quick">
+              <button type="button" id="btn-skd38-aceh" class="btn btn-outline btn-sm-action">Khusus Aceh &amp; Sum I (685)</button>
+              <button type="button" id="btn-skd38-above" class="btn btn-outline btn-sm-action">Skor ≥ Kamu</button>
+              <button type="button" id="btn-skd38-reset" class="btn btn-ghost btn-sm-action">Reset Filter</button>
+            </div>
+          </div>
+
+          <!-- Filter Bar -->
+          <div class="calc-bench-filters" id="skd38-filter-bar">
+            <div>
+              <label class="field-label" for="skd38-filter-status">Status Tahap</label>
+              <select id="skd38-filter-status" class="select-input">
+                <option value="ALL">Semua Status</option>
+                <option value="PASS">Lolos / Masuk SKB (P/L)</option>
+                <option value="P">Lulus PG tapi Gugur Rank (P)</option>
+                <option value="TL">Gagal PG / Tidak Lulus (TL)</option>
+                <option value="OTHER">TMS-1 / Tidak Hadir (TH)</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="skd38-filter-major">Jurusan (38 Prodi Target)</label>
+              <select id="skd38-filter-major" class="select-input">
+                <option value="ALL">Semua Jurusan</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="skd38-filter-instansi">Instansi</label>
+              <select id="skd38-filter-instansi" class="select-input">
+                <option value="ALL">Semua Instansi</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="skd38-filter-search">Cari Nama / Jabatan / Lokasi</label>
+              <input type="text" id="skd38-filter-search" class="text-input" placeholder="Ketik Pranata Komputer, Aceh, Geodesi..." />
+            </div>
+          </div>
+
+          <div class="calc-bench-meta-row" id="skd38-meta-bar">
+            <span id="skd38-count-label" class="calc-hint">Menampilkan 0 peserta</span>
+            <div class="calc-bench-sort">
+              <label class="calc-hint" for="skd38-sort-by">Urutkan:</label>
+              <select id="skd38-sort-by" class="select-input calc-bench-sort-select">
+                <option value="skd_desc">SKD Total Tertinggi</option>
+                <option value="skd_asc">SKD Total Terendah</option>
+                <option value="tiu_desc">TIU Tertinggi</option>
+                <option value="twk_desc">TWK Tertinggi</option>
+                <option value="tkp_desc">TKP Tertinggi</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Tabel Daftar Kandidat (Paginated) -->
+          <div class="table-wrap calc-bench-table-wrap" id="skd38-list-wrap">
+            <table class="data-table calc-bench-table">
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Tahap / Ket</th>
+                  <th>Peserta &amp; Jurusan</th>
+                  <th>Instansi, Jabatan &amp; Penempatan</th>
+                  <th>TWK</th>
+                  <th>TIU</th>
+                  <th>TKP</th>
+                  <th>SKD</th>
+                  <th>vs Kamu</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="skd38-table-body"></tbody>
+            </table>
+          </div>
+
+          <!-- Pagination Bar -->
+          <div class="calc-bench-pagination" id="skd38-pagination">
+            <button type="button" id="skd38-prev-page" class="btn btn-outline btn-sm-action">&larr; Sebelumnya</button>
+            <span id="skd38-page-info" class="calc-hint">Halaman 1 / 1</span>
+            <button type="button" id="skd38-next-page" class="btn btn-outline btn-sm-action">Berikutnya &rarr;</button>
+          </div>
+
+          <!-- Tabel Rekap 38 Jurusan -->
+          <div class="table-wrap calc-bench-table-wrap hidden" id="skd38-majors-wrap">
+            <table class="data-table calc-bench-table">
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Jurusan Target (38 Prodi)</th>
+                  <th>Total</th>
+                  <th>SKD Murni</th>
+                  <th>Lolos SKB</th>
+                  <th>Median SKD</th>
+                  <th>P75 SKD</th>
+                  <th>Skor Max</th>
+                  <th>&gt; 401</th>
+                  <th>Filter</th>
+                </tr>
+              </thead>
+              <tbody id="skd38-majors-body"></tbody>
+            </table>
+          </div>
+
+          <p class="calc-note-tie">
+            Klik <strong>Target</strong> untuk mengisi skor SKD pesaing ke Kalkulator Target SKB (Panel 4), atau <strong>+ Rank</strong> untuk menambahkannya ke Simulasi Peringkat (Panel 5). Catatan: untuk kandidat yang bersumber dari tahap SKD murni, nilai SKB belum tersedia.
+          </p>
+        </div>
+      </section>
+
       <!-- BOX KAMUS SINGKATAN KALKULATOR -->
       <section class="panel-box" aria-labelledby="heading-calc-glosarium">
         <div class="panel-title-bar panel-title-bar-light">
-          <span class="step-heading" id="heading-calc-glosarium">7. Kamus Singkatan Skor &amp; Istilah Seleksi CPNS</span>
+          <span class="step-heading" id="heading-calc-glosarium">8. Kamus Singkatan Skor &amp; Istilah Seleksi CPNS</span>
           <span class="badge badge-blue">Panduan Cepat</span>
         </div>
         <div class="panel-body">
@@ -508,6 +657,7 @@
 
   <script src="js/kisi2026.js"></script>
   <script src="js/data/cpns2024-aceh.js"></script>
+  <script src="js/data/skd2024-38jurusan.js"></script>
   <script src="js/kalkulator.js"></script>
 </body>
 </html>

@@ -54,12 +54,13 @@ def main():
 
     payload = {
         "meta": {
-            "sumber": "PDF Resmi Hasil Integrasi SKD-SKB (8 Instansi) & SKD Kab. Pidie CPNS 2024",
+            "sumber": "PDF Resmi Hasil Integrasi SKD-SKB (9 Instansi) & SKD Kab. Pidie CPNS 2024",
             "instansiIntegrasi": [
                 "Pemerintah Aceh",
                 "Kementerian Pekerjaan Umum dan Perumahan Rakyat (Aceh & Sumatera I)",
                 "Kementerian Kesehatan (UPT Aceh)",
                 "Kemdikbudristek / Kemendikdasmen / Kemdiktisaintek (PTN & UPT Aceh)",
+                "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional (Aceh)",
                 "Pemerintah Kab. Aceh Barat",
                 "Pemerintah Kab. Aceh Besar",
                 "Pemerintah Kab. Simeulue",

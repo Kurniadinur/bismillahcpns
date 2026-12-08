@@ -3,8 +3,26 @@
   const STUDY = appNs.SKB_SDMA_STUDY;
   const QUESTIONS = appNs.DATA_SKB_SDMA || [];
   const STORAGE_SKB_LAST = 'skd2026_skb_sdma_last_v1';
+  const STORAGE_SKB_HISTORY = 'skd2026_skb_sdma_history_v1';
   const STORAGE_CALC = 'skd2026_calc_state_v1';
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+
+  const TO_META = [
+    { id: 'to1', label: 'Try Out 1', sub: 'Paket Harian 1 • 50 Soal • 45 mnt' },
+    { id: 'to2', label: 'Try Out 2', sub: 'Paket Harian 2 • 50 Soal • 45 mnt' },
+    { id: 'to3', label: 'Try Out 3', sub: 'Paket Harian 3 • 50 Soal • 45 mnt' },
+    { id: 'to4', label: 'Try Out 4', sub: 'Paket Harian 4 • 50 Soal • 45 mnt' }
+  ];
+
+  const PAKET_LABELS = {
+    to1: 'Try Out 1 (50 Soal)',
+    to2: 'Try Out 2 (50 Soal)',
+    to3: 'Try Out 3 (50 Soal)',
+    to4: 'Try Out 4 (50 Soal)',
+    paket1: 'Simulasi Full CAT 1 (100 Soal)',
+    paket2: 'Simulasi Full CAT 2 (100 Soal)',
+    ALL: 'Gabungan Lengkap (200 Soal)'
+  };
 
   const state = {
     activeTab: 'study',
@@ -14,7 +32,7 @@
     studyQuery: '',
     glossaryQuery: '',
     glossaryCat: 'ALL',
-    paket: 'paket1',
+    paket: 'to1',
     topic: 'ALL',
     mode: 'belajar',
     shuffle: false,
@@ -28,7 +46,11 @@
     reviewFilter: 'ALL',
     lastResult: null,
     timerId: null,
-    remainingSeconds: 0
+    remainingSeconds: 0,
+    startedAtMs: 0,
+    chartMode: 'daily',
+    progressFilter: 'ALL',
+    confirmResetHistory: false
   };
 
   function formatDuration(sec) {
@@ -130,29 +152,107 @@
     }
   }
 
+  function getLocalDateKey(dateObj) {
+    const d = dateObj instanceof Date ? dateObj : new Date(dateObj || Date.now());
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return `${y}-${m}-${day}`;
+  }
+
+  function formatDateShort(dateKey) {
+    if (!dateKey) return '-';
+    const parts = String(dateKey).split('-').map(Number);
+    if (parts.length !== 3 || parts.some(Number.isNaN)) return dateKey;
+    const d = new Date(parts[0], parts[1] - 1, parts[2]);
+    return d.toLocaleDateString('id-ID', { day: '2-digit', month: 'short', year: 'numeric' });
+  }
+
+  function formatDateDay(dateKey) {
+    if (!dateKey) return '-';
+    const parts = String(dateKey).split('-').map(Number);
+    if (parts.length !== 3 || parts.some(Number.isNaN)) return dateKey;
+    const d = new Date(parts[0], parts[1] - 1, parts[2]);
+    return d.toLocaleDateString('id-ID', { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' });
+  }
+
+  function loadProgressHistory() {
+    try {
+      const raw = localStorage.getItem(STORAGE_SKB_HISTORY);
+      if (!raw) return [];
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveProgressHistory(list) {
+    try {
+      const trimmed = Array.isArray(list) ? list.slice(-200) : [];
+      localStorage.setItem(STORAGE_SKB_HISTORY, JSON.stringify(trimmed));
+    } catch {
+      // ignore
+    }
+    updateProgressCounters();
+  }
+
+  function recordAttempt(entry) {
+    const hist = loadProgressHistory();
+    hist.push(entry);
+    saveProgressHistory(hist);
+  }
+
+  function deleteHistoryEntry(id) {
+    const hist = loadProgressHistory().filter((item) => item.id !== id);
+    saveProgressHistory(hist);
+    renderToQuickCards();
+    renderProgressTab();
+  }
+
+  function updateProgressCounters() {
+    const hist = loadProgressHistory();
+    const heroSessions = document.getElementById('skb-sessions-chip');
+    const tabCount = document.getElementById('skb-tab-progress-count');
+    if (heroSessions) heroSessions.textContent = String(hist.length);
+    if (tabCount) tabCount.textContent = String(hist.length);
+  }
+
   function switchTab(tabName) {
     state.activeTab = tabName;
     document.getElementById('btn-tab-study').classList.toggle('active', tabName === 'study');
     document.getElementById('btn-tab-quiz').classList.toggle('active', tabName === 'quiz');
+    const progBtn = document.getElementById('btn-tab-progress');
+    if (progBtn) progBtn.classList.toggle('active', tabName === 'progress');
+
     document.getElementById('btn-tab-study').setAttribute('aria-selected', String(tabName === 'study'));
     document.getElementById('btn-tab-quiz').setAttribute('aria-selected', String(tabName === 'quiz'));
+    if (progBtn) progBtn.setAttribute('aria-selected', String(tabName === 'progress'));
 
     document.getElementById('skb-panel-study').classList.toggle('hidden', tabName !== 'study');
     document.getElementById('skb-panel-quiz').classList.toggle('hidden', tabName !== 'quiz');
+    const progPanel = document.getElementById('skb-panel-progress');
+    if (progPanel) progPanel.classList.toggle('hidden', tabName !== 'progress');
 
-    if (tabName !== 'quiz') {
+    if (tabName === 'progress') {
       stopSkbTimer();
-    } else if (!state.quizIds.length) {
-      startQuizSession();
-    } else if (state.mode === 'ujian' && !state.finished && !state.timerId && state.remainingSeconds > 0) {
-      state.timerId = setInterval(() => {
-        state.remainingSeconds -= 1;
-        updateSkbTimerUI();
-        if (state.remainingSeconds <= 0) {
-          stopSkbTimer();
-          finishSkbQuiz(true);
-        }
-      }, 1000);
+      renderProgressTab();
+    } else if (tabName !== 'quiz') {
+      stopSkbTimer();
+    } else {
+      renderToQuickCards();
+      if (!state.quizIds.length) {
+        startQuizSession();
+      } else if (state.mode === 'ujian' && !state.finished && !state.timerId && state.remainingSeconds > 0) {
+        state.timerId = setInterval(() => {
+          state.remainingSeconds -= 1;
+          updateSkbTimerUI();
+          if (state.remainingSeconds <= 0) {
+            stopSkbTimer();
+            finishSkbQuiz(true);
+          }
+        }, 1000);
+      }
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -595,9 +695,42 @@
       .join('');
   }
 
+  function renderToQuickCards() {
+    const grid = document.getElementById('skb-to-cards-grid');
+    if (!grid) return;
+    const hist = loadProgressHistory();
+
+    grid.innerHTML = TO_META.map((meta) => {
+      const runs = hist.filter((h) => h.paket === meta.id);
+      const best = runs.length ? Math.max(...runs.map((r) => Number(r.score100) || 0)) : null;
+      const last = runs.length ? runs[runs.length - 1] : null;
+      const isActive = state.paket === meta.id;
+      const badgeHtml =
+        best === null
+          ? '<span class="badge badge-blue">Belum</span>'
+          : `<span class="badge ${best >= 75 ? 'badge-emerald' : 'badge-amber'}">Terbaik ${best.toLocaleString('id-ID', {
+              minimumFractionDigits: 0,
+              maximumFractionDigits: 1
+            })}</span>`;
+      const metaText = last
+        ? `${runs.length}× dicoba • Terakhir ${formatDateShort(last.dateKey)}`
+        : 'Siap dikerjakan hari ini';
+
+      return `
+      <button type="button" class="skb-to-card ${isActive ? 'active' : ''}" data-pick-to="${meta.id}" role="listitem">
+        <div class="skb-to-card-top">
+          <span class="skb-to-card-title">${escHtml(meta.label)}</span>
+          ${badgeHtml}
+        </div>
+        <div class="skb-to-card-sub">${escHtml(meta.sub)}</div>
+        <div class="skb-to-card-meta">${escHtml(metaText)}</div>
+      </button>`;
+    }).join('');
+  }
+
   function startQuizSession() {
     const paketEl = document.getElementById('select-skb-paket');
-    const paketVal = paketEl ? paketEl.value : 'paket1';
+    const paketVal = paketEl ? paketEl.value : 'to1';
     const topicVal = document.getElementById('select-skb-topic').value;
     const modeVal = document.getElementById('select-skb-quiz-mode').value;
     const doShuffle = document.getElementById('check-skb-shuffle').checked;
@@ -615,9 +748,11 @@
     state.currentIndex = 0;
     state.reviewFilter = 'ALL';
     state.lastResult = null;
+    state.startedAtMs = Date.now();
 
     let pool = QUESTIONS.filter((q) => {
-      const pkgOk = paketVal === 'ALL' || q.paket === paketVal;
+      const pkgOk =
+        paketVal === 'ALL' ? true : paketVal.startsWith('to') ? q.to === paketVal : q.paket === paketVal;
       const topOk = topicVal === 'ALL' || q.subtopik === topicVal;
       return pkgOk && topOk;
     });
@@ -628,6 +763,7 @@
     document.getElementById('skb-result-stage').classList.add('hidden');
     document.getElementById('skb-exam-stage').classList.remove('hidden');
 
+    renderToQuickCards();
     startSkbTimer();
     renderCurrentQuizQuestion();
     renderQuizNavigator();
@@ -748,10 +884,33 @@
 
     const total = state.quizIds.length;
     const score100 = total > 0 ? (correct / total) * 100 : 0;
+    const score500 = Math.round((score100 / 100) * 500);
+    const elapsedSeconds = state.startedAtMs ? Math.max(1, Math.round((Date.now() - state.startedAtMs) / 1000)) : 0;
+    const now = new Date();
+    const topicArr = Object.values(perTopic);
+
     saveLastScore(score100, correct, total);
+    recordAttempt({
+      id: `skb-${now.getTime()}-${Math.floor(Math.random() * 1000)}`,
+      timestamp: now.toISOString(),
+      dateKey: getLocalDateKey(now),
+      paket: state.paket,
+      paketLabel: PAKET_LABELS[state.paket] || state.paket,
+      topic: state.topic,
+      mode: state.mode,
+      correct,
+      answered,
+      total,
+      score100: Math.round(score100 * 100) / 100,
+      score500,
+      elapsedSeconds,
+      isTimeout: !!isTimeout,
+      perTopic: topicArr
+    });
+    renderToQuickCards();
 
     state.finished = true;
-    state.lastResult = { score100, correct, answered, total, perTopic: Object.values(perTopic), items };
+    state.lastResult = { score100, score500, elapsedSeconds, correct, answered, total, perTopic: topicArr, items };
 
     document.getElementById('skb-exam-stage').classList.add('hidden');
     document.getElementById('skb-result-stage').classList.remove('hidden');
@@ -823,12 +982,13 @@
       <div class="card result-summary-card">
         <div class="result-top">
           <div>
-            <span class="badge ${res.score100 >= 75 ? 'badge-emerald' : 'badge-amber'}">Hasil Latihan SKB Analis SDM Aparatur</span>
-            <h2 style="margin:6px 0 4px;color:var(--navy);">Skor SKB: ${scoreFormatted} / 100</h2>
-            <p style="margin:0;color:var(--text-muted);">Benar <strong>${res.correct}</strong> • Salah <strong>${wrongCount}</strong> • Kosong <strong>${emptyCount}</strong> dari <strong>${res.total} soal</strong></p>
+            <span class="badge ${res.score100 >= 75 ? 'badge-emerald' : 'badge-amber'}">Hasil ${escHtml(PAKET_LABELS[state.paket] || 'Latihan SKB')}</span>
+            <h2 style="margin:6px 0 4px;color:var(--navy);">Skor SKB: ${scoreFormatted} / 100 <span style="font-size:14px;font-weight:600;color:var(--text-muted);">(Skala BKN: ${res.score500} / 500)</span></h2>
+            <p style="margin:0;color:var(--text-muted);">Benar <strong>${res.correct}</strong> • Salah <strong>${wrongCount}</strong> • Kosong <strong>${emptyCount}</strong> dari <strong>${res.total} soal</strong>${res.elapsedSeconds ? ` • Durasi <strong>${formatDuration(res.elapsedSeconds)}</strong>` : ''}</p>
           </div>
           <div class="result-actions-top">
             <button type="button" id="btn-send-to-calc" class="btn btn-bkn-save">Kirim Skor ${scoreFormatted} ke Kalkulator SKD+SKB →</button>
+            <button type="button" id="btn-goto-progress" class="btn btn-outline">Lihat Grafik Progres Harian</button>
             <button type="button" id="btn-retry-skb" class="btn btn-outline">Ulangi Latihan</button>
             <button type="button" id="btn-back-study" class="btn btn-ghost">Kembali ke Bahan Belajar</button>
           </div>
@@ -862,6 +1022,361 @@
         </div>
         <div class="review-list">${reviewHtml || '<p style="color:var(--text-muted);">Tidak ada soal pada filter ini.</p>'}</div>
       </div>
+    `;
+  }
+
+  function buildTrendSvg(points) {
+    if (!points.length) return '';
+    const W = 720;
+    const H = 220;
+    const padL = 42;
+    const padR = 18;
+    const padT = 20;
+    const padB = 42;
+    const chartW = W - padL - padR;
+    const chartH = H - padT - padB;
+    const count = points.length;
+    const slotW = chartW / count;
+    const barW = Math.min(38, Math.max(14, slotW * 0.52));
+
+    const yFor = (val) => padT + chartH - (Math.max(0, Math.min(100, val)) / 100) * chartH;
+
+    const gridLines = [0, 25, 50, 75, 100]
+      .map((tick) => {
+        const y = yFor(tick).toFixed(1);
+        return `
+          <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="${tick === 75 ? '#86efac' : '#e2e8f0'}" stroke-width="1" stroke-dasharray="${tick === 0 ? '' : '4 3'}" />
+          <text x="${padL - 8}" y="${Number(y) + 4}" text-anchor="end" font-size="11" fill="#64748b">${tick}</text>`;
+      })
+      .join('');
+
+    const coords = points.map((pt, idx) => {
+      const cx = padL + slotW * idx + slotW / 2;
+      const cy = yFor(pt.val);
+      return { ...pt, cx, cy };
+    });
+
+    const bars = coords
+      .map((pt) => {
+        const bx = (pt.cx - barW / 2).toFixed(1);
+        const bh = Math.max(2, padT + chartH - pt.cy).toFixed(1);
+        const fill = pt.val >= 75 ? '#059669' : pt.val >= 55 ? '#2563eb' : '#d97706';
+        return `
+          <rect x="${bx}" y="${pt.cy.toFixed(1)}" width="${barW.toFixed(1)}" height="${bh}" rx="4" fill="${fill}" opacity="0.22" />
+          <text x="${pt.cx.toFixed(1)}" y="${(pt.cy - 6).toFixed(1)}" text-anchor="middle" font-size="11" font-weight="700" fill="#0f2c59">${pt.val.toFixed(0)}</text>
+          <text x="${pt.cx.toFixed(1)}" y="${H - 18}" text-anchor="middle" font-size="10.5" fill="#475569">${escHtml(pt.label)}</text>
+          <text x="${pt.cx.toFixed(1)}" y="${H - 5}" text-anchor="middle" font-size="9.5" fill="#94a3b8">${escHtml(pt.sub || '')}</text>`;
+      })
+      .join('');
+
+    const polyPts = coords.map((pt) => `${pt.cx.toFixed(1)},${pt.cy.toFixed(1)}`).join(' ');
+    const dots = coords
+      .map((pt) => `<circle cx="${pt.cx.toFixed(1)}" cy="${pt.cy.toFixed(1)}" r="4.5" fill="#0f2c59" stroke="#ffffff" stroke-width="2"><title>${escHtml(pt.title)}</title></circle>`)
+      .join('');
+
+    return `
+    <svg class="skb-prog-chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Grafik perkembangan nilai Try Out SKB">
+      ${gridLines}
+      ${bars}
+      ${coords.length > 1 ? `<polyline fill="none" stroke="#0f2c59" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${polyPts}" />` : ''}
+      ${dots}
+    </svg>`;
+  }
+
+  function renderProgressTab() {
+    const panel = document.getElementById('skb-panel-progress');
+    if (!panel) return;
+
+    const allHist = loadProgressHistory();
+    const filtered = allHist.filter((item) => {
+      if (state.progressFilter === 'ujian') return item.mode === 'ujian';
+      if (state.progressFilter === 'to_only') return item.paket && item.paket.startsWith('to');
+      return true;
+    });
+
+    // Build daily summary from filtered list
+    const dailyMap = {};
+    for (const h of filtered) {
+      const k = h.dateKey || getLocalDateKey(h.timestamp);
+      if (!dailyMap[k]) dailyMap[k] = { dateKey: k, runs: [], totalSoal: 0, totalBenar: 0 };
+      dailyMap[k].runs.push(h);
+      dailyMap[k].totalSoal += Number(h.total) || 0;
+      dailyMap[k].totalBenar += Number(h.correct) || 0;
+    }
+    const dailyList = Object.values(dailyMap).sort((a, b) => a.dateKey.localeCompare(b.dateKey));
+
+    // KPI computations
+    const totalRuns = filtered.length;
+    const avg100 = totalRuns ? filtered.reduce((s, r) => s + Number(r.score100 || 0), 0) / totalRuns : 0;
+    const avg500 = Math.round((avg100 / 100) * 500);
+    const bestRun = totalRuns
+      ? filtered.reduce((best, r) => (Number(r.score100) > Number(best.score100) ? r : best), filtered[0])
+      : null;
+
+    let trendText = 'Belum ada tren';
+    let trendSub = 'Selesaikan minimal 2 sesi';
+    if (totalRuns >= 2) {
+      const firstScore = Number(filtered[0].score100 || 0);
+      const lastScore = Number(filtered[filtered.length - 1].score100 || 0);
+      const delta = lastScore - firstScore;
+      const sign = delta > 0 ? '+' : '';
+      trendText = `${sign}${delta.toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} poin`;
+      trendSub = delta >= 0 ? 'Dibanding percobaan pertama ↑' : 'Dibanding percobaan pertama ↓';
+    } else if (totalRuns === 1) {
+      trendText = `${Number(filtered[0].score100).toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}`;
+      trendSub = 'Sesi pertama tercatat';
+    }
+
+    // Topic cumulative mastery
+    const topicAcc = {};
+    for (const h of filtered) {
+      for (const tp of h.perTopic || []) {
+        if (!topicAcc[tp.nama]) topicAcc[tp.nama] = { nama: tp.nama, benar: 0, total: 0 };
+        topicAcc[tp.nama].benar += Number(tp.benar) || 0;
+        topicAcc[tp.nama].total += Number(tp.total) || 0;
+      }
+    }
+    const topicStats = Object.values(topicAcc).sort((a, b) => {
+      const pa = a.total ? a.benar / a.total : 0;
+      const pb = b.total ? b.benar / b.total : 0;
+      return pa - pb;
+    });
+
+    // TO 1..TO 4 completion summary
+    const toCardsHtml = TO_META.map((meta) => {
+      const runs = allHist.filter((h) => h.paket === meta.id);
+      const best = runs.length ? Math.max(...runs.map((r) => Number(r.score100) || 0)) : null;
+      const last = runs.length ? runs[runs.length - 1] : null;
+      return `
+      <div class="skb-to-card">
+        <div class="skb-to-card-top">
+          <span class="skb-to-card-title">${escHtml(meta.label)}</span>
+          ${
+            best === null
+              ? '<span class="badge badge-blue">Belum Dicoba</span>'
+              : `<span class="badge ${best >= 75 ? 'badge-emerald' : 'badge-amber'}">Terbaik ${best.toLocaleString('id-ID', {
+                  minimumFractionDigits: 1,
+                  maximumFractionDigits: 1
+                })}</span>`
+          }
+        </div>
+        <div class="skb-to-card-sub">${escHtml(meta.sub)}</div>
+        <div class="skb-to-card-meta">${
+          last ? `${runs.length}× selesai • Terakhir ${formatDateShort(last.dateKey)}` : 'Belum ada riwayat nilai'
+        }</div>
+        <div style="margin-top:6px;">
+          <button type="button" class="btn btn-outline" style="padding:4px 10px;font-size:12px;" data-start-to="${meta.id}">
+            ${runs.length ? 'Ulangi Try Out →' : 'Kerjakan Try Out →'}
+          </button>
+        </div>
+      </div>`;
+    }).join('');
+
+    // Chart data points
+    const chartPoints =
+      state.chartMode === 'daily'
+        ? dailyList.slice(-14).map((d) => {
+            const dayAvg = d.runs.reduce((s, r) => s + Number(r.score100 || 0), 0) / d.runs.length;
+            const dShort = formatDateShort(d.dateKey).replace(/\s\d{4}$/, '');
+            return {
+              val: Math.round(dayAvg * 10) / 10,
+              label: dShort,
+              sub: `${d.runs.length} sesi`,
+              title: `${formatDateDay(d.dateKey)}: rata-rata ${dayAvg.toFixed(1)} (${d.runs.length} sesi)`
+            };
+          })
+        : filtered.slice(-14).map((r, idx) => ({
+            val: Math.round(Number(r.score100 || 0) * 10) / 10,
+            label: `#${Math.max(1, filtered.length - Math.min(14, filtered.length) + idx + 1)}`,
+            sub: (r.paket || '').toUpperCase(),
+            title: `${r.paketLabel} (${formatDateShort(r.dateKey)}): ${Number(r.score100).toFixed(1)}/100`
+          }));
+
+    const dailyRowsHtml = [...dailyList]
+      .reverse()
+      .map((d, idx) => {
+        const avg = d.runs.reduce((s, r) => s + Number(r.score100 || 0), 0) / d.runs.length;
+        const maxDay = Math.max(...d.runs.map((r) => Number(r.score100 || 0)));
+        const badgeCls = avg >= 75 ? 'badge-emerald' : avg >= 55 ? 'badge-blue' : 'badge-amber';
+        return `
+        <tr>
+          <td><strong>${escHtml(formatDateDay(d.dateKey))}</strong></td>
+          <td>${d.runs.length} sesi</td>
+          <td>${d.totalBenar} / ${d.totalSoal} soal</td>
+          <td><span class="badge ${badgeCls}">${avg.toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</span></td>
+          <td><strong>${maxDay.toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</strong></td>
+        </tr>`;
+      })
+      .join('');
+
+    const sessionRowsHtml = [...filtered]
+      .reverse()
+      .map((r) => {
+        const sc = Number(r.score100 || 0);
+        const cls = sc >= 75 ? 'badge-emerald' : sc >= 55 ? 'badge-blue' : 'badge-amber';
+        const timeStr = r.timestamp
+          ? new Date(r.timestamp).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })
+          : '-';
+        return `
+        <tr>
+          <td><strong>${escHtml(formatDateShort(r.dateKey))}</strong> <span class="calc-hint" style="display:inline;">${escHtml(timeStr)}</span></td>
+          <td>${escHtml(r.paketLabel || r.paket)}</td>
+          <td><span class="badge badge-blue">${r.mode === 'ujian' ? 'CAT Timer' : 'Belajar'}</span></td>
+          <td>${r.correct} / ${r.total}</td>
+          <td><span class="badge ${cls}">${sc.toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</span> <span class="calc-hint" style="display:inline;">(${r.score500 || Math.round(sc * 5)}/500)</span></td>
+          <td><button type="button" class="btn btn-ghost" style="padding:3px 8px;font-size:11.5px;color:#b91c1c;" data-del-hist="${escHtml(r.id)}">Hapus</button></td>
+        </tr>`;
+      })
+      .join('');
+
+    const topicCardsHtml = topicStats
+      .map((tp) => {
+        const pct = tp.total ? Math.round((tp.benar / tp.total) * 100) : 0;
+        const barColor = pct >= 75 ? '#059669' : pct >= 55 ? '#2563eb' : '#d97706';
+        return `
+        <div class="skb-prog-topic-card">
+          <div class="skb-prog-topic-head">
+            <span>${escHtml(tp.nama)}</span>
+            <span class="badge ${pct >= 75 ? 'badge-emerald' : pct >= 55 ? 'badge-blue' : 'badge-amber'}">${pct}%</span>
+          </div>
+          <div class="skb-prog-bar-track">
+            <div class="skb-prog-bar-fill" style="width:${pct}%;background:${barColor};"></div>
+          </div>
+          <div class="skb-prog-topic-foot">
+            <span>${tp.benar} benar dari ${tp.total} soal dikerjakan</span>
+            <button type="button" class="btn btn-ghost" style="padding:2px 6px;font-size:11.5px;" data-prog-topic="${escHtml(tp.nama)}">Latih Topik →</button>
+          </div>
+        </div>`;
+      })
+      .join('');
+
+    panel.innerHTML = `
+      <div class="panel-box" style="margin-bottom:14px;">
+        <div class="panel-title-bar panel-title-bar-light">
+          <span class="step-heading">Dasbor Progres Harian &amp; Riwayat Try Out SKB</span>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <select id="select-prog-filter" class="select-input" style="width:auto;padding:5px 10px;font-size:12.5px;" aria-label="Filter riwayat sesi">
+              <option value="ALL" ${state.progressFilter === 'ALL' ? 'selected' : ''}>Semua Mode (${allHist.length})</option>
+              <option value="to_only" ${state.progressFilter === 'to_only' ? 'selected' : ''}>Khusus Paket Try Out 1–4</option>
+              <option value="ujian" ${state.progressFilter === 'ujian' ? 'selected' : ''}>Khusus Simulasi CAT Timer</option>
+            </select>
+            ${
+              allHist.length
+                ? `<button type="button" id="btn-reset-prog-history" class="btn btn-ghost" style="padding:5px 10px;font-size:12px;color:#b91c1c;">${
+                    state.confirmResetHistory ? 'Klik Lagi untuk Hapus Semua' : 'Reset Riwayat'
+                  }</button>`
+                : ''
+            }
+          </div>
+        </div>
+        <div class="panel-body">
+          <div class="skb-prog-kpi-grid">
+            <div class="skb-prog-kpi">
+              <div class="skb-prog-kpi-label">Total Sesi Selesai</div>
+              <div class="skb-prog-kpi-val">${totalRuns} Sesi</div>
+              <div class="skb-prog-kpi-sub">${dailyList.length} hari aktif berlatih</div>
+            </div>
+            <div class="skb-prog-kpi">
+              <div class="skb-prog-kpi-label">Rata-rata Nilai SKB</div>
+              <div class="skb-prog-kpi-val">${avg100.toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</div>
+              <div class="skb-prog-kpi-sub">Setara skala BKN ${avg500} / 500</div>
+            </div>
+            <div class="skb-prog-kpi">
+              <div class="skb-prog-kpi-label">Nilai Tertinggi</div>
+              <div class="skb-prog-kpi-val">${
+                bestRun ? Number(bestRun.score100).toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) : '-'
+              }</div>
+              <div class="skb-prog-kpi-sub">${bestRun ? escHtml(bestRun.paketLabel || bestRun.paket) : 'Belum ada data'}</div>
+            </div>
+            <div class="skb-prog-kpi">
+              <div class="skb-prog-kpi-label">Tren Kemajuan</div>
+              <div class="skb-prog-kpi-val" style="font-size:19px;">${escHtml(trendText)}</div>
+              <div class="skb-prog-kpi-sub">${escHtml(trendSub)}</div>
+            </div>
+          </div>
+
+          <h3 style="margin:4px 0 8px;font-size:14.5px;color:var(--navy);">Status Penyelesaian 4 Paket Try Out Harian</h3>
+          <div class="skb-to-cards-grid">${toCardsHtml}</div>
+        </div>
+      </div>
+
+      ${
+        totalRuns === 0
+          ? `<div class="panel-box">
+              <div class="panel-body" style="text-align:center;padding:28px 18px;">
+                <h3 style="margin:0 0 6px;color:var(--navy);">Belum Ada Riwayat Try Out yang Tersimpan</h3>
+                <p style="margin:0 0 14px;color:var(--text-muted);font-size:13.5px;">Kerjakan minimal 1 paket Try Out (misalnya Try Out 1 — 50 soal) lalu tekan <strong>Selesai &amp; Hitung Nilai</strong> untuk mulai memantau grafik perkembangan nilaimu setiap hari.</p>
+                <button type="button" class="btn btn-bkn-save" data-start-to="to1">Mulai Try Out 1 Sekarang →</button>
+              </div>
+            </div>`
+          : `<div class="panel-box" style="margin-bottom:14px;">
+              <div class="panel-title-bar panel-title-bar-light">
+                <span class="step-heading">Grafik Perkembangan Nilai SKB</span>
+                <div class="nav-filter-row" style="margin:0;">
+                  <button type="button" class="chip ${state.chartMode === 'daily' ? 'active' : ''}" data-chart-mode="daily">Rata-rata per Hari</button>
+                  <button type="button" class="chip ${state.chartMode === 'session' ? 'active' : ''}" data-chart-mode="session">Per Sesi (${Math.min(14, filtered.length)})</button>
+                </div>
+              </div>
+              <div class="panel-body">
+                <div class="skb-prog-chart-wrap">${buildTrendSvg(chartPoints)}</div>
+                <p class="calc-hint" style="margin-top:8px;">Garis hijau putus-putus menandai target aman <strong>75,0</strong> (setara 375/500 pada skala CAT SKB).</p>
+              </div>
+            </div>
+
+            <div class="panel-box" style="margin-bottom:14px;">
+              <div class="panel-title-bar panel-title-bar-light">
+                <span class="step-heading">Penguasaan Akumulatif 6 Klaster Topik (Terlemah → Terkuat)</span>
+              </div>
+              <div class="panel-body">
+                <div class="skb-prog-topic-list">${topicCardsHtml || '<p class="calc-hint">Belum ada data klaster topik.</p>'}</div>
+              </div>
+            </div>
+
+            <div class="panel-box" style="margin-bottom:14px;">
+              <div class="panel-title-bar panel-title-bar-light">
+                <span class="step-heading">Rekap Latihan per Hari</span>
+              </div>
+              <div class="panel-body">
+                <div class="table-wrap">
+                  <table class="data-table skb-mini-table">
+                    <thead>
+                      <tr>
+                        <th>Tanggal</th>
+                        <th>Jumlah Sesi</th>
+                        <th>Akumulasi Benar</th>
+                        <th>Rata-rata Nilai</th>
+                        <th>Nilai Tertinggi</th>
+                      </tr>
+                    </thead>
+                    <tbody>${dailyRowsHtml}</tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-box">
+              <div class="panel-title-bar panel-title-bar-light">
+                <span class="step-heading">Riwayat Sesi Try Out &amp; Latihan</span>
+              </div>
+              <div class="panel-body">
+                <div class="table-wrap">
+                  <table class="data-table skb-mini-table">
+                    <thead>
+                      <tr>
+                        <th>Waktu</th>
+                        <th>Paket</th>
+                        <th>Mode</th>
+                        <th>Benar</th>
+                        <th>Skor (Skala 500)</th>
+                        <th>Aksi</th>
+                      </tr>
+                    </thead>
+                    <tbody>${sessionRowsHtml}</tbody>
+                  </table>
+                </div>
+              </div>
+            </div>`
+      }
     `;
   }
 
@@ -1031,11 +1546,26 @@
 
     document.getElementById('btn-skb-finish').addEventListener('click', () => finishSkbQuiz(false));
 
+    const toGrid = document.getElementById('skb-to-cards-grid');
+    if (toGrid) {
+      toGrid.addEventListener('click', (e) => {
+        const cardBtn = e.target.closest('[data-pick-to]');
+        if (!cardBtn) return;
+        const picked = cardBtn.dataset.pickTo;
+        const paketEl = document.getElementById('select-skb-paket');
+        if (paketEl) paketEl.value = picked;
+        document.getElementById('select-skb-topic').value = 'ALL';
+        startQuizSession();
+      });
+    }
+
     document.getElementById('skb-result-stage').addEventListener('click', (e) => {
       if (e.target.id === 'btn-retry-skb') {
         startQuizSession();
       } else if (e.target.id === 'btn-back-study') {
         switchTab('study');
+      } else if (e.target.id === 'btn-goto-progress') {
+        switchTab('progress');
       } else if (e.target.id === 'btn-send-to-calc' && state.lastResult) {
         sendScoreToCalculator(state.lastResult.score100);
       } else {
@@ -1046,6 +1576,61 @@
         }
       }
     });
+
+    const progPanel = document.getElementById('skb-panel-progress');
+    if (progPanel) {
+      progPanel.addEventListener('click', (e) => {
+        const modeBtn = e.target.closest('[data-chart-mode]');
+        if (modeBtn) {
+          state.chartMode = modeBtn.dataset.chartMode;
+          renderProgressTab();
+          return;
+        }
+        const delBtn = e.target.closest('[data-del-hist]');
+        if (delBtn) {
+          deleteHistoryEntry(delBtn.dataset.delHist);
+          return;
+        }
+        const startToBtn = e.target.closest('[data-start-to]');
+        if (startToBtn) {
+          const toId = startToBtn.dataset.startTo;
+          const paketEl = document.getElementById('select-skb-paket');
+          if (paketEl) paketEl.value = toId;
+          document.getElementById('select-skb-topic').value = 'ALL';
+          switchTab('quiz');
+          startQuizSession();
+          return;
+        }
+        const progTopicBtn = e.target.closest('[data-prog-topic]');
+        if (progTopicBtn) {
+          const paketEl = document.getElementById('select-skb-paket');
+          if (paketEl) paketEl.value = 'ALL';
+          document.getElementById('select-skb-topic').value = progTopicBtn.dataset.progTopic;
+          switchTab('quiz');
+          startQuizSession();
+          return;
+        }
+        if (e.target.id === 'btn-reset-prog-history') {
+          if (!state.confirmResetHistory) {
+            state.confirmResetHistory = true;
+            renderProgressTab();
+          } else {
+            state.confirmResetHistory = false;
+            saveProgressHistory([]);
+            renderToQuickCards();
+            renderProgressTab();
+          }
+        }
+      });
+
+      progPanel.addEventListener('change', (e) => {
+        if (e.target.id === 'select-prog-filter') {
+          state.progressFilter = e.target.value;
+          state.confirmResetHistory = false;
+          renderProgressTab();
+        }
+      });
+    }
 
     document.addEventListener('keydown', (e) => {
       if (state.activeTab !== 'quiz' || state.finished || !state.quizIds.length) return;
@@ -1069,11 +1654,15 @@
 
   function init() {
     loadLastScoreChip();
+    updateProgressCounters();
+    renderToQuickCards();
     renderStudySection();
     bindEvents();
     const params = new URLSearchParams(window.location.search);
     if (params.get('tab') === 'quiz') {
       switchTab('quiz');
+    } else if (params.get('tab') === 'progress') {
+      switchTab('progress');
     }
   }
 

@@ -1,15 +1,16 @@
 {
   "integrasi_skd_skb": {
-    "total_matched_candidates": 215,
-    "total_passed": 134,
-    "total_failed": 81,
+    "total_matched_candidates": 255,
+    "total_passed": 146,
+    "total_failed": 109,
     "failed_by_status": {
-      "TL": 68,
+      "TL": 96,
       "TMS-1": 12,
       "TH": 1
     },
     "failed_by_instansi": {
       "Pemerintah Aceh": 33,
+      "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional": 28,
       "Kementerian Pekerjaan Umum dan Perumahan Rakyat": 13,
       "Pemerintah Kab. Aceh Barat": 11,
       "Pemerintah Kab. Simeulue": 10,
@@ -21,6 +22,7 @@
     "passed_by_instansi": {
       "Pemerintah Aceh": 67,
       "Pemerintah Kab. Aceh Barat": 28,
+      "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional": 12,
       "Kementerian Pekerjaan Umum dan Perumahan Rakyat": 11,
       "Pemerintah Kab. Simeulue": 11,
       "Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi": 8,
@@ -28,28 +30,29 @@
       "Kementerian Kesehatan": 4
     },
     "failed_by_major": {
-      "S-1 MANAJEMEN": 34,
-      "S-1 TEKNIK INFORMATIKA": 21,
+      "S-1 MANAJEMEN": 56,
+      "S-1 TEKNIK INFORMATIKA": 25,
       "S-1 INFORMATIKA": 7,
       "S-1 ILMU PEMERINTAHAN": 6,
+      "S-1 SISTEM INFORMASI": 5,
       "S-1 ADMINISTRASI NEGARA": 4,
       "S-1 ADMINISTRASI PUBLIK": 4,
-      "S-1 SISTEM INFORMASI": 3,
       "S-1 ILMU INFORMATIKA": 1,
       "S-1 TEKNOLOGI INFORMASI": 1
     },
     "passed_by_major": {
-      "S-1 TEKNIK INFORMATIKA": 68,
-      "S-1 MANAJEMEN": 25,
+      "S-1 TEKNIK INFORMATIKA": 70,
+      "S-1 MANAJEMEN": 35,
       "S-1 SISTEM INFORMASI": 10,
       "S-1 ADMINISTRASI PUBLIK": 7,
       "S-1 INFORMATIKA": 6,
+      "S-1 ILMU INFORMATIKA": 5,
       "S-1 TEKNOLOGI INFORMASI": 5,
       "S-1 ILMU PEMERINTAHAN": 5,
-      "S-1 ILMU INFORMATIKA": 5,
       "S-1 ADMINISTRASI NEGARA": 3
     },
     "failed_by_jabatan": {
+      "PENATA PERTANAHAN AHLI PERTAMA": 28,
       "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI": 13,
       "PRANATA KOMPUTER AHLI PERTAMA": 11,
       "FASILITATOR PEMERINTAHAN": 7,
@@ -74,113 +77,113 @@
     },
     "scores_failed_all": {
       "total_skd": {
-        "count": 81,
+        "count": 109,
         "min": 325.0,
-        "p25": 349.0,
-        "median": 372.0,
-        "mean": 370.531,
-        "p75": 383.0,
+        "p25": 354.0,
+        "median": 378.0,
+        "mean": 376.44,
+        "p75": 395.0,
         "max": 444.0
       },
       "twk": {
-        "count": 81,
+        "count": 109,
         "min": 65.0,
         "p25": 70.0,
         "median": 80.0,
-        "mean": 79.938,
+        "mean": 82.339,
         "p75": 90.0,
-        "max": 105.0
+        "max": 110.0
       },
       "tiu": {
-        "count": 81,
+        "count": 109,
         "min": 80.0,
-        "p25": 90.0,
-        "median": 100.0,
-        "mean": 103.951,
-        "p75": 115.0,
+        "p25": 95.0,
+        "median": 105.0,
+        "mean": 106.56,
+        "p75": 120.0,
         "max": 160.0
       },
       "tkp": {
-        "count": 81,
+        "count": 109,
         "min": 168.0,
-        "p25": 181.0,
-        "median": 187.0,
-        "mean": 186.642,
+        "p25": 182.0,
+        "median": 188.0,
+        "mean": 187.541,
         "p75": 194.0,
         "max": 207.0
       },
       "nilai_skb_hadir": {
-        "count": 80,
+        "count": 108,
         "min": 23.2,
-        "p25": 47.8,
-        "median": 53.6,
-        "mean": 53.995,
-        "p75": 61.0,
+        "p25": 43.0,
+        "median": 50.3,
+        "mean": 51.163,
+        "p75": 58.0,
         "max": 81.0
       },
       "nilai_akhir_hadir": {
-        "count": 80,
+        "count": 108,
         "min": 40.974,
-        "p25": 54.28,
-        "median": 59.82,
-        "mean": 59.336,
-        "p75": 64.211,
+        "p25": 53.018,
+        "median": 57.347,
+        "mean": 58.073,
+        "p75": 62.527,
         "max": 77.109
       }
     },
     "scores_passed": {
       "total_skd": {
-        "count": 134,
+        "count": 146,
         "min": 308.0,
-        "p25": 363.0,
-        "median": 378.0,
-        "mean": 381.746,
-        "p75": 403.0,
+        "p25": 366.0,
+        "median": 381.5,
+        "mean": 383.918,
+        "p75": 405.0,
         "max": 463.0
       },
       "twk": {
-        "count": 134,
+        "count": 146,
         "min": 45.0,
-        "p25": 70.0,
+        "p25": 75.0,
         "median": 80.0,
-        "mean": 83.619,
-        "p75": 90.0,
+        "mean": 83.938,
+        "p75": 95.0,
         "max": 120.0
       },
       "tiu": {
-        "count": 134,
+        "count": 146,
         "min": 65.0,
         "p25": 95.0,
         "median": 110.0,
-        "mean": 109.291,
+        "mean": 110.753,
         "p75": 120.0,
         "max": 170.0
       },
       "tkp": {
-        "count": 134,
+        "count": 146,
         "min": 167.0,
         "p25": 184.0,
-        "median": 189.5,
-        "mean": 188.836,
+        "median": 190.0,
+        "mean": 189.226,
         "p75": 194.0,
         "max": 208.0
       },
       "nilai_skb": {
-        "count": 134,
+        "count": 146,
         "min": 27.0,
         "p25": 60.0,
-        "median": 69.2,
-        "mean": 68.119,
-        "p75": 80.0,
+        "median": 67.0,
+        "mean": 67.548,
+        "p75": 79.0,
         "max": 89.0
       },
       "nilai_akhir": {
-        "count": 134,
+        "count": 146,
         "min": 39.8,
-        "p25": 63.491,
-        "median": 69.791,
-        "mean": 68.635,
-        "p75": 74.782,
+        "p25": 63.546,
+        "median": 68.672,
+        "mean": 68.45,
+        "p75": 74.346,
         "max": 82.218
       }
     },

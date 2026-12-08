@@ -34,19 +34,21 @@
       <div class="portal-header-strip">
         <div>
           <h1>SKB Analis SDM Aparatur Ahli Pertama</h1>
-          <p id="skb-hero-sub">12 modul regulasi mutakhir (PermenPANRB 18/2026) + 200 soal referensi FR &amp; sumber tepercaya (2 Paket CAT × 100 soal).</p>
+          <p id="skb-hero-sub">12 modul regulasi mutakhir (PermenPANRB 18/2026) + 4 Paket Try Out Harian (4 × 50 soal standar CAT BKN) &amp; pelacak progres harian.</p>
         </div>
         <div class="portal-mini-stats">
-          <div class="stat-chip"><strong>200</strong><span>Soal FR</span></div>
+          <div class="stat-chip"><strong>4 × 50</strong><span>Paket Try Out</span></div>
           <div class="stat-chip"><strong>12</strong><span>Regulasi Inti</span></div>
+          <div class="stat-chip"><strong id="skb-sessions-chip">0</strong><span>Sesi Selesai</span></div>
           <div class="stat-chip stat-chip-accent"><strong id="skb-last-score-chip">-</strong><span>Nilai Terakhir</span></div>
         </div>
       </div>
 
-      <!-- Tab Switcher: Bahan Belajar vs Latihan Soal -->
+      <!-- Tab Switcher: Bahan Belajar vs Latihan Soal vs Progres Harian -->
       <div class="skb-mode-tabs" role="tablist" aria-label="Bagian Modul SKB">
-        <button type="button" class="skb-tab-btn active" id="btn-tab-study" data-skb-tab="study" role="tab" aria-selected="true">1. Bahan Belajar &amp; Rangkuman FR</button>
-        <button type="button" class="skb-tab-btn" id="btn-tab-quiz" data-skb-tab="quiz" role="tab" aria-selected="false">2. Latihan Soal SKB (200 Soal FR)</button>
+        <button type="button" class="skb-tab-btn active" id="btn-tab-study" data-skb-tab="study" role="tab" aria-selected="true">1. Bahan Belajar &amp; Rangkuman</button>
+        <button type="button" class="skb-tab-btn" id="btn-tab-quiz" data-skb-tab="quiz" role="tab" aria-selected="false">2. Try Out &amp; Latihan SKB (200 Soal)</button>
+        <button type="button" class="skb-tab-btn" id="btn-tab-progress" data-skb-tab="progress" role="tab" aria-selected="false">3. Progres Harian (<span id="skb-tab-progress-count">0</span>)</button>
         <a href="kalkulator.html" class="btn btn-outline btn-sm-action" style="margin-left:auto;">Buka Kalkulator SKD + SKB →</a>
       </div>
 
@@ -81,17 +83,22 @@
         <!-- Konfigurasi Latihan -->
         <div class="panel-box" id="skb-quiz-setup" style="margin-bottom:16px;">
           <div class="panel-title-bar">
-            <span class="step-heading">Pengaturan Latihan Soal SKB — Analis SDM Aparatur Ahli Pertama</span>
-            <span class="badge badge-emerald" id="skb-quiz-count-badge">100 Soal Aktif</span>
+            <span class="step-heading">Pilih Paket Try Out Harian atau Simulasi CAT BKN</span>
+            <span class="badge badge-emerald" id="skb-quiz-count-badge">50 Soal Aktif</span>
           </div>
           <div class="panel-body">
+            <div id="skb-to-cards-grid" class="skb-to-cards-grid" role="list" aria-label="Paket Try Out Harian SKB"></div>
             <div class="skb-quiz-setup-grid">
               <div>
-                <label class="field-label" for="select-skb-paket">Pilih Paket Bank Soal SKB</label>
+                <label class="field-label" for="select-skb-paket">Pilih Paket Try Out / Bank Soal SKB</label>
                 <select id="select-skb-paket" class="select-input">
-                  <option value="paket1">Paket 1 — Soal Inti &amp; Regulasi (100 Soal • CAT 90 mnt)</option>
-                  <option value="paket2">Paket 2 — HOTS Studi Kasus &amp; Pendalaman (100 Soal • CAT 90 mnt)</option>
-                  <option value="ALL">Gabungan Lengkap Paket 1 + Paket 2 (200 Soal)</option>
+                  <option value="to1">Try Out 1 — Paket Harian 1 (50 Soal • CAT 45 mnt)</option>
+                  <option value="to2">Try Out 2 — Paket Harian 2 (50 Soal • CAT 45 mnt)</option>
+                  <option value="to3">Try Out 3 — Paket Harian 3 (50 Soal • CAT 45 mnt)</option>
+                  <option value="to4">Try Out 4 — Paket Harian 4 (50 Soal • CAT 45 mnt)</option>
+                  <option value="paket1">Simulasi Full CAT 1 — TO 1 + TO 2 (100 Soal • 90 mnt)</option>
+                  <option value="paket2">Simulasi Full CAT 2 — TO 3 + TO 4 (100 Soal • 90 mnt)</option>
+                  <option value="ALL">Gabungan Lengkap Semua Paket (200 Soal)</option>
                 </select>
               </div>
               <div>
@@ -180,7 +187,7 @@
             <div class="nav-panel-card">
               <div class="nav-panel-head">
                 <h3>Nomor Soal SKB</h3>
-                <div class="nav-summary-mini" id="skb-nav-summary">0 terisi • 100 kosong</div>
+                <div class="nav-summary-mini" id="skb-nav-summary">0 terisi • 50 kosong</div>
               </div>
               <div class="nav-panel-inner">
                 <div id="skb-question-grid" class="question-grid"></div>
@@ -197,6 +204,9 @@
         <!-- Hasil & Review Latihan SKB -->
         <div id="skb-result-stage" class="hidden"></div>
       </section>
+
+      <!-- ==================== TAB 3: PROGRES HARIAN & RIWAYAT TRY OUT ==================== -->
+      <section id="skb-panel-progress" class="skb-tab-panel hidden" aria-live="polite"></section>
     </div>
   </main>
 
