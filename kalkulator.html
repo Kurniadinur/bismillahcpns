@@ -354,8 +354,9 @@
             <!-- Baris 1: Pilih Formasi & Mode Tampilan -->
             <div class="saingan-topbar">
               <div class="calc-bench-tabs" role="group" aria-label="Pilih kelompok jurusan formasi">
-                <button type="button" class="seg-btn active" id="btn-s-prakom" data-s-group="prakom">Pranata Komputer (38 Jurusan)</button>
-                <button type="button" class="seg-btn" id="btn-s-sdma" data-s-group="sdma">Analis SDMA (16 Jurusan)</button>
+                <button type="button" class="seg-btn active" id="btn-s-prakom" data-s-group="prakom">Pranata Komputer (38)</button>
+                <button type="button" class="seg-btn" id="btn-s-sdma" data-s-group="sdma">Analis SDMA (16)</button>
+                <button type="button" class="seg-btn" id="btn-s-statistisi" data-s-group="statistisi">Statistisi (24)</button>
               </div>
               <div class="saingan-toggles">
                 <button type="button" id="btn-s-elig" class="chip active">Potensi SKD 2024</button>
@@ -387,9 +388,7 @@
             <!-- Baris 3: Filter 1 Baris -->
             <div class="saingan-filter-row" id="s-filter-row">
               <input type="search" id="s-search" class="text-input" placeholder="Cari nama atau instansi..." aria-label="Cari peserta atau instansi" />
-              <select id="s-major" class="select-input" aria-label="Filter jurusan">
-                <option value="ALL">Semua Jurusan</option>
-              </select>
+              <button type="button" id="btn-s-major-toggle" class="select-input saingan-major-trigger" aria-expanded="false">Jurusan: Semua ▾</button>
               <select id="s-status" class="select-input" aria-label="Filter status">
                 <option value="ALL">Semua Status</option>
                 <option value="PASS">Lolos (P/L)</option>
@@ -402,6 +401,19 @@
                 <option value="twk">TWK Tertinggi</option>
                 <option value="tkp">TKP Tertinggi</option>
               </select>
+            </div>
+
+            <!-- Panel Centang Jurusan (Pilih / Kecualikan — Tertutup Default) -->
+            <div id="s-major-picker" class="saingan-major-picker hidden">
+              <div class="saingan-major-picker-head">
+                <span class="calc-hint">Centang jurusan yang ingin diikutkan (hapus centang untuk mengecualikan)</span>
+                <div class="saingan-major-picker-acts">
+                  <button type="button" id="btn-s-maj-all" class="btn btn-ghost btn-sm-action">Pilih Semua</button>
+                  <button type="button" id="btn-s-maj-none" class="btn btn-ghost btn-sm-action">Kosongkan</button>
+                  <button type="button" id="btn-s-maj-close" class="btn btn-outline btn-sm-action">Tutup</button>
+                </div>
+              </div>
+              <div id="s-major-checklist" class="saingan-major-checklist"></div>
             </div>
 
             <!-- Tabel Utama -->
@@ -467,6 +479,7 @@
   <script src="js/kisi2026.js"></script>
   <script src="js/data/cpns2024-aceh.js"></script>
   <script src="js/data/skd2024-38jurusan.js"></script>
+  <script src="js/data/statistisi2024-aceh.js"></script>
   <script src="js/kalkulator.js"></script>
 </body>
 </html>

@@ -3201,6 +3201,78 @@ table.data-table tbody tr:nth-child(even) {
   gap: 8px;
 }
 
+.saingan-major-trigger {
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.saingan-major-filtered {
+  border-color: var(--primary);
+  background: #eff6ff;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.saingan-major-picker {
+  padding: 10px 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.saingan-major-picker-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.saingan-major-picker-acts {
+  display: flex;
+  gap: 6px;
+}
+
+.saingan-major-checklist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.saingan-maj-opt {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--navy);
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  user-select: none;
+}
+
+.saingan-maj-opt.checked {
+  border-color: #93c5fd;
+  background: #eff6ff;
+}
+
+.saingan-maj-opt.excluded {
+  opacity: 0.55;
+  text-decoration: line-through;
+}
+
+.saingan-maj-opt small {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
 .saingan-table-wrap {
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);

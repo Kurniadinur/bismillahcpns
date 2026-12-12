@@ -584,12 +584,44 @@
   ];
   const PRAKOM_38_SET = new Set(PRAKOM_38_MAJORS.map((x) => x.toUpperCase()));
 
+  const STATISTISI_24_MAJORS = [
+    'D-IV MANAJEMEN',
+    'D-IV TEKNIK INDUSTRI',
+    'D-IV TEKNIK LINGKUNGAN',
+    'D-IV ILMU KOMUNIKASI',
+    'D-IV EKONOMI',
+    'D-IV STATISTIKA',
+    'D-IV TEKNIK PERTAMBANGAN',
+    'D-IV MATEMATIKA',
+    'D-IV PERTANIAN',
+    'D-IV PENDIDIKAN MATEMATIKA',
+    'D-IV ILMU SOSIAL',
+    'D-IV SAINS DATA TERAPAN',
+    'S-1 MATEMATIKA',
+    'S-1 EKONOMI',
+    'S-1 MANAJEMEN',
+    'S-1 PERTANIAN',
+    'S-1 ILMU SOSIAL',
+    'S-1 TEKNIK LINGKUNGAN',
+    'S-1 TEKNIK PERTAMBANGAN',
+    'S-1 TEKNIK INDUSTRI',
+    'S-1 PENDIDIKAN MATEMATIKA',
+    'S-1 STATISTIKA',
+    'S-1 ILMU KOMUNIKASI',
+    'S-1 SAINS DATA'
+  ];
+  const STATISTISI_24_SET = new Set(STATISTISI_24_MAJORS.map((x) => x.toUpperCase()));
+
   function isInSdma16Majors(r) {
     return SDMA_16_SET.has(String(r.m || '').toUpperCase().trim());
   }
 
   function isInPrakom38Majors(r) {
     return PRAKOM_38_SET.has(String(r.m || '').toUpperCase().trim());
+  }
+
+  function isInStatistisi24Majors(r) {
+    return STATISTISI_24_SET.has(String(r.m || '').toUpperCase().trim());
   }
 
   function isEligibleCarryoverSkd(r) {
@@ -602,19 +634,22 @@
   function matchRankGroup(r, group) {
     if (group === 'sdma') return isInSdma16Majors(r);
     if (group === 'prakom') return isInPrakom38Majors(r);
+    if (group === 'statistisi') return isInStatistisi24Majors(r);
     return true;
   }
 
   function getGroupLabel(group) {
     if (group === 'sdma') return 'Analis SDMA (16 Jurusan)';
     if (group === 'prakom') return 'Pranata Komputer (38 Jurusan)';
+    if (group === 'statistisi') return 'Statistisi Ahli Pertama (24 Jurusan)';
     return 'Gabungan Semua Jurusan';
   }
 
   function getGroupMajorList(group) {
     if (group === 'sdma') return SDMA_16_MAJORS;
     if (group === 'prakom') return PRAKOM_38_MAJORS;
-    return Array.from(new Set([...PRAKOM_38_MAJORS, ...SDMA_16_MAJORS]));
+    if (group === 'statistisi') return STATISTISI_24_MAJORS;
+    return Array.from(new Set([...PRAKOM_38_MAJORS, ...SDMA_16_MAJORS, ...STATISTISI_24_MAJORS]));
   }
 
   function calcMedian(nums) {
@@ -670,6 +705,16 @@
 
   const BENCH_DATA = window.CPNS2024_ACEH_DATA || { integrasi: [], skdPidie: [], summary: {} };
   const SKD38_DATA = window.SKD2024_38JURUSAN_DATA || { meta: {}, majors: [], rows: [] };
+  const STAT_ACEH_DATA = window.STATISTISI2024_ACEH_DATA || { rows: [], integrasi: [] };
+
+  const ACEH_INTEG_ROWS = (() => {
+    const map = new Map();
+    (BENCH_DATA.integrasi || []).forEach((r) => map.set(r.np, { ...r }));
+    (STAT_ACEH_DATA.integrasi || []).forEach((r) => {
+      if (!map.has(r.np)) map.set(r.np, { ...r });
+    });
+    return Array.from(map.values());
+  })();
 
   // Khusus kandidat penempatan Aceh & Sumatera I (deduplikasi by nomor peserta)
   const ACEH_SKD_ROWS = (() => {
@@ -677,7 +722,17 @@
     (SKD38_DATA.rows || []).forEach((r) => {
       if (r.a === 1) map.set(r.np, { ...r });
     });
-    (BENCH_DATA.integrasi || []).forEach((r) => {
+    (STAT_ACEH_DATA.rows || []).forEach((r) => {
+      const ex = map.get(r.np);
+      if (ex) {
+        if (r.skb != null && ex.skb == null) ex.skb = r.skb;
+        if (r.akhir != null && ex.akhir == null) ex.akhir = r.akhir;
+        if (r.lulus != null && ex.lulus == null) ex.lulus = r.lulus;
+      } else {
+        map.set(r.np, { ...r, a: 1 });
+      }
+    });
+    ACEH_INTEG_ROWS.forEach((r) => {
       const ex = map.get(r.np);
       if (ex) {
         ex.a = 1;
@@ -747,11 +802,13 @@
 
   const SAINGAN_PAGE_SIZE = 50;
   const sState = {
-    group: 'prakom',  // 'prakom' (38 jurusan) | 'sdma' (16 jurusan)
+    group: 'prakom',  // 'prakom' (38) | 'sdma' (16) | 'statistisi' (24)
     onlyElig: true,   // hanya potensi pakai SKD 2024 (Lulus PG & belum P/L)
     modeInteg: false, // Integrasi SKD+SKB Aceh
     showRekap: false,
-    major: 'ALL',
+    majorPickerOpen: false,
+    availableMajors: [], // [{ m, cnt }]
+    excludedMajors: new Set(), // jurusan yang dikecualikan (unchecked)
     status: 'ALL',    // 'ALL' | 'PASS' | 'FAIL'
     sort: 'desc',
     search: '',
@@ -759,24 +816,66 @@
   };
 
   function getSainganBaseRows() {
-    const src = sState.modeInteg ? (BENCH_DATA.integrasi || []) : ACEH_SKD_ROWS;
+    const src = sState.modeInteg ? ACEH_INTEG_ROWS : ACEH_SKD_ROWS;
     return src.filter((r) => matchRankGroup(r, sState.group));
   }
 
-  function populateSainganMajors() {
-    const sel = document.getElementById('s-major');
-    if (!sel) return;
+  function isMajorIncluded(majorName) {
+    return !sState.excludedMajors.has(String(majorName || '').toUpperCase().trim());
+  }
+
+  function updateMajorTriggerLabel() {
+    const btn = document.getElementById('btn-s-major-toggle');
+    if (!btn) return;
+    const total = sState.availableMajors.length;
+    const active = sState.availableMajors.filter((x) => isMajorIncluded(x.m)).length;
+    const arrow = sState.majorPickerOpen ? '▴' : '▾';
+    if (total === 0 || active === total) {
+      btn.textContent = `Jurusan: Semua (${total}) ${arrow}`;
+      btn.classList.remove('saingan-major-filtered');
+    } else if (active === 1) {
+      const only = sState.availableMajors.find((x) => isMajorIncluded(x.m));
+      const shortM = only ? (only.m.length > 22 ? only.m.slice(0, 20) + '…' : only.m) : '1 Jurusan';
+      btn.textContent = `${shortM} ${arrow}`;
+      btn.classList.add('saingan-major-filtered');
+    } else {
+      btn.textContent = `Jurusan: ${active}/${total} aktif ${arrow}`;
+      btn.classList.add('saingan-major-filtered');
+    }
+    btn.setAttribute('aria-expanded', String(sState.majorPickerOpen));
+  }
+
+  function populateSainganMajors(resetSelection = false) {
+    const listBox = document.getElementById('s-major-checklist');
     const base = getSainganBaseRows();
     const counts = new Map();
     base.forEach((r) => {
       if (r.m) counts.set(r.m, (counts.get(r.m) || 0) + 1);
     });
-    const list = Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
-    sel.innerHTML =
-      `<option value="ALL">Semua Jurusan (${list.length})</option>` +
-      list.map(([mj, cnt]) => `<option value="${escHtml(mj)}">${escHtml(mj)} (${cnt})</option>`).join('');
-    if (!counts.has(sState.major)) sState.major = 'ALL';
-    sel.value = sState.major;
+    const list = Array.from(counts.entries())
+      .map(([m, cnt]) => ({ m, cnt }))
+      .sort((a, b) => b.cnt - a.cnt || a.m.localeCompare(b.m, 'id'));
+    sState.availableMajors = list;
+    if (resetSelection) {
+      sState.excludedMajors = new Set();
+    } else {
+      const validSet = new Set(list.map((x) => x.m.toUpperCase()));
+      sState.excludedMajors = new Set(Array.from(sState.excludedMajors).filter((k) => validSet.has(k)));
+    }
+
+    if (listBox) {
+      listBox.innerHTML = list
+        .map((item) => {
+          const checked = isMajorIncluded(item.m);
+          return `<label class="saingan-maj-opt ${checked ? 'checked' : 'excluded'}">
+            <input type="checkbox" data-maj-check="${escHtml(item.m)}" ${checked ? 'checked' : ''} />
+            <span>${escHtml(item.m)}</span>
+            <small>${item.cnt}</small>
+          </label>`;
+        })
+        .join('');
+    }
+    updateMajorTriggerLabel();
   }
 
   function renderSainganPanel(m) {
@@ -799,10 +898,15 @@
     if (btnRekap) btnRekap.classList.toggle('active', sState.showRekap);
 
     const base = getSainganBaseRows();
-    const scoped = base.filter((r) => {
+    const majorScoped = base.filter((r) => isMajorIncluded(r.m));
+    const scoped = majorScoped.filter((r) => {
       if (!sState.modeInteg && sState.onlyElig && !isEligibleCarryoverSkd(r)) return false;
       return true;
     });
+
+    const pickerEl = document.getElementById('s-major-picker');
+    if (pickerEl) pickerEl.classList.toggle('hidden', sState.showRekap || !sState.majorPickerOpen);
+    updateMajorTriggerLabel();
 
     const rankEl = document.getElementById('s-kpi-rank');
     const pctEl = document.getElementById('s-kpi-pct');
@@ -896,7 +1000,6 @@
       const isPass = sState.modeInteg ? !!r.lulus : String(r.ket || '').toUpperCase().startsWith('P/L');
       if (sState.status === 'PASS' && !isPass) return false;
       if (sState.status === 'FAIL' && isPass) return false;
-      if (sState.major !== 'ALL' && r.m !== sState.major) return false;
       if (q) {
         const hay = `${r.n} ${r.m} ${r.i} ${r.j} ${r.ket}`.toLowerCase();
         if (!hay.includes(q)) return false;
@@ -984,7 +1087,7 @@
       btn.addEventListener('click', () => {
         sState.group = btn.dataset.sGroup;
         sState.page = 1;
-        populateSainganMajors();
+        populateSainganMajors(true);
         renderSainganPanel(computeMetrics());
       });
     });
@@ -1019,20 +1122,62 @@
     }
 
     const searchEl = document.getElementById('s-search');
-    const majorEl = document.getElementById('s-major');
+    const majorToggleBtn = document.getElementById('btn-s-major-toggle');
+    const majorChecklist = document.getElementById('s-major-checklist');
+    const btnMajAll = document.getElementById('btn-s-maj-all');
+    const btnMajNone = document.getElementById('btn-s-maj-none');
+    const btnMajClose = document.getElementById('btn-s-maj-close');
     const statusEl = document.getElementById('s-status');
     const sortEl = document.getElementById('s-sort');
 
-    if (searchEl) {
-      searchEl.addEventListener('input', (e) => {
-        sState.search = e.target.value;
+    if (majorToggleBtn) {
+      majorToggleBtn.addEventListener('click', () => {
+        sState.majorPickerOpen = !sState.majorPickerOpen;
+        renderSainganPanel(computeMetrics());
+      });
+    }
+    if (btnMajClose) {
+      btnMajClose.addEventListener('click', () => {
+        sState.majorPickerOpen = false;
+        renderSainganPanel(computeMetrics());
+      });
+    }
+    if (btnMajAll) {
+      btnMajAll.addEventListener('click', () => {
+        sState.excludedMajors = new Set();
+        sState.page = 1;
+        populateSainganMajors(false);
+        renderSainganPanel(computeMetrics());
+      });
+    }
+    if (btnMajNone) {
+      btnMajNone.addEventListener('click', () => {
+        sState.excludedMajors = new Set(sState.availableMajors.map((x) => x.m.toUpperCase()));
+        sState.page = 1;
+        populateSainganMajors(false);
+        renderSainganPanel(computeMetrics());
+      });
+    }
+    if (majorChecklist) {
+      majorChecklist.addEventListener('change', (e) => {
+        const cb = e.target.closest('input[data-maj-check]');
+        if (!cb) return;
+        const key = cb.dataset.majCheck.toUpperCase();
+        if (cb.checked) sState.excludedMajors.delete(key);
+        else sState.excludedMajors.add(key);
+        const lbl = cb.closest('.saingan-maj-opt');
+        if (lbl) {
+          lbl.classList.toggle('checked', cb.checked);
+          lbl.classList.toggle('excluded', !cb.checked);
+        }
         sState.page = 1;
         renderSainganPanel(computeMetrics());
       });
     }
-    if (majorEl) {
-      majorEl.addEventListener('change', (e) => {
-        sState.major = e.target.value;
+
+    if (searchEl) {
+      searchEl.addEventListener('input', (e) => {
+        sState.search = e.target.value;
         sState.page = 1;
         renderSainganPanel(computeMetrics());
       });
@@ -1075,10 +1220,13 @@
         if (!e.target.classList.contains('s-pick-major')) return;
         const maj = e.target.dataset.maj;
         if (!maj) return;
+        const keepKey = maj.toUpperCase();
         sState.showRekap = false;
-        sState.major = maj;
+        sState.excludedMajors = new Set(
+          sState.availableMajors.map((x) => x.m.toUpperCase()).filter((k) => k !== keepKey)
+        );
         sState.page = 1;
-        if (majorEl) majorEl.value = maj;
+        populateSainganMajors(false);
         renderSainganPanel(computeMetrics());
       });
     }
@@ -1091,7 +1239,7 @@
         if (!isTarget && !isRank) return;
         const tr = e.target.closest('tr[data-s-np]');
         if (!tr) return;
-        const pool = sState.modeInteg ? (BENCH_DATA.integrasi || []) : ACEH_SKD_ROWS;
+        const pool = sState.modeInteg ? ACEH_INTEG_ROWS : ACEH_SKD_ROWS;
         const rec = pool.find((x) => x.np === tr.dataset.sNp);
         if (!rec) return;
 
