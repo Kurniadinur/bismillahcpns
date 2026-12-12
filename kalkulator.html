@@ -47,7 +47,7 @@
       <div class="skb-mode-tabs calc-page-tabs" role="tablist" aria-label="Bagian Kalkulator Skor">
         <button type="button" class="skb-tab-btn active" id="btn-calc-tab-hitung" data-calc-tab="hitung" role="tab" aria-selected="true">1. Hitung Skor</button>
         <button type="button" class="skb-tab-btn" id="btn-calc-tab-target" data-calc-tab="target" role="tab" aria-selected="false">2. Target &amp; Peringkat</button>
-        <button type="button" class="skb-tab-btn" id="btn-calc-tab-data" data-calc-tab="data" role="tab" aria-selected="false">3. Data Saingan 2024</button>
+        <button type="button" class="skb-tab-btn" id="btn-calc-tab-data" data-calc-tab="data" role="tab" aria-selected="false">3. Saingan Aceh 2024</button>
       </div>
 
       <div id="calc-import-notice" class="calc-notice hidden" role="status"></div>
@@ -349,269 +349,95 @@
 
       <!-- ==================== TAB 3: DATA SAINGAN 2024 ==================== -->
       <section id="calc-tab-data" class="calc-tab-panel hidden">
-        <div class="calc-subtab-bar" role="group" aria-label="Pilih tampilan pembanding 2024">
-          <button type="button" class="chip active" data-bench-view="skd38">Ranking Jurusan &amp; Potensi Pakai SKD 2024</button>
-          <button type="button" class="chip" data-bench-view="aceh">Integrasi SKD+SKB Aceh (2024)</button>
-        </div>
-
-        <!-- VIEW A: DATA INTEGRASI ACEH & SUMATERA I -->
-        <section id="bench-view-aceh" class="panel-box calc-bench-panel hidden" aria-labelledby="heading-bench-2024">
-          <div class="panel-title-bar panel-title-bar-light">
-            <span class="step-heading" id="heading-bench-2024">Integrasi SKD+SKB Aceh &amp; Sumatera I (2024)</span>
-            <span id="bench-live-badge" class="badge badge-blue">Memuat data...</span>
-          </div>
-          <div class="panel-body">
-            <p class="calc-desc-sm">Kelompokkan berdasarkan kualifikasi jurusan formasi (tidak tergantung jabatan lamaran 2024).</p>
-
-            <div class="calc-bench-summary" id="bench-summary-cards">
-              <div class="calc-bench-stat">
-                <span class="calc-bench-label">vs Gagal 2024</span>
-                <strong id="bench-beat-failed">-</strong>
-                <small id="bench-beat-failed-sub">Integrasi</small>
-              </div>
-              <div class="calc-bench-stat">
-                <span class="calc-bench-label">vs Lulus 2024</span>
-                <strong id="bench-beat-passed">-</strong>
-                <small id="bench-beat-passed-sub">Integrasi</small>
-              </div>
-              <div class="calc-bench-stat">
-                <span class="calc-bench-label">Median Gagal</span>
-                <strong id="bench-med-failed">-</strong>
-                <small id="bench-med-failed-diff">-</small>
-              </div>
-              <div class="calc-bench-stat">
-                <span class="calc-bench-label">Median Lulus</span>
-                <strong id="bench-med-passed">-</strong>
-                <small id="bench-med-passed-diff">-</small>
-              </div>
-            </div>
-
-            <div class="calc-bench-controls">
-              <div class="calc-bench-tabs" role="group" aria-label="Pilih sumber data CPNS 2024">
-                <button type="button" class="seg-btn active" id="btn-ds-integrasi" data-bench-dataset="integrasi">Integrasi SKD+SKB (255)</button>
-                <button type="button" class="seg-btn" id="btn-ds-pidie" data-bench-dataset="skdPidie">SKD Pidie (175)</button>
-              </div>
-              <div class="calc-bench-quick" role="group" aria-label="Kelompok jurusan formasi">
-                <button type="button" id="btn-bench-sdma" class="btn btn-outline btn-sm-action active" data-bench-group="sdma">Analis SDMA (16 Jurusan)</button>
-                <button type="button" id="btn-bench-prakom" class="btn btn-outline btn-sm-action" data-bench-group="prakom">Pranata Komputer (38 Jurusan)</button>
-                <button type="button" id="btn-bench-reset" class="btn btn-ghost btn-sm-action">Reset</button>
-              </div>
-            </div>
-            <div id="bench-rank-strip" class="calc-rank-strip hidden"></div>
-
-            <div class="calc-bench-filters">
-              <div>
-                <label class="field-label" for="bench-filter-status">Status</label>
-                <select id="bench-filter-status" class="select-input">
-                  <option value="failed" selected>Tidak Lolos (P / TL / TMS / TH)</option>
-                  <option value="passed">Lolos (P/L)</option>
-                  <option value="all">Semua Status</option>
-                </select>
-              </div>
-              <div>
-                <label class="field-label" for="bench-filter-instansi">Instansi</label>
-                <select id="bench-filter-instansi" class="select-input">
-                  <option value="ALL">Semua Instansi</option>
-                </select>
-              </div>
-              <div>
-                <label class="field-label" for="bench-filter-major">Jurusan</label>
-                <select id="bench-filter-major" class="select-input">
-                  <option value="ALL">Semua Jurusan</option>
-                </select>
-              </div>
-              <div>
-                <label class="field-label" for="bench-filter-search">Cari</label>
-                <input type="text" id="bench-filter-search" class="text-input" placeholder="Nama, jabatan, lokasi..." />
-              </div>
-            </div>
-
-            <div class="calc-bench-meta-row">
-              <span id="bench-count-label" class="calc-hint">Menampilkan 0 peserta</span>
-              <div class="calc-bench-sort">
-                <label class="calc-hint" for="bench-sort-by">Urutkan:</label>
-                <select id="bench-sort-by" class="select-input calc-bench-sort-select">
-                  <option value="akhir_desc">Akhir / SKD Tertinggi</option>
-                  <option value="skd_desc">SKD Tertinggi</option>
-                  <option value="skb_desc">SKB Tertinggi</option>
-                  <option value="akhir_asc">Akhir Terendah</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="table-wrap calc-bench-table-wrap">
-              <table class="data-table calc-bench-table">
-                <thead>
-                  <tr>
-                    <th>No</th>
-                    <th>Status</th>
-                    <th>Peserta &amp; Jurusan</th>
-                    <th>Instansi &amp; Jabatan</th>
-                    <th>TWK</th>
-                    <th>TIU</th>
-                    <th>TKP</th>
-                    <th>SKD</th>
-                    <th class="bench-col-skb">SKB</th>
-                    <th class="bench-col-akhir">Akhir</th>
-                    <th>vs Kamu</th>
-                    <th>Aksi</th>
-                  </tr>
-                </thead>
-                <tbody id="bench-table-body"></tbody>
-              </table>
-            </div>
-            <p class="calc-note-tie">Klik <strong>Target</strong> atau <strong>+ Rank</strong> untuk langsung membandingkan di Tab 2.</p>
-          </div>
-        </section>
-
-        <!-- VIEW B: RANKING JURUSAN & POTENSI PAKAI SKD 2024 -->
-        <section id="bench-view-skd38" class="panel-box calc-bench-panel" aria-labelledby="heading-skd38-2024">
-          <div class="panel-title-bar panel-title-bar-light">
-            <span class="step-heading" id="heading-skd38-2024">Ranking Saingan Berdasarkan Jurusan Formasi (Nilai SKD 2024)</span>
-            <span id="skd38-live-badge" class="badge badge-blue">Memuat data...</span>
-          </div>
-          <div class="panel-body">
-            <p class="calc-desc-sm">Mengurutkan seluruh kandidat lintas jabatan 2024 berdasarkan <strong>jurusan yang berhak melamar formasi tahun ini</strong> (termasuk potensi pemakai nilai SKD 2024).</p>
-
-            <div class="calc-bench-summary" id="skd38-summary-cards">
-              <div class="calc-bench-stat">
-                <span class="calc-bench-label">Potensi Pakai SKD 2024</span>
-                <strong id="skd38-beat-skd">-</strong>
-                <small id="skd38-beat-skd-sub">Lulus PG &amp; belum P/L</small>
-              </div>
-              <div class="calc-bench-stat">
-                <span class="calc-bench-label">Semua Kandidat Jurusan</span>
-                <strong id="skd38-beat-skb">-</strong>
-                <small id="skd38-beat-skb-sub">Lintas jabatan 2024</small>
-              </div>
-              <div class="calc-bench-stat">
-                <span class="calc-bench-label">Subset Aceh &amp; Sum I</span>
-                <strong id="skd38-beat-aceh">-</strong>
-                <small id="skd38-beat-aceh-sub">Potensi SKD / Semua</small>
-              </div>
-              <div class="calc-bench-stat">
-                <span class="calc-bench-label">Median SKD (Potensi / Semua)</span>
-                <strong id="skd38-med-nat">-</strong>
-                <small id="skd38-med-nat-diff">-</small>
-              </div>
-            </div>
-
-            <div class="calc-bench-controls">
+        <div class="panel-box saingan-shell">
+          <div class="panel-body saingan-body">
+            <!-- Baris 1: Pilih Formasi & Mode Tampilan -->
+            <div class="saingan-topbar">
               <div class="calc-bench-tabs" role="group" aria-label="Pilih kelompok jurusan formasi">
-                <button type="button" class="seg-btn active" id="btn-skd38-grp-prakom" data-skd38-group="prakom">Pranata Komputer (38 Jurusan)</button>
-                <button type="button" class="seg-btn" id="btn-skd38-grp-sdma" data-skd38-group="sdma">Analis SDMA (16 Jurusan)</button>
-                <button type="button" class="seg-btn" id="btn-skd38-grp-all" data-skd38-group="all">Gabungan Semua</button>
+                <button type="button" class="seg-btn active" id="btn-s-prakom" data-s-group="prakom">Pranata Komputer (38 Jurusan)</button>
+                <button type="button" class="seg-btn" id="btn-s-sdma" data-s-group="sdma">Analis SDMA (16 Jurusan)</button>
               </div>
-              <div class="calc-bench-quick">
-                <button type="button" id="btn-skd38-aceh" class="btn btn-outline btn-sm-action">Aceh &amp; Sum I</button>
-                <button type="button" id="btn-skd38-above" class="btn btn-outline btn-sm-action">Skor ≥ Kamu</button>
-                <button type="button" id="btn-skd38-reset" class="btn btn-ghost btn-sm-action">Reset</button>
-              </div>
-            </div>
-
-            <div class="calc-bench-controls calc-bench-controls-sub">
-              <div class="calc-bench-tabs" role="group" aria-label="Filter tahap/status SKD 2024">
-                <button type="button" class="seg-btn active" id="btn-skd38-elig" data-skd38-tab="elig">Potensi Pakai SKD 2024</button>
-                <button type="button" class="seg-btn" id="btn-skd38-all" data-skd38-tab="all">Semua</button>
-                <button type="button" class="seg-btn" id="btn-skd38-skd" data-skd38-tab="S">SKD Murni</button>
-                <button type="button" class="seg-btn" id="btn-skd38-skb" data-skd38-tab="I">Finalis SKB</button>
-                <button type="button" class="seg-btn" id="btn-skd38-majors" data-skd38-tab="majors">Rekap Jurusan</button>
-              </div>
-              <details class="prakom-majors-pop">
-                <summary id="skd38-majors-pop-label">Daftar Jurusan Syarat Formasi</summary>
-                <div id="prakom-38-list" class="prakom-majors-chips"></div>
-              </details>
-            </div>
-            <div id="skd38-rank-strip" class="calc-rank-strip hidden"></div>
-
-            <div class="calc-bench-filters" id="skd38-filter-bar">
-              <div>
-                <label class="field-label" for="skd38-filter-status">Status</label>
-                <select id="skd38-filter-status" class="select-input">
-                  <option value="ALL">Semua Status</option>
-                  <option value="PASS">Lolos (P/L)</option>
-                  <option value="FAIL">Tidak Lolos (P / TL / TMS / TH)</option>
-                </select>
-              </div>
-              <div>
-                <label class="field-label" for="skd38-filter-major">Jurusan</label>
-                <select id="skd38-filter-major" class="select-input">
-                  <option value="ALL">Semua Jurusan</option>
-                </select>
-              </div>
-              <div>
-                <label class="field-label" for="skd38-filter-instansi">Instansi</label>
-                <select id="skd38-filter-instansi" class="select-input">
-                  <option value="ALL">Semua Instansi</option>
-                </select>
-              </div>
-              <div>
-                <label class="field-label" for="skd38-filter-search">Cari</label>
-                <input type="text" id="skd38-filter-search" class="text-input" placeholder="Nama, jabatan, lokasi..." />
+              <div class="saingan-toggles">
+                <button type="button" id="btn-s-elig" class="chip active">Potensi SKD 2024</button>
+                <button type="button" id="btn-s-integ" class="chip">Integrasi SKD+SKB</button>
+                <button type="button" id="btn-s-rekap" class="chip">Rekap Jurusan</button>
               </div>
             </div>
 
-            <div class="calc-bench-meta-row" id="skd38-meta-bar">
-              <span id="skd38-count-label" class="calc-hint">Menampilkan 0 peserta</span>
-              <div class="calc-bench-sort">
-                <label class="calc-hint" for="skd38-sort-by">Urutkan:</label>
-                <select id="skd38-sort-by" class="select-input calc-bench-sort-select">
-                  <option value="skd_desc">SKD Tertinggi</option>
-                  <option value="skd_asc">SKD Terendah</option>
-                  <option value="tiu_desc">TIU Tertinggi</option>
-                  <option value="twk_desc">TWK Tertinggi</option>
-                  <option value="tkp_desc">TKP Tertinggi</option>
-                </select>
+            <!-- Baris 2: 1 Strip Ringkas Posisi Kamu -->
+            <div class="saingan-kpi-strip" id="saingan-kpi-strip">
+              <div class="saingan-kpi-item">
+                <span>Posisi Kamu</span>
+                <strong id="s-kpi-rank">-</strong>
+              </div>
+              <div class="saingan-kpi-item">
+                <span>Ungguli</span>
+                <strong id="s-kpi-pct">-</strong>
+              </div>
+              <div class="saingan-kpi-item">
+                <span id="s-kpi-med-label">Median SKD</span>
+                <strong id="s-kpi-med">-</strong>
+              </div>
+              <div class="saingan-kpi-item saingan-kpi-count">
+                <span id="s-kpi-context">Menampilkan</span>
+                <strong id="s-kpi-total">0</strong>
               </div>
             </div>
 
-            <div class="table-wrap calc-bench-table-wrap" id="skd38-list-wrap">
-              <table class="data-table calc-bench-table">
-                <thead>
-                  <tr>
-                    <th>No</th>
-                    <th>Tahap</th>
-                    <th>Peserta &amp; Jurusan</th>
-                    <th>Instansi &amp; Jabatan</th>
-                    <th>TWK</th>
-                    <th>TIU</th>
-                    <th>TKP</th>
-                    <th>SKD</th>
-                    <th>vs Kamu</th>
-                    <th>Aksi</th>
-                  </tr>
-                </thead>
-                <tbody id="skd38-table-body"></tbody>
+            <!-- Baris 3: Filter 1 Baris -->
+            <div class="saingan-filter-row" id="s-filter-row">
+              <input type="search" id="s-search" class="text-input" placeholder="Cari nama atau instansi..." aria-label="Cari peserta atau instansi" />
+              <select id="s-major" class="select-input" aria-label="Filter jurusan">
+                <option value="ALL">Semua Jurusan</option>
+              </select>
+              <select id="s-status" class="select-input" aria-label="Filter status">
+                <option value="ALL">Semua Status</option>
+                <option value="PASS">Lolos (P/L)</option>
+                <option value="FAIL">Tidak Lolos</option>
+              </select>
+              <select id="s-sort" class="select-input" aria-label="Urutkan">
+                <option value="desc">Tertinggi</option>
+                <option value="asc">Terendah</option>
+                <option value="tiu">TIU Tertinggi</option>
+                <option value="twk">TWK Tertinggi</option>
+                <option value="tkp">TKP Tertinggi</option>
+              </select>
+            </div>
+
+            <!-- Tabel Utama -->
+            <div class="table-wrap saingan-table-wrap" id="s-list-wrap">
+              <table class="data-table saingan-table">
+                <thead id="s-table-head"></thead>
+                <tbody id="s-table-body"></tbody>
               </table>
             </div>
 
-            <div class="calc-bench-pagination" id="skd38-pagination">
-              <button type="button" id="skd38-prev-page" class="btn btn-outline btn-sm-action">&larr; Sebelumnya</button>
-              <span id="skd38-page-info" class="calc-hint">Halaman 1 / 1</span>
-              <button type="button" id="skd38-next-page" class="btn btn-outline btn-sm-action">Berikutnya &rarr;</button>
+            <!-- Pagination Ringkas -->
+            <div class="calc-bench-pagination hidden" id="s-pagination">
+              <button type="button" id="s-prev" class="btn btn-outline btn-sm-action">&larr; Sebelumnya</button>
+              <span id="s-page-info" class="calc-hint">Hal 1 / 1</span>
+              <button type="button" id="s-next" class="btn btn-outline btn-sm-action">Berikutnya &rarr;</button>
             </div>
 
-            <div class="table-wrap calc-bench-table-wrap hidden" id="skd38-majors-wrap">
-              <table class="data-table calc-bench-table">
+            <!-- Tabel Rekap Jurusan -->
+            <div class="table-wrap saingan-table-wrap hidden" id="s-rekap-wrap">
+              <table class="data-table saingan-table">
                 <thead>
                   <tr>
-                    <th>No</th>
-                    <th id="skd38-majors-col-head">Jurusan Syarat Formasi</th>
+                    <th>#</th>
+                    <th>Jurusan</th>
                     <th>Total</th>
-                    <th>Potensi SKD 2024</th>
-                    <th>Finalis SKB</th>
-                    <th>Median SKD</th>
-                    <th>P75</th>
-                    <th>Max</th>
-                    <th>&gt; 401</th>
-                    <th>Filter</th>
+                    <th>Potensi SKD</th>
+                    <th>Median</th>
+                    <th>Maks</th>
+                    <th></th>
                   </tr>
                 </thead>
-                <tbody id="skd38-majors-body"></tbody>
+                <tbody id="s-rekap-body"></tbody>
               </table>
             </div>
           </div>
-        </section>
+        </div>
       </section>
 
       <!-- Kamus Singkatan dilipat rapi di bawah -->

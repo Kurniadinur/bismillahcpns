@@ -3152,7 +3152,96 @@ table.data-table tbody tr:nth-child(even) {
   border-top: 1px solid var(--border);
 }
 
+/* Clean Minimalist Data Saingan (Tab 3) */
+.saingan-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.saingan-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.saingan-toggles {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.saingan-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  padding: 12px 14px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.saingan-kpi-item span {
+  display: block;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.saingan-kpi-item strong {
+  font-size: 16px;
+  color: var(--navy);
+}
+
+.saingan-filter-row {
+  display: grid;
+  grid-template-columns: 1.5fr 1.3fr 0.9fr 0.9fr;
+  gap: 8px;
+}
+
+.saingan-table-wrap {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow-x: auto;
+}
+
+.saingan-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.saingan-table th {
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  padding: 9px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.saingan-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.saingan-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
 @media (max-width: 980px) {
+  .saingan-kpi-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .saingan-filter-row {
+    grid-template-columns: 1fr;
+  }
   .config-two-col,
   .paket-grid,
   .mode-subgrid,
