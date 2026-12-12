@@ -579,22 +579,25 @@
     return String(r.j || '').toUpperCase().includes('SUMBER DAYA MANUSIA APARATUR');
   }
 
-  function isPrakom38Row(r) {
-    return (
-      String(r.j || '').toUpperCase().includes('PRANATA KOMPUTER') &&
-      PRAKOM_38_SET.has(String(r.m || '').toUpperCase().trim())
-    );
+  function isInPrakom38Majors(r) {
+    return PRAKOM_38_SET.has(String(r.m || '').toUpperCase().trim());
+  }
+
+  function isPrakomJobRow(r) {
+    return String(r.j || '').toUpperCase().includes('PRANATA KOMPUTER');
   }
 
   function matchRankGroup(r, group) {
     if (group === 'sdma') return isSdmaRow(r);
-    if (group === 'prakom') return isPrakom38Row(r);
+    if (group === 'prakom38') return isInPrakom38Majors(r);
+    if (group === 'prakom') return isPrakomJobRow(r);
     return true;
   }
 
   function getGroupLabel(group) {
     if (group === 'sdma') return 'Analis SDMA';
-    if (group === 'prakom') return 'Pranata Komputer (38 Jurusan)';
+    if (group === 'prakom38') return 'Pranata Komputer (38 Jurusan)';
+    if (group === 'prakom') return 'Jabatan Pranata Komputer 2024';
     return 'Semua Formasi';
   }
 
@@ -703,7 +706,8 @@
 
     const allIntegRows = BENCH_DATA.integrasi || [];
     const sdmaIntegCount = allIntegRows.filter(isSdmaRow).length;
-    const prakomIntegCount = allIntegRows.filter(isPrakom38Row).length;
+    const prakom38IntegCount = allIntegRows.filter(isInPrakom38Majors).length;
+    const prakomJobIntegCount = allIntegRows.filter(isPrakomJobRow).length;
 
     const integRows = allIntegRows.filter((r) => matchRankGroup(r, benchState.group));
     const failedInteg = integRows.filter((r) => !r.lulus && r.akhir != null);
@@ -778,12 +782,14 @@
     const dsPidBtn = document.getElementById('btn-ds-pidie');
     const allGrpBtn = document.getElementById('btn-bench-all');
     const sdmaBtnCnt = document.getElementById('btn-bench-sdma');
+    const prakom38BtnCnt = document.getElementById('btn-bench-prakom38');
     const prakomBtnCnt = document.getElementById('btn-bench-prakom');
     if (dsIntBtn) dsIntBtn.textContent = `Integrasi SKD+SKB (${allIntegRows.length})`;
     if (dsPidBtn) dsPidBtn.textContent = `SKD Pidie (${(BENCH_DATA.skdPidie || []).length})`;
     if (allGrpBtn) allGrpBtn.textContent = `Semua (${allIntegRows.length})`;
     if (sdmaBtnCnt) sdmaBtnCnt.textContent = `Analis SDMA (${sdmaIntegCount})`;
-    if (prakomBtnCnt) prakomBtnCnt.textContent = `Pranata Komputer (${prakomIntegCount})`;
+    if (prakom38BtnCnt) prakom38BtnCnt.textContent = `Prakom • 38 Jurusan (${prakom38IntegCount})`;
+    if (prakomBtnCnt) prakomBtnCnt.textContent = `Jabatan Prakom 2024 (${prakomJobIntegCount})`;
 
     if (medFailedDiffEl) {
       if (medFailAkhir != null) {
@@ -1055,9 +1061,9 @@
   function renderPrakom38Chips() {
     const box = document.getElementById('prakom-38-list');
     if (!box) return;
-    const prakomRows = (SKD38_DATA.rows || []).filter(isPrakom38Row);
+    const allRows = (SKD38_DATA.rows || []).filter(isInPrakom38Majors);
     const counts = new Map();
-    prakomRows.forEach((r) => {
+    allRows.forEach((r) => {
       const k = String(r.m || '').toUpperCase().trim();
       counts.set(k, (counts.get(k) || 0) + 1);
     });
@@ -1099,9 +1105,9 @@
     const grpAllBtn = document.getElementById('btn-skd38-grp-all');
     const grpSdmaBtn = document.getElementById('btn-skd38-grp-sdma');
     const grpPrakomBtn = document.getElementById('btn-skd38-grp-prakom');
-    if (grpAllBtn) grpAllBtn.textContent = `Semua (${allRows.length.toLocaleString('id-ID')})`;
+    if (grpAllBtn) grpAllBtn.textContent = `Prakom • 38 Jurusan (${allRows.length.toLocaleString('id-ID')})`;
     if (grpSdmaBtn) grpSdmaBtn.textContent = `Analis SDMA (${allRows.filter(isSdmaRow).length.toLocaleString('id-ID')})`;
-    if (grpPrakomBtn) grpPrakomBtn.textContent = `Pranata Komputer (${allRows.filter(isPrakom38Row).length.toLocaleString('id-ID')})`;
+    if (grpPrakomBtn) grpPrakomBtn.textContent = `Jabatan Prakom 2024 (${allRows.filter(isPrakomJobRow).length.toLocaleString('id-ID')})`;
 
     const btnAll = document.getElementById('btn-skd38-all');
     const btnSkd = document.getElementById('btn-skd38-skd');
@@ -1151,13 +1157,9 @@
 
     const rankStrip = document.getElementById('skd38-rank-strip');
     if (rankStrip) {
-      if (skd38State.group !== 'all') {
-        rankStrip.classList.remove('hidden');
-        rankStrip.innerHTML = `<span>Ranking SKD Kamu di <strong>${escHtml(getGroupLabel(skd38State.group))}</strong>: <strong>#${rankSkd.rank}/${rankSkd.total}</strong> pelamar SKD Murni • <strong>#${rankSkb.rank}/${rankSkb.total}</strong> finalis SKB (Gabungan <strong>#${rankAll.rank}/${rankAll.total}</strong>).</span>`;
-      } else {
-        rankStrip.classList.add('hidden');
-        rankStrip.innerHTML = '';
-      }
+      const label = skd38State.group === 'all' ? 'Pranata Komputer (38 Jurusan)' : getGroupLabel(skd38State.group);
+      rankStrip.classList.remove('hidden');
+      rankStrip.innerHTML = `<span>Ranking SKD Kamu di <strong>${escHtml(label)}</strong>: <strong>#${rankSkd.rank}/${rankSkd.total}</strong> pelamar SKD Murni • <strong>#${rankSkb.rank}/${rankSkb.total}</strong> finalis SKB (Gabungan <strong>#${rankAll.rank}/${rankAll.total}</strong>).</span>`;
     }
 
     const elBeatSkd = document.getElementById('skd38-beat-skd');
@@ -1369,7 +1371,7 @@
         const chip = e.target.closest('[data-prakom-maj]');
         if (!chip) return;
         const maj = chip.dataset.prakomMaj;
-        skd38State.group = 'prakom';
+        skd38State.group = 'all';
         skd38State.tab = 'all';
         skd38State.page = 1;
         populateSkd38Filters();
