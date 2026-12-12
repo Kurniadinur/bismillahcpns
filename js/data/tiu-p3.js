@@ -8,28 +8,59 @@ window.SKDApp.DATA_TIU_P3 = [
     "soal": "Hasil evaluasi lima perpustakaan daerah menunjukkan bahwa tiga perpustakaan yang memperpanjang jam buka hingga pukul 20.00 dan menyediakan ruang diskusi kelompok mengalami kenaikan kunjungan pelajar sebesar 45%–52%. Sementara itu, dua perpustakaan yang tutup pukul 15.00 tetap stagnan. Kesimpulan induktif yang paling kuat adalah...",
     "opsi": [
       "Jam buka hingga malam dan ruang diskusi berasosiasi dengan kenaikan kunjungan pelajar di perpustakaan sampel.",
-      "Seluruh pelajar di Indonesia dipastikan tidak mampu belajar secara efektif pada jam operasional siang hari.",
-      "Kedua perpustakaan yang tutup pukul 15.00 dipastikan tidak memiliki koleksi buku pelajaran yang memadai.",
-      "Penambahan koleksi buku terbaru tidak pernah memengaruhi tingkat kunjungan maupun minat baca para pelajar.",
-      "Setiap gedung layanan publik pemerintah wajib dibuka 24 jam penuh agar kunjungan masyarakat meningkat drastis."
+      "Perpanjangan jam operasional lebih bermanfaat bagi pelajar sekolah dasar dibandingkan mahasiswa dan pekerja.",
+      "Kedua perpustakaan yang tutup pukul 15.00 mengalami stagnasi terutama karena lokasinya jauh dari pusat kota.",
+      "Penyediaan ruang diskusi kelompok tanpa perpanjangan jam buka sudah memadai menaikkan kunjungan di atas 45%.",
+      "Penambahan koleksi buku cetak tidak lagi berkontribusi terhadap minat kunjungan perpustakaan daerah."
     ],
     "kunci": 0,
-    "pembahasan": "Generalisasi induktif yang sah merangkum pola hubungan pada kelompok yang diamati secara terukur tanpa klaim absolut di luar sampel (A)."
+    "pembahasan": "Berdasarkan perbandingan lima perpustakaan sampel, kombinasi jam buka sampai pukul 20.00 dan ruang diskusi berasosiasi kuat dengan kenaikan kunjungan 45%–52% (A). Opsi B–E menambahkan asumsi di luar data."
   },
   {
     "id": "P3-TIU-02",
     "kategori": "TIU",
     "subtopik": "Verbal: Penalaran Induktif",
-    "soal": "Dalam pemantauan empat tahun terakhir pada dinas kependudukan:\n• Tahun 2022: layanan loket manual penuh → 380 keluhan keterlambatan.\n• Tahun 2023: 30% layanan digital → 260 keluhan keterlambatan.\n• Tahun 2024: 60% layanan digital → 140 keluhan keterlambatan.\n• Tahun 2025: 90% layanan digital → 20 keluhan keterlambatan.\n\nSimpulan induktif yang paling tepat berdasarkan pola data tersebut adalah...",
+    "soal": "Data pemantauan empat tahun pada sebuah dinas kependudukan disajikan pada tabel berikut.\n\nSimpulan induktif yang paling tepat berdasarkan pola data tersebut adalah...",
     "opsi": [
-      "Semakin besar porsi layanan digital yang diterapkan, semakin banyak warga enggan mengurus dokumen.",
+      "Pada tahun 2025, tingkat kepuasan masyarakat atas seluruh jenis layanan daerah mencapai 98%.",
       "Peningkatan porsi layanan digital secara konsisten diiringi penurunan jumlah keluhan keterlambatan.",
-      "Pada tahun 2022 tidak ada warga yang dilayani karena seluruh loket kependudukan masih manual.",
-      "Penurunan jumlah keluhan keterlambatan sepenuhnya terjadi karena kantor dinas berpindah lokasi.",
-      "Setiap penambahan 30% porsi layanan digital selalu menimbulkan 120 keluhan keterlambatan baru."
+      "Keluhan masyarakat pada tahun 2022–2025 hanya berkaitan dengan kualitas jaringan internet loket.",
+      "Jika layanan digital mencapai 100%, dinas kependudukan tidak lagi membutuhkan petugas verifikasi.",
+      "Peningkatan 30% layanan digital diiringi kenaikan jumlah permohonan dokumen baru sebesar 120 berkas."
     ],
     "kunci": 1,
-    "pembahasan": "Setiap kenaikan +30% porsi digital konsisten diikuti penurunan 120 keluhan keterlambatan (380 → 260 → 140 → 20), mendukung simpulan induktif A."
+    "pembahasan": "Setiap kenaikan 30% porsi layanan digital (0% → 30% → 60% → 90%) secara konsisten diikuti penurunan 120 keluhan keterlambatan (380 → 260 → 140 → 20) (B).",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Digitalisasi Layanan & Keluhan Keterlambatan",
+      "headers": [
+        "Tahun",
+        "Porsi Layanan Digital",
+        "Keluhan Keterlambatan"
+      ],
+      "rows": [
+        [
+          "2022",
+          "0% (manual penuh)",
+          "380 keluhan"
+        ],
+        [
+          "2023",
+          "30%",
+          "260 keluhan"
+        ],
+        [
+          "2024",
+          "60%",
+          "140 keluhan"
+        ],
+        [
+          "2025",
+          "90%",
+          "20 keluhan"
+        ]
+      ]
+    }
   },
   {
     "id": "P3-TIU-03",
@@ -37,14 +68,14 @@ window.SKDApp.DATA_TIU_P3 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Dari 10 proyek perbaikan jalan desa yang selesai lebih cepat dari target kontrak, sembilan di antaranya melakukan survei kondisi tanah sebelum lelang dan menjadwalkan pengiriman aspal dari dua pemasok cadangan. Bulan depan, Proyek Jalan Desa Makmur memulai survei kondisi tanah sebelum lelang dan menyiapkan dua pemasok cadangan. Prediksi induktif yang paling masuk akal adalah...",
     "opsi": [
-      "Proyek Jalan Desa Makmur dipastikan langsung selesai dalam satu hari kerja sejak tanda tangan kontrak.",
-      "Tidak ada satu pun proyek perbaikan jalan desa lain yang sanggup selesai sesuai jadwal target kontrak.",
+      "Proyek Jalan Desa Makmur akan selesai dengan penghematan anggaran minimal 30% dari pagu kontrak.",
+      "Ketersediaan dua pemasok aspal cadangan merupakan satu-satunya faktor penentu kecepatan proyek jalan.",
       "Proyek Jalan Desa Makmur berpeluang besar selesai tepat waktu atau lebih cepat dari target kontrak.",
-      "Penyediaan dua pemasok aspal cadangan secara otomatis menggandakan biaya pembangunan jalan desa.",
-      "Survei kondisi tanah sebelum lelang hanya diperlukan pada pembangunan jembatan, bukan jalan desa."
+      "Proyek jalan desa yang hanya memakai satu pemasok aspal cenderung gagal mencapai standar mutu aspal.",
+      "Survei kondisi tanah sebelum lelang hanya efektif apabila dikerjakan pada proyek jalan sepanjang lebih dari 5 km."
     ],
     "kunci": 2,
-    "pembahasan": "Kesamaan dua faktor pendukung keberhasilan pada mayoritas proyek terdahulu menghasilkan prediksi probabilistik yang beralasan pada opsi C."
+    "pembahasan": "Karena 9 dari 10 proyek yang selesai lebih cepat memiliki dua faktor yang kini diterapkan Proyek Jalan Desa Makmur, prediksi induktif paling proporsional adalah peluang tinggi selesai tepat waktu atau lebih cepat (C)."
   },
   {
     "id": "P3-TIU-04",
@@ -52,29 +83,60 @@ window.SKDApp.DATA_TIU_P3 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Pengamatan terhadap enam sekolah negeri memperlihatkan bahwa sekolah yang rutin mengadakan simulasi literasi numerasi mingguan rata-rata meraih skor asesmen di atas 82, sedangkan sekolah tanpa latihan rutin berada di rentang 64–69. Generalisasi induktif yang paling tepat adalah...",
     "opsi": [
-      "Seluruh sekolah negeri di provinsi tersebut pasti meraih skor asesmen di atas 90.",
-      "Siswa pada sekolah tanpa simulasi rutin dilarang mengikuti ujian asesmen nasional.",
-      "Capaian skor asesmen siswa sepenuhnya ditentukan oleh luas bangunan gedung sekolah.",
-      "Latihan simulasi rutin berpotensi besar meningkatkan capaian literasi numerasi siswa.",
-      "Pelaksanaan latihan mingguan tidak memberikan perbedaan berarti terhadap skor siswa."
+      "Sekolah yang mengadakan simulasi mingguan cenderung memiliki jumlah guru lebih banyak daripada sekolah pembanding.",
+      "Simulasi literasi numerasi mingguan hanya efektif diterapkan pada siswa kelas akhir menjelang kelulusan.",
+      "Perbedaan skor asesmen 64–69 dengan di atas 82 terutama dipengaruhi oleh jam belajar tambahan di rumah.",
+      "Latihan simulasi rutin berasosiasi positif dengan capaian literasi numerasi yang lebih tinggi pada sekolah sampel.",
+      "Penambahan frekuensi simulasi menjadi dua kali sehari akan menaikkan skor rata-rata menjadi 95."
     ],
     "kunci": 3,
-    "pembahasan": "Perbedaan skor konsisten antara kedua kelompok mendukung generalisasi induktif probabilistik pada opsi D."
+    "pembahasan": "Data enam sekolah memperlihatkan perbedaan konsisten antara sekolah dengan simulasi rutin (>82) dan tanpa latihan rutin (64–69). Simpulan induktif yang paling tepat dan tidak melampaui data adalah D."
   },
   {
     "id": "P3-TIU-05",
     "kategori": "TIU",
     "subtopik": "Verbal: Penalaran Induktif",
-    "soal": "Catatan penggunaan energi listrik gedung kantor selama empat bulan setelah pemasangan sensor lampu otomatis:\n• Bulan 1: 4.800 kWh\n• Bulan 2: 4.500 kWh\n• Bulan 3: 4.200 kWh\n• Bulan 4: 3.900 kWh\n\nJika pola efisiensi berlangsung stabil tanpa perubahan jam kerja, perkiraan konsumsi listrik pada Bulan 5 adalah...",
+    "soal": "Pengelola gedung kantor memasang sensor lampu otomatis dan mencatat jam operasional gedung serta total konsumsi listrik selama empat bulan pada tabel berikut.\n\nKesimpulan induktif yang paling akurat berdasarkan data tersebut adalah...",
     "opsi": [
-      "3.300 kWh",
-      "3.500 kWh",
-      "4.000 kWh",
-      "3.800 kWh",
-      "3.600 kWh"
+      "Pemasangan sensor lampu gagal menghemat listrik pada Bulan 3 karena total konsumsi naik 200 kWh.",
+      "Total konsumsi listrik selalu turun setiap bulan tanpa dipengaruhi perubahan jam operasional gedung.",
+      "Jika pada Bulan 5 gedung beroperasi 200 jam, total konsumsi listrik pasti turun di bawah 4.000 kWh.",
+      "Efisiensi listrik per jam hanya terjadi saat gedung beroperasi tepat 160 jam per bulan.",
+      "Meskipun total konsumsi sempat naik saat jam kerja bertambah, konsumsi rata-rata per jam terus menurun konsisten."
     ],
     "kunci": 4,
-    "pembahasan": "Pola penurunan konsisten sebesar 300 kWh setiap bulan (4.800 → 4.500 → 4.200 → 3.900), sehingga proyeksi induktif Bulan 5 adalah 3.900 − 300 = 3.600 kWh (E)."
+    "pembahasan": "Hitung intensitas konsumsi per jam: Bulan 1 = 4.800/160 = 30 kWh/jam; Bulan 2 = 4.480/160 = 28 kWh/jam; Bulan 3 = 4.680/180 = 26 kWh/jam; Bulan 4 = 4.320/180 = 24 kWh/jam. Meski total kWh naik di Bulan 3 karena tambahan 20 jam operasional, konsumsi rata-rata per jam turun konsisten 2 kWh/jam tiap bulan (E).",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Evaluasi Konsumsi Listrik Gedung Kantor",
+      "headers": [
+        "Bulan",
+        "Jam Operasional",
+        "Total Konsumsi Listrik"
+      ],
+      "rows": [
+        [
+          "Bulan 1",
+          "160 jam",
+          "4.800 kWh"
+        ],
+        [
+          "Bulan 2",
+          "160 jam",
+          "4.480 kWh"
+        ],
+        [
+          "Bulan 3",
+          "180 jam",
+          "4.680 kWh"
+        ],
+        [
+          "Bulan 4",
+          "180 jam",
+          "4.320 kWh"
+        ]
+      ]
+    }
   },
   {
     "id": "P3-TIU-06",
@@ -185,16 +247,16 @@ window.SKDApp.DATA_TIU_P3 = [
     "id": "P3-TIU-13",
     "kategori": "TIU",
     "subtopik": "Numerik: Berhitung",
-    "soal": "Nilai dari (54² − 36²) ÷ 45 adalah...",
+    "soal": "Nilai dari √1,96 + √0,36 − (2/5) × 1,5 adalah...",
     "opsi": [
-      "18",
-      "24",
-      "36",
-      "32",
-      "45"
+      "1,0",
+      "1,2",
+      "1,4",
+      "1,6",
+      "1,8"
     ],
     "kunci": 2,
-    "pembahasan": "Gunakan selisih kuadrat a² − b² = (a − b)(a + b): (54 − 36)(54 + 36) = 18 × 90. Maka (18 × 90) ÷ 45 = 18 × 2 = 36 (C)."
+    "pembahasan": "√1,96 = 1,4 dan √0,36 = 0,6. Sementara (2/5) × 1,5 = 0,4 × 1,5 = 0,6. Maka 1,4 + 0,6 − 0,6 = 1,4 (C)."
   },
   {
     "id": "P3-TIU-14",
@@ -215,16 +277,16 @@ window.SKDApp.DATA_TIU_P3 = [
     "id": "P3-TIU-15",
     "kategori": "TIU",
     "subtopik": "Numerik: Deret Angka",
-    "soal": "1024, 1030, 1042, 1060, 1084, ...",
+    "soal": "0,5; 1,25; 2,5; 4,25; 6,5; ...",
     "opsi": [
-      "1104",
-      "1110",
-      "1124",
-      "1120",
-      "1114"
+      "8,25",
+      "8,5",
+      "8,75",
+      "9,0",
+      "9,25"
     ],
     "kunci": 4,
-    "pembahasan": "Selisih antar-suku merupakan kelipatan 6 berurutan: +6, +12, +18, +24, sehingga berikutnya +30 → 1084 + 30 = 1114 (E)."
+    "pembahasan": "Selisih antarsuku bertambah +0,5 secara konstan: +0,75 (0,5→1,25), +1,25 (1,25→2,5), +1,75 (2,5→4,25), +2,25 (4,25→6,5), sehingga suku berikutnya +2,75 → 6,5 + 2,75 = 9,25 (E)."
   },
   {
     "id": "P3-TIU-16",
@@ -232,14 +294,14 @@ window.SKDApp.DATA_TIU_P3 = [
     "subtopik": "Numerik: Deret Angka",
     "soal": "2, 3, 6, 10, 17, 28, ...",
     "opsi": [
-      "46",
       "44",
       "41",
       "49",
+      "46",
       "52"
     ],
-    "kunci": 0,
-    "pembahasan": "Pola Fibonacci modifikasi (jumlah dua suku sebelumnya ditambah 1): 2+3+1 = 6, 3+6+1 = 10, 6+10+1 = 17, 10+17+1 = 28, sehingga suku berikutnya 17+28+1 = 46 (A)."
+    "kunci": 3,
+    "pembahasan": "Pola Fibonacci ditambah 1 (U_n = U_{n-1} + U_{n-2} + 1): 2+3+1=6, 3+6+1=10, 6+10+1=17, 10+17+1=28, sehingga suku berikutnya 17 + 28 + 1 = 46 (D)."
   },
   {
     "id": "P3-TIU-17",
@@ -318,16 +380,32 @@ window.SKDApp.DATA_TIU_P3 = [
     "id": "P3-TIU-19",
     "kategori": "TIU",
     "subtopik": "Numerik: Perbandingan Kuantitatif",
-    "soal": "Dua toko menjual laptop seri yang sama dengan harga awal Rp200.000 (dalam satuan promo aksesori):\n• P adalah harga akhir di Toko A yang memberi diskon tunggal 30%.\n• Q adalah harga akhir di Toko B yang memberi diskon bertingkat 20% + 10%.\n\nHubungan antara P dan Q adalah...",
+    "soal": "Tiga toko menjual aksesori laptop yang sama dengan harga awal Rp200.000 menggunakan skema promo pada tabel berikut.\n\nJika X, Y, dan Z menyatakan harga akhir yang harus dibayar di masing-masing toko, hubungan yang tepat adalah...",
     "opsi": [
-      "P > Q",
-      "P = Q − 10.000",
-      "P = Q",
-      "P < Q",
-      "Hubungan P dan Q tidak dapat ditentukan"
+      "X < Y < Z",
+      "X = Y < Z",
+      "Y < X = Z",
+      "X = Z < Y",
+      "Z < X < Y"
     ],
     "kunci": 3,
-    "pembahasan": "P = 200.000 × 70% = Rp140.000. Sedangkan diskon bertingkat Q = 200.000 × 80% × 90% = 160.000 × 90% = Rp144.000. Maka P < Q (D)."
+    "pembahasan": "Toko A (X) = 70% × 200.000 = Rp140.000. Toko B (Y) = 90% × (80% × 200.000) = 90% × 160.000 = Rp144.000. Toko C (Z) = (75% × 200.000) − 10.000 = 150.000 − 10.000 = Rp140.000. Maka X = Z < Y (D).",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Skema Promo Tiga Toko (Harga Awal Rp200.000)",
+      "headers": [
+        "X (Toko A)",
+        "Y (Toko B)",
+        "Z (Toko C)"
+      ],
+      "rows": [
+        [
+          "Diskon tunggal 30%",
+          "Diskon bertingkat 20% + 10%",
+          "Diskon 25% lalu voucher Rp10.000"
+        ]
+      ]
+    }
   },
   {
     "id": "P3-TIU-20",
@@ -348,7 +426,7 @@ window.SKDApp.DATA_TIU_P3 = [
     "id": "P3-TIU-21",
     "kategori": "TIU",
     "subtopik": "Numerik: Perbandingan Kuantitatif",
-    "soal": "Sebuah pekerjaan dapat diselesaikan oleh 12 pekerja dalam waktu 20 hari.\n• P adalah total pekerja yang dibutuhkan agar proyek selesai dalam 15 hari.\n• Q adalah banyak TAMBAHAN pekerja (dari 12 pekerja awal) agar proyek selesai dalam 8 hari.\n\nHubungan antara P dan Q adalah...",
+    "soal": "Sebuah pekerjaan dapat diselesaikan oleh 12 pekerja dalam waktu 20 hari.\n\nBerdasarkan informasi tersebut, hubungan yang tepat antara P dan Q pada tabel berikut adalah...",
     "opsi": [
       "P < Q",
       "P > Q",
@@ -357,22 +435,35 @@ window.SKDApp.DATA_TIU_P3 = [
       "Hubungan tidak dapat ditentukan"
     ],
     "kunci": 0,
-    "pembahasan": "Total beban = 12 × 20 = 240 HOK. Untuk 15 hari: P = 240 ÷ 15 = 16 pekerja. Untuk 8 hari dibutuhkan 240 ÷ 8 = 30 pekerja, sehingga tambahan pekerja Q = 30 − 12 = 18 orang. Jadi P < Q (A)."
+    "pembahasan": "Total beban kerja = 12 × 20 = 240 HOK. P = 240 ÷ 15 = 16 pekerja. Untuk selesai 8 hari butuh 240 ÷ 8 = 30 pekerja, sehingga Q (tambahan pekerja) = 30 − 12 = 18 pekerja. Jadi P < Q (A).",
+    "visual": {
+      "kind": "data-table",
+      "headers": [
+        "P",
+        "Q"
+      ],
+      "rows": [
+        [
+          "Total pekerja agar proyek selesai 15 hari",
+          "Banyak TAMBAHAN pekerja (dari 12 awal) agar selesai 8 hari"
+        ]
+      ]
+    }
   },
   {
     "id": "P3-TIU-22",
     "kategori": "TIU",
     "subtopik": "Numerik: Soal Cerita",
-    "soal": "Sebuah tangki penampungan air dapat diisi penuh oleh Keran A saja dalam 12 menit, atau oleh Keran B saja dalam 24 menit. Jika kedua keran dibuka bersamaan sejak tangki kosong, waktu yang dibutuhkan hingga tangki penuh adalah...",
+    "soal": "Sebuah unit kerja memiliki 6 analis pria dan 4 analis wanita. Akan dibentuk tim verifikasi beranggotakan 3 orang secara acak. Banyak cara membentuk tim yang terdiri dari tepat 2 analis pria dan 1 analis wanita adalah...",
     "opsi": [
-      "6 menit",
-      "8 menit",
-      "9 menit",
-      "10 menit",
-      "18 menit"
+      "45 cara",
+      "60 cara",
+      "72 cara",
+      "84 cara",
+      "120 cara"
     ],
     "kunci": 1,
-    "pembahasan": "Kecepatan gabungan = 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8 tangki per menit. Jadi tangki penuh dalam 8 menit (B)."
+    "pembahasan": "Gunakan kombinasi: memilih 2 dari 6 pria = C(6,2) = (6 × 5) / 2 = 15 cara; memilih 1 dari 4 wanita = C(4,1) = 4 cara. Total cara = 15 × 4 = 60 cara (B)."
   },
   {
     "id": "P3-TIU-23",
@@ -395,29 +486,29 @@ window.SKDApp.DATA_TIU_P3 = [
     "subtopik": "Numerik: Kecukupan Data",
     "soal": "Jika k adalah bilangan bulat positif, apakah k merupakan bilangan ganjil?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) 3k + 1 adalah bilangan genap.\n(2) k² > 0.",
     "opsi": [
-      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
       "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
       "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
     ],
-    "kunci": 3,
-    "pembahasan": "Dari (1): 3k + 1 genap berarti 3k ganjil, dan karena 3 ganjil maka k pasti ganjil (jawaban pasti \"Ya\", cukup!). Dari (2): untuk semua k bulat positif, k² > 0 (bisa k=2 genap atau k=3 ganjil, tidak cukup). Jadi (1) SAJA cukup (D)."
+    "kunci": 0,
+    "pembahasan": "Dari (1) saja: 3k + 1 genap berarti 3k ganjil, sehingga k pasti bilangan ganjil (jawaban \"ya\" tunggal → CUKUP). Dari (2) saja: k² > 0 berlaku untuk semua bilangan bulat positif baik genap maupun ganjil (tidak cukup). Jawaban tepat: A."
   },
   {
     "id": "P3-TIU-25",
     "kategori": "TIU",
     "subtopik": "Numerik: Kecukupan Data",
-    "soal": "Berapakah keliling segitiga sama kaki ABC dengan panjang kaki AC = BC?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Panjang alas AB adalah 10 cm.\n(2) Panjang sisi AC adalah 13 cm.",
+    "soal": "Berapakah nilai dari 2x + 3y?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) x + y = 10\n(2) 3x + 3y = 30",
     "opsi": [
       "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
-      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
       "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
-      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup."
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
     ],
     "kunci": 4,
-    "pembahasan": "Dengan (1) saja panjang kaki AC = BC belum diketahui; dengan (2) saja panjang alas AB belum diketahui. Bersama-sama (1) dan (2) memberi keliling tunggal = 10 + 13 + 13 = 36 cm. Jadi DUA pernyataan BERSAMA-SAMA cukup (E)."
+    "pembahasan": "Pernyataan (2) 3x + 3y = 30 jika dibagi 3 identik dengan pernyataan (1) x + y = 10. Karena hanya tersedia satu persamaan independen untuk dua variabel, nilai x dan y (serta 2x + 3y) tidak dapat ditentukan secara tunggal (misal x = 4, y = 6 memberi 26; x = 6, y = 4 memberi 24). Jadi (1) dan (2) TIDAK cukup (E)."
   },
   {
     "id": "P3-TIU-26",

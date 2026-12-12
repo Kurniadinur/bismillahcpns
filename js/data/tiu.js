@@ -8,28 +8,64 @@ window.SKDApp.DATA_TIU = [
     "soal": "Dalam tiga tahun terakhir, setiap kali suatu kementerian menerapkan tanda tangan elektronik tersertifikasi untuk dokumen perizinan, rata-rata waktu pengesahan berkas turun dari 5 hari kerja menjadi kurang dari 24 jam dan tingkat kehilangan dokumen fisik menjadi nol. Tahun ini, Dinas Perizinan Kota Z mulai menerapkan tanda tangan elektronik tersertifikasi pada seluruh layanan perizinannya. Kesimpulan induktif yang paling tepat adalah...",
     "opsi": [
       "Dinas Perizinan Kota Z berpeluang besar mempercepat pengesahan berkas dan menekan kehilangan dokumen.",
-      "Seluruh pegawai Dinas Perizinan Kota Z tidak lagi membutuhkan pengawasan atasan maupun evaluasi rutin.",
-      "Semua pemohon perizinan di Kota Z dipastikan tidak akan pernah mengajukan keluhan layanan daerah.",
-      "Penerapan tanda tangan elektronik secara otomatis menghapus seluruh biaya retribusi perizinan daerah.",
-      "Dinas lain yang belum memakai tanda tangan elektronik dipastikan mengalami kebocoran anggaran operasional."
+      "Dinas Perizinan Kota Z perlu menambah jumlah loket fisik agar manfaat tanda tangan elektronik terlihat.",
+      "Waktu pengesahan berkas di Dinas Perizinan Kota Z akan turun tepat menjadi 24 jam sejak hari pertama.",
+      "Penerapan tanda tangan elektronik terutama bertujuan memangkas jumlah jenis perizinan di Kota Z.",
+      "Kementerian yang belum menerapkan tanda tangan elektronik memiliki rata-rata proses lebih dari 10 hari."
     ],
     "kunci": 0,
-    "pembahasan": "Penalaran induktif menarik prediksi beralasan berdasarkan pola konsisten pada kasus-kasus sebelumnya tanpa membuat klaim mutlak yang melampaui bukti (A)."
+    "pembahasan": "Penalaran induktif menarik prediksi proporsional berdasarkan pola konsisten pada kementerian terdahulu tanpa melampaui data (A). Opsi B dan D keluar dari informasi teks, opsi C terlalu eksak (data menyebut kurang dari 24 jam, bukan tepat 24 jam sejak hari pertama), dan opsi E mengasumsikan angka di luar data."
   },
   {
     "id": "TIU-02",
     "kategori": "TIU",
     "subtopik": "Verbal: Penalaran Induktif",
-    "soal": "Pengamatan terhadap lima kota percontohan transportasi publik menunjukkan fakta berikut:\n• Kota A menambah jalur khusus bus dan integrasi tarif → jumlah pengguna naik 34%.\n• Kota B hanya menambah armada tanpa jalur khusus → jumlah pengguna naik 4%.\n• Kota C menambah jalur khusus bus dan integrasi tarif → jumlah pengguna naik 38%.\n• Kota D hanya memperbarui halte tanpa integrasi tarif → jumlah pengguna naik 6%.\n• Kota E menambah jalur khusus bus dan integrasi tarif → jumlah pengguna naik 31%.\n\nGeneralisasi induktif yang paling akurat dari data tersebut adalah...",
+    "soal": "Pengamatan terhadap lima kota percontohan transportasi publik selama satu tahun disajikan pada tabel berikut.\n\nGeneralisasi induktif yang paling akurat berdasarkan data tersebut adalah...",
     "opsi": [
-      "Pembaruan halte tanpa integrasi tarif merupakan faktor tunggal penentu lonjakan penumpang transportasi.",
-      "Kombinasi jalur khusus bus dan integrasi tarif meningkatkan penumpang jauh melebihi perbaikan parsial.",
-      "Penambahan armada baru tanpa jalur khusus selalu menyebabkan penurunan jumlah penumpang di seluruh kota.",
-      "Kota B dan Kota D memiliki jumlah penduduk serta lintasan transportasi publik yang sama persis.",
-      "Setiap kota wajib menaikkan tarif transportasi publik agar jumlah pengguna meningkat di atas 30%."
+      "Pembaruan halte tanpa integrasi tarif memberikan dampak kenaikan penumpang lebih tinggi dibanding penambahan jalur khusus.",
+      "Kombinasi jalur khusus bus dan integrasi tarif mendorong kenaikan penumpang jauh melampaui perbaikan parsial.",
+      "Penambahan armada bus tanpa jalur khusus menyebabkan penurunan jumlah penumpang pada kota berpenduduk padat.",
+      "Kota A, C, dan E mengalami kenaikan penumpang di atas 30% terutama karena jumlah penduduknya lebih besar dari Kota B.",
+      "Integrasi tarif tanpa jalur khusus bus sudah memadai untuk menaikkan jumlah penumpang di atas 30%."
     ],
     "kunci": 1,
-    "pembahasan": "Dari perbandingan kelima kasus, kota dengan kombinasi jalur khusus dan integrasi tarif (A, C, E) konsisten mencatat kenaikan >30%, jauh melampaui perbaikan parsial pada B dan D (B)."
+    "pembahasan": "Pada tabel, ketiga kota dengan kombinasi jalur khusus + integrasi tarif (A, C, E) konsisten naik 31%–38%, jauh di atas perbaikan parsial di Kota B (+4%) dan Kota D (+6%) (B). Opsi D dan E mengasumsikan faktor yang tidak diuji dalam data.",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Evaluasi Intervensi Transportasi Publik (5 Kota)",
+      "headers": [
+        "Kota",
+        "Intervensi Utama",
+        "Kenaikan Penumpang"
+      ],
+      "rows": [
+        [
+          "Kota A",
+          "Jalur khusus bus + integrasi tarif",
+          "+34%"
+        ],
+        [
+          "Kota B",
+          "Penambahan armada tanpa jalur khusus",
+          "+4%"
+        ],
+        [
+          "Kota C",
+          "Jalur khusus bus + integrasi tarif",
+          "+38%"
+        ],
+        [
+          "Kota D",
+          "Pembaruan halte tanpa integrasi tarif",
+          "+6%"
+        ],
+        [
+          "Kota E",
+          "Jalur khusus bus + integrasi tarif",
+          "+31%"
+        ]
+      ]
+    }
   },
   {
     "id": "TIU-03",
@@ -125,16 +161,16 @@ window.SKDApp.DATA_TIU = [
     "id": "TIU-09",
     "kategori": "TIU",
     "subtopik": "Verbal: Penalaran Induktif",
-    "soal": "Hasil pemantauan pada empat unit layanan terpadu yang menerapkan integrasi antrean digital menunjukkan penurunan rata-rata waktu tunggu dari 45 menit menjadi 12 menit. Sementara itu, dua unit pembanding dengan jumlah pemohon serupa yang belum terintegrasi tetap mencatat waktu tunggu 42 menit. Kesimpulan induktif yang paling kuat berdasarkan data tersebut adalah...",
+    "soal": "Hasil pemantauan pada empat unit layanan terpadu yang menerapkan integrasi antrean digital menunjukkan penurunan rata-rata waktu tunggu dari 45 menit menjadi 12 menit. Sementara itu, dua unit pembanding dengan jumlah pemohon serupa yang belum terintegrasi tetap mencatat waktu tunggu 42 menit.\n\nManakah informasi tambahan berikut yang paling MELEMAHKAN simpulan induktif bahwa integrasi antrean digital merupakan penyebab utama penurunan waktu tunggu tersebut?",
     "opsi": [
-      "Seluruh kantor pemerintah di Indonesia pasti memiliki waktu tunggu di bawah 15 menit setelah memakai aplikasi.",
-      "Aplikasi digital secara otomatis menghilangkan seluruh kendala sumber daya manusia pada unit layanan.",
-      "Jumlah pemohon layanan tidak pernah memengaruhi lamanya waktu tunggu di seluruh instansi mana pun.",
-      "Integrasi antrean digital berkaitan erat dengan penurunan waktu tunggu pada unit layanan yang diamati.",
-      "Kedua unit pembanding yang belum terintegrasi tidak memerlukan perbaikan prosedur layanan sama sekali."
+      "Keempat unit layanan terpadu tersebut melayani jenis dokumen perizinan yang serupa dengan kedua unit pembanding.",
+      "Rata-rata waktu tunggu di kedua unit pembanding sempat turun menjadi 39 menit pada hari libur sekolah.",
+      "Sebagian pemohon di keempat unit layanan terpadu mengaku lebih menyukai pengambilan nomor antrean lewat ponsel.",
+      "Keempat unit layanan terpadu tersebut juga menggandakan jumlah loket aktif dan petugas verifikasi pada periode yang sama.",
+      "Aplikasi antrean digital pada keempat unit tersebut memerlukan waktu pelatihan operator selama tiga hari kerja."
     ],
     "kunci": 3,
-    "pembahasan": "Penalaran induktif menarik generalisasi terukur dari pola fakta pengamatan tanpa melompat pada klaim absolut (\"seluruh\", \"pasti\", \"menghilangkan seluruh\"). Pilihan D merangkum hubungan empiris data secara tepat dan proporsional."
+    "pembahasan": "Simpulan sebab-akibat induktif paling dilemahkan jika muncul variabel perancu (confounding variable) yang kuat. Jika keempat unit juga menggandakan loket dan petugas pada periode yang sama (D), penurunan waktu tunggu bisa jadi terutama disebabkan oleh penambahan kapasitas loket, bukan semata-mata antrean digital."
   },
   {
     "id": "TIU-10",
@@ -142,29 +178,60 @@ window.SKDApp.DATA_TIU = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Dari lima proyek konstruksi daerah pada tahun sebelumnya, empat proyek yang mengalami keterlambatan penyelesaian selalu diawali oleh dua kondisi: proses lelang mundur lebih dari tiga minggu dan keterlambatan distribusi material lokal. Tahun ini, Proyek Jembatan X mengalami kemunduran proses lelang selama empat minggu dan gangguan distribusi material lokal. Prediksi induktif yang paling beralasan adalah...",
     "opsi": [
-      "Proyek Jembatan X dipastikan gagal total dan tidak pernah bisa diselesaikan selamanya.",
-      "Semua proyek yang lelangnya tepat waktu pasti tidak membutuhkan pasokan material lokal.",
-      "Kemunduran jadwal lelang dan distribusi material tidak pernah berdampak pada konstruksi.",
-      "Proyek Jembatan X pasti selesai lebih cepat dari jadwal awal tanpa langkah penyesuaian.",
-      "Proyek Jembatan X berisiko tinggi mengalami keterlambatan penyelesaian tanpa langkah mitigasi."
+      "Proyek Jembatan X berpotensi mengalami perubahan desain struktur meski pasokan material kembali normal.",
+      "Proyek konstruksi yang lelangnya tepat waktu umumnya tidak lagi memerlukan pengawasan distribusi material.",
+      "Kemunduran jadwal lelang lebih dari tiga minggu berdampak lebih besar pada biaya daripada durasi proyek.",
+      "Proyek Jembatan X kemungkinan besar tetap selesai tepat waktu selama jumlah pekerja lapangan tidak dikurangi.",
+      "Proyek Jembatan X berisiko tinggi mengalami keterlambatan penyelesaian apabila tidak dilakukan langkah mitigasi."
     ],
     "kunci": 4,
-    "pembahasan": "Penalaran induktif bersifat probabilistik berdasarkan kesamaan pola kasus terdahulu. Karena kedua indikator risiko muncul pada Proyek Jembatan X, kesimpulan induktif terbaik adalah proyek berisiko tinggi terlambat tanpa mitigasi (E)."
+    "pembahasan": "Berdasarkan pola 4 dari 5 proyek sebelumnya yang terlambat saat dua indikator risiko muncul bersamaan, prediksi induktif paling kuat untuk Proyek Jembatan X adalah tingginya risiko keterlambatan bila tanpa mitigasi (E)."
   },
   {
     "id": "TIU-11",
     "kategori": "TIU",
     "subtopik": "Verbal: Penalaran Induktif",
-    "soal": "Sebuah unit arsip mencatat data bulanan digitalisasi dokumen sebagai berikut:\n• Bulan 1: 120 dokumen, 2 kekeliruan indeks.\n• Bulan 2: 150 dokumen, 3 kekeliruan indeks.\n• Bulan 3: 180 dokumen, 4 kekeliruan indeks.\n• Bulan 4: 210 dokumen, 5 kekeliruan indeks.\n\nBerdasarkan kecenderungan pola induktif data tersebut, jika pada Bulan 5 ditargetkan 240 dokumen dengan prosedur yang sama, perkiraan yang paling logis adalah...",
+    "soal": "Sebuah unit arsip mencatat kinerja bulanan digitalisasi dokumen dengan jumlah operator yang sama pada tabel berikut.\n\nKesimpulan induktif yang paling tepat berdasarkan pola data tersebut adalah...",
     "opsi": [
-      "Akan terjadi sekitar 6 kekeliruan indeks.",
-      "Akan terjadi 10 kekeliruan indeks.",
-      "Tidak akan ada kekeliruan indeks sama sekali.",
-      "Volume dokumen akan turun kembali menjadi 120.",
-      "Setiap tambahan 30 dokumen mengurangi 1 kekeliruan indeks."
+      "Kenaikan beban volume dokumen tanpa tambahan operator berasosiasi dengan meningkatnya jumlah sekaligus persentase kekeliruan.",
+      "Jika target Bulan 5 dinaikkan menjadi 240 dokumen dengan prosedur sama, persentase kekeliruan diperkirakan turun di bawah 1,5%.",
+      "Kualitas pengindeksan operator arsip meningkat seiring bertambahnya jumlah dokumen yang dipindai setiap bulan.",
+      "Jumlah kekeliruan indeks tetap konstan pada rasio 2% untuk setiap penambahan 30 dokumen baru.",
+      "Pengurangan volume kerja menjadi 180 dokumen diperkirakan membuat kekeliruan indeks menjadi nol."
     ],
     "kunci": 0,
-    "pembahasan": "Pola data menunjukkan pertambahan tetap +30 dokumen diikuti pertambahan +1 kekeliruan indeks (2, 3, 4, 5). Maka pada 240 dokumen (Bulan 5), proyeksi induktif yang konsisten adalah 6 kekeliruan indeks (A)."
+    "pembahasan": "Data menunjukkan bahwa saat volume naik +30 dokumen/bulan, bukan hanya jumlah kekeliruan yang naik (2 → 3 → 4 → 5), tetapi rasio kekeliruan juga terus meningkat (1,67% → 2,00% → 2,22% → 2,38%). Jadi simpulan induktif paling akurat adalah A.",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Rekap Digitalisasi Arsip Bulanan",
+      "headers": [
+        "Bulan",
+        "Jumlah Dokumen",
+        "Kekeliruan Indeks"
+      ],
+      "rows": [
+        [
+          "Bulan 1",
+          "120",
+          "2 (1,67%)"
+        ],
+        [
+          "Bulan 2",
+          "150",
+          "3 (2,00%)"
+        ],
+        [
+          "Bulan 3",
+          "180",
+          "4 (2,22%)"
+        ],
+        [
+          "Bulan 4",
+          "210",
+          "5 (2,38%)"
+        ]
+      ]
+    }
   },
   {
     "id": "TIU-12",
@@ -173,13 +240,13 @@ window.SKDApp.DATA_TIU = [
     "soal": "Nilai dari 37,5% × 480 + (2/5) × 125 − 15² adalah...",
     "opsi": [
       "−5",
-      "5",
       "15",
       "25",
+      "5",
       "35"
     ],
-    "kunci": 1,
-    "pembahasan": "37,5% = 3/8, sehingga (3/8) × 480 = 180. Kemudian (2/5) × 125 = 50, dan 15² = 225. Jadi 180 + 50 − 225 = 5 (B)."
+    "kunci": 3,
+    "pembahasan": "37,5% = 3/8, sehingga (3/8) × 480 = 180. Kemudian (2/5) × 125 = 50, dan 15² = 225. Jadi 180 + 50 − 225 = 5 (D)."
   },
   {
     "id": "TIU-13",
@@ -189,12 +256,12 @@ window.SKDApp.DATA_TIU = [
     "opsi": [
       "4,5",
       "6",
-      "9",
       "7,5",
-      "11"
+      "11",
+      "9"
     ],
-    "kunci": 2,
-    "pembahasan": "6,4 × 0,25 = 6,4 ÷ 4 = 1,6. Lalu 1,6 + 2,9 = 4,5. Terakhir 4,5 ÷ 0,5 = 4,5 × 2 = 9 (C)."
+    "kunci": 4,
+    "pembahasan": "6,4 × 0,25 = 6,4 ÷ 4 = 1,6. Lalu 1,6 + 2,9 = 4,5. Terakhir 4,5 ÷ 0,5 = 4,5 × 2 = 9 (E)."
   },
   {
     "id": "TIU-14",
@@ -230,16 +297,16 @@ window.SKDApp.DATA_TIU = [
     "id": "TIU-16",
     "kategori": "TIU",
     "subtopik": "Numerik: Deret Angka",
-    "soal": "3, 6, 4, 8, 6, 12, 10, ...",
+    "soal": "7, 10, 16, ..., 37, 52",
     "opsi": [
-      "20",
-      "16",
-      "18",
-      "14",
-      "22"
+      "22",
+      "25",
+      "24",
+      "26",
+      "28"
     ],
-    "kunci": 0,
-    "pembahasan": "Pola bergantian (×2) lalu (−2): 3×2=6, 6−2=4, 4×2=8, 8−2=6, 6×2=12, 12−2=10, maka berikutnya 10×2 = 20 (A)."
+    "kunci": 1,
+    "pembahasan": "Pola selisih antarsuku merupakan kelipatan 3 yang meningkat berurutan (+3, +6, +9, +12, +15): 7 + 3 = 10, 10 + 6 = 16, 16 + 9 = 25, 25 + 12 = 37, dan 37 + 15 = 52. Bilangan yang tepat mengisi bagian rumpang adalah 25 (B)."
   },
   {
     "id": "TIU-17",
@@ -318,22 +385,38 @@ window.SKDApp.DATA_TIU = [
     "id": "TIU-19",
     "kategori": "TIU",
     "subtopik": "Numerik: Perbandingan Kuantitatif",
-    "soal": "Diketahui P = 16⅔% dari 540 dan Q = 3/4 dari 128. Hubungan yang tepat antara P dan Q adalah...",
+    "soal": "Perhatikan tiga besaran X, Y, dan Z pada tabel berikut.\n\nHubungan yang tepat antara X, Y, dan Z adalah...",
     "opsi": [
-      "P > Q",
-      "2P = Q",
-      "P = Q",
-      "P < Q",
-      "Hubungan P dan Q tidak dapat ditentukan"
+      "X < Y < Z",
+      "X = Y < Z",
+      "Y < X = Z",
+      "X = Z < Y",
+      "Z < X < Y"
     ],
     "kunci": 3,
-    "pembahasan": "16⅔% = 1/6, sehingga P = (1/6) × 540 = 90. Sementara Q = (3/4) × 128 = 96. Jadi P < Q (D)."
+    "pembahasan": "Hitung masing-masing: X = (1/6) × 540 = 90; Y = (3/4) × 128 = 96; Z = √8.100 = 90. Karena X = 90, Z = 90, dan Y = 96, maka hubungan yang tepat adalah X = Z < Y (D).",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Perbandingan Tiga Nilai Kuantitatif",
+      "headers": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "rows": [
+        [
+          "16⅔% dari 540",
+          "3/4 dari 128",
+          "√8.100"
+        ]
+      ]
+    }
   },
   {
     "id": "TIU-20",
     "kategori": "TIU",
     "subtopik": "Numerik: Perbandingan Kuantitatif",
-    "soal": "Perhatikan data kinerja dua unit arsip berikut:\n• Unit A mampu memindai 240 dokumen dalam 4 jam.\n• Unit B mampu memindai 325 dokumen dalam 5 jam.\n\nJika P adalah waktu (jam) yang dibutuhkan Unit A untuk memindai 390 dokumen dan Q adalah waktu (jam) yang dibutuhkan Unit B untuk memindai 390 dokumen pada kecepatan konstan, maka...",
+    "soal": "Unit A mampu memindai 240 dokumen dalam 4 jam, sedangkan Unit B mampu memindai 325 dokumen dalam 5 jam pada kecepatan konstan.\n\nBerdasarkan informasi tersebut, hubungan yang tepat antara P dan Q pada tabel berikut adalah...",
     "opsi": [
       "Informasi tidak cukup untuk membandingkan P dan Q",
       "P < Q",
@@ -342,7 +425,20 @@ window.SKDApp.DATA_TIU = [
       "P > Q"
     ],
     "kunci": 4,
-    "pembahasan": "Kecepatan Unit A = 240/4 = 60 dokumen/jam, sehingga P = 390/60 = 6,5 jam. Kecepatan Unit B = 325/5 = 65 dokumen/jam, sehingga Q = 390/65 = 6 jam. Maka P > Q (E)."
+    "pembahasan": "Laju Unit A = 240 ÷ 4 = 60 dok/jam → P = 390 ÷ 60 = 6,5 jam. Laju Unit B = 325 ÷ 5 = 65 dok/jam → Q = 390 ÷ 65 = 6 jam. Karena 6,5 > 6 (selisih 0,5 jam, bukan 1 jam), maka P > Q (E).",
+    "visual": {
+      "kind": "data-table",
+      "headers": [
+        "P",
+        "Q"
+      ],
+      "rows": [
+        [
+          "Waktu (jam) Unit A memindai 390 dokumen",
+          "Waktu (jam) Unit B memindai 390 dokumen"
+        ]
+      ]
+    }
   },
   {
     "id": "TIU-21",
@@ -397,12 +493,12 @@ window.SKDApp.DATA_TIU = [
     "opsi": [
       "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
       "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
       "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
     ],
-    "kunci": 3,
-    "pembahasan": "Dari (1) saja: 2(p + l) = 36 → p + l = 18 (banyak kemungkinan luas). Dari (2) saja: p = 2l (belum ada ukuran numerik). Jika (1) dan (2) digabung: 2l + l = 18 → l = 6 cm, p = 12 cm, sehingga luas = 72 cm² tunggal. Jadi DUA pernyataan BERSAMA-SAMA cukup (D)."
+    "kunci": 2,
+    "pembahasan": "Dari (1) saja: 2(p + l) = 36 → p + l = 18 (masih banyak pasangan luas). Dari (2) saja: p = 2l (belum ada ukuran numerik). Jika (1) dan (2) digabung: 2l + l = 18 → l = 6 cm, p = 12 cm, sehingga luas = 72 cm² tunggal. Jadi DUA pernyataan BERSAMA-SAMA cukup (C)."
   },
   {
     "id": "TIU-25",
@@ -410,14 +506,14 @@ window.SKDApp.DATA_TIU = [
     "subtopik": "Numerik: Kecukupan Data",
     "soal": "Jika n adalah bilangan bulat positif, apakah n habis dibagi 6?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) n habis dibagi 12.\n(2) n habis dibagi 3.",
     "opsi": [
-      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
       "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
       "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
-      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup."
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
     ],
-    "kunci": 4,
-    "pembahasan": "Pernyataan (1) saja: karena 12 = 6 × 2, setiap bilangan yang habis dibagi 12 pasti habis dibagi 6 (jawaban pasti \"Ya\"). Pernyataan (2) saja: n habis dibagi 3 bisa n = 9 (tidak habis dibagi 6) atau n = 6 (habis dibagi 6), sehingga tidak cukup. Jadi pernyataan (1) SAJA cukup (E)."
+    "kunci": 0,
+    "pembahasan": "Dari (1) saja: setiap kelipatan 12 pasti kelipatan 6 (karena 12 = 2 × 6), sehingga jawaban \"ya\" pasti tunggal → (1) SAJA cukup. Dari (2) saja: kelipatan 3 bisa 3 (tidak habis dibagi 6) atau 6 (habis dibagi 6) → tidak cukup. Jadi jawaban tepat adalah A."
   },
   {
     "id": "TIU-26",

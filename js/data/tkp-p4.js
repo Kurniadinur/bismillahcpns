@@ -5,13 +5,13 @@ window.SKDApp.DATA_TKP_P4 = [
     "id": "P4-TKP-01",
     "kategori": "TKP",
     "subtopik": "Pelayanan Publik",
-    "soal": "Saat Anda bertugas di loket administrasi kependudukan kecamatan yang sedang sangat padat, sistem antrean dan server utama pusat tiba-tiba mengalami gangguan (down). Sebagian warga mulai marah karena sudah mengantre berjam-jam. Sikap Anda yang paling tepat adalah...",
+    "soal": "Saat Anda bertugas di posko layanan kependudukan darurat pascabanjir di wilayah terdampak, mesin pencetak tiket antrean rusak sementara puluhan warga yang kehilangan dokumen asli mulai gelisah menunggu giliran. Sikap Anda yang paling tepat adalah...",
     "opsi": [
-      "Menenangkan warga secara empatik, menjelaskan kendala teknis jujur, lalu mengalihkan pencatatan berkas manual sementara sambil memantau sistem.",
-      "Segera melapor ke tim IT, menjelaskan kendala secara sopan kepada warga, dan mengecek kelengkapan syarat fisik lebih dulu sembari menunggu sistem pulih.",
-      "Meminta warga yang sedang mengantre menuliskan nomor kontak di buku registrasi loket agar dihubungi petugas begitu sistem pusat kembali normal.",
-      "Tetap menunggu pemulihan teknis dari tim IT pusat sambil menyarankan pemohon yang terburu-buru beralih menggunakan layanan daring lewat aplikasi.",
-      "Menghentikan sementara pengambilan nomor antrean baru hingga perbaikan server tuntas agar penumpukan warga di ruang tunggu tidak makin ramai."
+      "Menenangkan warga secara empatik, menjelaskan kondisi posko jujur, lalu mengalihkan pencatatan antrean manual terurut sambil melayani prioritas rentan.",
+      "Segera melapor ke koordinator posko, menjelaskan kendala mesin dengan sopan, dan mengecek kelengkapan berkas warga terlebih dahulu secara bergantian.",
+      "Meminta warga menuliskan nama dan nomor kontak di buku registrasi posko agar dipanggil petugas secara berurutan begitu mesin tiket selesai diperbaiki.",
+      "Tetap menunggu perbaikan teknis mesin tiket antrean sambil menyarankan warga yang memiliki ponsel pintar mendaftar pengurusan dokumen lewat aplikasi.",
+      "Menghentikan sementara penerimaan antrean baru di tenda posko hingga mesin tiket pulih agar kepadatan warga di area layanan tidak semakin bertambah."
     ],
     "bobot": [
       5,
@@ -20,7 +20,7 @@ window.SKDApp.DATA_TKP_P4 = [
       2,
       1
     ],
-    "pembahasan": "Skor 5 (A) memadukan empati komunikasi publik, transparansi kondisi layanan, serta solusi darurat manual agar pelayanan warga tetap berjalan saat sistem terganggu."
+    "pembahasan": "Skor 5 (A) memadukan empati komunikasi di situasi darurat, keterbukaan kondisi, serta solusi antrean manual terurut disertai perhatian bagi kelompok rentan; skor 4 (B) komunikatif dan mengecek berkas, tetapi belum membuka alur antrean manual."
   },
   {
     "id": "P4-TKP-02",
@@ -221,7 +221,7 @@ window.SKDApp.DATA_TKP_P4 = [
       "Menyapanya ramah saat jam istirahat, memperkenalkan rekan satu ruangan, dan memberinya salinan panduan kerja agar ia lebih mudah memahami tugasnya.",
       "Memberi senyuman ramah setiap berpapasan dan bersedia menjawab pertanyaannya dengan baik apabila ia terlebih dahulu datang menghampiri meja kerja Anda.",
       "Membiarkannya beradaptasi sendiri terlebih dahulu di lingkungan kerja baru agar ia terlatih mandiri dan berani membangun inisiatif komunikasi sejak awal.",
-      "Menegurnya karena terlihat terlalu pasif pada hari-hari pertama atau memberinya tumpukan berkas rutin tanpa penjelasan agar cepat belajar dari praktik."
+      "Memberinya tugas-tugas berkas rutin terlebih dahulu tanpa banyak penjelasan agar ia cepat belajar langsung melalui praktik harian di bidang."
     ],
     "bobot": [
       5,
@@ -230,7 +230,7 @@ window.SKDApp.DATA_TKP_P4 = [
       2,
       1
     ],
-    "pembahasan": "Inisiatif menyambut, memfasilitasi perkenalan, dan mendampingi rekan baru membangun iklim jejaring kerja yang harmonis dan produktif (A = 5)."
+    "pembahasan": "Skor 5 (A) proaktif menyambut, memperkenalkan ke tim lintas unit, menjelaskan alur inti, dan membuka ruang diskusi; skor 4 (B) sudah ramah dan memberi panduan tertulis, namun belum aktif membuka pendampingan diskusi."
   },
   {
     "id": "P4-TKP-12",
@@ -383,13 +383,13 @@ window.SKDApp.DATA_TKP_P4 = [
     "id": "P4-TKP-19",
     "kategori": "TKP",
     "subtopik": "Sosial Budaya",
-    "soal": "Saat menjalankan program sosialisasi sanitasi lingkungan di suatu desa adat, masyarakat setempat lebih mempercayai petuah tokoh adat daripada penyuluhan formal pegawai dinas yang langsung menyalahkan kebiasaan lama warga. Pendekatan sosial budaya yang paling efektif adalah...",
+    "soal": "Saat menjalankan program bank sampah dan pemilahan limbah rumah tangga berbasis komunitas di suatu desa adat, masyarakat setempat lebih mempercayai petuah tokoh adat daripada penyuluhan formal dinas mengenai aturan pengelolaan sampah modern. Pendekatan sosial budaya yang paling efektif adalah...",
     "opsi": [
-      "Mengganti metode ceramah formal dengan pemasangan percontohan alat sanitasi sederhana di rumah salah satu kader agar warga melihat buktinya sendiri.",
+      "Mengganti metode ceramah formal dengan pemasangan tempat pilah sampah percontohan di rumah salah satu kader agar warga melihat manfaatnya sendiri.",
       "Tetap menyampaikan materi penyuluhan standar dinas secara sopan lalu membiarkan warga memilih sendiri apakah bersedia menerapkannya sesuai kesadaran.",
-      "Menghadiri pertemuan rutin warga bersama kepala desa guna mendengarkan kekhawatiran mereka terlebih dahulu sebelum memaparkan manfaat program sanitasi.",
-      "Mendekati tokoh adat dengan hormat untuk berdiskusi, memadukan pesan kesehatan dengan kearifan lokal menjaga alam, dan mengajaknya terlibat sosialisasi.",
-      "Mengundang perwakilan kader kesehatan asli desa setempat sebagai penyampai materi utama sosialisasi agar pesan terasa lebih akrab dengan budaya warga."
+      "Menghadiri pertemuan rutin warga bersama kepala desa guna mendengarkan kendala mereka terlebih dahulu sebelum memaparkan skema bank sampah dinas.",
+      "Mendekati tokoh adat dengan hormat untuk berdiskusi, memadukan pesan pemilahan sampah dengan kearifan lokal menjaga alam, dan mengajaknya terlibat.",
+      "Mengundang perwakilan kader lingkungan asli desa setempat sebagai penyampai materi utama sosialisasi agar pesan terasa lebih akrab dengan budaya warga."
     ],
     "bobot": [
       2,
@@ -398,7 +398,7 @@ window.SKDApp.DATA_TKP_P4 = [
       5,
       3
     ],
-    "pembahasan": "Kolaborasi kultural bersama tokoh masyarakat dan penyelarasan program dengan kearifan lokal menghasilkan penerimaan warga yang berkelanjutan (D = 5)."
+    "pembahasan": "Skor 5 (D) membangun kolaborasi kultural bersama tokoh adat dan menyelaraskan program bank sampah dengan kearifan lokal menjaga alam; skor 4 (C) mendengarkan warga bersama kepala desa, namun belum melibatkan tokoh adat sebagai mitra utama."
   },
   {
     "id": "P4-TKP-20",
@@ -488,22 +488,22 @@ window.SKDApp.DATA_TKP_P4 = [
     "id": "P4-TKP-24",
     "kategori": "TKP",
     "subtopik": "Adaptasi terhadap TIK",
-    "soal": "Untuk mempercepat penyusunan naskah analisis kebijakan, beberapa rekan kerja mengunggah dokumen draf anggaran dan daftar nama lengkap penerima bantuan sosial internal instansi ke layanan kecerdasan buatan (AI generatif) publik gratis di internet. Sikap Anda melihat kebiasaan tersebut adalah...",
+    "soal": "Menjelang rapat sosialisasi publik, rekan kerja Anda memanfaatkan layanan kecerdasan buatan (AI generatif) untuk menyusun ringkasan regulasi perizinan daerah, namun saat Anda cek sekilas terdapat dua kutipan nomor pasal yang ternyata keliru (halusinasi AI). Sikap Anda adalah...",
     "opsi": [
-      "Menyarankan rekan menyusun draf naskah kebijakan secara manual terlebih dahulu lalu hanya memakai AI untuk merapikan tata bahasa tanpa data angka.",
-      "Membiarkan pemakaian AI tersebut untuk penyusunan draf awal demi mengejar tenggat asalkan isi naskah akhir tetap diperiksa ulang sebelum diterbitkan.",
-      "Segera melaporkan praktik pengunggahan data sensitif tersebut kepada pejabat keamanan informasi agar segera diterbitkan surat edaran pedoman penggunaan AI.",
-      "Mengingatkan risiko kebocoran data dan UU PDP, melarang unggah data rahasia ke AI publik, serta mencontohkan penggunaan AI memakai data teranonimkan.",
-      "Mengingatkan rekan di tim agar segera menghapus riwayat percakapan di layanan AI publik tersebut serta tidak mengulanginya pada dokumen rahasia lain."
+      "Menyarankan rekan menyusun ulang seluruh materi paparan regulasi secara manual tanpa memakai AI agar tidak lagi muncul kekeliruan nomor pasal.",
+      "Tetap menayangkan ringkasan hasil AI tersebut pada rapat awal lalu menyampaikan secara lisan bahwa rincian nomor pasal masih dalam penyempurnaan.",
+      "Menghapus dua nomor pasal yang keliru tersebut dari salindia tanpa menggantinya terlebih dahulu agar paparan tetap singkat dan tidak salah kutip.",
+      "Mengingatkan risiko halusinasi AI secara santun, memverifikasi ulang seluruh kutipan terhadap naskah regulasi resmi, dan menyusun daftar cek faktual.",
+      "Meminta rekan mengecek ulang dua pasal yang keliru tersebut dari dokumen peraturan resmi sebelum berkas paparan dibagikan kepada peserta rapat."
     ],
     "bobot": [
       2,
       1,
-      4,
+      3,
       5,
-      3
+      4
     ],
-    "pembahasan": "Pemanfaatan AI di lingkungan ASN harus mematuhi etika dan keamanan informasi: tidak memasukkan data pribadi atau dokumen rahasia ke platform publik, melainkan melakukan anonimisasi data (D = 5)."
+    "pembahasan": "Skor 5 (D) mengatasi risiko halusinasi AI secara tuntas: mengingatkan santun, memverifikasi seluruh kutipan ke regulasi primer, dan membangun kebiasaan cek faktual; skor 4 (E) memperbaiki dua pasal yang terlihat salah, namun belum memeriksa keseluruhan naskah secara sistematis."
   },
   {
     "id": "P4-TKP-25",

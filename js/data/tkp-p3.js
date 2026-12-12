@@ -49,11 +49,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Pelayanan Publik",
     "soal": "Anda melihat banyak pemohon bingung mencari lokasi ruangan loket pengaduan yang berada di lantai dua karena papan petunjuk arah di lobi utama terlepas. Tindakan terbaik Anda adalah...",
     "opsi": [
-      "Mencatat kerusakan papan petunjuk tersebut sebagai bahan laporan ke bagian umum serta mengingatkan petugas piket agar memberi arahan di lobi.",
-      "Tetap berfokus pada pelayanan di loket Anda karena pemasangan dan perbaikan fasilitas gedung sepenuhnya merupakan kewenangan bagian perlengkapan.",
+      "Mencatat kerusakan papan petunjuk tersebut sebagai laporan ke bagian umum serta mengingatkan petugas piket memberi arahan di lobi.",
+      "Tetap berfokus pada pelayanan di loket Anda karena pemasangan dan perbaikan fasilitas gedung merupakan kewenangan bagian perlengkapan.",
       "Segera memasang penunjuk arah sementara yang jelas di lobi, lalu melapor ke bagian umum agar papan petunjuk permanen cepat diperbaiki.",
-      "Segera melaporkan lepasnya papan petunjuk ke bagian perlengkapan sambil sesekali keluar membantu mengarahkan pemohon yang tampak kebingungan.",
-      "Meminta petugas keamanan menutup akses tangga menuju lantai dua sementara waktu agar pemohon tidak mondar-mandir mencari ruangan sampai papan terpasang."
+      "Segera melaporkan lepasnya papan petunjuk ke bagian perlengkapan sambil sesekali keluar membantu mengarahkan pemohon yang kebingungan.",
+      "Menunggu laporan resmi dari petugas keamanan lobi mengenai kerusakan fasilitas itu agar pengajuan perbaikan mengikuti alur bagian umum."
     ],
     "bobot": [
       3,
@@ -62,7 +62,7 @@ window.SKDApp.DATA_TKP_P3 = [
       4,
       1
     ],
-    "pembahasan": "Inisiatif solusi cepat di lapangan disertai pelaporan perbaikan permanen mencegah kebingungan pemohon (C = 5)."
+    "pembahasan": "Skor 5 (C) mengambil inisiatif solusi cepat di lapangan (penunjuk sementara) disertai pelaporan perbaikan permanen; skor 4 (D) melapor dan membantu sesekali, namun pemohon tetap kebingungan saat Anda sedang melayani di loket."
   },
   {
     "id": "P3-TKP-04",
@@ -158,7 +158,7 @@ window.SKDApp.DATA_TKP_P3 = [
       "Mengusulkan penghapusan survei kode QR dan kembali memakai kotak saran kertas karena warga terlihat kurang tertarik memindai kode di ponsel.",
       "Menempatkan kode QR di posisi terlihat di meja loket dan mengajak pemohon dengan ramah setelah layanan selesai agar memberi masukan jujur.",
       "Menempatkan papan kode QR di depan meja loket serta mengingatkan petugas informasi agar sesekali mengarahkan warga mengisinya sebelum pulang.",
-      "Mengisi sendiri formulir survei tersebut setiap sore secara bergantian bersama rekan loket agar target persentase responden unit tetap terpenuhi."
+      "Membiarkan tingkat pengisian survei berjalan apa adanya terlebih dahulu sambil menunggu sosialisasi terpusat dari bagian humas bulan depan."
     ],
     "bobot": [
       3,
@@ -167,7 +167,7 @@ window.SKDApp.DATA_TKP_P3 = [
       4,
       1
     ],
-    "pembahasan": "Mendorong umpan balik jujur melalui penempatan strategis dan ajakan ramah tanpa memaksa merupakan praktik evaluasi layanan yang sehat (C = 5)."
+    "pembahasan": "Skor 5 (C) menempatkan kode QR secara strategis di meja loket disertai ajakan ramah langsung setelah layanan tuntas; skor 4 (D) menempatkan papan di loket, namun baru mengandalkan imbauan sesekali dari petugas informasi."
   },
   {
     "id": "P3-TKP-09",
@@ -221,7 +221,7 @@ window.SKDApp.DATA_TKP_P3 = [
       "Membantu merapikan kekurangan format laporan hari ini bersama-sama lalu menjadwalkan sesi pendampingan singkat seusai jam layanan padat.",
       "Mengembalikan draf laporan tersebut disertai catatan tertulis pada bagian yang keliru secara rinci agar ia memperbaikinya sebelum dikumpulkan.",
       "Mengerjakan ulang perbaikan format laporannya diam-diam setiap minggu agar tenggat tim selalu aman tanpa perlu membuatnya merasa tersinggung.",
-      "Melaporkan langsung kesalahan berulangnya ke bagian kepegawaian agar kinerja yang bersangkutan dievaluasi tanpa perlu membicarakannya dulu."
+      "Mengusulkan kepada koordinator tim agar tugas penginputan laporan dialihkan ke anggota lain sementara rekan tersebut menangani tugas arsip."
     ],
     "bobot": [
       5,
@@ -230,7 +230,7 @@ window.SKDApp.DATA_TKP_P3 = [
       2,
       1
     ],
-    "pembahasan": "Membimbing rekan kerja agar mampu bekerja mandiri (capacity building) jauh lebih efektif bagi jejaring tim daripada sekadar mengambil alih atau menyalahkan (A = 5)."
+    "pembahasan": "Skor 5 (A) membangun kemandirian rekan kerja lewat bimbingan sabar dan contoh templat terstruktur; skor 4 (B) membantu merapikan hari ini dan menjadwalkan pendampingan, namun belum langsung memberi panduan templat mandiri."
   },
   {
     "id": "P3-TKP-12",
@@ -259,11 +259,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Jejaring Kerja",
     "soal": "Ketika pimpinan memberikan tugas kelompok besar dengan pembagian beban yang dirasa kurang merata sehingga satu anggota mendapat porsi terlalu berat, sikap Anda sebagai anggota tim adalah...",
     "opsi": [
-      "Menyampaikan usulan peninjauan ulang pembagian beban kerja kepada pimpinan unit secara tertulis setelah rapat pembagian tugas resmi berakhir.",
-      "Tetap berfokus menuntaskan bagian tugas yang sudah ditetapkan pimpinan untuk Anda saja karena pembagian peran merupakan kewenangan atasan.",
-      "Mengajak seluruh tim berdiskusi secara terbuka bersama koordinator untuk menyeimbangkan kembali pembagian tugas secara adil agar semua target tuntas tepat waktu.",
-      "Menuntaskan bagian tugas Anda secepat mungkin secara rapi, kemudian menawarkan bantuan langsung kepada rekan yang mendapat porsi paling berat.",
-      "Menunggu rekan yang mendapat beban berat tersebut mengeluh sendiri kepada atasan agar Anda tidak dianggap ikut campur dalam keputusan tim."
+      "Menyampaikan usulan peninjauan ulang pembagian beban kerja ke pimpinan secara tertulis setelah rapat pembagian tugas resmi selesai.",
+      "Tetap berfokus menuntaskan bagian tugas yang sudah ditetapkan pimpinan untuk Anda karena pembagian peran merupakan kewenangan atasan.",
+      "Mengajak tim berdiskusi terbuka bersama koordinator guna menyeimbangkan kembali porsi tugas secara adil agar semua target tuntas.",
+      "Menuntaskan bagian tugas Anda secepat mungkin secara rapi, lalu menawarkan bantuan langsung kepada rekan dengan beban paling berat.",
+      "Menunggu rekan yang mendapat beban berat tersebut melapor sendiri ke atasan agar Anda tidak terkesan mencampuri keputusan tim."
     ],
     "bobot": [
       3,
@@ -272,7 +272,7 @@ window.SKDApp.DATA_TKP_P3 = [
       4,
       1
     ],
-    "pembahasan": "Kepedulian terhadap keadilan beban kerja dan komunikasi konstruktif di tim menjaga solidaritas kerja sama (C = 5)."
+    "pembahasan": "Skor 5 (C) menginisiasi dialog terbuka bersama koordinator untuk menyeimbangkan beban kerja seluruh tim sejak awal; skor 4 (D) peduli membantu rekan setelah tugas sendiri selesai, tetapi belum membenahi ketimpangan struktur pembagian."
   },
   {
     "id": "P3-TKP-14",
@@ -324,9 +324,9 @@ window.SKDApp.DATA_TKP_P3 = [
     "opsi": [
       "Mempelajari tata krama lokal dengan tulus, ikut hadir di kegiatan warga setempat, serta menghargai adat istiadat tanpa kehilangan jati diri.",
       "Berusaha menghormati tradisi lokal dengan menghadiri undangan resmi masyarakat sambil tetap menjaga batasan kenyamanan pribadi secara sopan.",
-      "Mengamati kebiasaan masyarakat setempat terlebih dahulu dari jauh sambil membangun interaksi akrab terbatas dengan rekan sekantor dan tetangga dekat.",
-      "Lebih banyak bergaul dengan sesama pegawai pendatang di kompleks rumah dinas karena memiliki latar kebiasaan yang terasa lebih nyaman dan sama.",
-      "Menolak sebagian besar undangan kegiatan warga sambil menceritakan bahwa tata cara musyawarah di kota asal Anda jauh lebih praktis dan modern."
+      "Mengamati kebiasaan masyarakat setempat terlebih dahulu dari jauh sambil membangun interaksi akrab terbatas dengan rekan sekantor dan tetangga.",
+      "Lebih banyak bergaul dengan sesama pegawai pendatang di kompleks rumah dinas karena memiliki latar kebiasaan yang terasa lebih nyaman.",
+      "Menghadiri kegiatan formal kedinasan saja sambil menyampaikan permohonan maaf secara sopan setiap kali ada undangan musyawarah adat warga."
     ],
     "bobot": [
       5,
@@ -335,7 +335,7 @@ window.SKDApp.DATA_TKP_P3 = [
       2,
       1
     ],
-    "pembahasan": "Adaptasi sosial budaya yang sehat ditandai rasa hormat, kemauan belajar adat setempat, dan keterlibatan aktif di masyarakat (A = 5)."
+    "pembahasan": "Skor 5 (A) menunjukkan adaptasi sosial budaya yang utuh: mempelajari tata krama lokal secara tulus dan terlibat aktif di masyarakat; skor 4 (B) sudah menghormati dan hadir di undangan resmi, namun keterlibatannya lebih terbatas."
   },
   {
     "id": "P3-TKP-17",
@@ -368,7 +368,7 @@ window.SKDApp.DATA_TKP_P3 = [
       "Menekankan dalam pertemuan desa bahwa keikutsertaan imunisasi balita merupakan kewajiban program pemerintah agar warga tidak menunda datang.",
       "Menggandeng tokoh agama, tokoh adat, dan kader posyandu setempat untuk menyosialisasikan manfaat imunisasi secara persuasif dan ramah budaya.",
       "Mengadakan dialog santai bersama kader posyandu dan perangkat desa untuk mendengarkan kekhawatiran warga sebelum meluruskan mitos yang beredar.",
-      "Menyampaikan bahwa mitos tersebut membuat desa tertinggal lalu mempertimbangkan penghentian jadwal posyandu bila partisipasi warga tetap rendah."
+      "Menjadwalkan pelayanan imunisasi khusus bagi keluarga yang sudah bersedia saja agar sasaran target bulanan tetap berjalan tanpa perdebatan."
     ],
     "bobot": [
       3,
@@ -377,7 +377,7 @@ window.SKDApp.DATA_TKP_P3 = [
       4,
       1
     ],
-    "pembahasan": "Pelibatan tokoh lokal yang dipercaya masyarakat serta bahasa yang membumi efektif menjembatani program kesehatan dengan budaya setempat (C = 5)."
+    "pembahasan": "Skor 5 (C) melibatkan tokoh agama, tokoh adat, dan kader lokal agar edukasi imunisasi selaras budaya setempat; skor 4 (D) sudah menggali kekhawatiran bersama perangkat desa, namun belum mengoptimalkan tokoh adat dan agama."
   },
   {
     "id": "P3-TKP-19",
@@ -385,11 +385,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Sosial Budaya",
     "soal": "Dalam pembagian kelompok kerja di kantor, seorang rekan keberatan dipasangkan dengan pegawai dari latar belakang daerah tertentu karena prasangka pribadi. Sikap Anda sebagai ketua kelompok adalah...",
     "opsi": [
-      "Mempertahankan susunan kelompok seperti semula tetapi mengalihkan seluruh koordinasi menjadi serba daring agar keduanya tidak perlu sering bertemu.",
-      "Mempertimbangkan menukar anggota tersebut dengan personel tim lain agar pengerjaan proyek tidak terganggu oleh ketidakcocokan latar belakang.",
-      "Mengajak kedua pegawai berdiskusi santai di awal proyek untuk mencairkan suasana kerja sekaligus menyamakan target teknis yang harus dicapai.",
-      "Menjelaskan secara bijak bahwa pembagian tim didasarkan pada kebutuhan kompetensi kerja yang profesional, lalu mengajak keduanya saling mengenal secara terbuka.",
-      "Mencatat keberatan tersebut dan meminta pertimbangan atasan mengenai pola pendampingan tim tanpa menuruti permintaan penggantian berbasis prasangka."
+      "Mempertahankan susunan kelompok seperti semula tetapi mengalihkan koordinasi menjadi serba daring agar keduanya jarang bertemu langsung.",
+      "Mempertimbangkan menukar anggota tersebut dengan personel tim lain agar pengerjaan proyek tidak terganggu oleh ketidakcocokan pribadi.",
+      "Mengajak kedua pegawai berdiskusi santai di awal proyek untuk mencairkan suasana kerja sekaligus menyamakan target teknis yang dicapai.",
+      "Menjelaskan bijak bahwa tim disusun berdasarkan kompetensi profesional, lalu mengajak keduanya saling mengenal secara terbuka dan setara.",
+      "Mencatat keberatan tersebut dan meminta pertimbangan atasan mengenai pola pendampingan tim tanpa menuruti permintaan penggantian anggota."
     ],
     "bobot": [
       2,
@@ -398,7 +398,7 @@ window.SKDApp.DATA_TKP_P3 = [
       5,
       3
     ],
-    "pembahasan": "Menghilangkan prasangka di tempat kerja dilakukan dengan menegaskan prinsip meritokrasi profesional sekaligus membangun interaksi positif lintas budaya (D = 5)."
+    "pembahasan": "Skor 5 (D) menegaskan meritokrasi profesional sekaligus membangun ruang saling mengenal lintas latar belakang; skor 4 (C) mencairkan suasana dan menyamakan target, tetapi belum meluruskan prasangka berbasis prinsip kompetensi."
   },
   {
     "id": "P3-TKP-20",
@@ -406,11 +406,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Sosial Budaya",
     "soal": "Saat hari raya keagamaan rekan kerja yang berbeda keyakinan, Anda diundang bertamu ke acara silaturahmi terbuka di rumahnya. Sikap Anda yang mencerminkan harmoni sosial budaya adalah...",
     "opsi": [
-      "Menolak undangan tersebut secara ketus atau datang sekadar memberi komentar bahwa tradisi penyambutan keluarga rekan tersebut berbeda dari kebiasaan Anda.",
-      "Mengirimkan ucapan selamat hari raya melalui pesan singkat yang sopan dan hangat sebagai wujud menjaga hubungan baik tanpa perlu hadir langsung.",
-      "Tidak menghadiri undangan tersebut tanpa memberi kabar alasan yang jelas karena Anda merasa kurang terbiasa mengikuti acara lintas keyakinan.",
+      "Menyampaikan alasan sibuk agenda keluarga secara singkat agar dapat menghindari undangan tanpa harus membicarakan perbedaan keyakinan.",
+      "Mengirimkan ucapan selamat hari raya melalui pesan singkat yang sopan dan hangat sebagai wujud menjaga hubungan baik tanpa hadir langsung.",
+      "Tidak menghadiri undangan tersebut sambil tetap menjaga komunikasi kerja profesional seperti biasa ketika kembali masuk kantor seusai libur.",
       "Menitipkan ucapan selamat dan bingkisan sederhana melalui rekan kerja lain yang hadir karena Anda ingin tetap menghormati undangan tersebut.",
-      "Hadir bersilaturahmi secara ramah untuk mempererat persaudaraan sosial di lingkungan kerja tanpa melanggar batas keyakinan agama Anda sendiri."
+      "Hadir bersilaturahmi secara ramah untuk mempererat persaudaraan sosial di lingkungan kerja tanpa melanggar batas keyakinan agama Anda."
     ],
     "bobot": [
       1,
@@ -419,7 +419,7 @@ window.SKDApp.DATA_TKP_P3 = [
       4,
       5
     ],
-    "pembahasan": "Menjalin silaturahmi kemanusiaan lintas agama dengan tetap berpegang pada prinsip keyakinan pribadi memperkuat kerukunan sosial (E = 5)."
+    "pembahasan": "Skor 5 (E) mempererat persaudaraan sosial secara langsung dan ramah dengan tetap menjaga prinsip keyakinan pribadi; skor 4 (D) tetap menunjukkan penghormatan lewat titipan bingkisan, tetapi belum hadir menjalin silaturahmi langsung."
   },
   {
     "id": "P3-TKP-21",
@@ -430,8 +430,8 @@ window.SKDApp.DATA_TKP_P3 = [
       "Tetap mematuhi aturan busana batik/tenun sebagai wujud disiplin dan bangga budaya, serta menyarankan rekan memilih bahan katun yang lebih sejuk.",
       "Tetap disiplin mengenakan pakaian batik sesuai ketentuan kantor sambil mengingatkan rekan secara halus saat istirahat agar tetap mematuhi aturan.",
       "Tetap memakai seragam batik sesuai jadwal dinas dan memilih tidak ikut mengomentari pilihan pakaian rekan karena urusan disiplin wewenang atasan.",
-      "Melaporkan pelanggaran seragam rekan tersebut secara diam-diam kepada atasan sambil menyindirnya di grup percakapan agar ia segera berubah.",
-      "Ikut mengenakan kaus santai saja di ruang kerja pada hari tersebut dengan alasan suhu ruangan sedang panas agar suasana kerja lebih nyaman."
+      "Melaporkan ketidaksesuaian busana rekan tersebut kepada bagian kepegawaian agar segera diberikan teguran resmi tanpa berbicara langsung dengannya.",
+      "Mengusulkan kepada atasan agar aturan batik atau tenun dilonggarkan sementara menjadi pakaian kasual rapi selama musim cuaca panas berlangsung."
     ],
     "bobot": [
       5,
@@ -440,7 +440,7 @@ window.SKDApp.DATA_TKP_P3 = [
       2,
       1
     ],
-    "pembahasan": "Kepatuhan pada aturan budaya kerja dipadukan dengan saran solutif yang bersahabat menjaga disiplin sekaligus keharmonisan rekan (A = 5)."
+    "pembahasan": "Skor 5 (A) memadukan keteladanan disiplin melestarikan budaya nusantara dengan saran praktis bahan katun sejuk bagi rekan; skor 4 (B) sudah disiplin dan mengingatkan halus, tetapi belum memberi solusi kenyamanan praktis."
   },
   {
     "id": "P3-TKP-22",
@@ -450,9 +450,9 @@ window.SKDApp.DATA_TKP_P3 = [
     "opsi": [
       "Menjelaskan kembali maksud instruksi tertulis secara lisan dengan bahasa yang lebih mudah dipahami setiap kali ada tugas penting bagi mereka.",
       "Berempati, menyampaikan instruksi lisan dan tertulis dengan kalimat sederhana, serta membimbing mereka bertahap agar standar kerja tetap tercapai.",
-      "Tetap memberikan panduan tertulis resmi sesuai format dinas sambil mempersilakan mereka bertanya kepada rekan lain bila ada istilah yang belum dipahami.",
-      "Mengeluhkan rendahnya pemahaman mereka di hadapan rekan lain lalu mengusulkan pergantian seluruh staf kontrak lokal agar pekerjaan cepat beres.",
-      "Memilih mengerjakan sendiri sebagian besar tugas administratif mereka setiap hari daripada repot menjelaskan berulang kali dengan bahasa sederhana."
+      "Tetap memberikan panduan tertulis resmi sesuai format dinas sambil mempersilakan mereka bertanya kepada rekan lain bila ada istilah belum dipahami.",
+      "Mengusulkan penyesuaian kriteria rekrutmen staf kontrak ke depan agar hanya memilih pelamar yang sudah terbiasa memahami surat formal dinas.",
+      "Memilih mengerjakan sendiri sebagian besar tugas administratif mereka setiap hari daripada menjelaskan berulang kali dengan bahasa yang sederhana."
     ],
     "bobot": [
       4,
@@ -461,7 +461,7 @@ window.SKDApp.DATA_TKP_P3 = [
       1,
       2
     ],
-    "pembahasan": "Empati sosial budaya tercermin pada kemampuan menyesuaikan gaya komunikasi dan membimbing tanpa merendahkan latar belakang orang lain (B = 5)."
+    "pembahasan": "Skor 5 (B) menunjukkan empati kultural dengan menyederhanakan instruksi lisan-tertulis sekaligus membimbing bertahap demi kemandirian mereka; skor 4 (A) sudah menerjemahkan secara lisan, namun belum membangun pembimbingan terstruktur."
   },
   {
     "id": "P3-TKP-23",
@@ -470,10 +470,10 @@ window.SKDApp.DATA_TKP_P3 = [
     "soal": "Kantor Anda mulai mewajibkan pengisian laporan kinerja harian melalui aplikasi daring baru. Seorang rekan senior yang gagap teknologi tampak stres dan berniat meminta pensiun dini karena kesulitan mengoperasikan aplikasi tersebut. Tindakan terbaik Anda adalah...",
     "opsi": [
       "Menyarankannya mengikuti pelatihan ulang dari bagian TI atau meminta izin atasan sementara waktu untuk tetap mengisi laporan secara manual dulu.",
-      "Membiarkannya mencari cara belajar sendiri karena adaptasi teknologi adalah kewajiban pribadi setiap pegawai yang sudah ditetapkan oleh instansi.",
+      "Memberinya ruang mempelajari buku manual aplikasi secara mandiri terlebih dahulu karena penguasaan sistem merupakan kewajiban tiap pegawai.",
       "Mendampinginya sabar berlatih langkah demi langkah, membuatkan catatan panduan praktis ringkas, dan menyemangatinya hingga mampu bekerja mandiri.",
       "Meluangkan waktu sejenak di sela pekerjaan untuk mencontohkan cara pengisian aplikasi harian lalu memintanya mencoba sendiri pada hari berikutnya.",
-      "Menyetujui bahwa aplikasi baru tersebut memang terlalu rumit bagi pegawai senior sehingga wajar apabila ia mempertimbangkan pilihan pensiun dini."
+      "Menyarankannya menyampaikan kendala tersebut langsung ke bagian kepegawaian jika merasa beban adaptasi digital sudah terlalu berat menjelang pensiun."
     ],
     "bobot": [
       3,
@@ -482,7 +482,7 @@ window.SKDApp.DATA_TKP_P3 = [
       4,
       1
     ],
-    "pembahasan": "Pola klasik FR TIK: mendampingi rekan senior secara sabar dengan panduan sederhana hingga ia mampu mandiri memadukan literasi TIK dan empati jejaring kerja (C = 5)."
+    "pembahasan": "Skor 5 (C) mendampingi rekan senior secara sabar dengan panduan praktis dan motivasi hingga ia mampu mandiri; skor 4 (D) sudah mencontohkan singkat, namun belum menyertakan panduan ringkas dan pendampingan berkelanjutan."
   },
   {
     "id": "P3-TKP-24",
@@ -511,11 +511,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Adaptasi terhadap TIK",
     "soal": "Banyak pemohon menanyakan pertanyaan yang sama berulang-ulang di akun layanan WhatsApp resmi instansi sehingga petugas kewalahan membalas satu per satu. Inovasi TIK sederhana namun berdampak besar yang dapat Anda usulkan adalah...",
     "opsi": [
-      "Menonaktifkan sementara nomor layanan WhatsApp resmi tersebut pada jam sibuk agar petugas loket tidak terganggu oleh pertanyaan warga yang berulang.",
+      "Membatasi layanan pesan WhatsApp resmi hanya untuk menerima unggahan dokumen saja sementara pertanyaan syarat diarahkan datang ke loket kantor.",
       "Menyalin-tempel jawaban standar dari dokumen catatan pribadi secara manual setiap kali ada pertanyaan serupa masuk agar balasan sedikit lebih cepat.",
-      "Menetapkan jadwal balasan pesan WhatsApp hanya pada hari tertentu saja agar petugas dapat mengumpulkan seluruh pertanyaan seragam dalam satu waktu.",
+      "Menetapkan jadwal balasan pesan WhatsApp dua kali sehari pada jam tertentu agar petugas dapat mengumpulkan seluruh pertanyaan seragam sekaligus.",
       "Mengusulkan pembuatan daftar tanya jawab umum (FAQ) di situs web instansi lalu membagikan tautannya setiap kali warga bertanya lewat WhatsApp.",
-      "Menyusun fitur balas cepat dan menu informasi FAQ/chatbot otomatis berisi syarat serta tautan panduan resmi, disertai opsi terhubung ke petugas bila khusus."
+      "Menyusun fitur balas cepat dan menu informasi FAQ/chatbot otomatis berisi syarat serta tautan panduan resmi, disertai opsi terhubung ke petugas."
     ],
     "bobot": [
       1,
@@ -524,7 +524,7 @@ window.SKDApp.DATA_TKP_P3 = [
       4,
       5
     ],
-    "pembahasan": "Otomatisasi respons dasar (FAQ/quick replies) yang tetap memberi eskalasi ke petugas manusia meningkatkan efisiensi layanan digital secara signifikan (E = 5)."
+    "pembahasan": "Skor 5 (E) mengotomatisasi jawaban dasar lewat quick replies/chatbot FAQ sekaligus tetap menjaga eskalasi ke petugas manusia untuk kasus khusus; skor 4 (D) menyediakan FAQ di web, tetapi warga tetap harus berpindah platform."
   },
   {
     "id": "P3-TKP-26",
@@ -535,8 +535,8 @@ window.SKDApp.DATA_TKP_P3 = [
       "Menolak permintaan tersebut, memverifikasi langsung lewat kanal resmi sekretariat pimpinan, lalu melaporkan modus penipuan itu ke unit terkait.",
       "Tidak menuruti permintaan tersebut, segera memblokir nomor pengirim, lalu mengingatkan rekan satu ruangan agar mewaspadai pesan mencurigakan serupa.",
       "Mengabaikan pesan tersebut dan memblokir nomornya secara pribadi tanpa merasa perlu melaporkan kejadian itu kepada bagian sekretariat atau tim TI.",
-      "Mengirimkan sebagian data umum pegawai terlebih dahulu sebagai bentuk kepatuhan awal sambil menunda transfer dana hingga ada surat resmi kantor.",
-      "Langsung menuruti permintaan pengiriman data pegawai serta transfer dana tersebut karena khawatir dimarahi bila menunda perintah pimpinan baru."
+      "Membalas pesan tersebut dengan menanyakan surat tugas resminya terlebih dahulu sebelum memutuskan apakah informasi umum pegawai boleh dikirimkan.",
+      "Mengirimkan daftar kontak umum pegawai yang bukan data sensitif sebagai langkah cepat sambil menunda transfer dana hingga ada arahan resmi kantor."
     ],
     "bobot": [
       5,
@@ -545,7 +545,7 @@ window.SKDApp.DATA_TKP_P3 = [
       2,
       1
     ],
-    "pembahasan": "Kewaspadaan terhadap rekayasa sosial (social engineering) menuntut verifikasi out-of-band lewat kanal resmi dan pelaporan ke internal agar rekan lain tidak tertipu (A = 5)."
+    "pembahasan": "Skor 5 (A) menangkal social engineering secara tuntas lewat verifikasi out-of-band ke sekretariat resmi dan pelaporan ke unit terkait; skor 4 (B) memblokir dan mengingatkan rekan ruangan, tetapi belum melapor resmi agar instansi bertindak."
   },
   {
     "id": "P3-TKP-27",
@@ -556,8 +556,8 @@ window.SKDApp.DATA_TKP_P3 = [
       "Melakukan pencadangan berkala seluruh file penting unit kerja ke perangkat penyimpanan eksternal resmi kantor yang disimpan rapi di lemari arsip.",
       "Menerapkan pencadangan berkala sesuai jadwal ke server resmi terpisah yang terproteksi serta mengaktifkan autentikasi dua faktor (2FA).",
       "Menyimpan salinan dokumen kerja penting di akun penyimpanan daring gratis pribadi agar tetap dapat diakses apabila komputer kantor mendadak rusak.",
-      "Mengirimkan seluruh dokumen kerja unit ke grup percakapan pribadi atau keluarga agar riwayat berkas tersimpan otomatis dan mudah dicari ulang.",
-      "Menyimpan seluruh file kerja penting hanya di folder utama satu laptop kantor saja asalkan perangkat tersebut jarang dipinjam oleh rekan lain."
+      "Mengandalkan fitur penyimpanan otomatis pada satu komputer utama unit kerja selama perangkat lunak antivirus bawaan selalu diperbarui rutin.",
+      "Menyalin berkas kerja penting secara berkala ke beberapa flashdisk pribadi masing-masing anggota tim agar mudah dibuka kapan saja diperlukan."
     ],
     "bobot": [
       4,
@@ -566,7 +566,7 @@ window.SKDApp.DATA_TKP_P3 = [
       1,
       2
     ],
-    "pembahasan": "Strategi backup terjadwal ke penyimpanan resmi terpisah dan pengamanan 2FA melindungi data layanan publik dari kehilangan maupun peretasan (B = 5)."
+    "pembahasan": "Skor 5 (B) menerapkan strategi pencadangan terjadwal ke server resmi terpisah yang dilindungi 2FA; skor 4 (A) mencadangkan ke penyimpanan eksternal resmi, namun masih rawan kerusakan fisik atau kehilangan perangkat dibanding server terproteksi."
   },
   {
     "id": "P3-TKP-28",
@@ -658,11 +658,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Profesionalisme",
     "soal": "Anda ditugaskan menyelesaikan dokumen perencanaan sebelum pukul 17.00, namun pada pukul 15.00 listrik kantor padam dan komputer mati sementara Anda belum menyimpan perubahan 20 menit terakhir. Sikap profesional Anda menghadapi kendala tersebut adalah...",
     "opsi": [
-      "Segera berkoordinasi dengan teknisi gedung menanyakan estimasi listrik menyala lalu melapor ke atasan agar mendapat arahan langkah penyesuaian.",
-      "Tetap tenang, segera mengecek fitur auto-recover atau pindah ke laptop berbaterai dan hotspot resmi agar dokumen tuntas tepat waktu, lalu melapor bila perlu.",
-      "Melanjutkan penyusunan kerangka poin materi secara manual di buku catatan agar siap langsung diketik ulang begitu aliran listrik kantor menyala.",
-      "Duduk menunggu di ruang kerja hingga aliran listrik kembali normal sambil berharap dokumen perubahan dua puluh menit terakhir belum hilang.",
-      "Langsung mengajukan permintaan perpanjangan tenggat pengumpulan dokumen hingga keesokan paginya karena pemadaman listrik di luar kendali Anda."
+      "Segera berkoordinasi dengan teknisi gedung menanyakan estimasi listrik pulih lalu melapor ke atasan agar mendapat arahan penyesuaian kerja.",
+      "Tetap tenang, segera mengecek fitur auto-recover atau pindah ke laptop berbaterai dan hotspot resmi agar dokumen tuntas tepat waktu.",
+      "Melanjutkan penyusunan kerangka poin materi secara manual di buku catatan agar siap langsung diketik ulang begitu aliran listrik menyala.",
+      "Menunggu terlebih dahulu sekitar satu jam di ruang kerja sambil memantau pemulihan listrik dan berharap perubahan terakhir tersimpan otomatis.",
+      "Langsung mengajukan permintaan perpanjangan tenggat pengumpulan dokumen ke esok pagi karena pemadaman listrik berada di luar kendali Anda."
     ],
     "bobot": [
       4,
@@ -671,7 +671,7 @@ window.SKDApp.DATA_TKP_P3 = [
       1,
       2
     ],
-    "pembahasan": "Ketangguhan menghadapi kendala teknis tak terduga dan berinisiatif mencari solusi agar target tetap tuntas adalah ciri profesionalisme tinggi (B = 5)."
+    "pembahasan": "Skor 5 (B) menunjukkan ketangguhan dan inisiatif solutif (auto-recover, laptop berbaterai, hotspot resmi) agar target tetap tuntas tepat waktu; skor 4 (A) komunikatif melapor ke teknisi dan atasan, namun belum langsung mengeksekusi solusi darurat."
   },
   {
     "id": "P3-TKP-33",
@@ -680,19 +680,19 @@ window.SKDApp.DATA_TKP_P3 = [
     "soal": "Anda menerima tawaran menjadi narasumber berbayar dari pihak swasta di jam kerja dinas reguler untuk membahas topik di luar tugas resmi tanpa surat izin/penugasan instansi. Sikap Anda adalah...",
     "opsi": [
       "Meminta pihak penyelenggara menggeser jadwal sesi paparan ke jam istirahat siang agar Anda tetap bisa hadir tanpa memotong jam layanan kantor.",
-      "Menerima undangan tersebut di jam kerja dengan mengenakan pakaian bebas di luar seragam dinas agar tidak menarik perhatian atau sorotan pihak lain.",
+      "Menerima undangan tersebut dengan mengajukan izin keluar kantor setengah hari secara lisan kepada rekan ruangan selama berkas utama sudah selesai.",
       "Menolak pelaksanaan pada jam dinas dan memastikan kegiatan eksternal hanya diikuti bila ada izin resmi sesuai aturan serta bebas konflik kepentingan.",
       "Menyarankan pihak swasta memindahkan jadwal acara ke akhir pekan agar tidak mengganggu jam dinas, namun belum menelaah potensi konflik kepentingan.",
-      "Menghadiri undangan berbayar tersebut di jam kerja lalu menitipkan presensi kehadiran pulang kepada rekan satu ruangan agar catatan tetap aman."
+      "Menghadiri undangan tersebut secara daring dari meja kerja di sela waktu lengang agar tetap dapat memantau pekerjaan rutin kantor bersamaan."
     ],
     "bobot": [
       3,
-      2,
+      1,
       5,
       4,
-      1
+      2
     ],
-    "pembahasan": "Kepatuhan pada disiplin jam kerja, izin kedinasan, dan pencegahan benturan kepentingan mencerminkan etika profesional ASN (C = 5)."
+    "pembahasan": "Skor 5 (C) patuh penuh pada disiplin jam kerja, mekanisme izin resmi, dan pencegahan konflik kepentingan; skor 4 (D) menjaga disiplin jam kerja dengan memindahkan ke akhir pekan, tetapi melewatkan telaah izin dan benturan kepentingan."
   },
   {
     "id": "P3-TKP-34",
@@ -721,9 +721,9 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Profesionalisme",
     "soal": "Saat mengikuti bimbingan teknis peningkatan kompetensi di luar kota selama 3 hari, sebagian peserta memilih jalan-jalan di pusat perbelanjaan pada sesi materi sore. Sikap Anda adalah...",
     "opsi": [
-      "Memilih beristirahat saja di kamar hotel sepanjang sesi sore karena materi pelatihan dapat dibaca sendiri dari salindia yang dibagikan panitia.",
+      "Memilih beristirahat di kamar hotel pada sesi sore karena materi paparan tetap dibagikan panitia dalam bentuk berkas salindia untuk dibaca ulang.",
       "Tetap menghadiri seluruh sesi pelatihan hingga selesai demi memenuhi daftar hadir resmi dan kewajiban pelaporan pertanggungjawaban tugas dinas.",
-      "Menyempatkan diri keluar sebentar membeli oleh-oleh saat sesi diskusi sore berlangsung karena sebagian peserta lain juga melakukan hal serupa.",
+      "Mengikuti separuh awal sesi sore lalu izin meninggalkan ruangan lebih awal karena merasa inti materi sudah dipahami dari pengalaman kerja harian.",
       "Mengikuti seluruh rangkaian materi pelatihan dengan tekun dan mencatat poin penting guna meningkatkan kemampuan pribadi dalam pekerjaan harian.",
       "Mengikuti seluruh sesi pelatihan dengan serius, mencatat poin penting, lalu menyusun ringkasan penerapannya untuk dibagikan ke tim di kantor."
     ],
@@ -734,7 +734,7 @@ window.SKDApp.DATA_TKP_P3 = [
       4,
       5
     ],
-    "pembahasan": "Memanfaatkan tugas pelatihan dengan penuh tanggung jawab untuk meningkatkan kapasitas organisasi mencerminkan akuntabilitas anggaran dan profesionalisme (E = 5)."
+    "pembahasan": "Skor 5 (E) memaksimalkan dana pelatihan dinas dengan mengikuti penuh seluruh sesi lalu mentransfer ilmunya ke tim di kantor; skor 4 (D) sudah tekun belajar, tetapi manfaatnya baru berhenti pada pengembangan pribadi."
   },
   {
     "id": "P3-TKP-36",
@@ -826,10 +826,10 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Anti-Radikalisme",
     "soal": "Seorang teman kuliah dulu menghubungi Anda kembali dan mengajak bergabung dalam kelompok diskusi tertutup yang mengajarkan bahwa hanya kelompoknya yang benar dan mengajak mengganti ideologi Pancasila dengan ideologi lain. Sikap Anda adalah...",
     "opsi": [
-      "Menyarankan rekan kerja lain ikut hadir melihat-lihat diskusi tersebut karena menganggapnya sekadar ajang silaturahmi terbuka antarteman lama.",
+      "Menghadiri satu sesi pertemuan pertama sekadar ingin memahami argumen yang mereka sampaikan sebelum memutuskan untuk menolak secara pribadi.",
       "Menolak hadir dengan alasan sibuk pekerjaan kantor agar tetap terhindar dari diskusi tersebut tanpa perlu menyinggung perbedaan ideologi dengannya.",
-      "Sesekali menghadiri pertemuan tersebut demi menghargai pertemanan masa kuliah dengan syarat tidak ikut mendokumentasikan foto kehadiran Anda.",
-      "Menolak ajakan tersebut secara tegas lewat pesan singkat lalu memutus komunikasi agar Anda tidak terseret ke dalam jaringan kelompok tertutup itu.",
+      "Menolak hadir pada pertemuan kali ini sambil tetap menjaga obrolan santai dengannya tanpa membahas pandangan anti-Pancasila yang ia sampaikan.",
+      "Menolak ajakan tersebut secara tegas lewat pesan singkat lalu membatasi komunikasi agar Anda tidak terseret ke dalam jaringan kelompok tertutup.",
       "Menolak ajakan tegas dan santun dengan berpegang teguh pada Pancasila serta NKRI, sekaligus mengingatkan bahaya paham anti-konsensus bangsa."
     ],
     "bobot": [
@@ -839,7 +839,7 @@ window.SKDApp.DATA_TKP_P3 = [
       4,
       5
     ],
-    "pembahasan": "Keteguhan pada ideologi Pancasila dan penolakan tegas terhadap ajakan kelompok eksklusif/anti-Pancasila bernilai tertinggi (E = 5)."
+    "pembahasan": "Skor 5 (E) menunjukkan keteguhan ideologis pada Pancasila dan NKRI secara santun sekaligus edukatif mengingatkan bahaya paham anti-konsensus; skor 4 (D) tegas menolak dan membatasi relasi, namun belum menyampaikan pesan pengingat kebangsaan."
   },
   {
     "id": "P3-TKP-41",

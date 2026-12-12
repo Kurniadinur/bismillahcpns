@@ -90,20 +90,20 @@ window.SKDApp.DATA_TKP_P5 = [
     "subtopik": "Pelayanan Publik",
     "soal": "Setelah sebuah dokumen izin usaha selesai Anda proses tepat waktu, pemilik usaha menitipkan bingkisan makanan khas daerah di meja resepsionis sebagai ucapan terima kasih atas pelayanan Anda yang ramah. Sikap yang paling tepat adalah ...",
     "opsi": [
-      "Menerima bingkisan sementara di resepsionis agar tidak menyinggung pemohon, lalu segera melaporkannya kepada unit pengendalian gratifikasi kantor untuk tindak lanjut.",
-      "Mengucapkan terima kasih melalui pesan resmi instansi lalu membagikan makanan khas daerah tersebut kepada seluruh petugas di ruang pelayanan sebagai konsumsi bersama.",
-      "Menitipkan kembali bingkisan tersebut kepada petugas resepsionis agar diserahkan kembali secara sopan kepada pemohon saat ia datang mengambil salinan fisik dokumennya.",
-      "Menolak bingkisan secara halus di hadapan resepsionis sambil mengingatkan pemohon agar cukup mengisi tautan survei kepuasan masyarakat daring sebagai bentuk apresiasi.",
-      "Menghubungi pemohon secara santun untuk mengapresiasi niat baiknya sekaligus mengembalikan bingkisan karena layanan diberikan sesuai tugas tanpa imbalan apa pun."
+      "Menerima bingkisan sementara jika pemohon terlanjur pergi agar tertib, lalu segera melaporkannya kepada unit pengendalian gratifikasi kantor.",
+      "Mengucapkan terima kasih melalui pesan resmi instansi lalu membagikan makanan khas daerah tersebut kepada petugas ruang pelayanan agar tidak mubazir.",
+      "Menitipkan kembali bingkisan tersebut kepada petugas resepsionis agar diserahkan kembali secara sopan saat pemohon datang mengambil salinan fisik.",
+      "Menyimpan bingkisan tersebut di lemari arsip unit terlebih dahulu sambil menunggu konfirmasi atasan apakah makanan bernilai kecil boleh diterima.",
+      "Menghubungi pemohon secara santun untuk mengapresiasi niat baiknya sekaligus mengembalikan bingkisan karena layanan diberikan tanpa imbalan apa pun."
     ],
     "bobot": [
       4,
-      2,
-      3,
       1,
+      3,
+      2,
       5
     ],
-    "pembahasan": "Menolak sejak awal dengan cara santun menjaga integritas pelayanan publik sekaligus tetap menghormati niat baik warga tanpa membuka celah konflik kepentingan (E = 5)."
+    "pembahasan": "Skor 5 (E) proaktif menolak dan mengembalikan bingkisan secara santun agar integritas layanan terjaga sejak awal; skor 4 (A) juga patuh aturan dengan melapor ke Unit Pengendalian Gratifikasi (UPG), tetapi pengembalian langsung sejak awal lebih utama."
   },
   {
     "id": "P5-TKP-06",
@@ -258,11 +258,11 @@ window.SKDApp.DATA_TKP_P5 = [
     "subtopik": "Jejaring Kerja",
     "soal": "Dalam forum pembahasan program pemberdayaan UMKM bersama komunitas lokal, beberapa anggota komunitas menolak usulan konsep pelatihan kantor karena dianggap terlalu teoretis dan tidak sesuai kondisi pasar mereka saat ini. Respons Anda sebagai perwakilan instansi adalah ...",
     "opsi": [
-      "Menyerahkan keputusan lanjutan kepada ketua komunitas lokal untuk memilih sendiri beberapa topik paling diminati dari daftar materi baku yang sudah disiapkan instansi.",
-      "Menjelaskan tujuan utama program pelatihan sesuai kerangka panduan anggaran yang telah disetujui sambil membuka sesi tanya jawab tambahan bagi pelaku UMKM yang hadir.",
-      "Menyimak keberatan komunitas secara terbuka tanpa defensif, menggali kebutuhan praktik mendesak di lapangan, lalu merumuskan ulang kurikulum bersama agar relevan dan didukung penuh.",
-      "Mencatat seluruh masukan dan kritik perwakilan komunitas secara lengkap lalu menyampaikannya kepada tim penyusun kurikulum kantor untuk dievaluasi sebelum pelatihan.",
-      "Mengusulkan jalan kompromi dengan tetap menjalankan materi teoretis inti instansi pada sesi pagi serta menyediakan forum diskusi pengalaman usaha komunitas di sesi siang."
+      "Menyerahkan keputusan kepada ketua komunitas lokal untuk memilih beberapa topik paling diminati dari daftar materi baku yang sudah disiapkan instansi.",
+      "Menjelaskan tujuan utama program pelatihan sesuai kerangka panduan anggaran yang telah disetujui sambil membuka sesi tanya jawab bagi pelaku UMKM.",
+      "Menyimak keberatan komunitas secara terbuka tanpa defensif, menggali kebutuhan lapangan, lalu merumuskan ulang kurikulum bersama agar relevan.",
+      "Mencatat seluruh masukan dan kritik perwakilan komunitas secara lengkap lalu menyampaikannya kepada tim penyusun kurikulum kantor untuk dievaluasi.",
+      "Mengusulkan kompromi dengan menjalankan materi teoretis instansi pada sesi pagi serta menyediakan forum diskusi pengalaman usaha komunitas di sesi siang."
     ],
     "bobot": [
       1,
@@ -271,7 +271,7 @@ window.SKDApp.DATA_TKP_P5 = [
       4,
       2
     ],
-    "pembahasan": "Kemitraan eksternal yang sejati dibangun melalui ko-kreasi dan kemauan mendengarkan pemangku kepentingan, bukan memaksakan rancangan sepihak (C = 5)."
+    "pembahasan": "Skor 5 (C) membangun kemitraan sejati lewat keterbukaan mendengar dan ko-kreasi kurikulum bersama komunitas; skor 4 (D) mencatat masukan dengan baik untuk dievaluasi kantor, tetapi belum langsung merumuskan ulang bersama mitra."
   },
   {
     "id": "P5-TKP-14",
@@ -576,17 +576,17 @@ window.SKDApp.DATA_TKP_P5 = [
       "Menguji beberapa angka ID tambahan untuk memastikan seberapa luas dampak kebocoran data tersebut sebelum menyusun laporan tertulis lengkap ke kepala unit TI.",
       "Menyarankan tim pengembang menyamarkan angka ID dengan kode acak pada tampilan peramban sementara peluncuran resmi aplikasi tetap berjalan sesuai jadwal awal.",
       "Mendokumentasikan celah secara rahasia tanpa eksplorasi berlebih, melaporkannya ke pimpinan proyek dan tim keamanan, serta mengusulkan tunda rilis hingga aman.",
-      "Memberi tahu sesama anggota tim penguji di grup percakapan kerja agar lebih berhati-hati serta memeriksa apakah fitur lain juga memiliki perilaku URL serupa.",
+      "Segera melapor secara tertutup kepada tim keamanan TI mengenai celah URL tersebut sekaligus meminta rekan penguji menghentikan uji coba pada modul terkait.",
       "Mencatat temuan celah kontrol akses tersebut dalam daftar catatan evaluasi uji coba pengguna agar masuk prioritas perbaikan pada pembaruan versi berikutnya."
     ],
     "bobot": [
-      4,
+      2,
       1,
       5,
-      2,
+      4,
       3
     ],
-    "pembahasan": "Kerentanan kontrol akses (IDOR) menyangkut perlindungan data masyarakat: tangani secara bertanggung jawab (responsible disclosure), jangan eksplorasi berlebih, dan prioritaskan penutupan celah sebelum go-live (C = 5)."
+    "pembahasan": "Skor 5 (C) menangani celah IDOR secara bertanggung jawab tanpa eksplorasi berlebih, melapor ke pimpinan & keamanan, serta menahan rilis hingga aman; skor 4 (D) tepat melapor tertutup ke keamanan TI, tetapi belum mengusulkan penundaan rilis."
   },
   {
     "id": "P5-TKP-29",
@@ -727,13 +727,13 @@ window.SKDApp.DATA_TKP_P5 = [
       "Mempelajari naskah peraturan beserta lampirannya secara mandiri, berdiskusi dengan unit penyusun kebijakan guna memastikan pemahaman, lalu menyusun pegangan."
     ],
     "bobot": [
-      4,
       2,
       3,
       1,
+      4,
       5
     ],
-    "pembahasan": "Pembelajar adaptif dan profesional tidak pasif menunggu pelatihan formal; inisiatif belajar mandiri serta klarifikasi ke sumber otoritatif menjaga akurasi layanan sejak hari pertama aturan berlaku (E = 5)."
+    "pembahasan": "Skor 5 (E) menunjukkan pembelajar adaptif yang mempelajari naskah peraturan beserta lampiran, mengklarifikasi ke unit penyusun, dan menyusun panduan kerja; skor 4 (D) sudah membaca pasal utama peraturan baru, namun belum mengklarifikasi kasus kompleks ke sumber otoritatif."
   },
   {
     "id": "P5-TKP-36",
@@ -742,19 +742,19 @@ window.SKDApp.DATA_TKP_P5 = [
     "soal": "Setelah sebuah program inovasi layanan yang Anda rintis bersama tim gagal mencapai target adopsi pada bulan pertama dan mendapat sorotan tajam dalam rapat evaluasi, semangat beberapa anggota tim mulai menurun. Sebagai inisiator program, sikap Anda adalah ...",
     "opsi": [
       "Mengakui kekurangan implementasi secara objektif tanpa melempar kesalahan, menggali data kendala adopsi dari pengguna, dan mengajak tim merancang perbaikan terukur.",
-      "Meminta arahan langsung dari atasan mengenai apakah program inovasi layanan tersebut sebaiknya dihentikan sementara atau dilanjutkan dengan target lebih rendah.",
+      "Meminta arahan langsung dari atasan mengenai apakah program inovasi layanan tersebut sebaiknya disesuaikan target bulanannya atau dievaluasi ulang skemanya.",
       "Memaparkan berbagai faktor eksternal di luar kendali tim yang turut memengaruhi rendahnya capaian adopsi bulan pertama agar sudut pandang evaluasi berimbang.",
       "Menghimpun poin keberhasilan kecil yang tetap tercapai selama bulan pertama agar semangat dan moral anggota tim tidak merosot di hadapan unit kerja lainnya.",
-      "Menenangkan anggota tim bahwa program rintisan wajar menemui hambatan awal sembari tetap menjalankan strategi sosialisasi semula selama dua bulan berikutnya."
+      "Menenangkan anggota tim bahwa program rintisan wajar menemui hambatan awal sembari mengajak tim mengecek ulang kendala utama dan menyempurnakan sosialisasi."
     ],
     "bobot": [
       5,
+      3,
       2,
-      4,
       1,
-      3
+      4
     ],
-    "pembahasan": "Ketangguhan profesional terlihat dari kesediaan melakukan evaluasi objektif berbasis umpan balik pengguna, mengambil tanggung jawab bersama, dan bangkit dengan rencana koreksi nyata (A = 5)."
+    "pembahasan": "Skor 5 (A) menunjukkan ketangguhan profesional lewat pengakuan objektif, riset kendala dari pengguna, dan perancangan perbaikan terukur; skor 4 (E) menjaga moral tim dan mengecek kendala sosialisasi, tetapi belum berbasis data umpan balik pengguna secara menyeluruh."
   },
   {
     "id": "P5-TKP-37",
@@ -771,11 +771,11 @@ window.SKDApp.DATA_TKP_P5 = [
     "bobot": [
       3,
       5,
-      2,
       4,
+      2,
       1
     ],
-    "pembahasan": "Ketelitian mengendalikan risiko kepalsuan dokumen memerlukan penundaan pengesahan, konfirmasi tertutup ke pejabat terkait tanpa menuduh sembarangan, serta komunikasi sopan berbasis prosedur (B = 5)."
+    "pembahasan": "Skor 5 (B) mengendalikan risiko kepalsuan dokumen dengan menunda pengesahan, konfirmasi tertutup ke pejabat terkait tanpa menuduh, dan komunikasi prosedural; skor 4 (C) baik mencatat kejanggalan pada disposisi pimpinan, namun belum langsung mengonfirmasi ke pejabat terkait."
   },
   {
     "id": "P5-TKP-38",
@@ -790,13 +790,13 @@ window.SKDApp.DATA_TKP_P5 = [
       "Mengajak para pegawai senior berdiskusi terlebih dahulu sebelum finalisasi laporan guna menyepakati redaksi penyampaian kritik agar tidak memicu salah paham."
     ],
     "bobot": [
-      4,
       1,
+      4,
       5,
       2,
       3
     ],
-    "pembahasan": "Integritas ilmiah dan profesionalisme kebijakan menuntut penyampaian data jujur berbasis bukti disertai solusi perbaikan, bukan memoles laporan demi kenyamanan (C = 5)."
+    "pembahasan": "Skor 5 (C) menyajikan temuan lapangan objektif dan terverifikasi disertai analisis akar masalah serta rekomendasi perbaikan; skor 4 (B) mengutamakan validasi ulang akurasi data terlebih dahulu, tetapi menunda penyajian temuan yang sudah terverifikasi."
   },
   {
     "id": "P5-TKP-39",
@@ -832,13 +832,13 @@ window.SKDApp.DATA_TKP_P5 = [
       "Tetap menjaga komunikasi hangat tanpa menghakimi, mengajaknya berdialog soal nilai kebangsaan ASN, serta berkoordinasi dengan atasan atau konselor pembinaan."
     ],
     "bobot": [
-      3,
-      1,
-      2,
       4,
+      1,
+      3,
+      2,
       5
     ],
-    "pembahasan": "Deteksi dini paham radikal membutuhkan pendekatan humanis yang tidak mengucilkan individu (preventif) dibarengi koordinasi pembinaan terstruktur bersama atasan/pembina kepegawaian (E = 5)."
+    "pembahasan": "Skor 5 (E) memadukan pendekatan humanis non-menghakimi lewat dialog kebangsaan dan koordinasi pembinaan terstruktur bersama atasan/konselor; skor 4 (A) tepat menggunakan jalur pengawasan internal, namun belum membuka pendekatan persuasif awal."
   },
   {
     "id": "P5-TKP-41",
@@ -849,8 +849,8 @@ window.SKDApp.DATA_TKP_P5 = [
       "Mendokumentasikan bukti akun, menyaring komentar ujaran kebencian sesuai SOP humas, menerbitkan klarifikasi faktual santun, lalu melapor ke tim keamanan siber.",
       "Menutup sementara kolom komentar pada unggahan resmi tersebut guna meredam meluasnya ujaran kebencian hingga situasi percakapan media sosial kembali kondusif.",
       "Membalas beberapa komentar utama dengan penjelasan kebijakan publik secara ringkas sambil membiarkan warganet menilai kebenaran informasi secara mandiri.",
-      "Menghapus seluruh komentar bernada negatif tanpa menerbitkan klarifikasi resmi agar tampilan unggahan media sosial instansi tetap terlihat rapi bagi publik.",
-      "Mengunggah tangkapan layar komentar provokatif tersebut ke cerita akun resmi guna mengingatkan masyarakat luas mengenai ancaman sanksi hukum ujaran kebencian."
+      "Menyembunyikan komentar provokatif yang dilaporkan sistem otomatis terlebih dahulu sambil menunggu arahan pimpinan sebelum menerbitkan klarifikasi resmi.",
+      "Mengunggah tangkapan layar salah satu komentar provokatif disertai kutipan pasal hukum di cerita akun resmi guna memberi edukasi sanksi kepada warganet."
     ],
     "bobot": [
       5,
@@ -859,7 +859,7 @@ window.SKDApp.DATA_TKP_P5 = [
       2,
       1
     ],
-    "pembahasan": "Pengelolaan krisis disinformasi dan provokasi kebencian di kanal publik menggabungkan moderasi taat SOP, bukti dokumentasi, kontra-narasi faktual yang menenangkan, serta koordinasi lintas tim (A = 5)."
+    "pembahasan": "Skor 5 (A) menangani krisis disinformasi dan ujaran kebencian secara menyeluruh: dokumentasi bukti, moderasi sesuai SOP, klarifikasi faktual santun, dan koordinasi keamanan siber; skor 4 (B) cepat meredam eskalasi, tetapi belum menghadirkan klarifikasi faktual."
   },
   {
     "id": "P5-TKP-42",
