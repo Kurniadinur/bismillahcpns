@@ -1364,10 +1364,8 @@
       if (skd38State.onlyAceh && r.a !== 1) return false;
       if (skd38State.onlyAboveMe && ((r.skd || 0) < m.totalSkd)) return false;
 
-      if (skd38State.status === 'PASS' && !String(r.ket || '').startsWith('P/L')) return false;
-      if (skd38State.status === 'P' && r.ket !== 'P') return false;
-      if (skd38State.status === 'TL' && r.ket !== 'TL') return false;
-      if (skd38State.status === 'OTHER' && r.ket !== 'TH' && !String(r.ket || '').startsWith('TMS')) return false;
+      if (skd38State.status === 'PASS' && !String(r.ket || '').toUpperCase().startsWith('P/L')) return false;
+      if (skd38State.status === 'FAIL' && String(r.ket || '').toUpperCase().startsWith('P/L')) return false;
 
       if (skd38State.major !== 'ALL' && r.m !== skd38State.major) return false;
       if (skd38State.instansi !== 'ALL' && r.i !== skd38State.instansi) return false;
