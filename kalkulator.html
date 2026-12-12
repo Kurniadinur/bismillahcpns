@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="description" content="Simulasi kalkulator perhitungan skor akhir SKD (40%) dan SKB (60%) CPNS 2026 lengkap dengan cek passing grade, target nilai SKB, dan simulasi peringkat." />
-  <title>Simulasi Hitung Skor SKD &amp; SKB CPNS 2026</title>
+  <title>Hitung Skor SKD &amp; SKB CPNS 2026</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -15,7 +15,7 @@
         <div class="brand-badge">CAT</div>
         <div>
           <div class="brand-title">Simulasi CAT SKD CPNS 2026</div>
-          <div class="brand-sub">Mengacu KepmenPANRB Nomor 674 Tahun 2026</div>
+          <div class="brand-sub">KepmenPANRB No. 674 Tahun 2026</div>
         </div>
       </a>
 
@@ -31,627 +31,612 @@
 
   <main class="main-wrap">
     <div class="container">
-      <div class="portal-header-strip">
+      <div class="portal-header-strip portal-header-compact">
         <div>
-          <h1>Simulasi Hitung Skor SKD &amp; SKB CPNS</h1>
-          <p>Hitung nilai akhir integrasi (40% SKD + 60% SKB), cek passing grade, target minimal SKB, dan adu peringkat saingan.</p>
+          <h1>Hitung Skor SKD &amp; SKB</h1>
+          <p>Integrasi resmi 40% SKD + 60% SKB beserta target saingan dan data pembanding 2024.</p>
         </div>
         <div class="portal-mini-stats">
-          <div class="stat-chip"><strong id="hero-skd-total">0</strong><span>SKD (/550)</span></div>
-          <div class="stat-chip"><strong id="hero-skb-total">0,00</strong><span>SKB (/100)</span></div>
+          <div class="stat-chip"><strong id="hero-skd-total">0</strong><span>SKD /550</span></div>
+          <div class="stat-chip"><strong id="hero-skb-total">0,00</strong><span>SKB /100</span></div>
           <div class="stat-chip stat-chip-accent"><strong id="hero-final-score">0,000</strong><span>Skor Akhir</span></div>
         </div>
       </div>
 
-      <!-- Bilah Aksi Cepat & Riwayat -->
-      <div class="calc-toolbar">
-        <div class="calc-toolbar-left">
-          <button type="button" id="btn-import-history" class="btn btn-primary">Ambil SKD dari Riwayat Tryout</button>
-          <select id="select-history-attempt" class="select-input calc-history-select hidden" aria-label="Pilih riwayat tryout SKD"></select>
-        </div>
-        <div class="calc-toolbar-right">
-          <button type="button" class="btn btn-outline btn-sm-action" data-preset="kompetitif">Contoh Kompetitif</button>
-          <button type="button" class="btn btn-outline btn-sm-action" data-preset="paspasan">Contoh Mepet PG</button>
-          <button type="button" class="btn btn-ghost btn-sm-action" id="btn-reset-calc">Reset</button>
-          <button type="button" class="btn btn-secondary btn-sm-action" id="btn-copy-calc">Salin Ringkasan</button>
-        </div>
+      <!-- Tab Utama Kalkulator agar tampilan bersih & fokus -->
+      <div class="skb-mode-tabs calc-page-tabs" role="tablist" aria-label="Bagian Kalkulator Skor">
+        <button type="button" class="skb-tab-btn active" id="btn-calc-tab-hitung" data-calc-tab="hitung" role="tab" aria-selected="true">1. Hitung Skor</button>
+        <button type="button" class="skb-tab-btn" id="btn-calc-tab-target" data-calc-tab="target" role="tab" aria-selected="false">2. Target &amp; Peringkat</button>
+        <button type="button" class="skb-tab-btn" id="btn-calc-tab-data" data-calc-tab="data" role="tab" aria-selected="false">3. Data Saingan 2024</button>
       </div>
+
       <div id="calc-import-notice" class="calc-notice hidden" role="status"></div>
 
-      <!-- Grid Kalkulator Utama: SKD (40%) + SKB (60%) -->
-      <div class="calc-two-col">
-        <!-- PANEL SKD -->
-        <section class="panel-box" aria-labelledby="heading-skd">
-          <div class="panel-title-bar">
-            <span class="step-heading" id="heading-skd">1. Hitung Nilai SKD (Bobot 40%)</span>
-            <span id="skd-pg-badge" class="badge badge-emerald">Lulus Passing Grade</span>
+      <!-- ==================== TAB 1: HITUNG SKOR ==================== -->
+      <section id="calc-tab-hitung" class="calc-tab-panel">
+        <div class="calc-toolbar calc-toolbar-clean">
+          <div class="calc-toolbar-left">
+            <button type="button" id="btn-import-history" class="btn btn-primary btn-sm-action">Ambil dari Riwayat</button>
+            <select id="select-history-attempt" class="select-input calc-history-select hidden" aria-label="Pilih riwayat tryout SKD"></select>
           </div>
-          <div class="panel-body">
-            <div class="calc-subbar">
-              <div style="flex:1;min-width:210px;">
-                <label class="field-label" for="calc-jalur">Jalur Formasi (Passing Grade)</label>
-                <select id="calc-jalur" class="select-input">
-                  <option value="umum">Kebutuhan Umum (TWK ≥ 65, TIU ≥ 80, TKP ≥ 166)</option>
-                  <option value="cumlaude">Cum Laude &amp; Diaspora (Total ≥ 311, TIU ≥ 85)</option>
-                  <option value="disabilitas">Disabilitas &amp; Putra/Putri Papua (Total ≥ 286, TIU ≥ 60)</option>
+          <div class="calc-toolbar-right">
+            <button type="button" class="btn btn-outline btn-sm-action" data-preset="kompetitif">Contoh Tinggi</button>
+            <button type="button" class="btn btn-outline btn-sm-action" data-preset="paspasan">Contoh Mepet PG</button>
+            <button type="button" class="btn btn-secondary btn-sm-action" id="btn-copy-calc">Salin Hasil</button>
+            <button type="button" class="btn btn-ghost btn-sm-action" id="btn-reset-calc">Reset</button>
+          </div>
+        </div>
+
+        <div class="calc-two-col">
+          <!-- PANEL SKD -->
+          <section class="panel-box" aria-labelledby="heading-skd">
+            <div class="panel-title-bar">
+              <span class="step-heading" id="heading-skd">Nilai SKD (40%)</span>
+              <span id="skd-pg-badge" class="badge badge-emerald">Lulus PG</span>
+            </div>
+            <div class="panel-body">
+              <div class="calc-subbar">
+                <div style="flex:1;min-width:190px;">
+                  <label class="field-label" for="calc-jalur">Jalur Formasi</label>
+                  <select id="calc-jalur" class="select-input">
+                    <option value="umum">Umum (TWK 65 • TIU 80 • TKP 166)</option>
+                    <option value="cumlaude">Cum Laude / Diaspora (Total 311 • TIU 85)</option>
+                    <option value="disabilitas">Disabilitas / Papua (Total 286 • TIU 60)</option>
+                  </select>
+                </div>
+                <div>
+                  <span class="field-label">Input</span>
+                  <div class="calc-segmented" role="group" aria-label="Mode input nilai SKD">
+                    <button type="button" class="seg-btn active" data-skd-mode="skor">Skor</button>
+                    <button type="button" class="seg-btn" data-skd-mode="benar">Benar</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Baris TWK -->
+              <div class="calc-subtest-card calc-subtest-compact">
+                <div class="calc-subtest-head">
+                  <div>
+                    <strong>TWK</strong>
+                    <span class="calc-hint-inline" id="twk-hint">30 soal • maks 150</span>
+                  </div>
+                  <span id="status-twk" class="badge badge-emerald">Aman</span>
+                </div>
+                <div class="calc-input-row">
+                  <input type="range" id="range-twk" class="calc-range" min="0" max="150" step="5" value="105" aria-label="Slider skor TWK" />
+                  <div class="calc-num-wrap">
+                    <input type="number" id="input-twk" class="text-input calc-num-input" min="0" max="150" step="1" value="105" aria-label="Input nilai TWK" />
+                    <span id="unit-twk" class="calc-unit">/ 150</span>
+                  </div>
+                </div>
+                <div id="equiv-twk" class="calc-equiv">Setara 21 dari 30 soal benar</div>
+              </div>
+
+              <!-- Baris TIU -->
+              <div class="calc-subtest-card calc-subtest-compact">
+                <div class="calc-subtest-head">
+                  <div>
+                    <strong>TIU</strong>
+                    <span class="calc-hint-inline" id="tiu-hint">35 soal • maks 175</span>
+                  </div>
+                  <span id="status-tiu" class="badge badge-emerald">Aman</span>
+                </div>
+                <div class="calc-input-row">
+                  <input type="range" id="range-tiu" class="calc-range" min="0" max="175" step="5" value="135" aria-label="Slider skor TIU" />
+                  <div class="calc-num-wrap">
+                    <input type="number" id="input-tiu" class="text-input calc-num-input" min="0" max="175" step="1" value="135" aria-label="Input nilai TIU" />
+                    <span id="unit-tiu" class="calc-unit">/ 175</span>
+                  </div>
+                </div>
+                <div id="equiv-tiu" class="calc-equiv">Setara 27 dari 35 soal benar</div>
+              </div>
+
+              <!-- Baris TKP -->
+              <div class="calc-subtest-card calc-subtest-compact">
+                <div class="calc-subtest-head">
+                  <div>
+                    <strong>TKP</strong>
+                    <span class="calc-hint-inline" id="tkp-hint">45 soal • maks 225</span>
+                  </div>
+                  <span id="status-tkp" class="badge badge-emerald">Aman</span>
+                </div>
+                <div class="calc-input-row">
+                  <input type="range" id="range-tkp" class="calc-range" min="0" max="225" step="1" value="185" aria-label="Slider skor TKP" />
+                  <div class="calc-num-wrap">
+                    <input type="number" id="input-tkp" class="text-input calc-num-input" min="0" max="225" step="1" value="185" aria-label="Input nilai TKP" />
+                    <span id="unit-tkp" class="calc-unit">/ 225</span>
+                  </div>
+                </div>
+                <div id="equiv-tkp" class="calc-equiv">Rata-rata 4,11 poin per soal</div>
+              </div>
+
+              <div class="calc-breakdown-box">
+                <div class="calc-kv">
+                  <span>Total SKD</span>
+                  <strong id="out-skd-raw">425 / 550</strong>
+                </div>
+                <div class="calc-kv">
+                  <span>Skala 100</span>
+                  <strong id="out-skd-100">77,273</strong>
+                </div>
+                <div class="calc-kv calc-kv-highlight">
+                  <span>Bobot 40%</span>
+                  <strong id="out-skd-40">30,909</strong>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PANEL SKB -->
+          <section class="panel-box" aria-labelledby="heading-skb">
+            <div class="panel-title-bar">
+              <span class="step-heading" id="heading-skb">Nilai SKB (60%)</span>
+              <span id="skb-weight-badge" class="badge badge-emerald">Bobot 100%</span>
+            </div>
+            <div class="panel-body">
+              <div>
+                <label class="field-label" for="select-skb-preset">Pola SKB Instansi</label>
+                <select id="select-skb-preset" class="select-input">
+                  <option value="cat100">100% CAT BKN</option>
+                  <option value="cat50_waw25_prak25">50% CAT + 25% Wawancara + 25% Praktik</option>
+                  <option value="cat60_psi20_waw20">60% CAT + 20% Psikotes + 20% Wawancara</option>
+                  <option value="cat75_waw25">75% CAT + 25% Wawancara</option>
+                  <option value="custom">Kustom Komponen</option>
                 </select>
               </div>
-              <div>
-                <span class="field-label">Mode Input SKD</span>
-                <div class="calc-segmented" role="group" aria-label="Mode input nilai SKD">
-                  <button type="button" class="seg-btn active" data-skd-mode="skor">Skor Langsung</button>
-                  <button type="button" class="seg-btn" data-skd-mode="benar">Jumlah Benar</button>
+
+              <!-- Daftar komponen SKB dinamis -->
+              <div class="calc-comp-header">
+                <span>Komponen Nilai SKB</span>
+                <button type="button" id="btn-add-skb-comp" class="btn btn-outline btn-sm-action">+ Komponen</button>
+              </div>
+              <div id="skb-components-list" class="calc-comp-list"></div>
+              <div id="skb-weight-warning" class="calc-inline-warn hidden"></div>
+
+              <!-- Alat bantu konversi CAT dilipat agar tidak semak -->
+              <details class="clean-collapse">
+                <summary>Hitung skor CAT SKB dari jumlah benar</summary>
+                <div class="clean-collapse-body">
+                  <div class="calc-cat-helper-grid">
+                    <div>
+                      <label class="field-label" for="skb-cat-correct">Benar</label>
+                      <input type="number" id="skb-cat-correct" class="text-input" min="0" max="200" step="1" value="78" />
+                    </div>
+                    <div>
+                      <label class="field-label" for="skb-cat-total">Total Soal</label>
+                      <input type="number" id="skb-cat-total" class="text-input" min="1" max="200" step="1" value="100" />
+                    </div>
+                    <div>
+                      <span class="field-label">Skor (0–100)</span>
+                      <div class="calc-cat-result" id="skb-cat-calc-preview">78,00</div>
+                    </div>
+                    <div class="calc-cat-btn-col">
+                      <button type="button" id="btn-apply-skb-cat" class="btn btn-outline btn-block">Terapkan</button>
+                    </div>
+                  </div>
+                </div>
+              </details>
+
+              <div class="calc-breakdown-box">
+                <div class="calc-kv">
+                  <span>Total SKB (Skala 100)</span>
+                  <strong id="out-skb-100">78,000</strong>
+                </div>
+                <div class="calc-kv">
+                  <span>Total Bobot</span>
+                  <strong id="out-skb-weight-sum">100%</strong>
+                </div>
+                <div class="calc-kv calc-kv-highlight">
+                  <span>Bobot 60%</span>
+                  <strong id="out-skb-60">46,800</strong>
                 </div>
               </div>
             </div>
-
-            <!-- Baris TWK -->
-            <div class="calc-subtest-card">
-              <div class="calc-subtest-head">
-                <div>
-                  <strong>TWK — Tes Wawasan Kebangsaan</strong>
-                  <span class="calc-hint" id="twk-hint">30 soal • benar = +5 • maks 150</span>
-                </div>
-                <span id="status-twk" class="badge badge-emerald">Aman</span>
-              </div>
-              <div class="calc-input-row">
-                <input type="range" id="range-twk" class="calc-range" min="0" max="150" step="5" value="105" aria-label="Slider skor TWK" />
-                <div class="calc-num-wrap">
-                  <input type="number" id="input-twk" class="text-input calc-num-input" min="0" max="150" step="1" value="105" aria-label="Input nilai TWK" />
-                  <span id="unit-twk" class="calc-unit">/ 150</span>
-                </div>
-              </div>
-              <div id="equiv-twk" class="calc-equiv">Setara 21 dari 30 soal benar</div>
-            </div>
-
-            <!-- Baris TIU -->
-            <div class="calc-subtest-card">
-              <div class="calc-subtest-head">
-                <div>
-                  <strong>TIU — Tes Intelegensia Umum</strong>
-                  <span class="calc-hint" id="tiu-hint">35 soal • benar = +5 • maks 175</span>
-                </div>
-                <span id="status-tiu" class="badge badge-emerald">Aman</span>
-              </div>
-              <div class="calc-input-row">
-                <input type="range" id="range-tiu" class="calc-range" min="0" max="175" step="5" value="135" aria-label="Slider skor TIU" />
-                <div class="calc-num-wrap">
-                  <input type="number" id="input-tiu" class="text-input calc-num-input" min="0" max="175" step="1" value="135" aria-label="Input nilai TIU" />
-                  <span id="unit-tiu" class="calc-unit">/ 175</span>
-                </div>
-              </div>
-              <div id="equiv-tiu" class="calc-equiv">Setara 27 dari 35 soal benar</div>
-            </div>
-
-            <!-- Baris TKP -->
-            <div class="calc-subtest-card">
-              <div class="calc-subtest-head">
-                <div>
-                  <strong>TKP — Tes Karakteristik Pribadi</strong>
-                  <span class="calc-hint" id="tkp-hint">45 soal • bobot 1–5/soal • maks 225</span>
-                </div>
-                <span id="status-tkp" class="badge badge-emerald">Aman</span>
-              </div>
-              <div class="calc-input-row">
-                <input type="range" id="range-tkp" class="calc-range" min="0" max="225" step="1" value="185" aria-label="Slider skor TKP" />
-                <div class="calc-num-wrap">
-                  <input type="number" id="input-tkp" class="text-input calc-num-input" min="0" max="225" step="1" value="185" aria-label="Input nilai TKP" />
-                  <span id="unit-tkp" class="calc-unit">/ 225</span>
-                </div>
-              </div>
-              <div id="equiv-tkp" class="calc-equiv">Rata-rata 4,11 poin per soal</div>
-            </div>
-
-            <div class="calc-breakdown-box">
-              <div class="calc-kv">
-                <span>Total Skor SKD</span>
-                <strong id="out-skd-raw">425 / 550</strong>
-              </div>
-              <div class="calc-kv">
-                <span>Konversi Skala 100 <code>(SKD ÷ 550 × 100)</code></span>
-                <strong id="out-skd-100">77,273</strong>
-              </div>
-              <div class="calc-kv calc-kv-highlight">
-                <span>Kontribusi Nilai Akhir <code>(× 40%)</code></span>
-                <strong id="out-skd-40">30,909</strong>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- PANEL SKB -->
-        <section class="panel-box" aria-labelledby="heading-skb">
-          <div class="panel-title-bar">
-            <span class="step-heading" id="heading-skb">2. Hitung Nilai SKB (Bobot 60%)</span>
-            <span id="skb-weight-badge" class="badge badge-emerald">Total Bobot: 100%</span>
-          </div>
-          <div class="panel-body">
-            <div>
-              <label class="field-label" for="select-skb-preset">Pola Komponen SKB Instansi</label>
-              <select id="select-skb-preset" class="select-input">
-                <option value="cat100">100% CAT BKN (Pemda / Tanpa SKB Tambahan)</option>
-                <option value="cat50_waw25_prak25">50% CAT BKN + 25% Wawancara + 25% Praktik Kerja</option>
-                <option value="cat60_psi20_waw20">60% CAT BKN + 20% Psikotes + 20% Wawancara</option>
-                <option value="cat75_waw25">75% CAT BKN + 25% Wawancara</option>
-                <option value="custom">Kustom Komponen SKB</option>
-              </select>
-            </div>
-
-            <!-- Alat bantu konversi jumlah benar CAT SKB -->
-            <div class="calc-cat-helper">
-              <div class="calc-cat-helper-head">
-                <strong>Bantu Hitung SKB CAT BKN dari Jumlah Benar</strong>
-                <span>Nilai CAT otomatis masuk ke baris komponen #1</span>
-              </div>
-              <div class="calc-cat-helper-grid">
-                <div>
-                  <label class="field-label" for="skb-cat-correct">Benar CAT</label>
-                  <input type="number" id="skb-cat-correct" class="text-input" min="0" max="200" step="1" value="78" />
-                </div>
-                <div>
-                  <label class="field-label" for="skb-cat-total">Total Soal</label>
-                  <input type="number" id="skb-cat-total" class="text-input" min="1" max="200" step="1" value="100" />
-                </div>
-                <div>
-                  <span class="field-label">Skor CAT (0–100)</span>
-                  <div class="calc-cat-result" id="skb-cat-calc-preview">78,00</div>
-                </div>
-                <div class="calc-cat-btn-col">
-                  <button type="button" id="btn-apply-skb-cat" class="btn btn-outline btn-block">Terapkan ke CAT</button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Daftar komponen SKB dinamis -->
-            <div class="calc-comp-header">
-              <span>Komponen Penilaian SKB</span>
-              <button type="button" id="btn-add-skb-comp" class="btn btn-outline btn-sm-action">+ Tambah Komponen</button>
-            </div>
-            <div id="skb-components-list" class="calc-comp-list"></div>
-            <div id="skb-weight-warning" class="calc-inline-warn hidden"></div>
-
-            <div class="calc-breakdown-box">
-              <div class="calc-kv">
-                <span>Total Nilai SKB (Skala 100)</span>
-                <strong id="out-skb-100">78,000</strong>
-              </div>
-              <div class="calc-kv">
-                <span>Total Bobot Terpakai</span>
-                <strong id="out-skb-weight-sum">100%</strong>
-              </div>
-              <div class="calc-kv calc-kv-highlight">
-                <span>Kontribusi Nilai Akhir <code>(× 60%)</code></span>
-                <strong id="out-skb-60">46,800</strong>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-
-      <!-- PANEL HASIL INTEGRASI AKHIR -->
-      <section class="card calc-result-card" aria-labelledby="heading-integrasi">
-        <div class="calc-result-head">
-          <div>
-            <h2 id="heading-integrasi" style="margin:0 0 4px;color:var(--navy);font-size:18px;">3. Hasil Integrasi Nilai Akhir CPNS (Rumus Resmi BKN)</h2>
-            <p style="margin:0;color:var(--text-muted);font-size:13px;">Pembobotan 40% SKD (Skala 100) + 60% SKB (Skala 100) untuk penentuan peringkat kelulusan akhir.</p>
-          </div>
-          <span id="final-eligibility-badge" class="badge badge-emerald">Memenuhi Syarat Integrasi</span>
+          </section>
         </div>
 
-        <div class="skb-formula calc-formula-live">
-          <div class="formula-box">
-            <strong id="formula-skd-40">30,909</strong>
-            <span>40% SKD (<span id="formula-skd-pct">77,273</span>)</span>
+        <!-- PANEL HASIL INTEGRASI AKHIR -->
+        <section class="card calc-result-card" aria-labelledby="heading-integrasi">
+          <div class="calc-result-head">
+            <h2 id="heading-integrasi" style="margin:0;color:var(--navy);font-size:17px;">Hasil Integrasi Akhir</h2>
+            <span id="final-eligibility-badge" class="badge badge-emerald">Memenuhi Syarat Integrasi</span>
           </div>
-          <div class="formula-plus">+</div>
-          <div class="formula-box">
-            <strong id="formula-skb-60">46,800</strong>
-            <span>60% SKB (<span id="formula-skb-pct">78,000</span>)</span>
-          </div>
-          <div class="formula-plus">=</div>
-          <div class="formula-box formula-total">
-            <strong id="formula-final-total">77,709</strong>
-            <span>Nilai Integrasi Akhir (/100)</span>
-          </div>
-        </div>
 
-        <div id="final-pg-alert" class="calc-inline-warn hidden"></div>
+          <div class="skb-formula calc-formula-live">
+            <div class="formula-box">
+              <strong id="formula-skd-40">30,909</strong>
+              <span>40% SKD (<span id="formula-skd-pct">77,273</span>)</span>
+            </div>
+            <div class="formula-plus">+</div>
+            <div class="formula-box">
+              <strong id="formula-skb-60">46,800</strong>
+              <span>60% SKB (<span id="formula-skb-pct">78,000</span>)</span>
+            </div>
+            <div class="formula-plus">=</div>
+            <div class="formula-box formula-total">
+              <strong id="formula-final-total">77,709</strong>
+              <span>Nilai Akhir (/100)</span>
+            </div>
+          </div>
 
-        <div class="calc-insight-grid">
-          <div class="calc-insight-item">
-            <strong>Nilai 1 Soal Benar TWK/TIU (+5 SKD)</strong>
-            <span>= <code>+0,364</code> poin nilai akhir, setara mengejar <code>+0,606</code> poin nilai SKB.</span>
+          <div id="final-pg-alert" class="calc-inline-warn hidden"></div>
+
+          <div class="calc-tip-line">
+            <span>Patokan cepat: <strong>+5 SKD</strong> (1 soal benar) = <code>+0,364</code> akhir • <strong>+10 SKB</strong> = <code>+6,000</code> akhir (setara ~17 soal SKD).</span>
           </div>
-          <div class="calc-insight-item">
-            <strong>Nilai 10 Poin Nilai SKB</strong>
-            <span>= <code>+6,000</code> poin nilai akhir, setara keunggulan <strong>82,5 poin SKD</strong> (~17 soal benar).</span>
-          </div>
+        </section>
+      </section>
+
+      <!-- ==================== TAB 2: TARGET & PERINGKAT ==================== -->
+      <section id="calc-tab-target" class="calc-tab-panel hidden">
+        <div class="calc-two-col">
+          <!-- PANEL TARGET SKB -->
+          <section class="panel-box" aria-labelledby="heading-target">
+            <div class="panel-title-bar panel-title-bar-light">
+              <span class="step-heading" id="heading-target">Target Minimal SKB</span>
+              <span class="step-note">Kejar Skor Saingan</span>
+            </div>
+            <div class="panel-body">
+              <p class="calc-desc-sm">Masukkan perkiraan nilai pesaing teratas untuk melihat minimal SKB yang harus dicapai.</p>
+
+              <div class="calc-target-inputs">
+                <div>
+                  <label class="field-label" for="target-rival-skd">SKD Saingan (0–550)</label>
+                  <input type="number" id="target-rival-skd" class="text-input" min="0" max="550" step="1" value="445" />
+                </div>
+                <div>
+                  <label class="field-label" for="target-rival-skb">SKB Saingan (0–100)</label>
+                  <input type="number" id="target-rival-skb" class="text-input" min="0" max="100" step="0.1" value="76" />
+                </div>
+              </div>
+
+              <div class="calc-target-result" id="target-result-box">
+                <div class="calc-kv">
+                  <span>Nilai Akhir Saingan</span>
+                  <strong id="target-rival-final">77,964</strong>
+                </div>
+                <div class="calc-kv">
+                  <span>Selisih SKD Kamu</span>
+                  <strong id="target-skd-gap">-20 poin (-1,455 nilai akhir)</strong>
+                </div>
+                <div class="calc-target-highlight" id="target-needed-card">
+                  <span>Minimal Nilai SKB Kamu:</span>
+                  <strong id="target-needed-skb">78,424 / 100</strong>
+                  <small id="target-needed-note">Target realistis! Dengan SKB ≥ 78,43, kamu sudah menyamai skor akhir saingan.</small>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PANEL SIMULASI PERINGKAT FORMASI -->
+          <section class="panel-box" aria-labelledby="heading-rank">
+            <div class="panel-title-bar panel-title-bar-light">
+              <span class="step-heading" id="heading-rank">Simulasi Peringkat Formasi</span>
+              <span id="my-rank-pill" class="badge badge-blue">Peringkat #1</span>
+            </div>
+            <div class="panel-body">
+              <div class="calc-rank-bar">
+                <div>
+                  <label class="field-label" for="input-quota-formasi" style="display:inline;margin-right:6px;">Kuota:</label>
+                  <input type="number" id="input-quota-formasi" class="text-input calc-quota-input" min="1" max="20" value="1" />
+                </div>
+                <button type="button" id="btn-add-rival" class="btn btn-outline btn-sm-action">+ Tambah Saingan</button>
+              </div>
+
+              <div class="table-wrap">
+                <table class="data-table calc-rank-table">
+                  <thead>
+                    <tr>
+                      <th>Rank</th>
+                      <th>Peserta</th>
+                      <th>TWK</th>
+                      <th>TIU</th>
+                      <th>TKP</th>
+                      <th>SKD</th>
+                      <th>SKB</th>
+                      <th>Akhir</th>
+                      <th>Aksi</th>
+                    </tr>
+                  </thead>
+                  <tbody id="rank-table-body"></tbody>
+                </table>
+              </div>
+              <p class="calc-note-tie"><em>Tie-breaker</em> jika skor sama: <strong>SKD → TKP → TIU → TWK</strong>. Baris "Kamu" mengikuti Tab 1.</p>
+            </div>
+          </section>
         </div>
       </section>
 
-      <!-- ALAT HITUNG LANJUTAN: TARGET SKB & ADU PERINGKAT -->
-      <div class="calc-two-col">
-        <!-- PANEL TARGET SKB -->
-        <section class="panel-box" aria-labelledby="heading-target">
+      <!-- ==================== TAB 3: DATA SAINGAN 2024 ==================== -->
+      <section id="calc-tab-data" class="calc-tab-panel hidden">
+        <div class="calc-subtab-bar" role="group" aria-label="Pilih dataset CPNS 2024">
+          <button type="button" class="chip active" data-bench-view="aceh">Integrasi Aceh &amp; Sum I (16 Jurusan)</button>
+          <button type="button" class="chip" data-bench-view="skd38">Bank Data SKD Nasional (38 Jurusan)</button>
+        </div>
+
+        <!-- VIEW A: DATA ACEH & SUMATERA I -->
+        <section id="bench-view-aceh" class="panel-box calc-bench-panel" aria-labelledby="heading-bench-2024">
           <div class="panel-title-bar panel-title-bar-light">
-            <span class="step-heading" id="heading-target">4. Kalkulator Target Minimal SKB</span>
-            <span class="step-note">Kejar Skor Saingan</span>
+            <span class="step-heading" id="heading-bench-2024">Data Saingan CPNS 2024 — Aceh &amp; Sumatera I</span>
+            <span id="bench-live-badge" class="badge badge-blue">Memuat data...</span>
           </div>
           <div class="panel-body">
-            <p class="calc-desc-sm">Masukkan perkiraan nilai SKD dan SKB pesaing teratas di formasi Anda untuk mengetahui berapa minimal nilai SKB yang harus Anda kejar.</p>
+            <p class="calc-desc-sm">Data PDF resmi CPNS 2024 (Pemprov Aceh, PUPR, Kemenkes, Kemdikbud, ATR/BPN, Pemkab/Pemko Aceh). Skor kamu otomatis dibandingkan.</p>
 
-            <div class="calc-target-inputs">
-              <div>
-                <label class="field-label" for="target-rival-skd">Skor SKD Saingan (0–550)</label>
-                <input type="number" id="target-rival-skd" class="text-input" min="0" max="550" step="1" value="445" />
+            <div class="calc-bench-summary" id="bench-summary-cards">
+              <div class="calc-bench-stat">
+                <span class="calc-bench-label">vs Gagal 2024</span>
+                <strong id="bench-beat-failed">-</strong>
+                <small id="bench-beat-failed-sub">Integrasi</small>
               </div>
-              <div>
-                <label class="field-label" for="target-rival-skb">Perkiraan SKB Saingan (0–100)</label>
-                <input type="number" id="target-rival-skb" class="text-input" min="0" max="100" step="0.1" value="76" />
+              <div class="calc-bench-stat">
+                <span class="calc-bench-label">vs Lulus 2024</span>
+                <strong id="bench-beat-passed">-</strong>
+                <small id="bench-beat-passed-sub">Integrasi</small>
+              </div>
+              <div class="calc-bench-stat">
+                <span class="calc-bench-label">Median Gagal</span>
+                <strong id="bench-med-failed">-</strong>
+                <small id="bench-med-failed-diff">-</small>
+              </div>
+              <div class="calc-bench-stat">
+                <span class="calc-bench-label">Median Lulus</span>
+                <strong id="bench-med-passed">-</strong>
+                <small id="bench-med-passed-diff">-</small>
               </div>
             </div>
 
-            <div class="calc-target-result" id="target-result-box">
-              <div class="calc-kv">
-                <span>Estimasi Nilai Akhir Saingan</span>
-                <strong id="target-rival-final">77,964</strong>
+            <div class="calc-bench-controls">
+              <div class="calc-bench-tabs" role="group" aria-label="Pilih sumber data CPNS 2024">
+                <button type="button" class="seg-btn active" id="btn-ds-integrasi" data-bench-dataset="integrasi">Integrasi SKD+SKB (255)</button>
+                <button type="button" class="seg-btn" id="btn-ds-pidie" data-bench-dataset="skdPidie">SKD Pidie (175)</button>
               </div>
-              <div class="calc-kv">
-                <span>Selisih SKD Kamu vs Saingan</span>
-                <strong id="target-skd-gap">-20 poin (-1,455 nilai akhir)</strong>
-              </div>
-              <div class="calc-target-highlight" id="target-needed-card">
-                <span>Minimal Nilai SKB Kamu agar Unggul/Imbang:</span>
-                <strong id="target-needed-skb">78,424 / 100</strong>
-                <small id="target-needed-note">Target realistis! Dengan SKB ≥ 78,43, kamu sudah menyamai skor akhir saingan.</small>
+              <div class="calc-bench-quick" role="group" aria-label="Kelompok ranking formasi">
+                <button type="button" id="btn-bench-all" class="btn btn-outline btn-sm-action active" data-bench-group="all">Semua</button>
+                <button type="button" id="btn-bench-sdma" class="btn btn-outline btn-sm-action" data-bench-group="sdma">Analis SDMA</button>
+                <button type="button" id="btn-bench-prakom" class="btn btn-outline btn-sm-action" data-bench-group="prakom">Pranata Komputer (38 Jurusan)</button>
+                <button type="button" id="btn-bench-reset" class="btn btn-ghost btn-sm-action">Reset</button>
               </div>
             </div>
-          </div>
-        </section>
+            <div id="bench-rank-strip" class="calc-rank-strip hidden"></div>
 
-        <!-- PANEL SIMULASI PERINGKAT FORMASI -->
-        <section class="panel-box" aria-labelledby="heading-rank">
-          <div class="panel-title-bar panel-title-bar-light">
-            <span class="step-heading" id="heading-rank">5. Simulasi Peringkat Formasi (Tie-Breaker BKN)</span>
-            <span id="my-rank-pill" class="badge badge-blue">Peringkat #1</span>
-          </div>
-          <div class="panel-body">
-            <div class="calc-rank-bar">
+            <div class="calc-bench-filters">
               <div>
-                <label class="field-label" for="input-quota-formasi" style="display:inline;margin-right:6px;">Kuota Formasi:</label>
-                <input type="number" id="input-quota-formasi" class="text-input calc-quota-input" min="1" max="20" value="1" />
+                <label class="field-label" for="bench-filter-status">Status</label>
+                <select id="bench-filter-status" class="select-input">
+                  <option value="failed" selected>Gagal Lolos (TL / TMS / P)</option>
+                  <option value="passed">Lulus (P/L)</option>
+                  <option value="all">Semua</option>
+                </select>
               </div>
-              <button type="button" id="btn-add-rival" class="btn btn-outline btn-sm-action">+ Tambah Saingan</button>
+              <div>
+                <label class="field-label" for="bench-filter-instansi">Instansi</label>
+                <select id="bench-filter-instansi" class="select-input">
+                  <option value="ALL">Semua Instansi</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="bench-filter-major">Jurusan</label>
+                <select id="bench-filter-major" class="select-input">
+                  <option value="ALL">Semua Jurusan</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="bench-filter-search">Cari</label>
+                <input type="text" id="bench-filter-search" class="text-input" placeholder="Nama, jabatan, lokasi..." />
+              </div>
             </div>
 
-            <div class="table-wrap">
-              <table class="data-table calc-rank-table">
+            <div class="calc-bench-meta-row">
+              <span id="bench-count-label" class="calc-hint">Menampilkan 0 peserta</span>
+              <div class="calc-bench-sort">
+                <label class="calc-hint" for="bench-sort-by">Urutkan:</label>
+                <select id="bench-sort-by" class="select-input calc-bench-sort-select">
+                  <option value="akhir_desc">Akhir / SKD Tertinggi</option>
+                  <option value="skd_desc">SKD Tertinggi</option>
+                  <option value="skb_desc">SKB Tertinggi</option>
+                  <option value="akhir_asc">Akhir Terendah</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-wrap calc-bench-table-wrap">
+              <table class="data-table calc-bench-table">
                 <thead>
                   <tr>
-                    <th>Rank</th>
-                    <th>Peserta</th>
+                    <th>No</th>
+                    <th>Status</th>
+                    <th>Peserta &amp; Jurusan</th>
+                    <th>Instansi &amp; Jabatan</th>
                     <th>TWK</th>
                     <th>TIU</th>
                     <th>TKP</th>
                     <th>SKD</th>
-                    <th>SKB</th>
-                    <th>Akhir</th>
+                    <th class="bench-col-skb">SKB</th>
+                    <th class="bench-col-akhir">Akhir</th>
+                    <th>vs Kamu</th>
                     <th>Aksi</th>
                   </tr>
                 </thead>
-                <tbody id="rank-table-body"></tbody>
+                <tbody id="bench-table-body"></tbody>
               </table>
             </div>
-            <p class="calc-note-tie">Aturan <em>tie-breaker</em> jika Skor Akhir sama persis: <strong>1) Total SKD → 2) TKP → 3) TIU → 4) TWK</strong>. Baris "Kamu" otomatis mengikuti hitungan di Panel 1 &amp; 2.</p>
+            <p class="calc-note-tie">Klik <strong>Target</strong> atau <strong>+ Rank</strong> untuk langsung membandingkan di Tab 2.</p>
           </div>
         </section>
-      </div>
 
-      <!-- PANEL PEMBANDING DATA NYATA CPNS 2024 ACEH & SUMATERA I -->
-      <section class="panel-box calc-bench-panel" aria-labelledby="heading-bench-2024">
-        <div class="panel-title-bar panel-title-bar-light">
-          <span class="step-heading" id="heading-bench-2024">6. Data Saingan Nyata CPNS 2024 Aceh &amp; Sumatera I (16 Jurusan)</span>
-          <span id="bench-live-badge" class="badge badge-blue">Memuat data...</span>
-        </div>
-        <div class="panel-body">
-          <p class="calc-desc-sm">
-            Data riil hasil PDF resmi CPNS 2024 dari <strong>Pemerintah Aceh, KemenPUPR (Aceh &amp; Sumatera I), Kemenkes (UPT Aceh), Kemdikbudristek/Kemendikdasmen/Kemdiktisaintek (UTU, Unsam, BGP Aceh), Kementerian ATR/BPN (Aceh), Aceh Barat, Aceh Besar, Simeulue, Banda Aceh</strong> (Integrasi SKD+SKB), serta <strong>Kab. Pidie</strong> (Tahap SKD). Skor Anda di atas otomatis dibandingkan secara langsung.
-          </p>
+        <!-- VIEW B: BANK DATA SKD 38 JURUSAN -->
+        <section id="bench-view-skd38" class="panel-box calc-bench-panel hidden" aria-labelledby="heading-skd38-2024">
+          <div class="panel-title-bar panel-title-bar-light">
+            <span class="step-heading" id="heading-skd38-2024">Bank Data Skor SKD 2024 — 38 Jurusan</span>
+            <span id="skd38-live-badge" class="badge badge-blue">Memuat data...</span>
+          </div>
+          <div class="panel-body">
+            <p class="calc-desc-sm">Dataset 38 prodi IT, Elektro, MIPA, Geodesi &amp; DKV dari PDF SKD murni dan finalis SKB CPNS 2024.</p>
 
-          <!-- Ringkasan Posisi Skor Anda vs Data 2024 -->
-          <div class="calc-bench-summary" id="bench-summary-cards">
-            <div class="calc-bench-stat">
-              <span class="calc-bench-label">Posisi vs Peserta Gagal 2024</span>
-              <strong id="bench-beat-failed">-</strong>
-              <small id="bench-beat-failed-sub">Dari 109 peserta gagal integrasi</small>
+            <div class="calc-bench-summary" id="skd38-summary-cards">
+              <div class="calc-bench-stat">
+                <span class="calc-bench-label">vs SKD Murni</span>
+                <strong id="skd38-beat-skd">-</strong>
+                <small id="skd38-beat-skd-sub">Peserta hadir 2024</small>
+              </div>
+              <div class="calc-bench-stat">
+                <span class="calc-bench-label">vs Lolos SKB</span>
+                <strong id="skd38-beat-skb">-</strong>
+                <small id="skd38-beat-skb-sub">Finalis SKB</small>
+              </div>
+              <div class="calc-bench-stat">
+                <span class="calc-bench-label">Subset Aceh &amp; Sum I</span>
+                <strong id="skd38-beat-aceh">-</strong>
+                <small id="skd38-beat-aceh-sub">SKD murni vs SKB</small>
+              </div>
+              <div class="calc-bench-stat">
+                <span class="calc-bench-label">Median (Murni / SKB)</span>
+                <strong id="skd38-med-nat">347 / 396</strong>
+                <small id="skd38-med-nat-diff">-</small>
+              </div>
             </div>
-            <div class="calc-bench-stat">
-              <span class="calc-bench-label">Posisi vs Peserta Lulus 2024</span>
-              <strong id="bench-beat-passed">-</strong>
-              <small id="bench-beat-passed-sub">Dari 146 peserta lulus integrasi</small>
+
+            <div class="calc-bench-controls">
+              <div class="calc-bench-tabs" role="group" aria-label="Kelompok ranking formasi 38 jurusan">
+                <button type="button" class="seg-btn active" id="btn-skd38-grp-all" data-skd38-group="all">Semua (4.000)</button>
+                <button type="button" class="seg-btn" id="btn-skd38-grp-sdma" data-skd38-group="sdma">Analis SDMA (376)</button>
+                <button type="button" class="seg-btn" id="btn-skd38-grp-prakom" data-skd38-group="prakom">Pranata Komputer (975)</button>
+              </div>
+              <div class="calc-bench-quick">
+                <button type="button" id="btn-skd38-aceh" class="btn btn-outline btn-sm-action">Aceh &amp; Sum I</button>
+                <button type="button" id="btn-skd38-above" class="btn btn-outline btn-sm-action">Skor ≥ Kamu</button>
+                <button type="button" id="btn-skd38-reset" class="btn btn-ghost btn-sm-action">Reset</button>
+              </div>
             </div>
-            <div class="calc-bench-stat">
-              <span class="calc-bench-label">Median Gagal (SKD / SKB / Akhir)</span>
-              <strong id="bench-med-failed">-</strong>
-              <small id="bench-med-failed-diff">-</small>
+
+            <div class="calc-bench-controls calc-bench-controls-sub">
+              <div class="calc-bench-tabs" role="group" aria-label="Pilih tampilan dataset SKD 38 jurusan">
+                <button type="button" class="seg-btn active" id="btn-skd38-all" data-skd38-tab="all">Semua Tahap</button>
+                <button type="button" class="seg-btn" id="btn-skd38-skd" data-skd38-tab="S">SKD Murni</button>
+                <button type="button" class="seg-btn" id="btn-skd38-skb" data-skd38-tab="I">Lolos SKB</button>
+                <button type="button" class="seg-btn" id="btn-skd38-majors" data-skd38-tab="majors">Rekap 38 Jurusan</button>
+              </div>
+              <details class="prakom-majors-pop">
+                <summary>Daftar 38 Jurusan Pranata Komputer</summary>
+                <div id="prakom-38-list" class="prakom-majors-chips"></div>
+              </details>
             </div>
-            <div class="calc-bench-stat">
-              <span class="calc-bench-label">Median Lulus (SKD / SKB / Akhir)</span>
-              <strong id="bench-med-passed">-</strong>
-              <small id="bench-med-passed-diff">-</small>
+            <div id="skd38-rank-strip" class="calc-rank-strip hidden"></div>
+
+            <div class="calc-bench-filters" id="skd38-filter-bar">
+              <div>
+                <label class="field-label" for="skd38-filter-status">Status</label>
+                <select id="skd38-filter-status" class="select-input">
+                  <option value="ALL">Semua Status</option>
+                  <option value="PASS">Lolos / SKB (P/L)</option>
+                  <option value="P">Lulus PG, Gugur Rank (P)</option>
+                  <option value="TL">Gagal PG (TL)</option>
+                  <option value="OTHER">TMS / Tidak Hadir</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="skd38-filter-major">Jurusan</label>
+                <select id="skd38-filter-major" class="select-input">
+                  <option value="ALL">Semua Jurusan</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="skd38-filter-instansi">Instansi</label>
+                <select id="skd38-filter-instansi" class="select-input">
+                  <option value="ALL">Semua Instansi</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="skd38-filter-search">Cari</label>
+                <input type="text" id="skd38-filter-search" class="text-input" placeholder="Nama, jabatan, lokasi..." />
+              </div>
+            </div>
+
+            <div class="calc-bench-meta-row" id="skd38-meta-bar">
+              <span id="skd38-count-label" class="calc-hint">Menampilkan 0 peserta</span>
+              <div class="calc-bench-sort">
+                <label class="calc-hint" for="skd38-sort-by">Urutkan:</label>
+                <select id="skd38-sort-by" class="select-input calc-bench-sort-select">
+                  <option value="skd_desc">SKD Tertinggi</option>
+                  <option value="skd_asc">SKD Terendah</option>
+                  <option value="tiu_desc">TIU Tertinggi</option>
+                  <option value="twk_desc">TWK Tertinggi</option>
+                  <option value="tkp_desc">TKP Tertinggi</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-wrap calc-bench-table-wrap" id="skd38-list-wrap">
+              <table class="data-table calc-bench-table">
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Tahap</th>
+                    <th>Peserta &amp; Jurusan</th>
+                    <th>Instansi &amp; Jabatan</th>
+                    <th>TWK</th>
+                    <th>TIU</th>
+                    <th>TKP</th>
+                    <th>SKD</th>
+                    <th>vs Kamu</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="skd38-table-body"></tbody>
+              </table>
+            </div>
+
+            <div class="calc-bench-pagination" id="skd38-pagination">
+              <button type="button" id="skd38-prev-page" class="btn btn-outline btn-sm-action">&larr; Sebelumnya</button>
+              <span id="skd38-page-info" class="calc-hint">Halaman 1 / 1</span>
+              <button type="button" id="skd38-next-page" class="btn btn-outline btn-sm-action">Berikutnya &rarr;</button>
+            </div>
+
+            <div class="table-wrap calc-bench-table-wrap hidden" id="skd38-majors-wrap">
+              <table class="data-table calc-bench-table">
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Jurusan Target (38 Prodi)</th>
+                    <th>Total</th>
+                    <th>SKD Murni</th>
+                    <th>Lolos SKB</th>
+                    <th>Median SKD</th>
+                    <th>P75</th>
+                    <th>Max</th>
+                    <th>&gt; 401</th>
+                    <th>Filter</th>
+                  </tr>
+                </thead>
+                <tbody id="skd38-majors-body"></tbody>
+              </table>
             </div>
           </div>
-
-          <!-- Filter Bar -->
-          <div class="calc-bench-controls">
-            <div class="calc-bench-tabs" role="group" aria-label="Pilih sumber data CPNS 2024">
-              <button type="button" class="seg-btn active" id="btn-ds-integrasi" data-bench-dataset="integrasi">Integrasi SKD+SKB (255)</button>
-              <button type="button" class="seg-btn" id="btn-ds-pidie" data-bench-dataset="skdPidie">Tahap SKD Pidie (175 Gagal)</button>
-            </div>
-            <div class="calc-bench-quick">
-              <button type="button" id="btn-bench-sdma" class="btn btn-outline btn-sm-action">Khusus Analis SDMA (12)</button>
-              <button type="button" id="btn-bench-reset" class="btn btn-ghost btn-sm-action">Reset Filter</button>
-            </div>
-          </div>
-
-          <div class="calc-bench-filters">
-            <div>
-              <label class="field-label" for="bench-filter-status">Status Kelulusan</label>
-              <select id="bench-filter-status" class="select-input">
-                <option value="failed" selected>Gagal Lolos Saja (TL / TMS-1 / TH / P)</option>
-                <option value="passed">Lulus Saja (P/L)</option>
-                <option value="all">Semua Status</option>
-              </select>
-            </div>
-            <div>
-              <label class="field-label" for="bench-filter-instansi">Instansi</label>
-              <select id="bench-filter-instansi" class="select-input">
-                <option value="ALL">Semua Instansi</option>
-              </select>
-            </div>
-            <div>
-              <label class="field-label" for="bench-filter-major">Jurusan (16 Prodi Target)</label>
-              <select id="bench-filter-major" class="select-input">
-                <option value="ALL">Semua Jurusan</option>
-              </select>
-            </div>
-            <div>
-              <label class="field-label" for="bench-filter-search">Cari Nama / Jabatan / Lokasi (mis. Sumatera I)</label>
-              <input type="text" id="bench-filter-search" class="text-input" placeholder="Ketik Sumatera I, SDMA, Banda Aceh..." />
-            </div>
-          </div>
-
-          <div class="calc-bench-meta-row">
-            <span id="bench-count-label" class="calc-hint">Menampilkan 0 peserta</span>
-            <div class="calc-bench-sort">
-              <label class="calc-hint" for="bench-sort-by">Urutkan:</label>
-              <select id="bench-sort-by" class="select-input calc-bench-sort-select">
-                <option value="akhir_desc">Nilai Akhir / SKD Tertinggi</option>
-                <option value="skd_desc">Skor SKD Tertinggi</option>
-                <option value="skb_desc">Nilai SKB Tertinggi</option>
-                <option value="akhir_asc">Nilai Akhir Terendah</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="table-wrap calc-bench-table-wrap">
-            <table class="data-table calc-bench-table">
-              <thead>
-                <tr>
-                  <th>No</th>
-                  <th>Status</th>
-                  <th>Peserta &amp; Jurusan</th>
-                  <th>Instansi, Jabatan &amp; Penempatan</th>
-                  <th>TWK</th>
-                  <th>TIU</th>
-                  <th>TKP</th>
-                  <th>SKD</th>
-                  <th class="bench-col-skb">SKB</th>
-                  <th class="bench-col-akhir">Akhir</th>
-                  <th>vs Kamu</th>
-                  <th>Aksi</th>
-                </tr>
-              </thead>
-              <tbody id="bench-table-body"></tbody>
-            </table>
-          </div>
-          <p class="calc-note-tie">
-            Klik <strong>Target</strong> untuk menyalin nilai SKD &amp; SKB peserta ke Panel 4, atau <strong>+ Rank</strong> untuk mengadu peserta ke Panel 5 (Simulasi Tie-Breaker BKN). Data Kab. Pidie hanya memuat nilai tahap SKD (sebelum SKB).
-          </p>
-        </div>
+        </section>
       </section>
 
-      <!-- PANEL BANK DATA SKD 2024: 38 JURUSAN -->
-      <section class="panel-box calc-bench-panel" aria-labelledby="heading-skd38-2024">
-        <div class="panel-title-bar panel-title-bar-light">
-          <span class="step-heading" id="heading-skd38-2024">7. Bank Data Skor SKD CPNS 2024 (38 Jurusan IT, Elektro, MIPA, Geodesi &amp; DKV)</span>
-          <span id="skd38-live-badge" class="badge badge-blue">Memuat 4.000 data...</span>
-        </div>
-        <div class="panel-body">
-          <p class="calc-desc-sm">
-            Dataset <strong>4.000 kandidat unik</strong> lintas <strong>38 prodi D-IV/S-1</strong> dari PDF SKD murni (<strong>Kemenkes, BKN, Pidie, Aceh Besar</strong>) serta skor SKD finalis SKB/Integrasi (<strong>PUPR, Kemendikbud, ATR/BPN, Pemprov Aceh, Aceh Barat, Simeulue, Banda Aceh</strong>). Nilai SKD Anda pada Panel 1 otomatis dibandingkan di bawah ini.
-          </p>
-
-          <!-- 4 KPI Ringkasan Posisi SKD Kamu -->
-          <div class="calc-bench-summary" id="skd38-summary-cards">
-            <div class="calc-bench-stat">
-              <span class="calc-bench-label">Posisi vs Pelamar SKD Murni</span>
-              <strong id="skd38-beat-skd">-</strong>
-              <small id="skd38-beat-skd-sub">Dari 1.781 peserta hadir SKD 2024</small>
-            </div>
-            <div class="calc-bench-stat">
-              <span class="calc-bench-label">Posisi vs Finalis Lolos SKB</span>
-              <strong id="skd38-beat-skb">-</strong>
-              <small id="skd38-beat-skb-sub">Dari peserta lolos tahap SKB</small>
-            </div>
-            <div class="calc-bench-stat">
-              <span class="calc-bench-label">Posisi Subset Aceh &amp; Sumatera I</span>
-              <strong id="skd38-beat-aceh">-</strong>
-              <small id="skd38-beat-aceh-sub">SKD murni Aceh vs Lolos SKB Aceh</small>
-            </div>
-            <div class="calc-bench-stat">
-              <span class="calc-bench-label">Median Nasional (SKD Murni / SKB)</span>
-              <strong id="skd38-med-nat">347 / 396</strong>
-              <small id="skd38-med-nat-diff">-</small>
-            </div>
-          </div>
-
-          <!-- Tabs & Toggles -->
-          <div class="calc-bench-controls">
-            <div class="calc-bench-tabs" role="group" aria-label="Pilih tampilan dataset SKD 38 jurusan">
-              <button type="button" class="seg-btn active" id="btn-skd38-all" data-skd38-tab="all">Semua (3.564)</button>
-              <button type="button" class="seg-btn" id="btn-skd38-skd" data-skd38-tab="S">SKD Murni (1.888)</button>
-              <button type="button" class="seg-btn" id="btn-skd38-skb" data-skd38-tab="I">Lolos SKB (1.676)</button>
-              <button type="button" class="seg-btn" id="btn-skd38-majors" data-skd38-tab="majors">Rekap 38 Jurusan</button>
-            </div>
-            <div class="calc-bench-quick">
-              <button type="button" id="btn-skd38-aceh" class="btn btn-outline btn-sm-action">Khusus Aceh &amp; Sum I (685)</button>
-              <button type="button" id="btn-skd38-above" class="btn btn-outline btn-sm-action">Skor ≥ Kamu</button>
-              <button type="button" id="btn-skd38-reset" class="btn btn-ghost btn-sm-action">Reset Filter</button>
-            </div>
-          </div>
-
-          <!-- Filter Bar -->
-          <div class="calc-bench-filters" id="skd38-filter-bar">
-            <div>
-              <label class="field-label" for="skd38-filter-status">Status Tahap</label>
-              <select id="skd38-filter-status" class="select-input">
-                <option value="ALL">Semua Status</option>
-                <option value="PASS">Lolos / Masuk SKB (P/L)</option>
-                <option value="P">Lulus PG tapi Gugur Rank (P)</option>
-                <option value="TL">Gagal PG / Tidak Lulus (TL)</option>
-                <option value="OTHER">TMS-1 / Tidak Hadir (TH)</option>
-              </select>
-            </div>
-            <div>
-              <label class="field-label" for="skd38-filter-major">Jurusan (38 Prodi Target)</label>
-              <select id="skd38-filter-major" class="select-input">
-                <option value="ALL">Semua Jurusan</option>
-              </select>
-            </div>
-            <div>
-              <label class="field-label" for="skd38-filter-instansi">Instansi</label>
-              <select id="skd38-filter-instansi" class="select-input">
-                <option value="ALL">Semua Instansi</option>
-              </select>
-            </div>
-            <div>
-              <label class="field-label" for="skd38-filter-search">Cari Nama / Jabatan / Lokasi</label>
-              <input type="text" id="skd38-filter-search" class="text-input" placeholder="Ketik Pranata Komputer, Aceh, Geodesi..." />
-            </div>
-          </div>
-
-          <div class="calc-bench-meta-row" id="skd38-meta-bar">
-            <span id="skd38-count-label" class="calc-hint">Menampilkan 0 peserta</span>
-            <div class="calc-bench-sort">
-              <label class="calc-hint" for="skd38-sort-by">Urutkan:</label>
-              <select id="skd38-sort-by" class="select-input calc-bench-sort-select">
-                <option value="skd_desc">SKD Total Tertinggi</option>
-                <option value="skd_asc">SKD Total Terendah</option>
-                <option value="tiu_desc">TIU Tertinggi</option>
-                <option value="twk_desc">TWK Tertinggi</option>
-                <option value="tkp_desc">TKP Tertinggi</option>
-              </select>
-            </div>
-          </div>
-
-          <!-- Tabel Daftar Kandidat (Paginated) -->
-          <div class="table-wrap calc-bench-table-wrap" id="skd38-list-wrap">
-            <table class="data-table calc-bench-table">
-              <thead>
-                <tr>
-                  <th>No</th>
-                  <th>Tahap / Ket</th>
-                  <th>Peserta &amp; Jurusan</th>
-                  <th>Instansi, Jabatan &amp; Penempatan</th>
-                  <th>TWK</th>
-                  <th>TIU</th>
-                  <th>TKP</th>
-                  <th>SKD</th>
-                  <th>vs Kamu</th>
-                  <th>Aksi</th>
-                </tr>
-              </thead>
-              <tbody id="skd38-table-body"></tbody>
-            </table>
-          </div>
-
-          <!-- Pagination Bar -->
-          <div class="calc-bench-pagination" id="skd38-pagination">
-            <button type="button" id="skd38-prev-page" class="btn btn-outline btn-sm-action">&larr; Sebelumnya</button>
-            <span id="skd38-page-info" class="calc-hint">Halaman 1 / 1</span>
-            <button type="button" id="skd38-next-page" class="btn btn-outline btn-sm-action">Berikutnya &rarr;</button>
-          </div>
-
-          <!-- Tabel Rekap 38 Jurusan -->
-          <div class="table-wrap calc-bench-table-wrap hidden" id="skd38-majors-wrap">
-            <table class="data-table calc-bench-table">
-              <thead>
-                <tr>
-                  <th>No</th>
-                  <th>Jurusan Target (38 Prodi)</th>
-                  <th>Total</th>
-                  <th>SKD Murni</th>
-                  <th>Lolos SKB</th>
-                  <th>Median SKD</th>
-                  <th>P75 SKD</th>
-                  <th>Skor Max</th>
-                  <th>&gt; 401</th>
-                  <th>Filter</th>
-                </tr>
-              </thead>
-              <tbody id="skd38-majors-body"></tbody>
-            </table>
-          </div>
-
-          <p class="calc-note-tie">
-            Klik <strong>Target</strong> untuk mengisi skor SKD pesaing ke Kalkulator Target SKB (Panel 4), atau <strong>+ Rank</strong> untuk menambahkannya ke Simulasi Peringkat (Panel 5). Catatan: untuk kandidat yang bersumber dari tahap SKD murni, nilai SKB belum tersedia.
-          </p>
-        </div>
-      </section>
-
-      <!-- BOX KAMUS SINGKATAN KALKULATOR -->
-      <section class="panel-box" aria-labelledby="heading-calc-glosarium">
-        <div class="panel-title-bar panel-title-bar-light">
-          <span class="step-heading" id="heading-calc-glosarium">8. Kamus Singkatan Skor &amp; Istilah Seleksi CPNS</span>
-          <span class="badge badge-blue">Panduan Cepat</span>
-        </div>
-        <div class="panel-body">
+      <!-- Kamus Singkatan dilipat rapi di bawah -->
+      <details class="clean-collapse clean-collapse-footer">
+        <summary>Istilah Singkat (SKD, SKB, PG, CAT BKN, TMS)</summary>
+        <div class="clean-collapse-body">
           <div class="calc-glossary-grid">
-            <div class="calc-glos-item">
-              <strong>SKD</strong> — <span>Seleksi Kompetensi Dasar</span>
-              <p>Tes tahap awal (110 soal, skor maks 550, bobot 40% nilai akhir).</p>
-            </div>
-            <div class="calc-glos-item">
-              <strong>SKB</strong> — <span>Seleksi Kompetensi Bidang</span>
-              <p>Tes kompetensi jabatan tahap kedua (skala 100, bobot 60% nilai akhir).</p>
-            </div>
-            <div class="calc-glos-item">
-              <strong>TWK / TIU / TKP</strong> — <span>Subtes SKD</span>
-              <p>Tes Wawasan Kebangsaan (30), Tes Intelegensia Umum (35), Tes Karakteristik Pribadi (45).</p>
-            </div>
-            <div class="calc-glos-item">
-              <strong>CAT BKN</strong> — <span>Computer Assisted Test BKN</span>
-              <p>Sistem ujian berbasis komputer yang dikelola Badan Kepegawaian Negara.</p>
-            </div>
-            <div class="calc-glos-item">
-              <strong>PG</strong> — <span>Passing Grade (Nilai Ambang Batas)</span>
-              <p>Skor minimal SKD per subtes atau kumulatif agar dapat lanjut ke SKB.</p>
-            </div>
-            <div class="calc-glos-item">
-              <strong>TMS / TMS PG</strong> — <span>Tidak Memenuhi Syarat</span>
-              <p>Peserta belum mencapai nilai ambang batas SKD sehingga tidak masuk kuota peringkat akhir.</p>
-            </div>
+            <div class="calc-glos-item"><strong>SKD</strong> — <span>Seleksi Kompetensi Dasar</span><p>110 soal, maks 550, bobot 40% nilai akhir.</p></div>
+            <div class="calc-glos-item"><strong>SKB</strong> — <span>Seleksi Kompetensi Bidang</span><p>Kompetensi jabatan skala 100, bobot 60% nilai akhir.</p></div>
+            <div class="calc-glos-item"><strong>TWK / TIU / TKP</strong> — <span>Subtes SKD</span><p>TWK 30 soal, TIU 35 soal, TKP 45 soal.</p></div>
+            <div class="calc-glos-item"><strong>CAT BKN</strong> — <span>Computer Assisted Test</span><p>Sistem ujian berbasis komputer resmi BKN.</p></div>
+            <div class="calc-glos-item"><strong>PG</strong> — <span>Passing Grade</span><p>Nilai ambang batas minimal SKD untuk lanjut ke SKB.</p></div>
+            <div class="calc-glos-item"><strong>TMS</strong> — <span>Tidak Memenuhi Syarat</span><p>Belum memenuhi ambang batas SKD atau ketentuan formasi.</p></div>
           </div>
         </div>
-      </section>
+      </details>
     </div>
   </main>
 
   <footer id="site-footer" class="site-footer">
     <div class="container site-footer-inner">
-      <div><strong>Simulasi CAT SKD CPNS 2026</strong> • Mengacu pembobotan integrasi SKD 40% + SKB 60% &amp; KepmenPANRB No. 674/2026.</div>
-      <div>Simulasi hitung mandiri (bukan portal resmi BKN/SSCASN). Perhitungan dilakukan secara lokal di browser Anda.</div>
+      <div><strong>Simulasi CAT SKD CPNS 2026</strong> • Integrasi 40% SKD + 60% SKB</div>
+      <div>Simulasi hitung mandiri (lokal di browser).</div>
     </div>
   </footer>
 

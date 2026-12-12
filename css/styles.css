@@ -2840,6 +2840,318 @@ table.data-table tbody tr:nth-child(even) {
   color: var(--text-muted);
 }
 
+/* ==================== CLEAN DE-CLUTTERED LAYOUTS (KALKULATOR & SKB) ==================== */
+.portal-header-compact {
+  padding: 16px 20px;
+  margin-bottom: 14px;
+}
+
+.portal-header-compact h1 {
+  font-size: 20px;
+  margin-bottom: 3px;
+}
+
+.portal-header-compact p {
+  font-size: 13.5px;
+}
+
+.calc-page-tabs {
+  margin-bottom: 14px;
+}
+
+.calc-toolbar-clean {
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.calc-subtest-compact {
+  padding: 10px 12px;
+}
+
+.calc-hint-inline {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-left: 6px;
+  font-weight: 500;
+}
+
+.calc-tip-line {
+  margin-top: 12px;
+  padding: 9px 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 12.5px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.calc-tip-line strong {
+  color: var(--navy);
+}
+
+.calc-tip-line code {
+  background: #e2e8f0;
+  color: var(--navy);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.calc-subtab-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.calc-rank-strip {
+  margin-bottom: 12px;
+  padding: 9px 13px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-left: 3px solid var(--primary);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--navy);
+}
+
+.calc-bench-controls-sub {
+  margin-top: -4px;
+}
+
+.prakom-majors-pop {
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.prakom-majors-pop summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--primary-hover);
+  padding: 4px 0;
+}
+
+.prakom-majors-chips {
+  margin-top: 8px;
+  padding: 10px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.prakom-major-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--navy);
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.prakom-major-chip:hover {
+  border-color: var(--primary);
+  background: #eff6ff;
+}
+
+.prakom-major-chip span {
+  background: #e2e8f0;
+  color: var(--navy);
+  padding: 0 5px;
+  border-radius: 99px;
+  font-size: 10.5px;
+}
+
+.prakom-major-zero {
+  opacity: 0.55;
+}
+
+.clean-collapse {
+  margin-top: 10px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+}
+
+.clean-collapse summary {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.clean-collapse summary::-webkit-details-marker {
+  display: none;
+}
+
+.clean-collapse summary::after {
+  content: '▾';
+  font-size: 12px;
+  color: var(--text-muted);
+  transition: transform 0.15s ease;
+}
+
+.clean-collapse[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.clean-collapse-body {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.clean-collapse-footer {
+  margin-top: 18px;
+  background: var(--surface);
+}
+
+/* SKB Clean Study & Compact Quiz Bar */
+.skb-study-tools-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.skb-tool-pill.active {
+  background: var(--navy);
+  color: #ffffff;
+  border-color: var(--navy);
+}
+
+.skb-reg-menu-btn {
+  padding: 12px 14px;
+  gap: 7px;
+  align-items: flex-start;
+  background: #ffffff;
+}
+
+.skb-detail-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.skb-detail-head-row .skb-detail-title {
+  margin: 0;
+}
+
+.skb-module-subtabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.skb-reading-wrap {
+  max-width: 780px;
+}
+
+.skb-reading-wrap .skb-mod-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.skb-reading-wrap .skb-mod-list {
+  font-size: 14px;
+  line-height: 1.65;
+  gap: 9px;
+  margin-bottom: 16px;
+}
+
+.skb-reading-wrap .skb-fr-callout {
+  padding: 10px 14px;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.skb-compact-setup {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  margin-bottom: 14px;
+}
+
+.skb-compact-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.skb-to-strip {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.skb-to-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.skb-to-pill:hover {
+  border-color: var(--primary);
+  background: #eff6ff;
+}
+
+.skb-to-pill.active {
+  background: var(--navy);
+  color: #ffffff;
+  border-color: var(--navy);
+}
+
+.skb-to-pill.active .badge {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+}
+
+.skb-compact-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skb-advanced-drawer {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
 @media (max-width: 980px) {
   .config-two-col,
   .paket-grid,
@@ -2865,6 +3177,12 @@ table.data-table tbody tr:nth-child(even) {
   .skb-prog-kpi-grid,
   .skb-prog-topic-list {
     grid-template-columns: 1fr;
+  }
+  .skb-compact-top {
+    align-items: stretch;
+  }
+  .skb-compact-actions {
+    justify-content: space-between;
   }
   .mode-row-card {
     flex-direction: column;

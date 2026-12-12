@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <meta name="description" content="Bahan belajar 12 regulasi wajib, kisi-kisi resmi KemenPANRB, cheat-sheet angka, dan bank 200 soal SKB CPNS Analis SDM Aparatur Ahli Pertama (Paket 1 &amp; Paket 2) beserta timer CAT 90 menit." />
-  <title>SKB Analis SDM Aparatur Ahli Pertama — Bahan Belajar &amp; Soal FR</title>
+  <meta name="description" content="Bahan belajar 12 regulasi wajib dan bank 200 soal SKB CPNS Analis SDM Aparatur Ahli Pertama beserta simulasi CAT." />
+  <title>SKB Analis SDM Aparatur — Bahan Belajar &amp; Try Out</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -15,7 +15,7 @@
         <div class="brand-badge">CAT</div>
         <div>
           <div class="brand-title">Simulasi CAT SKD &amp; SKB CPNS 2026</div>
-          <div class="brand-sub">Modul Formasi Analis SDM Aparatur Ahli Pertama</div>
+          <div class="brand-sub">Formasi Analis SDM Aparatur Ahli Pertama</div>
         </div>
       </a>
 
@@ -31,105 +31,107 @@
 
   <main class="main-wrap">
     <div class="container">
-      <div class="portal-header-strip">
+      <div class="portal-header-strip portal-header-compact">
         <div>
-          <h1>SKB Analis SDM Aparatur Ahli Pertama</h1>
-          <p id="skb-hero-sub">12 modul regulasi mutakhir (PermenPANRB 18/2026) + 4 Paket Try Out Harian (4 × 50 soal standar CAT BKN) &amp; pelacak progres harian.</p>
+          <h1>SKB Analis SDM Aparatur</h1>
+          <p id="skb-hero-sub">12 modul regulasi inti dan 4 paket Try Out harian (200 soal CAT BKN).</p>
         </div>
         <div class="portal-mini-stats">
-          <div class="stat-chip"><strong>4 × 50</strong><span>Paket Try Out</span></div>
-          <div class="stat-chip"><strong>12</strong><span>Regulasi Inti</span></div>
-          <div class="stat-chip"><strong id="skb-sessions-chip">0</strong><span>Sesi Selesai</span></div>
+          <div class="stat-chip"><strong>200</strong><span>Bank Soal</span></div>
+          <div class="stat-chip"><strong id="skb-sessions-chip">0</strong><span>Sesi</span></div>
           <div class="stat-chip stat-chip-accent"><strong id="skb-last-score-chip">-</strong><span>Nilai Terakhir</span></div>
         </div>
       </div>
 
-      <!-- Tab Switcher: Bahan Belajar vs Latihan Soal vs Progres Harian -->
+      <!-- Tab Switcher -->
       <div class="skb-mode-tabs" role="tablist" aria-label="Bagian Modul SKB">
-        <button type="button" class="skb-tab-btn active" id="btn-tab-study" data-skb-tab="study" role="tab" aria-selected="true">1. Bahan Belajar &amp; Rangkuman</button>
-        <button type="button" class="skb-tab-btn" id="btn-tab-quiz" data-skb-tab="quiz" role="tab" aria-selected="false">2. Try Out &amp; Latihan SKB (200 Soal)</button>
-        <button type="button" class="skb-tab-btn" id="btn-tab-progress" data-skb-tab="progress" role="tab" aria-selected="false">3. Progres Harian (<span id="skb-tab-progress-count">0</span>)</button>
-        <a href="kalkulator.html" class="btn btn-outline btn-sm-action" style="margin-left:auto;">Buka Kalkulator SKD + SKB →</a>
+        <button type="button" class="skb-tab-btn active" id="btn-tab-study" data-skb-tab="study" role="tab" aria-selected="true">1. Bahan Belajar</button>
+        <button type="button" class="skb-tab-btn" id="btn-tab-quiz" data-skb-tab="quiz" role="tab" aria-selected="false">2. Try Out &amp; Latihan</button>
+        <button type="button" class="skb-tab-btn" id="btn-tab-progress" data-skb-tab="progress" role="tab" aria-selected="false">3. Progres (<span id="skb-tab-progress-count">0</span>)</button>
+        <a href="kalkulator.html" class="btn btn-outline btn-sm-action" style="margin-left:auto;">Kalkulator Skor →</a>
       </div>
 
-      <!-- ==================== TAB 1: BAHAN BELAJAR (KLIK MENU PERATURAN) ==================== -->
+      <!-- ==================== TAB 1: BAHAN BELAJAR ==================== -->
       <section id="skb-panel-study" class="skb-tab-panel">
         <div class="panel-box" style="margin-bottom:14px;">
           <div class="panel-title-bar panel-title-bar-light">
-            <span class="step-heading">Pilih Menu Peraturan / UU untuk Membuka Bahan Baca</span>
+            <span class="step-heading">Pilih Regulasi untuk Membaca Ringkasan</span>
             <span class="badge badge-blue" id="skb-jabatan-badge">III/a – III/b • Kelas Jabatan 8</span>
           </div>
           <div class="panel-body">
             <div class="skb-study-toolbar">
-              <input type="search" id="input-study-search" class="text-input" placeholder="Cari peraturan, pasal, angka, atau istilah (misal: ABK, BPASN, 94/2021, JPT, CLTN)..." aria-label="Cari materi SKB" />
-              <button type="button" id="btn-goto-quiz-top" class="btn btn-bkn-save">Langsung Latihan Soal SKB →</button>
+              <input type="search" id="input-study-search" class="text-input" placeholder="Cari regulasi, pasal, atau istilah (misal: 94/2021, ABK, CLTN)..." aria-label="Cari materi SKB" />
+              <div class="skb-study-tools-row">
+                <button type="button" class="btn btn-outline btn-sm-action skb-tool-pill" data-study-tool="cheatsheet">Cheat-Sheet Angka</button>
+                <button type="button" class="btn btn-outline btn-sm-action skb-tool-pill" data-study-tool="glosarium">Kamus Singkatan</button>
+              </div>
             </div>
 
-            <!-- Grid Menu Peraturan & Alat Bantu (Ringkas & Tidak Rame) -->
+            <!-- Grid Menu 12 Peraturan (Ringkas & Bersih) -->
             <div id="skb-reg-menu-grid" class="skb-reg-menu-grid" role="list" aria-label="Menu Peraturan SKB"></div>
           </div>
         </div>
 
-        <!-- Panel Bahan Baca (Hanya Muncul Saat Menu Peraturan/UU Diklik) -->
+        <!-- Panel Bahan Baca (Muncul Saat Dipilih) -->
         <section id="skb-study-detail-panel" class="panel-box skb-detail-panel hidden" aria-live="polite"></section>
-
-        <div class="skb-bottom-cta">
-          <button type="button" id="btn-goto-quiz-bottom" class="btn btn-bkn-save">Uji Pemahaman di Bank 200 Soal FR →</button>
-        </div>
       </section>
 
-      <!-- ==================== TAB 2: LATIHAN SOAL FR ==================== -->
+      <!-- ==================== TAB 2: TRY OUT & LATIHAN ==================== -->
       <section id="skb-panel-quiz" class="skb-tab-panel hidden">
-        <!-- Konfigurasi Latihan -->
-        <div class="panel-box" id="skb-quiz-setup" style="margin-bottom:16px;">
-          <div class="panel-title-bar">
-            <span class="step-heading">Pilih Paket Try Out Harian atau Simulasi CAT BKN</span>
-            <span class="badge badge-emerald" id="skb-quiz-count-badge">50 Soal Aktif</span>
+        <!-- Baris Pilih Paket Ringkas -->
+        <div class="skb-compact-setup" id="skb-quiz-setup">
+          <div class="skb-compact-top">
+            <div id="skb-to-cards-grid" class="skb-to-strip" role="list" aria-label="Paket Try Out Harian SKB"></div>
+            <div class="skb-compact-actions">
+              <span class="badge badge-emerald" id="skb-quiz-count-badge">50 Soal</span>
+              <button type="button" id="btn-toggle-skb-settings" class="btn btn-outline btn-sm-action" aria-expanded="false">Pengaturan ▾</button>
+            </div>
           </div>
-          <div class="panel-body">
-            <div id="skb-to-cards-grid" class="skb-to-cards-grid" role="list" aria-label="Paket Try Out Harian SKB"></div>
+
+          <!-- Pengaturan Lanjutan (Tertutup default agar fokus ke soal) -->
+          <div id="skb-advanced-setup" class="skb-advanced-drawer hidden">
             <div class="skb-quiz-setup-grid">
               <div>
-                <label class="field-label" for="select-skb-paket">Pilih Paket Try Out / Bank Soal SKB</label>
+                <label class="field-label" for="select-skb-paket">Paket / Simulasi</label>
                 <select id="select-skb-paket" class="select-input">
-                  <option value="to1">Try Out 1 — Paket Harian 1 (50 Soal • CAT 45 mnt)</option>
-                  <option value="to2">Try Out 2 — Paket Harian 2 (50 Soal • CAT 45 mnt)</option>
-                  <option value="to3">Try Out 3 — Paket Harian 3 (50 Soal • CAT 45 mnt)</option>
-                  <option value="to4">Try Out 4 — Paket Harian 4 (50 Soal • CAT 45 mnt)</option>
-                  <option value="paket1">Simulasi Full CAT 1 — TO 1 + TO 2 (100 Soal • 90 mnt)</option>
-                  <option value="paket2">Simulasi Full CAT 2 — TO 3 + TO 4 (100 Soal • 90 mnt)</option>
-                  <option value="ALL">Gabungan Lengkap Semua Paket (200 Soal)</option>
+                  <option value="to1">Try Out 1 (50 Soal • 45 mnt)</option>
+                  <option value="to2">Try Out 2 (50 Soal • 45 mnt)</option>
+                  <option value="to3">Try Out 3 (50 Soal • 45 mnt)</option>
+                  <option value="to4">Try Out 4 (50 Soal • 45 mnt)</option>
+                  <option value="paket1">Full CAT 1 — TO 1+2 (100 Soal • 90 mnt)</option>
+                  <option value="paket2">Full CAT 2 — TO 3+4 (100 Soal • 90 mnt)</option>
+                  <option value="ALL">Semua Soal (200 Soal)</option>
                 </select>
               </div>
               <div>
-                <label class="field-label" for="select-skb-topic">Pilih Klaster Topik FR</label>
+                <label class="field-label" for="select-skb-topic">Klaster Topik</label>
                 <select id="select-skb-topic" class="select-input">
-                  <option value="ALL">Semua Klaster Topik</option>
-                  <option value="UU 20/2023 & Sistem Merit">1. UU 20/2023 &amp; Sistem Merit (30 total)</option>
-                  <option value="Jabfung SDMA & Angka Kredit">2. Jabfung SDMA &amp; Angka Kredit (30 total)</option>
-                  <option value="Kebutuhan, Pengadaan & Bangkom">3. Kebutuhan, Pengadaan &amp; Bangkom (40 total)</option>
-                  <option value="Kinerja, Cuti & Pensiun">4. Kinerja, Cuti &amp; Pensiun (30 total)</option>
-                  <option value="Disiplin PNS & Studi Kasus">5. Disiplin PNS &amp; Studi Kasus (40 total)</option>
-                  <option value="Tata Laksana, ZI, Penghargaan & Kebijakan">6. Tata Laksana, ZI, Penghargaan &amp; Kebijakan (30 total)</option>
+                  <option value="ALL">Semua Topik</option>
+                  <option value="UU 20/2023 & Sistem Merit">1. UU 20/2023 &amp; Sistem Merit</option>
+                  <option value="Jabfung SDMA & Angka Kredit">2. Jabfung SDMA &amp; Angka Kredit</option>
+                  <option value="Kebutuhan, Pengadaan & Bangkom">3. Kebutuhan, Pengadaan &amp; Bangkom</option>
+                  <option value="Kinerja, Cuti & Pensiun">4. Kinerja, Cuti &amp; Pensiun</option>
+                  <option value="Disiplin PNS & Studi Kasus">5. Disiplin PNS &amp; Studi Kasus</option>
+                  <option value="Tata Laksana, ZI, Penghargaan & Kebijakan">6. Tata Laksana, ZI &amp; Kebijakan</option>
                 </select>
               </div>
               <div>
-                <label class="field-label" for="select-skb-quiz-mode">Mode Pengerjaan</label>
+                <label class="field-label" for="select-skb-quiz-mode">Mode</label>
                 <select id="select-skb-quiz-mode" class="select-input">
-                  <option value="belajar">Mode Belajar (Tombol Lihat Pembahasan, Tanpa Timer)</option>
-                  <option value="ujian">Simulasi CAT SKB BKN (Timer 90 Menit • Skor Akhir)</option>
+                  <option value="belajar">Mode Belajar (Tanpa Timer)</option>
+                  <option value="ujian">Mode Ujian CAT (Dengan Timer)</option>
                 </select>
               </div>
               <div style="display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap;">
                 <label class="checkbox-row" style="margin-bottom:6px;">
                   <input type="checkbox" id="check-skb-shuffle" />
-                  <span>Acak urutan</span>
+                  <span>Acak soal</span>
                 </label>
                 <label class="checkbox-row" style="margin-bottom:6px;" title="Waktu 120 menit pada Simulasi CAT 100 soal">
                   <input type="checkbox" id="check-skb-disabilitas" />
-                  <span>Disabilitas (120 mnt)</span>
+                  <span>Disabilitas</span>
                 </label>
-                <button type="button" id="btn-start-skb-quiz" class="btn btn-bkn-save">Mulai / Muat Ulang</button>
+                <button type="button" id="btn-start-skb-quiz" class="btn btn-bkn-save btn-sm-action">Terapkan</button>
               </div>
             </div>
           </div>
@@ -168,17 +170,17 @@
                 </div>
                 <div class="qa-right">
                   <button type="button" id="btn-skb-clear" class="btn btn-ghost">Kosongkan</button>
-                  <button type="button" id="btn-skb-explain" class="btn btn-outline">Lihat Pembahasan</button>
-                  <button type="button" id="btn-skb-finish" class="btn btn-danger">Selesai &amp; Hitung Nilai</button>
+                  <button type="button" id="btn-skb-explain" class="btn btn-outline">Pembahasan</button>
+                  <button type="button" id="btn-skb-finish" class="btn btn-danger">Selesai</button>
                 </div>
               </div>
             </div>
             <div class="keyboard-hint">
-              <span>Pintasan keyboard: <code>A</code>–<code>E</code> pilih opsi • <code>←</code> / <code>→</code> pindah nomor soal</span>
+              <span>Pintasan: <code>A</code>–<code>E</code> pilih • <code>←</code> / <code>→</code> pindah soal</span>
             </div>
 
             <details class="skb-quiz-glossary" id="skb-quiz-glossary">
-              <summary>Kamus Singkatan Cepat (JPT, NSPK, CLTN, PDHTAPS, MHPK, FES, PyB, dll.) — Klik untuk buka/tutup tanpa keluar soal</summary>
+              <summary>Kamus Singkatan Cepat (JPT, NSPK, CLTN, PDHTAPS, PyB, ...)</summary>
               <div id="skb-quiz-glossary-body" class="skb-quiz-glossary-body"></div>
             </details>
           </div>
@@ -186,15 +188,15 @@
           <aside class="navigator-panel">
             <div class="nav-panel-card">
               <div class="nav-panel-head">
-                <h3>Nomor Soal SKB</h3>
+                <h3>Nomor Soal</h3>
                 <div class="nav-summary-mini" id="skb-nav-summary">0 terisi • 50 kosong</div>
               </div>
               <div class="nav-panel-inner">
                 <div id="skb-question-grid" class="question-grid"></div>
                 <div class="nav-legend">
-                  <span><i class="dot dot-answered"></i> Hijau: Dijawab</span>
-                  <span><i class="dot dot-empty"></i> Merah: Belum</span>
-                  <span><i class="dot dot-current"></i> Bingkai: Aktif</span>
+                  <span><i class="dot dot-answered"></i> Dijawab</span>
+                  <span><i class="dot dot-empty"></i> Belum</span>
+                  <span><i class="dot dot-current"></i> Aktif</span>
                 </div>
               </div>
             </div>
@@ -205,15 +207,15 @@
         <div id="skb-result-stage" class="hidden"></div>
       </section>
 
-      <!-- ==================== TAB 3: PROGRES HARIAN & RIWAYAT TRY OUT ==================== -->
+      <!-- ==================== TAB 3: PROGRES HARIAN ==================== -->
       <section id="skb-panel-progress" class="skb-tab-panel hidden" aria-live="polite"></section>
     </div>
   </main>
 
   <footer id="site-footer" class="site-footer">
     <div class="container site-footer-inner">
-      <div><strong>Modul Belajar &amp; Latihan SKB Analis SDM Aparatur Ahli Pertama</strong> • Mengacu PermenPANRB 37/2020, UU 20/2023, PP 11/2017, PP 94/2021, PermenPANRB 6/2022, 1/2023, 90/2021 &amp; 18/2026.</div>
-      <div>Simulasi latihan mandiri (bukan portal resmi BKN/SSCASN). Nilai SKB dapat langsung dikirim ke Kalkulator SKD + SKB.</div>
+      <div><strong>SKB Analis SDM Aparatur Ahli Pertama</strong> • Mengacu UU 20/2023 &amp; regulasi Manajemen ASN.</div>
+      <div>Latihan mandiri (lokal di browser).</div>
     </div>
   </footer>
 

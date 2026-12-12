@@ -27,6 +27,8 @@
   const state = {
     activeTab: 'study',
     activeStudyId: null,
+    detailView: 'materi',
+    settingsOpen: false,
     inlineAnswers: {},
     inlineExpanded: {},
     studyQuery: '',
@@ -380,57 +382,24 @@
       return blob.includes(q);
     });
 
-    const showCheat =
-      !q || STUDY.cheatSheetAngka.some((r) => `${r.item} ${r.nilai}`.toLowerCase().includes(q)) || 'cheat-sheet angka wajib hafal'.includes(q);
-    const showGlos =
-      !q ||
-      STUDY.glosarium.some((g) => `${g.singkatan} ${g.kepanjangan} ${g.keterangan}`.toLowerCase().includes(q)) ||
-      'kamus singkatan glosarium istilah'.includes(q);
+    document.querySelectorAll('[data-study-tool]').forEach((btn) => {
+      const isActive = state.activeStudyId === btn.dataset.studyTool;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-expanded', String(isActive));
+    });
 
     const grid = document.getElementById('skb-reg-menu-grid');
     const cards = regs.map((m) => {
       const isActive = state.activeStudyId === m.id;
-      const sampleCount = Array.isArray(m.sampleQuestionIds) ? m.sampleQuestionIds.length : 0;
-      const idleLabel = sampleCount ? `Baca + ${sampleCount} Soal ▼` : 'Baca Materi ▼';
       return `
       <button type="button" class="skb-reg-menu-btn ${isActive ? 'active' : ''}" data-study-id="${escHtml(m.id)}" aria-expanded="${String(isActive)}">
-        <div class="skb-reg-menu-top">
-          <span class="badge ${isActive ? 'badge-emerald' : 'badge-blue'}">${escHtml(m.nomorReg)}</span>
-          <span class="skb-reg-menu-state">${isActive ? 'Terbuka ▲' : idleLabel}</span>
-        </div>
+        <span class="badge ${isActive ? 'badge-emerald' : 'badge-blue'}">${escHtml(m.nomorReg)}</span>
         <h3 class="skb-reg-menu-title">${escHtml(m.judul)}</h3>
-        <p class="skb-reg-menu-sub">${escHtml(m.subLabel)}</p>
       </button>`;
     });
 
-    if (showCheat) {
-      const isActive = state.activeStudyId === 'cheatsheet';
-      cards.push(`
-      <button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${isActive ? 'active' : ''}" data-study-id="cheatsheet" aria-expanded="${String(isActive)}">
-        <div class="skb-reg-menu-top">
-          <span class="badge badge-amber">Rangkuman Cepat</span>
-          <span class="skb-reg-menu-state">${isActive ? 'Terbuka ▲' : 'Buka Tabel ▼'}</span>
-        </div>
-        <h3 class="skb-reg-menu-title">Cheat-Sheet Angka Wajib Hafal</h3>
-        <p class="skb-reg-menu-sub">10 batas angka resmi yang paling sering diuji di FR SKB</p>
-      </button>`);
-    }
-
-    if (showGlos) {
-      const isActive = state.activeStudyId === 'glosarium';
-      cards.push(`
-      <button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${isActive ? 'active' : ''}" data-study-id="glosarium" aria-expanded="${String(isActive)}">
-        <div class="skb-reg-menu-top">
-          <span class="badge badge-indigo">Kamus Istilah</span>
-          <span class="skb-reg-menu-state">${isActive ? 'Terbuka ▲' : 'Buka Kamus ▼'}</span>
-        </div>
-        <h3 class="skb-reg-menu-title">Kamus Singkatan Kepegawaian</h3>
-        <p class="skb-reg-menu-sub">Penjabaran ${STUDY.glosarium.length} singkatan (JPT, NSPK, PDHTAPS, CLTN, PyB, FES, dll.)</p>
-      </button>`);
-    }
-
     if (!cards.length) {
-      grid.innerHTML = `<div class="card" style="grid-column:1/-1;"><p style="margin:0;color:var(--text-muted);">Tidak ditemukan peraturan atau istilah yang cocok dengan kata kunci "<strong>${escHtml(state.studyQuery)}</strong>".</p></div>`;
+      grid.innerHTML = `<div class="card" style="grid-column:1/-1;"><p style="margin:0;color:var(--text-muted);">Tidak ditemukan regulasi untuk kata kunci "<strong>${escHtml(state.studyQuery)}</strong>".</p></div>`;
       return;
     }
 
@@ -516,30 +485,47 @@
       return;
     }
 
+    const sampleCount = Array.isArray(m.sampleQuestionIds) ? m.sampleQuestionIds.length : 0;
+    const activeView = sampleCount && state.detailView === 'contoh' ? 'contoh' : 'materi';
+
     panel.innerHTML = `
       <div class="panel-title-bar">
         <div>
           <span class="step-heading">${escHtml(m.nomorReg)}</span>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          ${m.quizTopic ? `<button type="button" class="btn btn-bkn-save btn-sm-action" data-practice-topic="${escHtml(m.quizTopic)}">Latihan Soal Topik Ini →</button>` : ''}
-          <button type="button" class="btn btn-ghost btn-sm-action" id="btn-close-study-detail">× Tutup Bacaan</button>
+          ${m.quizTopic ? `<button type="button" class="btn btn-bkn-save btn-sm-action" data-practice-topic="${escHtml(m.quizTopic)}">Latihan Topik Ini →</button>` : ''}
+          <button type="button" class="btn btn-ghost btn-sm-action" id="btn-close-study-detail">× Tutup</button>
         </div>
       </div>
       <div class="panel-body">
-        <h2 class="skb-detail-title">${escHtml(m.judul)}</h2>
-        <p class="skb-mod-desc">${escHtml(m.ringkasan)}</p>
-        <ul class="skb-mod-list">
-          ${m.poinKunci.map((p) => `<li>${escHtml(p)}</li>`).join('')}
-        </ul>
-        ${renderEmbeddedTableHtml(m.tableType)}
-        <div class="skb-fr-callout">
-          <strong>Fokus &amp; Jebakan FR:</strong> ${escHtml(m.catatanFr)}
+        <div class="skb-detail-head-row">
+          <h2 class="skb-detail-title">${escHtml(m.judul)}</h2>
+          ${
+            sampleCount
+              ? `<div class="skb-module-subtabs" role="tablist">
+                  <button type="button" class="chip ${activeView === 'materi' ? 'active' : ''}" data-detail-view="materi">Ringkasan Materi</button>
+                  <button type="button" class="chip ${activeView === 'contoh' ? 'active' : ''}" data-detail-view="contoh">Contoh Soal (${sampleCount})</button>
+                </div>`
+              : ''
+          }
         </div>
-        <div id="skb-inline-quiz-container"></div>
+        <div class="skb-reading-wrap ${activeView !== 'materi' ? 'hidden' : ''}">
+          <p class="skb-mod-desc">${escHtml(m.ringkasan)}</p>
+          <ul class="skb-mod-list">
+            ${m.poinKunci.map((p) => `<li>${escHtml(p)}</li>`).join('')}
+          </ul>
+          ${renderEmbeddedTableHtml(m.tableType)}
+          <div class="skb-fr-callout">
+            <strong>Fokus FR:</strong> ${escHtml(m.catatanFr)}
+          </div>
+        </div>
+        <div id="skb-inline-quiz-container" class="${activeView !== 'contoh' ? 'hidden' : ''}"></div>
       </div>
     `;
-    renderInlineModuleQuestions(m);
+    if (activeView === 'contoh') {
+      renderInlineModuleQuestions(m);
+    }
   }
 
   function renderInlineModuleQuestions(m) {
@@ -703,27 +689,19 @@
     grid.innerHTML = TO_META.map((meta) => {
       const runs = hist.filter((h) => h.paket === meta.id);
       const best = runs.length ? Math.max(...runs.map((r) => Number(r.score100) || 0)) : null;
-      const last = runs.length ? runs[runs.length - 1] : null;
       const isActive = state.paket === meta.id;
       const badgeHtml =
         best === null
-          ? '<span class="badge badge-blue">Belum</span>'
-          : `<span class="badge ${best >= 75 ? 'badge-emerald' : 'badge-amber'}">Terbaik ${best.toLocaleString('id-ID', {
+          ? ''
+          : `<span class="badge ${best >= 75 ? 'badge-emerald' : 'badge-amber'}">${best.toLocaleString('id-ID', {
               minimumFractionDigits: 0,
-              maximumFractionDigits: 1
+              maximumFractionDigits: 0
             })}</span>`;
-      const metaText = last
-        ? `${runs.length}× dicoba • Terakhir ${formatDateShort(last.dateKey)}`
-        : 'Siap dikerjakan hari ini';
 
       return `
-      <button type="button" class="skb-to-card ${isActive ? 'active' : ''}" data-pick-to="${meta.id}" role="listitem">
-        <div class="skb-to-card-top">
-          <span class="skb-to-card-title">${escHtml(meta.label)}</span>
-          ${badgeHtml}
-        </div>
-        <div class="skb-to-card-sub">${escHtml(meta.sub)}</div>
-        <div class="skb-to-card-meta">${escHtml(metaText)}</div>
+      <button type="button" class="skb-to-pill ${isActive ? 'active' : ''}" data-pick-to="${meta.id}" role="listitem" title="${escHtml(meta.sub)}">
+        <span>${escHtml(meta.label)}</span>
+        ${badgeHtml}
       </button>`;
     }).join('');
   }
@@ -1403,8 +1381,37 @@
       btn.addEventListener('click', () => switchTab(btn.dataset.skbTab));
     });
 
-    document.getElementById('btn-goto-quiz-top').addEventListener('click', () => switchTab('quiz'));
-    document.getElementById('btn-goto-quiz-bottom').addEventListener('click', () => switchTab('quiz'));
+    const gotoTop = document.getElementById('btn-goto-quiz-top');
+    if (gotoTop) gotoTop.addEventListener('click', () => switchTab('quiz'));
+    const gotoBot = document.getElementById('btn-goto-quiz-bottom');
+    if (gotoBot) gotoBot.addEventListener('click', () => switchTab('quiz'));
+
+    document.querySelectorAll('[data-study-tool]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const picked = btn.dataset.studyTool;
+        state.activeStudyId = state.activeStudyId === picked ? null : picked;
+        state.detailView = 'materi';
+        renderRegMenuGrid();
+        renderStudyDetailPanel();
+        if (state.activeStudyId) {
+          const panel = document.getElementById('skb-study-detail-panel');
+          if (panel && panel.scrollIntoView) {
+            panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        }
+      });
+    });
+
+    const toggleSettingsBtn = document.getElementById('btn-toggle-skb-settings');
+    const advDrawer = document.getElementById('skb-advanced-setup');
+    if (toggleSettingsBtn && advDrawer) {
+      toggleSettingsBtn.addEventListener('click', () => {
+        state.settingsOpen = !state.settingsOpen;
+        advDrawer.classList.toggle('hidden', !state.settingsOpen);
+        toggleSettingsBtn.setAttribute('aria-expanded', String(state.settingsOpen));
+        toggleSettingsBtn.textContent = state.settingsOpen ? 'Pengaturan ▴' : 'Pengaturan ▾';
+      });
+    }
 
     document.getElementById('input-study-search').addEventListener('input', (e) => {
       state.studyQuery = e.target.value;
@@ -1416,6 +1423,7 @@
       if (!btn) return;
       const picked = btn.dataset.studyId;
       state.activeStudyId = state.activeStudyId === picked ? null : picked;
+      state.detailView = 'materi';
       renderRegMenuGrid();
       renderStudyDetailPanel();
       if (state.activeStudyId) {
@@ -1427,6 +1435,12 @@
     });
 
     document.getElementById('skb-study-detail-panel').addEventListener('click', (e) => {
+      const viewBtn = e.target.closest('[data-detail-view]');
+      if (viewBtn) {
+        state.detailView = viewBtn.dataset.detailView;
+        renderStudyDetailPanel();
+        return;
+      }
       if (e.target.id === 'btn-close-study-detail') {
         state.activeStudyId = null;
         renderRegMenuGrid();
