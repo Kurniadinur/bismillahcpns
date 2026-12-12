@@ -8,11 +8,11 @@ window.SKDApp.DATA_TIU_P4 = [
     subtopik: 'Verbal: Penalaran Induktif',
     soal: 'Dinas kependudukan menguji coba loket sore pukul 16.00–19.00 di lima kantor kecamatan. Keempat kantor yang membuka loket sore mencatat peningkatan penyelesaian dokumen warga pekerja kantoran sebesar 38%–46% dalam satu bulan, sedangkan satu kantor yang tetap tutup pukul 15.00 tidak mengalami perubahan angka penyelesaian. Simpulan induktif yang paling kuat adalah...',
     opsi: [
-      'Seluruh pegawai kecamatan tidak bekerja pada pagi hingga siang hari.',
-      'Tidak ada warga pekerja kantoran yang mengurus dokumen di kantor kecamatan kelima.',
-      'Loket layanan malam wajib dibuka 24 jam penuh di setiap kantor pemerintah.',
-      'Pembukaan jadwal loket sore hari berkorelasi positif dengan peningkatan penyelesaian layanan dokumen bagi warga pekerja pada unit yang diamati.',
-      'Biaya operasional loket sore pasti membuat anggaran kecamatan mengalami defisit.'
+      'Seluruh pegawai kecamatan tidak melaksanakan pelayanan dokumen pada jam kerja pagi hingga siang.',
+      'Tidak ada satu pun warga pekerja kantoran yang mengurus dokumen di kantor kecamatan kelima.',
+      'Loket layanan kependudukan wajib dibuka 24 jam penuh di setiap kantor kecamatan di Indonesia.',
+      'Loket sore berkorelasi positif dengan naiknya penyelesaian dokumen warga pekerja di unit uji coba.',
+      'Biaya operasional loket sore dipastikan membuat seluruh anggaran kecamatan mengalami defisit.'
     ],
     kunci: 3,
     pembahasan: 'Generalisasi induktif yang sah merangkum pola nyata pada unit uji coba tanpa melebih-lebihkan menjadi klaim mutlak di luar sampel (D).'
@@ -23,11 +23,11 @@ window.SKDApp.DATA_TIU_P4 = [
     subtopik: 'Verbal: Penalaran Induktif',
     soal: 'Rekam pemantauan penggunaan antrean kode QR pada sebuah rumah sakit daerah menunjukkan data:\n• Tahun 2022 (tanpa antrean QR): rata-rata tunggu 45 menit → 320 keluhan.\n• Tahun 2023 (40% antrean QR): rata-rata tunggu 35 menit → 240 keluhan.\n• Tahun 2024 (70% antrean QR): rata-rata tunggu 25 menit → 160 keluhan.\n• Tahun 2025 (95% antrean QR): rata-rata tunggu 15 menit → 80 keluhan.\n\nSimpulan induktif yang paling tepat berdasarkan data tersebut adalah...',
     opsi: [
-      'Penggunaan antrean QR menyebabkan jumlah pasien sakit meningkat tiap tahun.',
-      'Penerapan antrean QR yang semakin luas sejalan dengan pemangkasan waktu tunggu dan penurunan jumlah keluhan pasien secara konsisten.',
-      'Pada tahun 2025 tidak ada pasien yang menunggu di ruang tunggu sama sekali.',
-      'Penurunan keluhan pasien disebabkan oleh pengurangan jumlah dokter jaga.',
-      'Setiap pengurangan 10 menit waktu tunggu memunculkan 80 keluhan tambahan.'
+      'Perluasan penggunaan antrean kode QR menyebabkan jumlah pasien yang sakit meningkat tiap tahun.',
+      'Adopsi antrean QR yang makin luas sejalan dengan penurunan waktu tunggu dan keluhan secara konsisten.',
+      'Pada tahun 2025 tidak ada satu pun pasien yang menunggu di ruang tunggu rumah sakit daerah tersebut.',
+      'Penurunan keluhan pasien pada tahun 2022 hingga 2025 sepenuhnya disebabkan pengurangan dokter jaga.',
+      'Setiap pemangkasan 10 menit waktu tunggu selalu memunculkan 80 keluhan tambahan dari pasien rawat jalan.'
     ],
     kunci: 1,
     pembahasan: 'Setiap kenaikan adopsi antrean QR diikuti penurunan waktu tunggu 10 menit dan penurunan 80 keluhan secara konsisten (B).'
@@ -38,11 +38,11 @@ window.SKDApp.DATA_TIU_P4 = [
     subtopik: 'Verbal: Penalaran Induktif',
     soal: 'Dari 8 pemerintah desa yang diaudit inspektorat tahun lalu, 7 desa yang memublikasikan rincian APBDes di papan informasi balai desa sekaligus memakai aplikasi pencatatan kas harian berhasil menyusun laporan akhir tanpa temuan keterlambatan. Tahun ini, Desa Harapan Baru sudah memublikasikan APBDes di balai desa dan memakai aplikasi kas harian. Prediksi induktif yang paling logis adalah...',
     opsi: [
-      'Desa Harapan Baru pasti tidak membutuhkan pembinaan akuntansi lagi selamanya.',
-      'Seluruh desa di kabupaten lain dipastikan terlambat menyerahkan laporan.',
-      'Aplikasi pencatatan kas menggandakan beban kerja bendahara desa.',
-      'Hanya ada 8 desa yang diwajibkan menyusun laporan keuangan.',
-      'Desa Harapan Baru memiliki peluang besar menyelesaikan laporan akhir keuangan tanpa temuan keterlambatan.'
+      'Desa Harapan Baru dipastikan tidak membutuhkan pembinaan akuntansi maupun audit lagi selamanya.',
+      'Seluruh pemerintah desa di kabupaten lain dipastikan selalu terlambat menyerahkan laporan.',
+      'Penggunaan aplikasi pencatatan kas harian pasti menggandakan beban kerja bendahara desa.',
+      'Hanya delapan desa tersebut yang diwajibkan menyusun laporan keuangan pemerintahan tahunan.',
+      'Desa Harapan Baru berpeluang besar menyusun laporan akhir keuangan tanpa temuan keterlambatan.'
     ],
     kunci: 4,
     pembahasan: 'Karena Desa Harapan Baru memiliki kedua kondisi yang terbukti berhubungan kuat dengan ketepatan laporan pada mayoritas desa terdahulu, prediksi probabilistik pada opsi E paling tepat.'
@@ -53,11 +53,11 @@ window.SKDApp.DATA_TIU_P4 = [
     subtopik: 'Verbal: Penalaran Induktif',
     soal: 'Survei Balai Latihan Kerja terhadap tiga angkatan lulusan kelas kejuruan:\n• Kelas Administrasi Perkantoran Digital: 85% terserap kerja dalam 3 bulan.\n• Kelas Teknisi Jaringan Fiber Optik: 90% terserap kerja dalam 3 bulan.\n• Kelas Mengetik Manual Tanpa Sertifikasi Digital: 35% terserap kerja dalam 3 bulan.\n\nGeneralisasi induktif yang paling dapat dipertanggungjawabkan adalah...',
     opsi: [
-      'Kompetensi berbasis keterampilan digital dan teknis relevan cenderung memberikan tingkat penyerapan kerja lebih cepat pada lulusan pelatihan tersebut.',
-      'Lulusan kelas mengetik manual dilarang melamar pekerjaan di perusahaan swasta.',
-      'Semua pencari kerja di Indonesia wajib menjadi teknisi jaringan fiber optik.',
-      'Pelatihan selama tiga bulan selalu menjamin seluruh peserta diterima bekerja tanpa tes.',
-      'Perbedaan jenis pelatihan tidak berpengaruh terhadap kecepatan memperoleh pekerjaan.'
+      'Pelatihan keterampilan digital dan teknis cenderung menghasilkan serapan kerja lebih cepat bagi lulusan.',
+      'Seluruh lulusan kelas mengetik manual secara resmi dilarang melamar pekerjaan di perusahaan swasta.',
+      'Semua pencari kerja di Indonesia wajib mengikuti pelatihan teknisi jaringan fiber optik sebelum bekerja.',
+      'Mengikuti pelatihan kejuruan selama tiga bulan pasti menjamin seluruh peserta diterima kerja tanpa tes.',
+      'Perbedaan jenis kompetensi pelatihan kejuruan tidak berpengaruh sama sekali terhadap serapan kerja lulusan.'
     ],
     kunci: 0,
     pembahasan: 'Tingkat penyerapan 85%–90% pada kelas keterampilan digital/teknis dibanding 35% pada kelas manual mendukung generalisasi induktif pada opsi A.'
@@ -86,7 +86,7 @@ window.SKDApp.DATA_TIU_P4 = [
     soal: 'Diketahui dua premis berikut:\n• Semua pegawai bersertifikat pengadaan barang dan jasa (PBJ) wajib mengikuti bimbingan teknis pembaruan regulasi.\n• Sebagian pegawai bersertifikat PBJ bertugas di Subbagian Umum.\n\nKesimpulan yang paling sah adalah...',
     opsi: [
       'Semua pegawai Subbagian Umum wajib mengikuti bimbingan teknis pembaruan regulasi.',
-      'Tidak ada pegawai Subbagian Umum yang memiliki sertifikat PBJ.',
+      'Tidak ada pegawai Subbagian Umum yang wajib mengikuti bimbingan teknis regulasi.',
       'Sebagian pegawai Subbagian Umum wajib mengikuti bimbingan teknis pembaruan regulasi.',
       'Semua peserta bimbingan teknis pembaruan regulasi berasal dari Subbagian Umum.',
       'Sebagian pegawai yang wajib ikut bimbingan teknis tidak memiliki sertifikat PBJ.'
@@ -115,11 +115,11 @@ window.SKDApp.DATA_TIU_P4 = [
     subtopik: 'Verbal: Silogisme',
     soal: 'Pernyataan: "Jika seorang pelamar lulus nilai ambang batas SKD dan berada dalam peringkat tiga kali formasi, maka pelamar berhak mengikuti seleksi kompetensi bidang (SKB)."\n\nPernyataan majemuk yang ekuivalen (setara secara logika) dengan pernyataan tersebut adalah...',
     opsi: [
-      'Pelamar lulus nilai ambang batas SKD, tetapi tidak berhak mengikuti SKB.',
-      'Jika pelamar tidak berhak mengikuti SKB, maka pelamar pasti tidak lulus ambang batas SKD sekaligus tidak masuk tiga kali formasi.',
-      'Pelamar berhak mengikuti SKB meskipun tidak lulus nilai ambang batas SKD.',
-      'Jika pelamar berada dalam peringkat tiga kali formasi, maka ia pasti langsung menjadi PNS.',
-      'Pelamar tidak lulus nilai ambang batas SKD atau tidak berada dalam peringkat tiga kali formasi, atau pelamar berhak mengikuti SKB.'
+      'Pelamar lulus ambang batas SKD dan masuk peringkat tiga kali formasi, tetapi tidak berhak mengikuti SKB.',
+      'Jika pelamar tidak berhak mengikuti SKB, maka ia tidak lulus ambang batas SKD sekaligus tidak masuk tiga kali formasi.',
+      'Pelamar tetap berhak mengikuti SKB meskipun tidak lulus ambang batas SKD dan tidak masuk peringkat tiga kali formasi.',
+      'Jika pelamar lulus ambang batas SKD atau masuk peringkat tiga kali formasi, maka pelamar pasti berhak mengikuti SKB.',
+      'Pelamar tidak lulus ambang batas SKD atau tidak masuk peringkat tiga kali formasi, atau pelamar berhak mengikuti SKB.'
     ],
     kunci: 4,
     pembahasan: 'Implikasi (p ∧ q) → r ekuivalen dengan ¬(p ∧ q) ∨ r ≡ (¬p ∨ ¬q) ∨ r, yang dibaca: "Pelamar tidak lulus ambang batas SKD atau tidak masuk peringkat tiga kali formasi, atau pelamar berhak mengikuti SKB" (E).'

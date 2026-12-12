@@ -394,14 +394,12 @@
     document.getElementById('jalur-desc').textContent = info ? info.deskripsi : '';
     const mult = state.disabilitasNetra ? 1.3 : 1;
     document.getElementById('full-duration-label').textContent = String(Math.round(100 * mult));
-    const twkDur = document.getElementById('twk-duration-label');
-    const tiuDur = document.getElementById('tiu-duration-label');
-    const tkpDur = document.getElementById('tkp-duration-label');
-    if (twkDur) twkDur.textContent = String(Math.round(27 * mult));
-    if (tiuDur) tiuDur.textContent = String(Math.round(32 * mult));
-    if (tkpDur) tkpDur.textContent = String(Math.round(41 * mult));
 
     saveProfile();
+  }
+
+  function isSessionNoTimer(s) {
+    return !!(s && (s.noTimer || (s.mode && s.mode !== 'full')));
   }
 
   function renderResumeBanner() {
@@ -415,14 +413,17 @@
 
     const answered = Object.values(saved.answers || {}).filter((v) => v !== null && v !== undefined).length;
     const nameTag = saved.participantName ? ` (${escHtml(saved.participantName)})` : '';
+    const timeText = isSessionNoTimer(saved) ? 'Tanpa Timer' : `Sisa waktu ${formatTime(saved.remainingSeconds)}`;
+    const sessionLabel = isSessionNoTimer(saved) ? 'Sesi Latihan Belum Selesai:' : 'Sesi Ujian Belum Selesai:';
+    const resumeBtnLabel = isSessionNoTimer(saved) ? 'Lanjutkan Latihan' : 'Lanjutkan Ujian';
     banner.innerHTML = `
       <div>
-        <strong>Sesi Ujian Belum Selesai:</strong> ${escHtml(saved.title)}${nameTag}
-        — ${answered} / ${saved.questionIds.length} soal terjawab • Sisa waktu ${formatTime(saved.remainingSeconds)}
+        <strong>${sessionLabel}</strong> ${escHtml(saved.title)}${nameTag}
+        — ${answered} / ${saved.questionIds.length} soal terjawab • ${timeText}
       </div>
       <div class="resume-banner-actions">
         <button class="btn btn-outline" id="btn-discard-session">Hapus Sesi</button>
-        <button class="btn btn-primary" id="btn-resume-session">Lanjutkan Ujian</button>
+        <button class="btn btn-primary" id="btn-resume-session">${resumeBtnLabel}</button>
       </div>
     `;
     banner.classList.remove('hidden');
@@ -473,11 +474,11 @@
               : 'Paket 1';
     const mult = state.disabilitasNetra ? 1.3 : 1;
     const map = {
-      full: { title: `Simulasi Full CAT SKD 2026 — ${pkgTag}`, minutes: Math.round(100 * mult), instantExplain: false },
-      twk: { title: `Latihan Subtes TWK — ${pkgTag}`, minutes: Math.round(27 * mult), instantExplain: false },
-      tiu: { title: `Latihan Subtes TIU — ${pkgTag}`, minutes: Math.round(32 * mult), instantExplain: false },
-      tkp: { title: `Latihan Subtes TKP — ${pkgTag}`, minutes: Math.round(41 * mult), instantExplain: false },
-      quick2026: { title: `Latihan Kilat Pembaruan 2026 — ${pkgTag}`, minutes: Math.round(25 * mult), instantExplain: true }
+      full: { title: `Simulasi Full CAT SKD 2026 — ${pkgTag}`, minutes: Math.round(100 * mult), instantExplain: false, noTimer: false },
+      twk: { title: `Latihan Subtes TWK — ${pkgTag}`, minutes: 0, instantExplain: true, noTimer: true },
+      tiu: { title: `Latihan Subtes TIU — ${pkgTag}`, minutes: 0, instantExplain: true, noTimer: true },
+      tkp: { title: `Latihan Subtes TKP — ${pkgTag}`, minutes: 0, instantExplain: true, noTimer: true },
+      quick2026: { title: `Latihan Kilat Pembaruan 2026 — ${pkgTag}`, minutes: 0, instantExplain: true, noTimer: true }
     };
     return map[mode] || map.full;
   }
@@ -507,14 +508,16 @@
       title: meta.title,
       jalur: state.jalur,
       instantExplain: meta.instantExplain,
+      noTimer: !!meta.noTimer,
       questionIds,
       currentIndex: 0,
       answers: {},
       ragu: {},
       showExplain: {},
       catTimeSpent: { TWK: 0, TIU: 0, TKP: 0 },
-      totalSeconds: meta.minutes * 60,
-      remainingSeconds: meta.minutes * 60,
+      elapsedSeconds: 0,
+      totalSeconds: meta.noTimer ? 0 : meta.minutes * 60,
+      remainingSeconds: meta.noTimer ? 0 : meta.minutes * 60,
       startedAt: new Date().toISOString()
     };
     state.navFilter = 'ALL';
@@ -533,6 +536,13 @@
   function updateTimerDisplay() {
     const el = document.getElementById('exam-timer');
     if (!state.session || !el) return;
+    if (isSessionNoTimer(state.session)) {
+      el.textContent = 'Tanpa Timer';
+      el.classList.remove('warn', 'danger');
+      el.classList.add('no-timer');
+      return;
+    }
+    el.classList.remove('no-timer');
     const sec = state.session.remainingSeconds;
     el.textContent = formatTime(sec);
     el.classList.toggle('warn', sec <= 600 && sec > 180);
@@ -546,11 +556,22 @@
     if (elapsedSec <= 0) return;
 
     const s = state.session;
-    const activeDelta = Math.min(elapsedSec, s.remainingSeconds);
     if (!s.catTimeSpent || typeof s.catTimeSpent !== 'object') {
       s.catTimeSpent = { TWK: 0, TIU: 0, TKP: 0 };
     }
     const curQ = getCurrentQuestion();
+
+    if (isSessionNoTimer(s)) {
+      if (curQ && curQ.kategori) {
+        s.catTimeSpent[curQ.kategori] = (s.catTimeSpent[curQ.kategori] || 0) + elapsedSec;
+      }
+      s.elapsedSeconds = (s.elapsedSeconds || 0) + elapsedSec;
+      state.lastTickMs += elapsedSec * 1000;
+      saveActiveSession();
+      return;
+    }
+
+    const activeDelta = Math.min(elapsedSec, s.remainingSeconds);
     if (curQ && curQ.kategori && activeDelta > 0) {
       s.catTimeSpent[curQ.kategori] = (s.catTimeSpent[curQ.kategori] || 0) + activeDelta;
     }
@@ -579,16 +600,23 @@
     if (typeof s.currentIndex !== 'number' || s.currentIndex < 0 || s.currentIndex >= s.questionIds.length) {
       s.currentIndex = 0;
     }
-    if (s.remainingSeconds <= 0) {
+    if (!isSessionNoTimer(s) && s.remainingSeconds <= 0) {
       finishExam(true);
       return;
     }
     const jalurInfo = REGULASI_2026.jalur[s.jalur] || REGULASI_2026.jalur.umum;
     const namePrefix = s.participantName ? `${s.participantName} • ` : '';
+    const modeSuffix = isSessionNoTimer(s)
+      ? ' • Latihan Tanpa Timer'
+      : s.instantExplain
+        ? ' • Mode Belajar'
+        : '';
     document.getElementById('exam-title').textContent = s.title;
     document.getElementById('exam-subtitle').textContent =
-      `${namePrefix}Jalur ${jalurInfo.label}${s.shuffled ? ' • Soal Diacak' : ''}${s.instantExplain ? ' • Mode Belajar' : ''}`;
+      `${namePrefix}Jalur ${jalurInfo.label}${s.shuffled ? ' • Soal Diacak' : ''}${modeSuffix}`;
     document.getElementById('exam-total-count').textContent = String(s.questionIds.length);
+    const finishBtn = document.getElementById('btn-finish-exam');
+    if (finishBtn) finishBtn.textContent = isSessionNoTimer(s) ? 'Selesai Latihan' : 'Selesai Ujian';
 
     const navPanel = document.getElementById('navigator-panel');
     if (navPanel) navPanel.classList.add('mobile-collapsed');
@@ -707,7 +735,12 @@
     document.getElementById('btn-prev').disabled = idx === 0;
     document.getElementById('btn-clear').disabled = selected === undefined || selected === null;
     const nextBtn = document.getElementById('btn-save-next');
-    nextBtn.textContent = idx === total - 1 ? 'Simpan & Selesai Ujian' : 'Simpan dan Lanjutkan';
+    nextBtn.textContent =
+      idx === total - 1
+        ? isSessionNoTimer(s)
+          ? 'Simpan & Selesai Latihan'
+          : 'Simpan & Selesai Ujian'
+        : 'Simpan dan Lanjutkan';
 
     const answeredCount = Object.values(s.answers).filter((v) => v !== null && v !== undefined).length;
     document.getElementById('exam-answered-count').textContent = String(answeredCount);
@@ -803,8 +836,15 @@
     const ragu = s.questionIds.filter((id) => !!s.ragu[id]).length;
     const empty = total - answered;
 
-    document.getElementById('modal-desc').textContent =
-      `Anda telah menjawab ${answered} dari ${total} soal (${empty} belum dijawab, ${ragu} ditandai ragu-ragu). Sisa waktu ${formatTime(s.remainingSeconds)}. Yakin ingin mengakhiri ujian sekarang?`;
+    const noTimer = isSessionNoTimer(s);
+    document.getElementById('modal-title').textContent = noTimer
+      ? 'Akhiri & Lihat Hasil Latihan?'
+      : 'Akhiri & Selesaikan Ujian?';
+    document.getElementById('modal-desc').textContent = noTimer
+      ? `Anda telah menjawab ${answered} dari ${total} soal (${empty} belum dijawab, ${ragu} ditandai ragu-ragu). Mode latihan ini tanpa batas waktu. Yakin ingin mengakhiri latihan sekarang?`
+      : `Anda telah menjawab ${answered} dari ${total} soal (${empty} belum dijawab, ${ragu} ditandai ragu-ragu). Sisa waktu ${formatTime(s.remainingSeconds)}. Yakin ingin mengakhiri ujian sekarang?`;
+    document.getElementById('modal-cancel').textContent = noTimer ? 'Lanjutkan Latihan' : 'Lanjutkan Ujian';
+    document.getElementById('modal-confirm').textContent = noTimer ? 'Ya, Selesai Latihan' : 'Ya, Selesai Ujian';
     document.getElementById('confirm-modal').classList.remove('hidden');
   }
 
@@ -878,12 +918,15 @@
       }
     }
 
-    const durationUsed = Math.max(0, s.totalSeconds - s.remainingSeconds);
+    const durationUsed = isSessionNoTimer(s)
+      ? Math.max(0, s.elapsedSeconds || (s.totalSeconds > 0 ? s.totalSeconds - s.remainingSeconds : 0))
+      : Math.max(0, s.totalSeconds - s.remainingSeconds);
 
     return {
       id: s.id,
       finishedAt: new Date().toISOString(),
       isTimeout: !!isTimeout,
+      noTimer: isSessionNoTimer(s),
       mode: s.mode,
       paket: s.paket || 'paket1',
       participantName: s.participantName || '',
@@ -1499,7 +1542,7 @@
     const histCount = (bundle.history || []).length;
     const ses = bundle.activeSession;
     const sesDesc = ses
-      ? `1 sesi ujian aktif (${ses.title}, sisa ${formatTime(ses.remainingSeconds)})`
+      ? `1 sesi aktif (${ses.title}, ${isSessionNoTimer(ses) ? 'tanpa timer' : `sisa ${formatTime(ses.remainingSeconds)}`})`
       : 'tidak ada sesi ujian aktif';
     document.getElementById('transfer-summary-desc').textContent =
       `Data perangkat ini yang siap dibawa: ${sesDesc} dan ${histCount} riwayat skor.`;
@@ -1950,7 +1993,11 @@
         } catch {
           // ignore
         }
-        showToast('Ujian sedang berlangsung. Gunakan tombol "Akhiri Ujian" jika ingin selesai.');
+        showToast(
+          isSessionNoTimer(state.session)
+            ? 'Latihan sedang berlangsung. Gunakan tombol "Selesai Latihan" jika ingin selesai.'
+            : 'Ujian sedang berlangsung. Gunakan tombol "Selesai Ujian" jika ingin selesai.'
+        );
       }
     });
 

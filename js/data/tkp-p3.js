@@ -7,11 +7,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Pelayanan Publik",
     "soal": "Seorang pemohon meminta dispensasi agar berkas permohonannya diloloskan tanpa melampirkan surat keterangan resmi yang menjadi syarat wajib dalam SOP, karena ia mengaku berasal dari luar kota dan tidak punya banyak waktu. Sikap Anda adalah...",
     "opsi": [
-      "Menolak permintaan dispensasi dengan sopan, menjelaskan bahwa syarat tersebut wajib sesuai aturan demi keabsahan hukum dokumennya, dan memandu cara melengkapinya secara cepat atau daring jika tersedia.",
-      "Menjelaskan bahwa berkas belum dapat diproses tanpa lampiran resmi, lalu membantu memeriksa syarat lain yang sudah ada agar ia cukup melengkapi satu dokumen itu.",
-      "Memintanya meminta surat keterangan sementara terlebih dahulu sesuai ketentuan resmi sebelum kembali ke meja loket.",
-      "Menolak pengajuan hari itu dengan catatan singkat karena kelengkapan dokumen belum memenuhi SOP verifikasi.",
-      "Tetap memproses pengajuan berkasnya terlebih dahulu dengan syarat surat resmi disusulkan menyusul nanti."
+      "Menolak dispensasi secara sopan, menjelaskan syarat wajib demi keabsahan hukum, lalu memandu cara melengkapinya lewat layanan daring.",
+      "Menjelaskan berkas belum dapat diproses tanpa surat resmi, lalu membantu mengecek kelengkapan lain agar ia tinggal melengkapi satu berkas itu.",
+      "Menyarankannya mengurus surat keterangan sementara di instansi terkait terlebih dahulu sebelum kembali menyerahkan berkas ke meja verifikasi.",
+      "Menolak pengajuan hari itu dengan catatan singkat karena standar SOP tidak membolehkan petugas melayani berkas yang syarat wajibnya kurang.",
+      "Tetap menerima dan memproses berkasnya lebih dulu atas dasar kasihan karena ia berasal dari luar kota dengan janji surat resmi disusulkan."
     ],
     "bobot": [
       5,
@@ -28,11 +28,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Pelayanan Publik",
     "soal": "Saat Anda bertugas di meja informasi, ada seorang warga yang bertanya berkali-kali mengenai alur layanan yang sama karena kurang memahami istilah birokrasi di formulir. Sikap Anda adalah...",
     "opsi": [
-      "Menyerahkannya ke rekan kerja lain karena Anda sedang sibuk mengetik.",
-      "Menjelaskan ulang dengan sabar menggunakan bahasa sehari-hari yang mudah dipahami serta menuliskan urutan langkah ringkas di kertas catatan untuknya.",
-      "Menjawab singkat satu kata saja agar ia cepat pergi.",
-      "Menyuruhnya pulang dan mengajak orang lain yang lebih paham.",
-      "Menunjukkan wajah kesal dan memintanya membaca papan informasi di dinding."
+      "Menjelaskan ulang alur pengisian formulir dengan ramah dan bahasa sederhana, lalu memintanya memeriksa kembali data sebelum menuju loket utama.",
+      "Menjelaskan ulang dengan sabar memakai bahasa sehari-hari yang mudah dipahami, lalu menuliskan urutan langkah ringkas di kertas catatan khusus untuknya.",
+      "Menjawab pertanyaannya sesuai prosedur yang berlaku dan menunjukkannya papan alur layanan di dinding agar ia dapat membacanya secara mandiri.",
+      "Menyarankannya pulang terlebih dahulu dan kembali membawa anggota keluarga yang lebih paham istilah formulir agar antrean meja informasi tidak macet.",
+      "Menjelaskan kembali secara singkat sambil mengingatkan agar menyimak dengan saksama karena masih banyak warga lain yang menunggu giliran layanan."
     ],
     "bobot": [
       4,
@@ -49,11 +49,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Pelayanan Publik",
     "soal": "Anda melihat banyak pemohon bingung mencari lokasi ruangan loket pengaduan yang berada di lantai dua karena papan petunjuk arah di lobi utama terlepas. Tindakan terbaik Anda adalah...",
     "opsi": [
-      "Menunggu rapat bulanan untuk mengusulkan pengadaan papan baru.",
-      "Membiarkannya karena memasang papan petunjuk adalah tugas bagian perlengkapan.",
-      "Segera memasang penunjuk arah sementara yang jelas dan mudah dibaca di lobi, lalu melaporkan ke bagian umum/perlengkapan agar papan permanen segera diperbaiki.",
-      "Hanya memberi tahu apabila ada pemohon yang kebetulan bertanya kepada Anda.",
-      "Mengunci tangga menuju lantai dua sampai perbaikan selesai."
+      "Mencatat kerusakan papan petunjuk tersebut sebagai bahan laporan ke bagian umum serta mengingatkan petugas piket agar memberi arahan di lobi.",
+      "Tetap berfokus pada pelayanan di loket Anda karena pemasangan dan perbaikan fasilitas gedung sepenuhnya merupakan kewenangan bagian perlengkapan.",
+      "Segera memasang penunjuk arah sementara yang jelas di lobi, lalu melapor ke bagian umum agar papan petunjuk permanen cepat diperbaiki.",
+      "Segera melaporkan lepasnya papan petunjuk ke bagian perlengkapan sambil sesekali keluar membantu mengarahkan pemohon yang tampak kebingungan.",
+      "Meminta petugas keamanan menutup akses tangga menuju lantai dua sementara waktu agar pemohon tidak mondar-mandir mencari ruangan sampai papan terpasang."
     ],
     "bobot": [
       3,
@@ -70,11 +70,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Pelayanan Publik",
     "soal": "Pada jam istirahat siang, Anda melihat seorang warga tampak kebingungan berdiri di depan ruang pelayanan yang masih tutup 10 menit lagi sebelum jam buka kembali. Kebetulan Anda sudah selesai makan siang. Sikap Anda adalah...",
     "opsi": [
-      "Tetap beristirahat hingga jam layanan resmi dibuka kembali sambil memastikan papan jam istirahat terlihat jelas.",
-      "Memintanya datang kembali pukul dua siang saja agar tidak mengantre lama di lobi.",
-      "Menyapanya dengan sopan, menjelaskan bahwa loket buka 10 menit lagi, dan mempersilakannya menunggu di kursi tunggu yang nyaman.",
-      "Menyapanya dengan ramah, menanyakan keperluannya, membantu mengecek kelengkapan syarat lebih awal agar saat loket dibuka prosesnya langsung cepat.",
-      "Menginformasikan waktu dimulainya layanan pukul 13.00 secara singkat lalu melanjutkan sisa waktu istirahat."
+      "Tetap beristirahat di dalam ruangan hingga jam layanan resmi dibuka kembali sambil memastikan papan informasi jadwal istirahat terpasang jelas.",
+      "Memintanya pulang dulu dan kembali sekitar pukul dua siang saja agar tidak berdiri menunggu di depan pintu saat pegawai masih beristirahat.",
+      "Menyapanya dengan sopan, menjelaskan bahwa loket layanan akan dibuka sepuluh menit lagi, lalu mempersilakannya menunggu di ruang tunggu yang nyaman.",
+      "Menyapanya dengan ramah, menanyakan keperluannya, lalu membantu mengecek kelengkapan syarat lebih awal agar saat loket buka langsung diproses.",
+      "Menginformasikan jadwal dibukanya kembali layanan pada pukul 13.00 secara jelas dari pintu loket, kemudian melanjutkan sisa waktu istirahat Anda."
     ],
     "bobot": [
       2,
@@ -91,11 +91,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Pelayanan Publik",
     "soal": "Seorang pemohon mengeluh bahwa nomor pengaduan daring yang ia kirimkan tiga hari lalu belum mendapat tanggapan dari unit teknis terkait. Sebagai petugas penerima aduan, tindakan Anda adalah...",
     "opsi": [
-      "Memintanya menghubungi pimpinan dinas secara langsung.",
-      "Menyuruhnya mengirim ulang aduannya dari awal tanpa mengecek sistem.",
-      "Menjelaskan bahwa itu kesalahan unit teknis lain, bukan kesalahan Anda.",
-      "Mencatat ulang keluhannya di buku tulis tanpa meneruskannya hari itu.",
-      "Meminta maaf atas keterlambatan respons, langsung melacak nomor tiket aduannya di sistem, dan menghubungi penanggung jawab unit teknis agar segera ditindaklanjuti dengan kepastian waktu."
+      "Memintanya menghubungi langsung pimpinan dinas atau mendatangi kantor unit teknis terkait karena meja pengaduan tidak berwenang memaksa mereka.",
+      "Menyampaikan permohonan maaf atas keterlambatan tersebut lalu memintanya mengirim ulang nomor tiket pengaduan agar kembali terbaca di sistem.",
+      "Menjelaskan secara terbuka bahwa keterlambatan tersebut murni kendala di unit teknis terkait sehingga bukan merupakan tanggung jawab meja penerima aduan.",
+      "Meminta maaf atas ketidaknyamanan tersebut, mencatat ulang nomor tiket aduannya secara lengkap, lalu meneruskan pengingat ke unit teknis terkait.",
+      "Meminta maaf atas keterlambatan, segera melacak tiketnya di sistem, lalu menghubungi PIC unit teknis agar segera ditindaklanjuti secara pasti."
     ],
     "bobot": [
       1,
@@ -112,11 +112,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Pelayanan Publik",
     "soal": "Ketika antrean loket sangat panjang dan terjadi kesalahan input data oleh pemohon pada formulir daring mereka, langkah paling efisien untuk mencegah penumpukan antrean adalah...",
     "opsi": [
-      "Mengusulkan meja verifikasi awal (pra-loket) sebelum pemohon menuju loket inti sehingga kesalahan pengisian dapat dibantu perbaiki lebih dulu.",
-      "Membiarkan pemohon mengantre sampai depan loket baru diberitahu salah.",
-      "Menolak seluruh berkas yang salah dan menyuruh mereka antre ulang dari awal setelah memperbaiki sendiri.",
-      "Menghentikan pengambilan nomor antrean sejak pukul 09.00 pagi.",
-      "Meloloskan data yang salah agar antrean cepat bergerak."
+      "Mengusulkan meja verifikasi awal (pra-loket) sebelum loket inti agar kesalahan pengisian formulir daring bisa dibantu diperbaiki lebih dulu.",
+      "Memasang contoh panduan pengisian formulir daring berukuran besar di ruang tunggu sambil mengingatkan pemohon mengecek ulang data sebelum dipanggil.",
+      "Menjelaskan bagian data yang keliru saat pemohon tiba di loket lalu memintanya memperbaiki terlebih dahulu sebelum kembali melapor ke petugas.",
+      "Menolak langsung berkas yang salah isi dan memintanya mengambil nomor antrean baru dari awal agar kedisiplinan pengisian pemohon meningkat.",
+      "Tetap meloloskan formulir yang keliru sementara waktu agar antrean loket segera terurai dan penumpukan warga di ruang tunggu dapat dihindari."
     ],
     "bobot": [
       5,
@@ -133,11 +133,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Pelayanan Publik",
     "soal": "Seorang tamu kehormatan yang merupakan pejabat daerah lain datang mengurus surat keterangan pribadi di kantor Anda pada saat warga umum juga sedang mengantre. Sikap Anda adalah...",
     "opsi": [
-      "Menyambut dengan ramah serta menyediakan tempat duduk tunggu yang nyaman di area lobi sambil tetap memproses berkas sesuai urutan antrean.",
-      "Melayaninya dengan sopan dan penuh penghormatan sesuai tata cara antrean serta standar prosedur yang berlaku bagi setiap warga negara.",
-      "Meminta koordinator layanan ikut mendampingi komunikasi protokoler selama pejabat tersebut menunggu giliran antrean resmi.",
-      "Menghentikan pelayanan loket umum sementara selama beberapa menit agar pejabat tersebut cepat selesai.",
-      "Memproses seluruh warga dengan jadwal yang sama sambil sesekali mendahulukan konfirmasi berkas pejabat tersebut bila antrean lengang."
+      "Menyambutnya dengan ramah serta mengarahkannya ke ruang tunggu yang nyaman di lobi sambil tetap memproses berkasnya sesuai urutan antrean.",
+      "Melayaninya dengan sopan dan penuh penghormatan sesuai tata cara antrean serta standar prosedur pelayanan yang berlaku setara bagi setiap warga negara.",
+      "Meminta koordinator layanan mendampingi komunikasi protokoler di lobi selama pejabat tersebut menunggu giliran pemanggilan nomor antrean resmi.",
+      "Menghentikan sementara layanan loket umum selama beberapa menit demi menghormati tamu kehormatan tersebut agar urusan pribadinya cepat tuntas.",
+      "Tetap memproses warga sesuai jadwal antrean, namun sesekali menyelipkan verifikasi berkas pejabat tersebut di sela pergantian pemohon berikutnya."
     ],
     "bobot": [
       4,
@@ -154,11 +154,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Pelayanan Publik",
     "soal": "Unit pelayanan Anda membuka kanal penilaian kepuasan langsung lewat kode QR, tetapi banyak warga tidak mengisinya karena tidak tahu letaknya. Upaya terbaik Anda adalah...",
     "opsi": [
-      "Mewajibkan warga mengisi survei sebelum dokumennya diserahkan.",
-      "Menghapus survei kode QR karena dianggap tidak efektif.",
-      "Menempatkan kode QR di posisi yang mudah terlihat di meja loket dan menyampaikan ajakan singkat dengan ramah setelah pelayanan selesai agar warga memberi masukan jujur.",
-      "Hanya menawarkan survei kepada warga yang terlihat senang saja.",
-      "Mengisi sendiri formulir survei tersebut setiap sore agar data terlihat penuh."
+      "Memasang poster kode QR berukuran lebih besar di dinding ruang tunggu agar pemohon yang berminat dapat memindainya saat menunggu panggilan.",
+      "Mengusulkan penghapusan survei kode QR dan kembali memakai kotak saran kertas karena warga terlihat kurang tertarik memindai kode di ponsel.",
+      "Menempatkan kode QR di posisi terlihat di meja loket dan mengajak pemohon dengan ramah setelah layanan selesai agar memberi masukan jujur.",
+      "Menempatkan papan kode QR di depan meja loket serta mengingatkan petugas informasi agar sesekali mengarahkan warga mengisinya sebelum pulang.",
+      "Mengisi sendiri formulir survei tersebut setiap sore secara bergantian bersama rekan loket agar target persentase responden unit tetap terpenuhi."
     ],
     "bobot": [
       3,
@@ -175,11 +175,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Jejaring Kerja",
     "soal": "Dalam tim proyek besar, dua rekan kerja yang sama-sama kompeten bersitegang akibat perbedaan metode pengolahan data dan menolak saling berbicara selama rapat. Sikap Anda sebagai anggota tim adalah...",
     "opsi": [
-      "Mendukung rekan yang paling dekat secara pribadi agar cepat menang suara.",
-      "Melaporkan konflik tersebut ke luar kantor sebagai bahan cerita.",
-      "Memilih diam dan hanya mengerjakan bagian tugas Anda sendiri.",
+      "Mendukung metode rekan yang paling dekat dengan Anda agar perdebatan segera berakhir dan rapat dapat langsung mengambil keputusan suara terbanyak.",
+      "Menceritakan ketegangan kedua rekan tersebut kepada pegawai bidang lain sebagai bentuk keluh kesah bahwa dinamika tim sedang tidak kondusif.",
+      "Mengajak suasana rapat tetap tenang sambil menyarankan keduanya menuliskan kelebihan masing-masing metode untuk dinilai bersama ketua tim.",
       "Menjadi penengah dengan mengajak keduanya berdiskusi tenang membandingkan kelebihan tiap metode berdasarkan target waktu dan akurasi proyek.",
-      "Mengusulkan pembubaran tim kepada pimpinan."
+      "Memilih tidak ikut campur dalam perdebatan tersebut dan tetap fokus menyelesaikan porsi tugas pribadi Anda agar jadwal proyek tidak ikut tertunda."
     ],
     "bobot": [
       2,
@@ -196,11 +196,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Jejaring Kerja",
     "soal": "Anda membutuhkan data rekapitulasi dari dinas lain untuk laporan pimpinan yang jatuh tempo besok, namun kontak resmi di dinas tersebut belum merespons pesan teks sejak pagi. Langkah terbaik Anda adalah...",
     "opsi": [
-      "Menggunakan angka perkiraan dari laporan triwulan lalu agar tabel laporan tetap terisi tepat waktu.",
-      "Melaporkan kendala belum masuknya data dinas lain kepada atasan agar dikoordinasikan antarpimpinan unit.",
-      "Mengolah data sementara dari unit internal sambil menandai kolom dinas terkait masih menunggu konfirmasi resmi.",
-      "Mengirimkan ulang surat permohonan data resmi disertai pesan pengingat sopan ke kontak penanggung jawab dinas terkait.",
-      "Menghubungi melalui telepon resmi atau mendatangi unit terkait secara langsung dengan sopan sambil membawa surat pengantar/tujuan yang jelas untuk mempercepat koordinasi."
+      "Menggunakan angka perkiraan dari laporan triwulan sebelumnya sebagai pengisi sementara agar tabel laporan pimpinan terlihat lengkap tepat waktu.",
+      "Melaporkan kendala belum masuknya data dinas mitra kepada atasan agar beliau dapat memfasilitasi koordinasi formal antarpimpinan unit kerja.",
+      "Mengolah data internal yang sudah tersedia saja sembari memberi catatan bahwa kolom dinas mitra kosong karena pesan teks Anda belum dibalas.",
+      "Mengirimkan ulang surat permohonan data resmi melalui email dinas disertai pesan pengingat sopan ke kontak penanggung jawab dinas terkait.",
+      "Menghubungi lewat telepon resmi atau mendatangi unit terkait secara sopan sambil membawa surat pengantar jelas untuk mempercepat koordinasi."
     ],
     "bobot": [
       1,
@@ -217,11 +217,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Jejaring Kerja",
     "soal": "Seorang rekan kerja sering melakukan kesalahan input format laporan yang membuat pekerjaan tim tertunda. Sebagai rekan satu tim yang lebih memahami format tersebut, tindakan Anda adalah...",
     "opsi": [
-      "Membimbingnya dengan sabar langkah demi langkah cara mengisi format yang benar dan memberikan contoh templat rapi agar ke depan ia bisa mandiri.",
-      "Membantu merapikan kekurangan format untuk laporan hari ini bersama-sama lalu menjadwalkan pendampingan singkat setelah jam sibuk.",
-      "Mengembalikan draf laporan disertai catatan tertulis bagian yang perlu diperbaiki secara rinci agar ia memperbaikinya sendiri.",
-      "Mengerjakan ulang perbaikannya diam-diam setiap minggu agar laporan tim tidak terlambat tanpa melibatkan diskusi.",
-      "Menyerahkan evaluasi kesalahan pengisian format tersebut ke bagian kepegawaian tanpa membicarakannya dulu dengan rekan."
+      "Membimbingnya dengan sabar langkah demi langkah cara mengisi format yang benar serta memberi contoh templat rapi agar ke depan ia mandiri.",
+      "Membantu merapikan kekurangan format laporan hari ini bersama-sama lalu menjadwalkan sesi pendampingan singkat seusai jam layanan padat.",
+      "Mengembalikan draf laporan tersebut disertai catatan tertulis pada bagian yang keliru secara rinci agar ia memperbaikinya sebelum dikumpulkan.",
+      "Mengerjakan ulang perbaikan format laporannya diam-diam setiap minggu agar tenggat tim selalu aman tanpa perlu membuatnya merasa tersinggung.",
+      "Melaporkan langsung kesalahan berulangnya ke bagian kepegawaian agar kinerja yang bersangkutan dievaluasi tanpa perlu membicarakannya dulu."
     ],
     "bobot": [
       5,
@@ -238,11 +238,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Jejaring Kerja",
     "soal": "Anda ditunjuk mewakili unit kerja menghadiri rapat koordinasi dengan beberapa asosiasi profesi. Saat rapat berlangsung, seorang perwakilan asosiasi menyampaikan kritik tajam terhadap kinerja layanan dinas Anda. Sikap Anda adalah...",
     "opsi": [
-      "Mencatat seluruh kritik asosiasi dengan cermat dan menyampaikannya ke pimpinan untuk dikaji bersama sebelum memberi tanggapan resmi.",
-      "Mendengarkan kritik dengan terbuka, mencatat poin faktualnya sebagai bahan perbaikan, dan menyampaikan tanggapan resmi secara tenang serta kolaboratif.",
-      "Menjelaskan standar prosedur pelayanan yang sudah berlaku sambil menampung keberatan peserta rapat dalam notulen.",
-      "Mengalihkan pembahasan rapat ke agenda berikutnya agar perdebatan tidak berkepanjangan.",
-      "Menyetujui sebagian besar kritik tersebut demi menjaga suasana kemitraan rapat tetap kondusif."
+      "Mencatat seluruh poin kritik asosiasi secara cermat lalu menyampaikannya ke pimpinan untuk dikaji bersama sebelum memberi tanggapan resmi.",
+      "Mendengarkan kritik dengan terbuka, mencatat poin faktualnya sebagai bahan perbaikan, lalu memberi tanggapan resmi secara tenang dan kolaboratif.",
+      "Menjelaskan standar prosedur pelayanan yang selama ini telah dijalankan dinas sambil menampung keberatan peserta rapat ke dalam notulen resmi.",
+      "Mengalihkan pembahasan rapat secara cepat ke agenda berikutnya agar kritik tajam terhadap instansi tidak berlarut-larut dan mempermalukan unit.",
+      "Langsung menyetujui seluruh kritik tersebut tanpa verifikasi data lapangan demi menjaga suasana rapat kemitraan tetap tenang dan tidak tegang."
     ],
     "bobot": [
       4,
@@ -259,11 +259,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Jejaring Kerja",
     "soal": "Ketika pimpinan memberikan tugas kelompok besar dengan pembagian beban yang dirasa kurang merata sehingga satu anggota mendapat porsi terlalu berat, sikap Anda sebagai anggota tim adalah...",
     "opsi": [
-      "Menyampaikan usulan penyeimbangan beban kerja kepada pimpinan unit secara objektif setelah rapat selesai.",
-      "Fokus menuntaskan bagian tugas yang diberikan pimpinan kepada Anda dengan sebaik-baiknya.",
-      "Mengajak tim berdiskusi secara terbuka bersama koordinator untuk menyeimbangkan kembali pembagian tugas secara adil agar semua target selesai tepat waktu.",
-      "Menyelesaikan bagian tugas Anda secepat mungkin lalu menawarkan bantuan langsung kepada rekan yang mendapat porsi pekerjaan terberat.",
-      "Menunggu rekan lain yang mengeluhkan pembagian tugas untuk mengajukan revisi jadwal kepada atasan."
+      "Menyampaikan usulan peninjauan ulang pembagian beban kerja kepada pimpinan unit secara tertulis setelah rapat pembagian tugas resmi berakhir.",
+      "Tetap berfokus menuntaskan bagian tugas yang sudah ditetapkan pimpinan untuk Anda saja karena pembagian peran merupakan kewenangan atasan.",
+      "Mengajak seluruh tim berdiskusi secara terbuka bersama koordinator untuk menyeimbangkan kembali pembagian tugas secara adil agar semua target tuntas tepat waktu.",
+      "Menuntaskan bagian tugas Anda secepat mungkin secara rapi, kemudian menawarkan bantuan langsung kepada rekan yang mendapat porsi paling berat.",
+      "Menunggu rekan yang mendapat beban berat tersebut mengeluh sendiri kepada atasan agar Anda tidak dianggap ikut campur dalam keputusan tim."
     ],
     "bobot": [
       3,
@@ -280,11 +280,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Jejaring Kerja",
     "soal": "Anda memiliki kontak jaringan alumni lintas kementerian yang memiliki pengalaman sukses menerapkan sistem pelayanan digital yang sedang ingin dibangun unit Anda. Langkah Anda adalah...",
     "opsi": [
-      "Menyimpan informasi kontak tersebut sebagai referensi pribadi apabila suatu saat Anda ditugaskan di proyek serupa.",
-      "Mengusulkan penyewaan konsultan eksternal terlebih dahulu sebelum mencoba mengadopsi praktik baik kementerian lain.",
-      "Menghubungi rekan alumni lintas kementerian tersebut secara pribadi untuk meminta izin berbagi bahan panduan resmi bagi tim Anda.",
-      "Mengusulkan kepada pimpinan unit untuk mengadakan sesi berbagi pengetahuan (sharing session) atau studi tiru daring dengan rekan lintas kementerian tersebut.",
-      "Menceritakan praktik baik kementerian tersebut kepada rekan satu ruangan saat rapat evaluasi bidang."
+      "Menyimpan informasi kontak jaringan alumni tersebut sebagai referensi pribadi apabila suatu saat Anda ditunjuk memimpin proyek digitalisasi serupa.",
+      "Mengusulkan penyewaan konsultan eksternal berbayar terlebih dahulu agar unit Anda tidak terkesan bergantung pada bantuan dari instansi lain.",
+      "Menghubungi rekan alumni lintas kementerian tersebut secara sopan untuk meminta izin berbagi bahan panduan resmi yang dapat dipelajari tim Anda.",
+      "Mengusulkan ke pimpinan unit agar diadakan sesi berbagi pengetahuan atau studi tiru daring resmi bersama rekan lintas kementerian tersebut.",
+      "Menceritakan secara garis besar praktik baik sistem digital kementerian tersebut kepada rekan satu ruangan saat rapat evaluasi bulanan bidang."
     ],
     "bobot": [
       2,
@@ -301,11 +301,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Jejaring Kerja",
     "soal": "Dalam rapat daring antar-wilayah, salah satu peserta dari daerah terpencil mengalami kendala sinyal putus-putus saat hendak menyampaikan usulannya. Sebagai moderator rapat, sikap Anda adalah...",
     "opsi": [
-      "Melanjutkan daftar pembicara berikutnya agar durasi rapat tidak molor terlalu lama.",
-      "Menghubunginya lewat pesan setelah sesi presentasi selesai agar masukan daerahnya tetap masuk dalam notulen rapat.",
-      "Menunggu sekitar sepuluh menit agar koneksinya stabil sambil melanjutkan agenda lain di ruang rapat.",
-      "Mempersilakan peserta tersebut menuliskan ringkasan usulannya melalui kolom chat untuk dibacakan oleh notulis pada sesi diskusi berikutnya.",
-      "Memberinya waktu sejenak untuk mematikan video agar suara lebih lancar atau mempersilakan menyampaikan poin usulan melalui kolom chat lalu membacakannya untuk dibahas forum."
+      "Langsung melompati gilirannya dan melanjutkan daftar pembicara berikutnya agar durasi rapat daring tidak molor terlalu lama dari jadwal semula.",
+      "Menghubunginya lewat pesan singkat setelah rapat selesai agar masukan dari daerahnya tetap dapat dirangkum dan dimasukkan ke dalam notulen.",
+      "Menunggu sekitar sepuluh menit hingga sinyalnya stabil kembali sambil meminta peserta rapat lainnya menunggu agar urutan pembicara tidak berubah.",
+      "Mempersilakan peserta tersebut menuliskan ringkasan usulannya di kolom chat untuk dibacakan oleh notulis pada akhir sesi diskusi rapat nanti.",
+      "Memberinya waktu mematikan video agar suara jernih atau menulis poin usulan di kolom chat, lalu membacakannya untuk langsung dibahas forum."
     ],
     "bobot": [
       1,
@@ -322,11 +322,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Sosial Budaya",
     "soal": "Anda baru saja ditempatkan di kabupaten yang mayoritas penduduknya memiliki budaya makan bersama dan tradisi musyawarah adat yang berbeda jauh dengan kebiasaan kota asal Anda. Sikap adaptasi terbaik adalah...",
     "opsi": [
-      "Mempelajari tata krama lokal dengan tulus, ikut hadir dalam kegiatan masyarakat setempat, serta menghargai adat istiadat mereka tanpa kehilangan jati diri.",
-      "Meminta warga mengubah tradisi mereka agar sesuai kebiasaan Anda.",
-      "Hanya bergaul dengan sesama pendatang di lingkungan perumahan dinas.",
-      "Menolak seluruh undangan kegiatan warga karena merasa tidak terbiasa.",
-      "Menceritakan terus-menerus bahwa budaya kota asal Anda jauh lebih maju."
+      "Mempelajari tata krama lokal dengan tulus, ikut hadir di kegiatan warga setempat, serta menghargai adat istiadat tanpa kehilangan jati diri.",
+      "Berusaha menghormati tradisi lokal dengan menghadiri undangan resmi masyarakat sambil tetap menjaga batasan kenyamanan pribadi secara sopan.",
+      "Mengamati kebiasaan masyarakat setempat terlebih dahulu dari jauh sambil membangun interaksi akrab terbatas dengan rekan sekantor dan tetangga dekat.",
+      "Lebih banyak bergaul dengan sesama pegawai pendatang di kompleks rumah dinas karena memiliki latar kebiasaan yang terasa lebih nyaman dan sama.",
+      "Menolak sebagian besar undangan kegiatan warga sambil menceritakan bahwa tata cara musyawarah di kota asal Anda jauh lebih praktis dan modern."
     ],
     "bobot": [
       5,
@@ -343,11 +343,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Sosial Budaya",
     "soal": "Saat jam makan siang di bulan suci salah satu umat beragama, beberapa rekan yang tidak berpuasa tetap menghormati rekan yang berpuasa dengan makan di area pantry secara tertib, sementara seorang staf baru justru makan di meja kerja sambil berkomentar kurang pantas. Sikap Anda adalah...",
     "opsi": [
-      "Mengingatkan secara halus agar memanfaatkan area pantry saat makan siang demi kenyamanan bersama di ruang kerja.",
-      "Mengajak staf baru tersebut bicara empat mata dengan sopan, menjelaskan etika saling menghormati antarumat beragama di ruang kerja bersama.",
-      "Menyampaikan imbauan umum secara ramah saat briefing pagi mengenai etika makan di pantry selama bulan suci tanpa menunjuk individu.",
-      "Membiarkannya tetap makan di meja kerja karena aturan tertulis kantor memang belum melarang secara eksplisit.",
-      "Mengajak rekan-rekan lain berdiskusi santai di pantry sambil mengundang staf baru tersebut bergabung makan di sana."
+      "Mengingatkan staf baru tersebut secara halus agar memanfaatkan area pantry saat makan siang demi menjaga kenyamanan bersama di ruang kerja.",
+      "Mengajak staf baru bicara empat mata dengan sopan, lalu menjelaskan etika saling menghormati antarumat beragama di ruang kerja bersama.",
+      "Menyampaikan imbauan umum secara ramah saat briefing pagi mengenai etika makan di pantry selama bulan suci tanpa menyebut nama individu.",
+      "Membiarkannya tetap makan di meja kerja sambil berkomentar karena tata tertib tertulis kantor memang belum mengatur larangan secara eksplisit.",
+      "Mengajak rekan-rekan lain berdiskusi santai di pantry sambil mengundang staf baru tersebut bergabung tanpa perlu menyinggung komentarnya tadi."
     ],
     "bobot": [
       4,
@@ -364,11 +364,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Sosial Budaya",
     "soal": "Di desa binaan tempat Anda bekerja, terdapat mitos lokal yang membuat sebagian warga ragu membawa balita ke posyandu untuk imunisasi dasar. Pendekatan sosial budaya yang paling efektif adalah...",
     "opsi": [
-      "Menyerahkan sepenuhnya tanpa edukasi tambahan.",
-      "Memaksa warga datang dengan ancaman pencabutan seluruh bantuan desa.",
-      "Menggandeng tokoh agama, tokoh adat, dan kader posyandu setempat untuk menyosialisasikan manfaat kesehatan secara persuasif dengan pendekatan budaya yang ramah.",
-      "Hanya menyebarkan pamflet medis berbahasa ilmiah rumit.",
-      "Menganggap warga desa ketinggalan zaman dan langsung menghentikan posyandu."
+      "Membagikan selebaran edukasi kesehatan yang bahasanya disederhanakan kepada warga desa sambil menunggu kesadaran mereka tumbuh secara bertahap.",
+      "Menekankan dalam pertemuan desa bahwa keikutsertaan imunisasi balita merupakan kewajiban program pemerintah agar warga tidak menunda datang.",
+      "Menggandeng tokoh agama, tokoh adat, dan kader posyandu setempat untuk menyosialisasikan manfaat imunisasi secara persuasif dan ramah budaya.",
+      "Mengadakan dialog santai bersama kader posyandu dan perangkat desa untuk mendengarkan kekhawatiran warga sebelum meluruskan mitos yang beredar.",
+      "Menyampaikan bahwa mitos tersebut membuat desa tertinggal lalu mempertimbangkan penghentian jadwal posyandu bila partisipasi warga tetap rendah."
     ],
     "bobot": [
       3,
@@ -385,11 +385,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Sosial Budaya",
     "soal": "Dalam pembagian kelompok kerja di kantor, seorang rekan keberatan dipasangkan dengan pegawai dari latar belakang daerah tertentu karena prasangka pribadi. Sikap Anda sebagai ketua kelompok adalah...",
     "opsi": [
-      "Menjaga pembagian peran tetap sesuai rencana dengan mengatur jadwal koordinasi daring agar fokus pada hasil kerja.",
-      "Mempertimbangkan pertukaran anggota kelompok dengan tim lain agar pekerjaan tidak terhambat ketidakcocokan pribadi.",
-      "Mengajak kedua pegawai berdiskusi santai di awal proyek guna mencairkan suasana sekaligus menyamakan target teknis tim.",
-      "Menjelaskan secara bijak bahwa pembagian tim didasarkan pada kebutuhan kompetensi kerja yang profesional dan mengajak mereka saling mengenal secara terbuka.",
-      "Mencatat keberatan tersebut dan melakukan evaluasi penempatan kolaborasi bersama atasan tanpa menuruti prasangka pribadi."
+      "Mempertahankan susunan kelompok seperti semula tetapi mengalihkan seluruh koordinasi menjadi serba daring agar keduanya tidak perlu sering bertemu.",
+      "Mempertimbangkan menukar anggota tersebut dengan personel tim lain agar pengerjaan proyek tidak terganggu oleh ketidakcocokan latar belakang.",
+      "Mengajak kedua pegawai berdiskusi santai di awal proyek untuk mencairkan suasana kerja sekaligus menyamakan target teknis yang harus dicapai.",
+      "Menjelaskan secara bijak bahwa pembagian tim didasarkan pada kebutuhan kompetensi kerja yang profesional, lalu mengajak keduanya saling mengenal secara terbuka.",
+      "Mencatat keberatan tersebut dan meminta pertimbangan atasan mengenai pola pendampingan tim tanpa menuruti permintaan penggantian berbasis prasangka."
     ],
     "bobot": [
       2,
@@ -406,11 +406,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Sosial Budaya",
     "soal": "Saat hari raya keagamaan rekan kerja yang berbeda keyakinan, Anda diundang bertamu ke acara silaturahmi terbuka di rumahnya. Sikap Anda yang mencerminkan harmoni sosial budaya adalah...",
     "opsi": [
-      "Datang hanya untuk mengkritik cara penyambutan tuan rumah.",
-      "Mengharuskan acara tersebut mengikuti tradisi agama Anda.",
-      "Menolak datang tanpa alasan jelas karena berbeda keyakinan.",
-      "Menyuruh teman lain saja yang mewakili ucapan.",
-      "Hadir bersilaturahmi dengan ramah untuk menjaga persaudaraan sosial tanpa melanggar batas keyakinan agama Anda sendiri."
+      "Menolak undangan tersebut secara ketus atau datang sekadar memberi komentar bahwa tradisi penyambutan keluarga rekan tersebut berbeda dari kebiasaan Anda.",
+      "Mengirimkan ucapan selamat hari raya melalui pesan singkat yang sopan dan hangat sebagai wujud menjaga hubungan baik tanpa perlu hadir langsung.",
+      "Tidak menghadiri undangan tersebut tanpa memberi kabar alasan yang jelas karena Anda merasa kurang terbiasa mengikuti acara lintas keyakinan.",
+      "Menitipkan ucapan selamat dan bingkisan sederhana melalui rekan kerja lain yang hadir karena Anda ingin tetap menghormati undangan tersebut.",
+      "Hadir bersilaturahmi secara ramah untuk mempererat persaudaraan sosial di lingkungan kerja tanpa melanggar batas keyakinan agama Anda sendiri."
     ],
     "bobot": [
       1,
@@ -427,11 +427,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Sosial Budaya",
     "soal": "Di kantor terdapat kebijakan penggunaan pakaian batik atau tenun nusantara setiap hari tertentu sebagai wujud pelestarian budaya. Namun seorang rekan merasa lebih nyaman memakai kaus santai karena alasan cuaca panas. Sikap Anda adalah...",
     "opsi": [
-      "Tetap mematuhi ketentuan busana kerja batik/tenun sebagai wujud disiplin dan kebanggaan budaya, serta menyarankan rekan memilih bahan katun batik yang lebih sejuk.",
-      "Membiarkannya tanpa peduli meskipun ditegur tamu kantor.",
-      "Mengusulkan penghapusan hari batik di instansi.",
-      "Melaporkannya secara diam-diam sambil mengejeknya.",
-      "Ikut memakai kaus santai saja agar kompak dengan rekan tersebut."
+      "Tetap mematuhi aturan busana batik/tenun sebagai wujud disiplin dan bangga budaya, serta menyarankan rekan memilih bahan katun yang lebih sejuk.",
+      "Tetap disiplin mengenakan pakaian batik sesuai ketentuan kantor sambil mengingatkan rekan secara halus saat istirahat agar tetap mematuhi aturan.",
+      "Tetap memakai seragam batik sesuai jadwal dinas dan memilih tidak ikut mengomentari pilihan pakaian rekan karena urusan disiplin wewenang atasan.",
+      "Melaporkan pelanggaran seragam rekan tersebut secara diam-diam kepada atasan sambil menyindirnya di grup percakapan agar ia segera berubah.",
+      "Ikut mengenakan kaus santai saja di ruang kerja pada hari tersebut dengan alasan suhu ruangan sedang panas agar suasana kerja lebih nyaman."
     ],
     "bobot": [
       5,
@@ -448,11 +448,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Sosial Budaya",
     "soal": "Anda ditempatkan di wilayah yang memiliki ketimpangan akses pendidikan sehingga beberapa staf kontrak lokal kesulitan memahami instruksi tertulis yang terlalu formal. Sikap Anda adalah...",
     "opsi": [
-      "Mengerjakan seluruh tugas mereka agar cepat selesai tanpa mengajari.",
-      "Berempati, menyampaikan instruksi secara lisan maupun tertulis dengan kalimat sederhana, jelas, dan membimbing mereka secara bertahap agar standar kerja tetap tercapai.",
-      "Memberi instruksi hanya lewat istilah asing agar mereka terbiasa.",
-      "Merendahkan kemampuan mereka di ruang kerja.",
-      "Mengeluh terus-menerus kepada atasan dan meminta seluruh staf kontrak diganti."
+      "Menjelaskan kembali maksud instruksi tertulis secara lisan dengan bahasa yang lebih mudah dipahami setiap kali ada tugas penting bagi mereka.",
+      "Berempati, menyampaikan instruksi lisan dan tertulis dengan kalimat sederhana, serta membimbing mereka bertahap agar standar kerja tetap tercapai.",
+      "Tetap memberikan panduan tertulis resmi sesuai format dinas sambil mempersilakan mereka bertanya kepada rekan lain bila ada istilah yang belum dipahami.",
+      "Mengeluhkan rendahnya pemahaman mereka di hadapan rekan lain lalu mengusulkan pergantian seluruh staf kontrak lokal agar pekerjaan cepat beres.",
+      "Memilih mengerjakan sendiri sebagian besar tugas administratif mereka setiap hari daripada repot menjelaskan berulang kali dengan bahasa sederhana."
     ],
     "bobot": [
       4,
@@ -469,11 +469,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Adaptasi terhadap TIK",
     "soal": "Kantor Anda mulai mewajibkan pengisian laporan kinerja harian melalui aplikasi daring baru. Seorang rekan senior yang gagap teknologi tampak stres dan berniat meminta pensiun dini karena kesulitan mengoperasikan aplikasi tersebut. Tindakan terbaik Anda adalah...",
     "opsi": [
-      "Menyarankan ia pindah ke bagian arsip manual saja.",
-      "Membiarkannya karena setiap pegawai wajib belajar sendiri sesuai tuntutan zaman.",
-      "Mendampinginya dengan sabar berlatih langkah demi langkah, membuatkan catatan singkat panduan praktis yang mudah diikuti, serta menyemangatinya hingga terbiasa mandiri.",
-      "Menawarkan bantuan mengisikan laporannya setiap hari agar ia tidak repot.",
-      "Mengatakan kepadanya bahwa aplikasi tersebut memang terlalu rumit untuk pegawai senior."
+      "Menyarankannya mengikuti pelatihan ulang dari bagian TI atau meminta izin atasan sementara waktu untuk tetap mengisi laporan secara manual dulu.",
+      "Membiarkannya mencari cara belajar sendiri karena adaptasi teknologi adalah kewajiban pribadi setiap pegawai yang sudah ditetapkan oleh instansi.",
+      "Mendampinginya sabar berlatih langkah demi langkah, membuatkan catatan panduan praktis ringkas, dan menyemangatinya hingga mampu bekerja mandiri.",
+      "Meluangkan waktu sejenak di sela pekerjaan untuk mencontohkan cara pengisian aplikasi harian lalu memintanya mencoba sendiri pada hari berikutnya.",
+      "Menyetujui bahwa aplikasi baru tersebut memang terlalu rumit bagi pegawai senior sehingga wajar apabila ia mempertimbangkan pilihan pensiun dini."
     ],
     "bobot": [
       3,
@@ -490,11 +490,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Adaptasi terhadap TIK",
     "soal": "Di komputer kerja bersama ruang pelayanan, Anda mendapati akun portal admin milik rekan shift sebelumnya masih dalam keadaan login (belum sign out). Tindakan yang paling tepat adalah...",
     "opsi": [
-      "Menggunakan akun rekan tersebut untuk mengerjakan tugas Anda agar tidak perlu login ulang.",
-      "Melihat-lihat riwayat data kepegawaian miliknya terlebih dahulu sebelum keluar.",
-      "Membiarkannya saja karena ia juga pegawai kantor yang sama.",
-      "Segera melakukan sign out dari akun rekan tersebut tanpa membuka data pribadinya, lalu mengingatkannya dengan sopan agar selalu logout setelah selesai shift demi keamanan data.",
-      "Mematikan komputer langsung dengan mencabut kabel listrik."
+      "Menggunakan sementara akun rekan tersebut untuk menuntaskan input mendesak Anda agar tidak membuang waktu melakukan proses masuk ulang sistem.",
+      "Melihat-lihat terlebih dahulu riwayat data kepegawaian atau berkas yang sedang terbuka di akun rekan tersebut sebelum akhirnya menekan tombol keluar.",
+      "Segera menekan tombol sign out dari akun rekan tersebut tanpa membuka menu apa pun agar data kantor dan akses pribadinya tetap aman terjaga.",
+      "Segera sign out dari akun rekan tanpa membuka data pribadinya, lalu mengingatkannya sopan agar selalu logout seusai shift demi keamanan data.",
+      "Membiarkan komputer tetap terbuka di layar beranda sambil menunggu rekan shift sebelumnya kembali atau meminta petugas TI menutup sesinya."
     ],
     "bobot": [
       2,
@@ -511,11 +511,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Adaptasi terhadap TIK",
     "soal": "Banyak pemohon menanyakan pertanyaan yang sama berulang-ulang di akun layanan WhatsApp resmi instansi sehingga petugas kewalahan membalas satu per satu. Inovasi TIK sederhana namun berdampak besar yang dapat Anda usulkan adalah...",
     "opsi": [
-      "Mematikan nomor WhatsApp layanan agar tidak ada lagi yang bertanya.",
-      "Menghapus seluruh pesan masuk yang pertanyaannya berulang.",
-      "Membalas pesan hanya pada hari Jumat saja.",
-      "Menyuruh petugas mengetik ulang jawaban panjang secara manual setiap saat.",
-      "Menyusun fitur balas cepat (quick replies) dan menu informasi otomatis (FAQ/chatbot sederhana) berisi syarat serta tautan panduan resmi, dengan opsi terhubung ke petugas bila masalah spesifik."
+      "Menonaktifkan sementara nomor layanan WhatsApp resmi tersebut pada jam sibuk agar petugas loket tidak terganggu oleh pertanyaan warga yang berulang.",
+      "Menyalin-tempel jawaban standar dari dokumen catatan pribadi secara manual setiap kali ada pertanyaan serupa masuk agar balasan sedikit lebih cepat.",
+      "Menetapkan jadwal balasan pesan WhatsApp hanya pada hari tertentu saja agar petugas dapat mengumpulkan seluruh pertanyaan seragam dalam satu waktu.",
+      "Mengusulkan pembuatan daftar tanya jawab umum (FAQ) di situs web instansi lalu membagikan tautannya setiap kali warga bertanya lewat WhatsApp.",
+      "Menyusun fitur balas cepat dan menu informasi FAQ/chatbot otomatis berisi syarat serta tautan panduan resmi, disertai opsi terhubung ke petugas bila khusus."
     ],
     "bobot": [
       1,
@@ -532,11 +532,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Adaptasi terhadap TIK",
     "soal": "Anda menerima pesan WhatsApp dari nomor tak dikenal yang mengaku sebagai pimpinan instansi baru, menggunakan foto profil pimpinan, dan meminta Anda segera mentransfer sejumlah dana atau mengirimkan salinan data pegawai untuk keperluan mendadak. Sikap Anda adalah...",
     "opsi": [
-      "Tidak menuruti permintaan tersebut, memverifikasi kebenarannya langsung melalui kanal resmi/kontak asli sekretariat pimpinan, dan melaporkan upaya penipuan/impersonation tersebut ke unit terkait.",
-      "Memblokir nomor tersebut tanpa memberi tahu siapa pun di kantor.",
-      "Membagikan tangkapan layar nomor tersebut dengan umpatan di media sosial.",
-      "Mengirimkan data pegawai terlebih dahulu sambil menunda transfer uang.",
-      "Langsung memenuhi permintaannya karena takut dimarahi pimpinan baru."
+      "Menolak permintaan tersebut, memverifikasi langsung lewat kanal resmi sekretariat pimpinan, lalu melaporkan modus penipuan itu ke unit terkait.",
+      "Tidak menuruti permintaan tersebut, segera memblokir nomor pengirim, lalu mengingatkan rekan satu ruangan agar mewaspadai pesan mencurigakan serupa.",
+      "Mengabaikan pesan tersebut dan memblokir nomornya secara pribadi tanpa merasa perlu melaporkan kejadian itu kepada bagian sekretariat atau tim TI.",
+      "Mengirimkan sebagian data umum pegawai terlebih dahulu sebagai bentuk kepatuhan awal sambil menunda transfer dana hingga ada surat resmi kantor.",
+      "Langsung menuruti permintaan pengiriman data pegawai serta transfer dana tersebut karena khawatir dimarahi bila menunda perintah pimpinan baru."
     ],
     "bobot": [
       5,
@@ -553,11 +553,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Adaptasi terhadap TIK",
     "soal": "Untuk menjaga keutuhan data penting unit kerja dari risiko kerusakan perangkat keras atau serangan ransomware, kebiasaan kerja berbasis TIK yang paling tepat diterapkan adalah...",
     "opsi": [
-      "Tidak pernah mematikan komputer selama sebulan penuh.",
-      "Menerapkan pencadangan rutin (backup berkala) sesuai jadwal ke server/penyimpanan resmi terpisah yang terproteksi serta mengaktifkan autentikasi dua faktor (2FA).",
-      "Menyimpan salinan seluruh database warga di akun cloud gratis pribadi.",
-      "Mengirimkan semua file ke grup chat keluarga sebagai arsip.",
-      "Menyimpan seluruh file kerja hanya di folder Desktop satu laptop saja."
+      "Melakukan pencadangan berkala seluruh file penting unit kerja ke perangkat penyimpanan eksternal resmi kantor yang disimpan rapi di lemari arsip.",
+      "Menerapkan pencadangan berkala sesuai jadwal ke server resmi terpisah yang terproteksi serta mengaktifkan autentikasi dua faktor (2FA).",
+      "Menyimpan salinan dokumen kerja penting di akun penyimpanan daring gratis pribadi agar tetap dapat diakses apabila komputer kantor mendadak rusak.",
+      "Mengirimkan seluruh dokumen kerja unit ke grup percakapan pribadi atau keluarga agar riwayat berkas tersimpan otomatis dan mudah dicari ulang.",
+      "Menyimpan seluruh file kerja penting hanya di folder utama satu laptop kantor saja asalkan perangkat tersebut jarang dipinjam oleh rekan lain."
     ],
     "bobot": [
       4,
@@ -574,11 +574,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Adaptasi terhadap TIK",
     "soal": "Saat menyusun bahan presentasi data kinerja publik, Anda diberi data mentah ribuan baris. Daripada menghitung persentase satu per satu dengan kalkulator, langkah adaptif TIK yang tepat adalah...",
     "opsi": [
-      "Tetap menghitung manual dengan kalkulator karena takut rumus komputer salah.",
-      "Meminta staf lain menghitungkannya secara manual selama dua hari.",
-      "Memanfaatkan fungsi rumus/pivot table pada perangkat lunak pengolah angka lalu melakukan uji silang (cross-check) sampel hasil agar cepat dan akurat.",
-      "Menghilangkan tabel angka dari bahan presentasi.",
-      "Memperkirakan angkanya kira-kira saja agar cepat selesai."
+      "Meminta bantuan rekan yang mahir mengolah angka untuk membuatkan rumus tabelnya sementara Anda fokus menyusun narasi slaid presentasi kinerja.",
+      "Tetap menghitung sebagian besar persentase secara manual menggunakan kalkulator karena khawatir rumus aplikasi justru memicu kesalahan tersembunyi.",
+      "Memanfaatkan fungsi rumus dan pivot table pada aplikasi pengolah angka lalu melakukan uji silang sampel hasil agar prosesnya cepat dan akurat.",
+      "Menggunakan fitur rumus dasar aplikasi pengolah angka untuk menghitung persentase data ribuan baris tersebut agar penyajian selesai lebih cepat.",
+      "Mengambil angka perkiraan secara garis besar saja dari beberapa ratus baris awal agar bahan presentasi kinerja publik dapat diselesaikan secepatnya."
     ],
     "bobot": [
       3,
@@ -595,11 +595,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Adaptasi terhadap TIK",
     "soal": "Instansi Anda meluncurkan portal layanan terpadu yang harus ramah bagi pengguna ponsel dan penyandang disabilitas penglihatan (pembaca layar/screen reader). Masukan terkait TIK yang paling tepat Anda sampaikan saat uji coba adalah...",
     "opsi": [
-      "Menyarankan penambahan halaman panduan cara penggunaan portal dalam format PDF terunduh.",
-      "Mengutamakan kelengkapan tampilan tabel data desktop terlebih dahulu sebelum menyempurnakan tampilan ponsel.",
-      "Meminta tim pengembang menguji tampilan portal pada berbagai ukuran layar ponsel sekaligus memastikan ukuran huruf mudah diperbesar.",
-      "Memastikan kontras warna jelas, ukuran teks terbaca baik di ponsel, setiap tombol serta gambar memiliki label/alt-text deskriptif bagi screen reader, dan alur formulir ringkas.",
-      "Mengusulkan penyederhanaan kolom isian formulir agar pemohon tidak kesulitan mengetik lewat layar kecil."
+      "Menyarankan penambahan halaman panduan cara penggunaan portal dalam format berkas PDF terunduh agar pengguna dapat membacanya secara terpisah.",
+      "Mengutamakan penyempurnaan tampilan tabel data versi layar komputer desktop terlebih dahulu sebelum memikirkan penyesuaian ponsel dan disabilitas.",
+      "Meminta tim pengembang menguji tampilan portal pada beragam ukuran layar ponsel sekaligus memastikan teks mudah diperbesar dan dibaca dengan jelas.",
+      "Memastikan kontras jelas, teks terbaca baik di ponsel, tombol dan gambar punya alt-text bagi screen reader, serta alur formulir tetap ringkas.",
+      "Mengusulkan penyederhanaan jumlah kolom isian formulir di halaman utama agar pemohon tidak kesulitan mengetik data melalui layar ponsel kecil."
     ],
     "bobot": [
       2,
@@ -616,11 +616,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Adaptasi terhadap TIK",
     "soal": "Sebuah aplikasi persuratan baru memiliki antarmuka yang sempat membingungkan pegawai sehingga terjadi beberapa kesalahan pengiriman disposisi di minggu pertama. Sikap Anda adalah...",
     "opsi": [
-      "Mengusulkan agar surat mendesak tetap memakai buku ekspedisi cadangan selama satu bulan masa transisi aplikasi.",
-      "Terus menggunakan aplikasi dengan ekstra hati-hati sesuai panduan resmi meski proses pengiriman memakan waktu lebih lama.",
-      "Meminta bantuan rekan yang lebih paham mengawasi proses pengiriman surat penting Anda di minggu pertama.",
-      "Mendiskusikan bagian alur menu yang sering keliru dengan rekan unit untuk membuat catatan ringkas panduan internal sementara.",
-      "Mencatat detail letak menu yang membingungkan secara konstruktif, melaporkannya ke tim pengembang untuk perbaikan UX, sambil terus berlatih menggunakannya dengan teliti."
+      "Mengusulkan agar surat-surat mendesak tetap memakai buku ekspedisi kertas manual selama sebulan penuh karena aplikasi dinilai belum siap pakai.",
+      "Tetap menggunakan aplikasi persuratan tersebut dengan ekstra hati-hati sesuai buku panduan resmi meskipun proses pengiriman memakan waktu lebih lama.",
+      "Meminta rekan yang lebih mahir selalu mendampingi dan mengawasi setiap pengiriman surat penting Anda sepanjang minggu pertama masa transisi.",
+      "Berdiskusi dengan rekan satu unit mengenai letak menu yang sering keliru lalu menyusun catatan ringkas panduan internal sementara bagi tim.",
+      "Mencatat detail menu yang membingungkan secara konstruktif, melaporkannya ke tim pengembang untuk perbaikan UX, sambil terus berlatih teliti."
     ],
     "bobot": [
       1,
@@ -637,11 +637,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Profesionalisme",
     "soal": "Ketika atasan tidak berada di kantor karena dinas luar kota selama tiga hari, sebagian rekan di ruangan mulai datang terlambat dan bersantai saat jam kerja. Sikap profesional Anda adalah...",
     "opsi": [
-      "Tetap menjaga kedisiplinan jam kerja, menyelesaikan seluruh target tugas dengan mutu terbaik, dan tetap melayani warga atau rekan lintas unit seperti biasa.",
-      "Menyelesaikan target harian sesuai jam kerja sembari mengingatkan secara halus rekan sekantor untuk tetap siaga melayani apabila ada tamu datang.",
-      "Fokus menuntaskan seluruh tugas pribadi di meja kerja tanpa mengomentari kedisiplinan rekan lain.",
-      "Menyesuaikan ritme kerja sedikit lebih santai setelah seluruh dokumen prioritas pagi hari selesai.",
-      "Menyelesaikan urusan pribadi sejenak di jam istirahat yang sedikit diperpanjang karena agenda lapangan atasan sedang kosong."
+      "Tetap disiplin jam kerja, menuntaskan seluruh target tugas bermutu tinggi, dan tetap melayani warga maupun rekan lintas unit seperti biasanya.",
+      "Menuntaskan seluruh target harian sesuai jam kerja sembari mengingatkan rekan sekantor secara halus agar tetap siaga bila ada tamu atau warga.",
+      "Fokus menuntaskan seluruh daftar tugas pribadi Anda di meja kerja sesuai standar tanpa perlu ikut mengomentari kedisiplinan rekan kerja lain.",
+      "Menyesuaikan ritme kerja sedikit lebih santai setelah seluruh dokumen prioritas pagi hari tuntas karena suasana ruangan memang sedang lengang.",
+      "Memanfaatkan kesempatan tersebut untuk mengurus keperluan pribadi di luar kantor dengan memperpanjang jam istirahat selama atasan dinas luar."
     ],
     "bobot": [
       5,
@@ -658,11 +658,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Profesionalisme",
     "soal": "Anda ditugaskan menyelesaikan dokumen perencanaan sebelum pukul 17.00, namun pada pukul 15.00 listrik kantor padam dan komputer mati sementara Anda belum menyimpan perubahan 20 menit terakhir. Sikap profesional Anda menghadapi kendala tersebut adalah...",
     "opsi": [
-      "Segera berkoordinasi dengan teknisi gedung mengenai estimasi pemulihan listrik dan langsung melapor ke atasan agar mendapat arahan penyesuaian.",
-      "Tetap tenang, segera mengecek cadangan/auto-recover di laptop atau memindahkan pengerjaan ke laptop berdaya baterai/hotspot resmi untuk menuntaskan dokumen tepat waktu, dan melaporkan kondisi ke atasan bila ada penyesuaian.",
-      "Melanjutkan penyusunan poin materi secara manual di buku catatan agar langsung siap diketik begitu listrik menyala.",
-      "Menunggu di ruang kerja hingga listrik menyala kembali dengan harapan data belum terhapus.",
-      "Meminta perpanjangan waktu pengumpulan dokumen hingga keesokan paginya sambil menunggu aliran listrik normal."
+      "Segera berkoordinasi dengan teknisi gedung menanyakan estimasi listrik menyala lalu melapor ke atasan agar mendapat arahan langkah penyesuaian.",
+      "Tetap tenang, segera mengecek fitur auto-recover atau pindah ke laptop berbaterai dan hotspot resmi agar dokumen tuntas tepat waktu, lalu melapor bila perlu.",
+      "Melanjutkan penyusunan kerangka poin materi secara manual di buku catatan agar siap langsung diketik ulang begitu aliran listrik kantor menyala.",
+      "Duduk menunggu di ruang kerja hingga aliran listrik kembali normal sambil berharap dokumen perubahan dua puluh menit terakhir belum hilang.",
+      "Langsung mengajukan permintaan perpanjangan tenggat pengumpulan dokumen hingga keesokan paginya karena pemadaman listrik di luar kendali Anda."
     ],
     "bobot": [
       4,
@@ -679,11 +679,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Profesionalisme",
     "soal": "Anda menerima tawaran menjadi narasumber berbayar dari pihak swasta di jam kerja dinas reguler untuk membahas topik di luar tugas resmi tanpa surat izin/penugasan instansi. Sikap Anda adalah...",
     "opsi": [
-      "Menerimanya di jam istirahat siang lalu kembali sedikit terlambat ke meja layanan.",
-      "Menerimanya di jam kerja dengan memakai pakaian bebas agar tidak dikenali.",
-      "Menolak pelaksanaan pada jam dinas atau memastikan segala kegiatan eksternal hanya dilakukan apabila mendapat penugasan resmi/izin sesuai aturan jam kerja serta bebas benturan kepentingan.",
-      "Menyarankan pihak swasta menjadwalkannya di akhir pekan agar tidak mengganggu jam dinas, namun belum mengecek potensi benturan kepentingan.",
-      "Meminta rekan melakukan presensi pulang untuk Anda."
+      "Meminta pihak penyelenggara menggeser jadwal sesi paparan ke jam istirahat siang agar Anda tetap bisa hadir tanpa memotong jam layanan kantor.",
+      "Menerima undangan tersebut di jam kerja dengan mengenakan pakaian bebas di luar seragam dinas agar tidak menarik perhatian atau sorotan pihak lain.",
+      "Menolak pelaksanaan pada jam dinas dan memastikan kegiatan eksternal hanya diikuti bila ada izin resmi sesuai aturan serta bebas konflik kepentingan.",
+      "Menyarankan pihak swasta memindahkan jadwal acara ke akhir pekan agar tidak mengganggu jam dinas, namun belum menelaah potensi konflik kepentingan.",
+      "Menghadiri undangan berbayar tersebut di jam kerja lalu menitipkan presensi kehadiran pulang kepada rekan satu ruangan agar catatan tetap aman."
     ],
     "bobot": [
       3,
@@ -700,11 +700,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Profesionalisme",
     "soal": "Seorang rekan kerja sering meminta tolong Anda mengerjakan bagian laporan mingguannya dengan alasan ia sedang banyak urusan keluarga, padahal hal itu sudah berlangsung empat kali berturut-turut dan mulai mengganggu fokus pekerjaan Anda sendiri. Sikap Anda adalah...",
     "opsi": [
-      "Melaporkan berulangnya pelimpahan tugas tersebut kepada koordinator tim secara tertutup sebagai bahan evaluasi beban kerja.",
-      "Tetap membantu menyelesaikan sebagian laporannya demi menjaga solidaritas rekan kerja meskipun waktu Anda tersita.",
-      "Menjelaskan secara baik-baik bahwa Anda hanya dapat membantu memeriksa hasil akhirnya kali ini karena pekerjaan utama Anda sedang padat.",
-      "Menolak secara asertif dan sopan untuk mengambil alih tugas rutinnya karena Anda harus menjaga mutu pekerjaan utama, sambil membantunya menyusun cara kerja atau jadwal agar ia mampu menuntaskan tugasnya sendiri.",
-      "Menyarankannya berkomunikasi jujur kepada atasan untuk penyesuaian beban tugas sementara bila urusan keluarganya masih mendesak."
+      "Melaporkan berulangnya pelimpahan tugas rekan tersebut kepada koordinator tim secara tertutup tanpa terlebih dahulu berbicara langsung dengannya.",
+      "Tetap mengambil alih pengerjaan sebagian besar laporan mingguannya demi menjaga solidaritas meski fokus pekerjaan utama Anda sendiri terbengkalai.",
+      "Menjelaskan secara sopan bahwa Anda hanya bisa membantu memeriksa hasil akhirnya kali ini karena beban pekerjaan utama Anda sedang sangat padat.",
+      "Menolak secara asertif dan sopan mengambil alih tugas rutinnya demi mutu kerja utama, lalu membantunya menyusun jadwal agar mampu mandiri.",
+      "Menyarankannya berkomunikasi jujur kepada atasan untuk meminta penyesuaian beban kerja sementara apabila urusan keluarganya memang masih mendesak."
     ],
     "bobot": [
       2,
@@ -721,11 +721,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Profesionalisme",
     "soal": "Saat mengikuti bimbingan teknis peningkatan kompetensi di luar kota selama 3 hari, sebagian peserta memilih jalan-jalan di pusat perbelanjaan pada sesi materi sore. Sikap Anda adalah...",
     "opsi": [
-      "Tidur di kamar hotel sepanjang hari.",
-      "Membeli oleh-oleh saat jam materi berlangsung.",
-      "Ikut jalan-jalan karena menganggap bimbingan teknis sekadar liburan dinas.",
-      "Hanya hadir saat sesi absensi pagi dan sore.",
-      "Mengikuti seluruh sesi pelatihan dengan serius, mencatat materi penting, dan menyusun ringkasan penerapannya untuk dibagikan kepada tim saat kembali ke kantor."
+      "Memilih beristirahat saja di kamar hotel sepanjang sesi sore karena materi pelatihan dapat dibaca sendiri dari salindia yang dibagikan panitia.",
+      "Tetap menghadiri seluruh sesi pelatihan hingga selesai demi memenuhi daftar hadir resmi dan kewajiban pelaporan pertanggungjawaban tugas dinas.",
+      "Menyempatkan diri keluar sebentar membeli oleh-oleh saat sesi diskusi sore berlangsung karena sebagian peserta lain juga melakukan hal serupa.",
+      "Mengikuti seluruh rangkaian materi pelatihan dengan tekun dan mencatat poin penting guna meningkatkan kemampuan pribadi dalam pekerjaan harian.",
+      "Mengikuti seluruh sesi pelatihan dengan serius, mencatat poin penting, lalu menyusun ringkasan penerapannya untuk dibagikan ke tim di kantor."
     ],
     "bobot": [
       1,
@@ -742,11 +742,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Profesionalisme",
     "soal": "Anda mendapati bahwa hasil kerja tim yang sudah dipublikasikan ternyata mengandung kesalahan penulisan data statistik di salah satu tabel halaman lampiran. Langkah profesional pertama Anda adalah...",
     "opsi": [
-      "Segera memverifikasi angka yang benar, melapor kepada pimpinan/penanggung jawab publikasi, dan menerbitkan ralat resmi serta versi perbaikan secepat mungkin.",
-      "Menunggu sampai tahun anggaran berikutnya untuk memperbaikinya.",
-      "Menghapus dokumen dari situs diam-diam tanpa pemberitahuan koreksi.",
-      "Membiarkannya berharap tidak ada pembaca yang memperhatikan lampiran.",
-      "Menyalahkan staf pengolah grafis yang menata letak halaman."
+      "Segera memverifikasi angka yang benar, melapor ke pimpinan atau penanggung jawab publikasi, lalu menerbitkan ralat resmi secepat mungkin.",
+      "Segera mengecek ulang sumber data statistik yang keliru lalu menyiapkan draf perbaikan tabel untuk diajukan persetujuannya kepada pimpinan.",
+      "Menghubungi pengelola situs web instansi untuk menonaktifkan sementara tautan unduhan dokumen sambil menunggu arahan resmi dari atasan unit.",
+      "Membiarkan dokumen tersebut tetap tayang terlebih dahulu sambil berharap pembaca tidak memperhatikan kekeliruan kecil pada halaman lampiran.",
+      "Menyampaikan bahwa kesalahan itu berasal dari staf penata letak grafis agar tim penyusun substansi tidak disalahkan bila publik menyadarinya."
     ],
     "bobot": [
       5,
@@ -763,11 +763,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Profesionalisme",
     "soal": "Pekerjaan Anda menuntut ketelitian tinggi dalam memeriksa ratusan berkas kontrak setiap bulan. Agar tingkat kesalahan tetap nol meski beban tinggi, kebiasaan kerja yang paling tepat Anda bangun adalah...",
     "opsi": [
-      "Menumpuk seluruh berkas dan memeriksanya sekaligus di hari terakhir bulan.",
-      "Membuat daftar periksa (checklist) verifikasi terstandar, membagi waktu fokus tanpa distraksi, dan melakukan pemeriksaan ulang silang pada poin krusial sebelum persetujuan final.",
-      "Hanya memeriksa berkas pertama dan terakhir sebagai sampel.",
-      "Menyerahkan seluruh pemeriksaan kepada pegawai baru tanpa supervisi.",
-      "Memeriksa secepat mungkin tanpa daftar periksa agar cepat pulang."
+      "Membuat daftar periksa (checklist) poin verifikasi kontrak dan mengerjakannya secara rutin setiap hari agar berkas tidak menumpuk di akhir bulan.",
+      "Membuat checklist verifikasi terstandar, mengatur blok waktu fokus tanpa distraksi, dan melakukan uji silang poin krusial sebelum persetujuan.",
+      "Membagi berkas kontrak berdasarkan nilai nominalnya lalu memeriksa secara rinci kontrak bernilai besar sementara kontrak rutin dicek lebih cepat.",
+      "Menyerahkan pemeriksaan awal sebagian besar berkas rutin kepada pegawai magang tanpa supervisi ketat agar target bulanan selesai lebih cepat.",
+      "Memeriksa seluruh berkas secepat mungkin secara berturut-turut tanpa daftar periksa tertulis karena merasa sudah hafal seluruh klausul bakunya."
     ],
     "bobot": [
       4,
@@ -784,11 +784,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Profesionalisme",
     "soal": "Ketika Anda mendapat penilaian kinerja triwulanan dengan satu catatan bahwa komunikasi tertulis Anda masih terlalu berbelit-belit, sikap Anda adalah...",
     "opsi": [
-      "Merasa rendah diri dan enggan menyusun laporan lagi.",
-      "Membantah penilai karena merasa tulisan Anda sudah sangat puitis.",
-      "Menerima masukan tersebut dengan positif, berlatih menyusun ringkasan eksekutif yang padat dan jelas, serta meminta umpan balik pada draf berikutnya.",
-      "Mengabaikan catatan tersebut karena skor keseluruhan sudah cukup tinggi.",
-      "Berhenti menulis laporan dan hanya menyampaikan secara lisan."
+      "Menerima catatan evaluasi tersebut secara wajar dan berupaya menyingkat kalimat pada laporan mendatang meski merasa gaya lama lebih detail.",
+      "Menjelaskan kepada penilai bahwa susunan laporan Anda memang dibuat panjang dan rinci agar tidak ada data penting yang terlewat oleh pembaca.",
+      "Menerima masukan dengan positif, berlatih menyusun ringkasan eksekutif yang padat dan jelas, serta meminta umpan balik pada draf berikutnya.",
+      "Menerima catatan perbaikan tersebut dengan terbuka dan mulai mempelajari contoh format laporan ringkas milik rekan yang dinilai lebih efektif.",
+      "Merasa kurang dihargai atas kerja keras menyusun laporan lalu memilih mengurangi rincian tertulis dan lebih banyak melapor secara lisan saja."
     ],
     "bobot": [
       3,
@@ -805,11 +805,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Anti-Radikalisme",
     "soal": "Di media sosial, sebuah akun anonim mengajak masyarakat memboikot seluruh program pemerintah yang sah dan membenarkan perusakan fasilitas umum sebagai bentuk protes. Sebagai ASN, sikap Anda adalah...",
     "opsi": [
-      "Memblokir akun anonim tersebut agar tidak muncul lagi di linimasa media sosial pribadi Anda.",
-      "Mengomentari unggahan tersebut untuk menyanggah dengan argumen hukum meskipun berisiko memicu debat panjang.",
-      "Melaporkan akun serta konten provokatif tersebut melalui kanal pengaduan konten resmi tanpa terpancing membalas di kolom komentar.",
-      "Menolak ajakan kekerasan dan perusakan tersebut, tidak ikut menyebarkan konten provokatif, serta melaporkannya melalui fitur lapor konten berbahaya/kanal aduan resmi.",
-      "Melewati unggahan provokatif tersebut dan mengutamakan penyebaran informasi resmi pemerintah yang faktual di lingkungan sekitar."
+      "Memblokir akun anonim tersebut secara pribadi agar unggahan provokatifnya tidak lagi muncul mengganggu di linimasa media sosial milik Anda.",
+      "Mengomentari langsung unggahan akun anonim itu dengan argumen keras dan emosional sehingga justru memicu perdebatan panjang di kolom publik.",
+      "Melaporkan akun beserta konten provokatif tersebut melalui kanal pengaduan resmi tanpa ikut terpancing membalas ataupun menyebarkannya ulang.",
+      "Menolak tegas ajakan kekerasan dan perusakan fasilitas umum, tidak ikut menyebarkan konten provokatif, lalu melaporkannya lewat fitur lapor resmi.",
+      "Melewati saja unggahan provokatif tersebut dan berfokus membagikan informasi program resmi pemerintah yang faktual kepada lingkungan sekitar."
     ],
     "bobot": [
       2,
@@ -826,11 +826,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Anti-Radikalisme",
     "soal": "Seorang teman kuliah dulu menghubungi Anda kembali dan mengajak bergabung dalam kelompok diskusi tertutup yang mengajarkan bahwa hanya kelompoknya yang benar dan mengajak mengganti ideologi Pancasila dengan ideologi lain. Sikap Anda adalah...",
     "opsi": [
-      "Menyarankan rekan kantor lain ikut bergabung ke kelompok tersebut.",
-      "Ikut bergabung dulu untuk menjaga perasaan teman lama.",
-      "Menyetujui hadir setiap minggu asalkan tidak difoto.",
-      "Menolak ajakan tersebut secara diam-diam dengan memblokir kontak tanpa menjelaskan alasan.",
-      "Menolak ajakan tersebut secara tegas dan santun dengan berpegang teguh pada Pancasila serta NKRI, sekaligus mengingatkan bahaya paham yang bertentangan dengan konsensus bangsa."
+      "Menyarankan rekan kerja lain ikut hadir melihat-lihat diskusi tersebut karena menganggapnya sekadar ajang silaturahmi terbuka antarteman lama.",
+      "Menolak hadir dengan alasan sibuk pekerjaan kantor agar tetap terhindar dari diskusi tersebut tanpa perlu menyinggung perbedaan ideologi dengannya.",
+      "Sesekali menghadiri pertemuan tersebut demi menghargai pertemanan masa kuliah dengan syarat tidak ikut mendokumentasikan foto kehadiran Anda.",
+      "Menolak ajakan tersebut secara tegas lewat pesan singkat lalu memutus komunikasi agar Anda tidak terseret ke dalam jaringan kelompok tertutup itu.",
+      "Menolak ajakan tegas dan santun dengan berpegang teguh pada Pancasila serta NKRI, sekaligus mengingatkan bahaya paham anti-konsensus bangsa."
     ],
     "bobot": [
       1,
@@ -847,11 +847,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Anti-Radikalisme",
     "soal": "Dalam rapat RT di lingkungan tempat tinggal Anda, seseorang mengusulkan melarang warga yang berbeda keyakinan ikut dalam kepengurusan kegiatan sosial kampung. Sikap Anda sebagai warga sekaligus ASN adalah...",
     "opsi": [
-      "Menolak usulan eksklusif tersebut dengan santun dan argumentatif, mengajak warga mengedepankan kebersamaan serta hak setara seluruh warga dalam kegiatan sosial kemasyarakatan.",
-      "Mengusulkan kepada ketua RT agar keputusan kegiatan sosial tetap mengedepankan persatuan dan melibatkan seluruh warga tanpa pembatasan golongan.",
-      "Menyarankan agar pembahasan aturan partisipasi ditunda dan dikonsultasikan terlebih dahulu dengan pihak kelurahan.",
-      "Tetap bersikap netral selama rapat dan mendukung suara kesepakatan bersama mayoritas warga.",
-      "Tidak menyampaikan keberatan di rapat karena khawatir memperpanjang perdebatan lingkungan."
+      "Menolak usulan eksklusif secara santun dan argumentatif, lalu mengajak warga mengedepankan kebersamaan serta hak setara dalam kegiatan sosial.",
+      "Mengusulkan kepada ketua RT agar kepengurusan kegiatan sosial kampung tetap menjunjung persatuan dan terbuka bagi seluruh warga tanpa pembedaan.",
+      "Menyarankan agar pembahasan syarat kepengurusan tersebut ditunda dulu dan dikonsultasikan bersama pihak kelurahan agar sesuai aturan umum.",
+      "Memilih bersikap netral selama rapat berlangsung dan menyatakan siap mengikuti apa pun keputusan suara terbanyak mayoritas warga setempat.",
+      "Memilih diam dan tidak menyampaikan keberatan apa pun dalam forum rapat karena khawatir sikap Anda justru memperpanjang perdebatan antarwarga."
     ],
     "bobot": [
       5,
@@ -868,11 +868,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Anti-Radikalisme",
     "soal": "Anda mendapati situs web atau tautan penggalangan dana daring tanpa izin resmi yang dicurigai berafiliasi dengan jaringan ekstremisme disebarkan di grup komunitas hobi Anda. Tindakan Anda adalah...",
     "opsi": [
-      "Melaporkan tautan penggalangan dana mencurigakan tersebut kepada admin grup dan kanal aduan resmi secara tertutup.",
-      "Mengingatkan anggota grup agar berhati-hati memastikan legalitas lembaga penggalang dana resmi (saring sebelum berbagi/berdonasi) dan melaporkan tautan mencurigakan ke kanal resmi berwenang.",
-      "Menghubungi rekan pengirim secara pribadi untuk menanyakan kejelasan legalitas izin lembaga penggalang dana tersebut.",
-      "Menyalurkan donasi kecil hanya untuk menghormati ajakan teman di grup tanpa memeriksa izin lembaganya.",
-      "Memilih mengabaikan pesan penggalangan dana tersebut tanpa berdonasi maupun berkomentar."
+      "Melaporkan tautan penggalangan dana mencurigakan tersebut kepada admin grup komunitas dan kanal aduan resmi secara tertutup agar segera ditindak.",
+      "Mengingatkan anggota grup mengecek legalitas lembaga penggalang dana resmi sebelum berdonasi, lalu melaporkan tautan itu ke kanal berwenang.",
+      "Menghubungi pengirim tautan secara pribadi untuk menanyakan kejelasan izin legalitas lembaga penggalang dana tersebut sebelum mengambil sikap.",
+      "Tetap menyalurkan donasi dalam nominal kecil sekadar menghormati ajakan teman akrab di grup komunitas tanpa memeriksa legalitas lembaganya.",
+      "Memilih mengabaikan pesan penggalangan dana tersebut tanpa ikut berdonasi maupun memberi tanggapan agar tidak menimbulkan perdebatan di grup."
     ],
     "bobot": [
       4,
@@ -889,11 +889,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Anti-Radikalisme",
     "soal": "Ketika mendengar seorang rekan baru sering melabeli kelompok masyarakat tertentu dengan sebutan merendahkan akibat perbedaan pandangan politik atau agama, sikap Anda adalah...",
     "opsi": [
-      "Mengingatkan secara umum saat rapat tim mengenai pentingnya bahasa komunikasi yang inklusif dan bebas prasangka.",
-      "Mengalihkan topik pembicaraan setiap kali ia mulai menyinggung stereotip kelompok tertentu.",
-      "Mengajaknya berdiskusi secara tenang di ruang pribadi untuk mengingatkan pentingnya menjaga netralitas, penghormatan martabat manusia, dan kerukunan di ruang publik.",
-      "Melaporkan indikasi komentar bernuansa stereotip tersebut kepada pimpinan unit/pembina kepegawaian agar mendapat pembinaan etika ASN.",
-      "Menjaga jarak interaksi profesional dengannya sebatas urusan serah terima berkas kerja."
+      "Mengingatkan secara umum saat rapat evaluasi tim mengenai pentingnya menjaga bahasa komunikasi yang inklusif dan bebas dari prasangka golongan.",
+      "Segera mengalihkan topik obrolan ke urusan pekerjaan setiap kali ia mulai menyinggung stereotip kelompok tertentu agar suasana tetap tenang.",
+      "Mengajaknya berdiskusi tenang di ruang pribadi untuk mengingatkan netralitas, penghormatan martabat manusia, dan kerukunan di ruang publik.",
+      "Melaporkan indikasi komentar bernuansa stereotip tersebut kepada pimpinan unit atau pembina kepegawaian agar mendapat pembinaan etika ASN.",
+      "Memilih menjaga jarak interaksi dengannya sebatas urusan serah terima berkas kerja tanpa menegur agar Anda tidak terlibat persoalan pribadi."
     ],
     "bobot": [
       3,
@@ -910,11 +910,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Anti-Radikalisme",
     "soal": "Salah satu kunci mencegah berkembangnya sikap ekstremisme di lingkungan kerja yang beragam adalah membangun budaya \"dialog terbuka dan saling percaya\". Contoh tindakan nyata yang dapat Anda lakukan adalah...",
     "opsi": [
-      "Membatasi pembicaraan hanya pada orang yang memiliki latar belakang sama.",
-      "Menerima semua informasi provokatif tanpa pernah memeriksa kebenarannya.",
-      "Memaksakan pendapat pribadi dalam setiap musyawarah unit.",
-      "Aktif terlibat dalam kerja sama lintas latar belakang, mendengarkan perspektif berbeda tanpa prasangka, dan menyikapi perbedaan pendapat secara dewasa serta damai.",
-      "Menghindari kerja kelompok agar tidak terjadi perbedaan pendapat."
+      "Membatasi obrolan santai hanya dengan rekan yang memiliki latar belakang serupa agar terhindar dari kesalahpahaman budaya maupun sensitivitas.",
+      "Menerima lalu meneruskan informasi sensitif tentang kelompok lain tanpa memeriksa kebenarannya terlebih dahulu demi rasa solidaritas pertemanan.",
+      "Berusaha membangun komunikasi kerja yang sopan dengan semua rekan lintas latar belakang serta menghormati hasil musyawarah bersama di unit kerja.",
+      "Aktif bekerja sama lintas latar belakang, mendengarkan perspektif berbeda tanpa prasangka, dan menyikapi perbedaan secara dewasa serta damai.",
+      "Menghindari perdebatan panjang dalam kerja kelompok dengan lebih banyak menyelesaikan tugas secara mandiri sesuai bagian masing-masing saja."
     ],
     "bobot": [
       2,
@@ -931,11 +931,11 @@ window.SKDApp.DATA_TKP_P3 = [
     "subtopik": "Anti-Radikalisme",
     "soal": "Menjelang perayaan akhir tahun kantor, terjadi perbedaan usulan konsep acara antara kelompok pegawai yang menginginkan nuansa tradisi religius tertentu dengan kelompok lain yang menginginkan acara lintas budaya. Sikap Anda yang mencerminkan moderasi dan anti-eksklusivisme adalah...",
     "opsi": [
-      "Menyarankan setiap kelompok pegawai menyelenggarakan acara akhir tahun secara terpisah di bidang masing-masing.",
-      "Menyerahkan penyusunan konsep acara kepada panitia lintas bidang agar keputusannya bersifat netral.",
-      "Mengikuti apa pun keputusan suara terbanyak dalam rapat pegawai agar acara segera berjalan.",
+      "Menyarankan masing-masing kelompok pegawai menggelar acara akhir tahun secara terpisah sesuai selera kelompok agar tidak ada perdebatan konsep.",
+      "Menyerahkan sepenuhnya penyusunan konsep acara kepada panitia lintas bidang agar keputusan yang dihasilkan lebih netral bagi seluruh pegawai.",
+      "Mengikuti saja apa pun keputusan suara terbanyak dalam rapat pegawai agar persiapan acara akhir tahun segera berjalan tanpa memakan waktu lama.",
       "Mengusulkan format kegiatan sosial bersama seperti bakti sosial masyarakat yang dapat diikuti nyaman oleh seluruh pegawai lintas latar belakang.",
-      "Menghormati seluruh usulan, mendorong dialog musyawarah untuk menyusun acara kebersamaan yang inklusif, toleran, serta menjamin hak ibadah masing-masing pegawai tetap dihargai."
+      "Menghormati seluruh usulan, mendorong musyawarah menyusun acara kebersamaan yang inklusif dan toleran, serta tetap menghargai hak ibadah."
     ],
     "bobot": [
       1,

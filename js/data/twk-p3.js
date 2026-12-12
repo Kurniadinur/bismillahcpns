@@ -7,11 +7,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Nasionalisme",
     "soal": "Arus globalisasi membuat budaya dan gaya hidup asing masuk dengan sangat cepat melalui media sosial, sehingga sebagian generasi muda lebih menggemari budaya luar daripada budaya nusantara. Sikap nasionalisme yang paling bijak bagi seorang ASN di era modern adalah...",
     "opsi": [
-      "Menyaring budaya asing yang masuk berdasarkan nilai-nilai Pancasila sambil aktif melestarikan dan mempromosikan budaya lokal.",
-      "Menerima seluruh budaya asing tanpa filter agar dianggap mengikuti perkembangan zaman.",
-      "Menolak dan menutup seluruh akses informasi budaya asing agar kepribadian bangsa tetap steril.",
-      "Membiarkan fenomena tersebut karena globalisasi tidak mungkin diatur oleh negara.",
-      "Menggunakan produk dan budaya lokal hanya saat upacara kenegaraan saja."
+      "Menyaring budaya asing yang masuk berdasarkan nilai Pancasila sambil aktif melestarikan budaya lokal.",
+      "Menerima seluruh tren budaya asing tanpa penyaringan agar dinilai selalu mengikuti perkembangan zaman.",
+      "Menolak dan menutup seluruh akses informasi budaya luar negeri agar kepribadian bangsa tetap steril.",
+      "Membiarkan fenomena tersebut berjalan alami karena arus globalisasi dianggap tidak dapat diatur negara.",
+      "Menggunakan produk serta menampilkan budaya lokal secara seremonial hanya pada upacara kenegaraan saja."
     ],
     "kunci": 0,
     "pembahasan": "Nasionalisme sehat di era globalisasi bersifat terbuka namun selektif: menyaring pengaruh luar dengan nilai Pancasila dan tetap aktif melestarikan jati diri bangsa (A)."
@@ -22,11 +22,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Nasionalisme",
     "soal": "Berdirinya organisasi Budi Utomo pada tanggal 20 Mei 1908 diperingati sebagai Hari Kebangkitan Nasional karena menjadi pelopor perubahan strategi perjuangan bangsa Indonesia, yaitu dari...",
     "opsi": [
-      "Perjuangan diplomasi internasional menjadi perlawanan bersenjata di laut.",
-      "Perlawanan fisik yang bersifat kedaerahan menjadi perjuangan terorganisasi modern melalui kesadaran nasional dan pendidikan.",
-      "Gerakan ekonomi pasar bebas menjadi sistem ekonomi tertutup.",
-      "Pembentukan partai politik tunggal menjadi sistem pemerintahan monarki.",
-      "Penggunaan bahasa asing menjadi penghapusan seluruh bahasa daerah."
+      "Perjuangan diplomasi internasional di forum dunia menjadi perlawanan bersenjata terbuka di wilayah laut.",
+      "Perlawanan fisik bersifat kedaerahan menjadi perjuangan organisasi modern melalui kesadaran nasional.",
+      "Gerakan perdagangan pasar bebas kolonial menjadi sistem ekonomi tertutup berbasis komoditas lokal saja.",
+      "Pembentukan satu partai politik tunggal nasional menjadi sistem pemerintahan kerajaan berbentuk monarki.",
+      "Penggunaan bahasa asing di sekolah kolonial menjadi kebijakan penghapusan seluruh bahasa daerah Nusantara."
     ],
     "kunci": 1,
     "pembahasan": "Budi Utomo menandai lahirnya kesadaran nasional dan organisasi modern berbasis kaum terpelajar untuk memperjuangkan kemajuan bangsa secara kolektif (B)."
@@ -37,11 +37,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Nasionalisme",
     "soal": "Dalam rapat penyusunan program kerja dinas pariwisata, terdapat perdebatan antara meniru konsep festival kota besar luar negeri secara utuh atau mengangkat kearifan tradisi daerah dengan kemasan modern. Pilihan yang paling mencerminkan semangat nasionalisme kreatif adalah...",
     "opsi": [
-      "Meniru seluruh konsep festival luar negeri karena dianggap lebih bergengsi.",
-      "Menggelar festival tradisi persis seperti abad lalu tanpa publikasi modern.",
-      "Mengangkat kekuatan tradisi dan seni lokal sebagai daya tarik utama dengan tata kelola serta pemasaran profesional bertaraf modern.",
-      "Membatalkan festival dan menggantinya dengan lomba daring bertema budaya pop asing.",
-      "Menyerahkan penentuan tema festival kepada agen wisata mancanegara."
+      "Meniru secara utuh seluruh konsep festival kota besar luar negeri karena dinilai jauh lebih bergengsi.",
+      "Menggelar festival tradisi daerah persis seperti abad lalu tanpa inovasi acara maupun publikasi modern.",
+      "Mengangkat kekuatan tradisi dan seni lokal sebagai daya tarik utama dengan tata kelola profesional modern.",
+      "Membatalkan penyelenggaraan festival tradisi lalu menggantinya dengan lomba daring bertema budaya pop asing.",
+      "Menyerahkan seluruh penentuan tema dan kurasi festival daerah kepada jaringan agen wisata mancanegara."
     ],
     "kunci": 2,
     "pembahasan": "Mengemas kekayaan tradisi lokal dengan tata kelola modern memperkuat identitas nasional sekaligus meningkatkan daya saing pariwisata bangsa (C)."
@@ -52,11 +52,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Nasionalisme",
     "soal": "Di sebuah kantor pelayanan publik yang memiliki pegawai dari berbagai suku dan daerah, seorang kepala tim selalu membagi penugasan secara adil tanpa membedakan asal daerah dan mendorong setiap pegawai saling menghargai kebiasaan masing-masing. Sikap ini mencerminkan asas nasionalisme berupa...",
     "opsi": [
-      "Eksklusivisme kedaerahan dan keseragaman budaya.",
-      "Asimilasi paksa terhadap budaya minoritas.",
-      "Chauvinisme institusional.",
-      "Persatuan dalam keberagaman dan kesetaraan hak sesama anak bangsa.",
-      "Netralitas pasif tanpa interaksi antarsuku."
+      "Eksklusivisme kedaerahan dan penyeragaman budaya di lingkungan kerja.",
+      "Asimilasi paksa terhadap ekspresi budaya kelompok pegawai minoritas.",
+      "Chauvinisme institusional yang menonjolkan keunggulan satu unit saja.",
+      "Persatuan dalam keberagaman serta kesetaraan hak sesama anak bangsa.",
+      "Netralitas pasif yang membatasi interaksi sosial antarsuku di kantor."
     ],
     "kunci": 3,
     "pembahasan": "Nasionalisme Indonesia berlandaskan persatuan dalam kemajemukan (Bhinneka Tunggal Ika) dan perlakuan setara tanpa diskriminasi asal daerah (D)."
@@ -67,11 +67,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Nasionalisme",
     "soal": "Para pemuda pelopor pada Kongres Pemuda II tahun 1928 mengikrarkan satu tanah air, satu bangsa, dan menjunjung bahasa persatuan Bahasa Indonesia meskipun mereka berasal dari organisasi kedaerahan seperti Jong Java, Jong Sumatranen Bond, dan Jong Celebes. Nilai utama yang harus diteladani ASN masa kini adalah...",
     "opsi": [
-      "Mengutamakan kepentingan kelompok organisasi asal sebelum kepentingan instansi.",
-      "Mengganti seluruh tradisi daerah dengan satu budaya tunggal.",
-      "Melarang berdirinya organisasi kemasyarakatan berbasis hobi di daerah.",
-      "Membatasi komunikasi dinas hanya dengan rekan sesama almamater.",
-      "Kesediaan melepas ego kedaerahan dan sektoral demi persatuan serta kepentingan nasional bersama."
+      "Mengutamakan kepentingan kelompok organisasi kedaerahan asal sebelum kepentingan instansi.",
+      "Mengganti seluruh ragam tradisi dan adat daerah dengan satu pola budaya nasional tunggal.",
+      "Melarang pendirian seluruh organisasi kemasyarakatan berbasis hobi maupun minat di daerah.",
+      "Membatasi komunikasi kerja kedinasan hanya dengan rekan satu daerah atau sesama almamater.",
+      "Kesediaan melepas ego kedaerahan serta sektoral demi persatuan dan kepentingan nasional bersama."
     ],
     "kunci": 4,
     "pembahasan": "Sumpah Pemuda mengajarkan bahwa persatuan nasional terwujud ketika kepentingan bersama bangsa diletakkan di atas ego kelompok/daerah (E)."
@@ -83,10 +83,10 @@ window.SKDApp.DATA_TWK_P3 = [
     "soal": "Seorang ASN yang bangga mempromosikan produk pangan lokal unggulan daerahnya melalui program kantin sehat dan pameran UMKM di lingkungan instansi menunjukkan pengamalan nasionalisme dalam aspek...",
     "opsi": [
       "Kemandirian ekonomi nasional dan keberpihakan pada pemberdayaan masyarakat dalam negeri.",
-      "Perlindungan kedaulatan wilayah perbatasan secara militer.",
-      "Penolakan terhadap seluruh kerja sama perdagangan luar negeri.",
-      "Sentralisasi perdagangan seluruh komoditas oleh kantor kementerian.",
-      "Monopoli usaha milik pegawai negeri."
+      "Perlindungan kedaulatan garis wilayah perbatasan negara melalui pendekatan pertahanan militer.",
+      "Penolakan mutlak terhadap seluruh bentuk perjanjian kerja sama perdagangan dengan luar negeri.",
+      "Sentralisasi penuh sistem perdagangan seluruh komoditas daerah oleh kantor kementerian pusat.",
+      "Pembentukan monopoli usaha perdagangan bahan pangan yang dikelola khusus oleh pegawai negeri."
     ],
     "kunci": 0,
     "pembahasan": "Membeli dan mempromosikan produk UMKM/pangan dalam negeri merupakan wujud nyata nasionalisme ekonomi dan kemandirian bangsa (A)."
@@ -97,11 +97,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Integritas",
     "soal": "Seorang pejabat pengadaan ditekan oleh atasannya untuk meloloskan vendor tertentu tanpa melalui prosedur tender terbuka yang sah demi keuntungan pribadi sang atasan. Sikap berintegritas yang paling tepat dilakukan pejabat tersebut adalah...",
     "opsi": [
-      "Mengikuti perintah atasan karena takut dimutasi, namun menyimpan salinan bukti untuk membela diri kelak.",
-      "Menolak permintaan tersebut secara tegas karena bertentangan dengan aturan hukum, dan melaporkannya melalui mekanisme pengaduan pelanggaran (whistleblowing system) yang resmi.",
-      "Meminta rekan lain menandatangani dokumen penetapan pemenang agar tidak terlibat langsung.",
-      "Menunda proses pengadaan berbulan-bulan hingga tahun anggaran berakhir.",
-      "Menyetujui permintaan atasan asalkan vendor tersebut memberi kompensasi untuk kas tim."
+      "Mengikuti perintah atasan karena takut dimutasi, sembari menyimpan salinan bukti untuk membela diri kelak.",
+      "Menolak tegas perintah melanggar hukum itu dan melaporkannya lewat whistleblowing system yang resmi.",
+      "Meminta rekan pejabat lain menandatangani penetapan pemenang tender agar Anda tidak terlibat secara langsung.",
+      "Menunda seluruh tahapan proses pengadaan barang berbulan-bulan hingga batas akhir tahun anggaran terlewati.",
+      "Menyetujui permintaan atasan asalkan vendor bersedia memberikan dana kompensasi untuk kas bersama tim kerja."
     ],
     "kunci": 1,
     "pembahasan": "Integritas ASN menuntut keberanian moral menolak perintah melanggar hukum dan melaporkannya melalui saluran resmi (whistleblowing system) untuk mencegah korupsi (B)."
@@ -112,11 +112,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Integritas",
     "soal": "Dalam menyusun laporan pertanggungjawaban seminar, panitia menemukan sisa anggaran konsumsi sebesar Rp1.500.000 karena jumlah peserta hadir lebih sedikit dari perkiraan. Beberapa anggota mengusulkan dana sisa itu dibagi rata untuk uang lelah panitia tanpa kuitansi resmi. Sebagai bendahara kegiatan, sikap berintegritas Anda adalah...",
     "opsi": [
-      "Membaginya rata secara diam-diam karena semua panitia sudah bekerja keras.",
-      "Membuat kuitansi pembelian fiktif agar laporan tampak habis terpakai tepat nol rupiah.",
-      "Mencatat seluruh pengeluaran sesuai bukti riil yang sah dan menyetorkan sisa anggaran tersebut kembali ke kas negara/daerah sesuai ketentuan.",
-      "Menggunakan uang sisa itu untuk makan malam keluarga panitia di luar acara.",
-      "Menyimpannya di rekening pribadi untuk kegiatan tahun depan tanpa dicatat."
+      "Membaginya secara merata dan diam-diam kepada seluruh panitia karena semuanya telah bekerja keras menyukseskan acara.",
+      "Membuat kuitansi belanja konsumsi fiktif agar laporan pertanggungjawaban tampak habis terpakai tepat nol rupiah.",
+      "Mencatat seluruh pengeluaran sesuai bukti riil sah dan menyetorkan sisa dana kembali ke kas negara sesuai aturan.",
+      "Menggunakan dana sisa anggaran tersebut untuk membiayai acara makan malam keluarga besar panitia di luar jadwal.",
+      "Menyimpannya sementara di rekening pribadi bendahara sebagai dana cadangan kegiatan tahun depan tanpa pencatatan."
     ],
     "kunci": 2,
     "pembahasan": "Pengelolaan anggaran negara menuntut kejujuran dan akuntabilitas: hanya mempertanggungjawabkan belanja riil yang sah dan mengembalikan sisa dana ke kas negara (C)."
@@ -127,11 +127,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Integritas",
     "soal": "Salah satu wujud integritas di ruang pelayanan publik adalah bebas dari praktik percaloan dan pungutan liar. Ketika seorang pemohon menawarkan sejumlah uang tip agar berkas akta izinnya diselesaikan lebih cepat di luar antrean, sikap Anda adalah...",
     "opsi": [
-      "Menerima uang tersebut setelah jam kerja di luar gerbang kantor.",
-      "Memintanya menitipkan uang kepada petugas keamanan.",
-      "Mengambil uangnya lalu memasukkannya ke kotak amal masjid kantor.",
-      "Menolaknya dengan sopan dan tegas, menjelaskan bahwa layanan diproses sesuai urutan tanpa biaya tambahan, dan memproses berkasnya sesuai SOP.",
-      "Menerima karena pemohon yang memaksa memberikannya."
+      "Menerima pemberian uang tip tersebut secara diam-diam setelah jam kerja selesai di luar gerbang kantor.",
+      "Meminta pemohon menitipkan uang percepatan layanan tersebut kepada petugas keamanan di depan lobi kantor.",
+      "Mengambil uang pemberian tersebut terlebih dahulu lalu memasukkannya langsung ke kotak amal masjid kantor.",
+      "Menolaknya sopan dan tegas, menjelaskan layanan tanpa biaya tambahan, lalu memproses berkas sesuai SOP.",
+      "Menerima uang tersebut sebagai bentuk keramahan karena pemohon sendiri yang terus memaksa memberikannya."
     ],
     "kunci": 3,
     "pembahasan": "Menolak pungli/suap percepatan layanan secara sopan sekaligus tetap memberikan pelayanan profesional sesuai SOP adalah ciri ASN berintegritas (D)."
@@ -142,11 +142,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Integritas",
     "soal": "Ketika Anda ditugaskan menjadi pengawas ujian seleksi internal dan melihat seorang peserta yang merupakan adik tingkat Anda membawa catatan kecil ke dalam ruang ujian, tindakan berintegritas yang harus Anda ambil adalah...",
     "opsi": [
-      "Membiarkannya saja agar tidak merusak hubungan alumni kampus.",
-      "Menegurnya dengan bisik-bisik tanpa mencatat pelanggaran di berita acara ujian.",
-      "Menunggu peserta lain melapor terlebih dahulu baru bertindak.",
-      "Mengambil catatannya lalu memberinya kesempatan mengerjakan soal ulang di ruangan lain.",
-      "Menindak tegas sesuai tata tertib ujian yang berlaku tanpa pandang bulu dan mencatat kejadian tersebut secara objektif dalam berita acara."
+      "Membiarkan pelanggaran tersebut tanpa teguran agar hubungan baik sesama alumni kampus tetap terjaga erat.",
+      "Menegurnya secara pelan dengan bisik-bisik tanpa mencatat kejadian pelanggaran pada berita acara resmi ujian.",
+      "Menunggu hingga ada peserta ujian lain yang melihat dan melaporkan kecurangan itu terlebih dahulu baru bertindak.",
+      "Mengambil catatan kecil tersebut lalu memberinya kesempatan mengerjakan soal ujian ulang di ruangan terpisah.",
+      "Menindak tegas sesuai tata tertib ujian tanpa pandang bulu serta mencatat kejadiannya objektif di berita acara."
     ],
     "kunci": 4,
     "pembahasan": "Integritas berarti keadilan dan konsistensi menegakkan aturan terhadap siapa pun tanpa pilih kasih akibat kedekatan pribadi (E)."
@@ -157,11 +157,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Integritas",
     "soal": "Menjelang batas akhir pengiriman laporan kinerja triwulan, Anda menyadari kesalahan rumus input oleh staf magang di bawah supervisi Anda menyebabkan angka capaian tampak 15% lebih tinggi dari realisasi lapangan. Tindakan yang paling mencerminkan dimensi integritas akuntabilitas adalah...",
     "opsi": [
-      "Mengakui kekeliruan sebagai tanggung jawab supervisi, menarik dan memperbaiki angka sesuai realisasi faktual hingga tuntas, serta tidak melemparkan kesalahan kepada staf magang.",
-      "Menyampaikan laporan apa adanya terlebih dahulu sambil menunggu tim audit menemukan selisih tersebut.",
-      "Menegur staf magang di depan bidang lain sambil tetap menyerahkan laporan lama yang salah.",
-      "Mengalihkan penandatanganan laporan tersebut kepada kepala subbagian lain yang sedang bertugas.",
-      "Menghapus indikator capaian yang keliru dari laporan agar total skor terlihat konsisten."
+      "Mengakui kekeliruan sebagai tanggung jawab supervisi, memperbaiki data sesuai realisasi, tanpa menyalahkan staf magang.",
+      "Tetap mengirimkan laporan kinerja apa adanya terlebih dahulu sembari menunggu tim audit menemukan selisih tersebut.",
+      "Menegur staf magang di depan pegawai bidang lain sembari tetap menyerahkan dokumen laporan lama yang masih keliru.",
+      "Mengalihkan kewenangan penandatanganan laporan kinerja tersebut kepada kepala subbagian lain yang sedang bertugas.",
+      "Menghapus indikator capaian yang bermasalah dari tabel laporan agar rekapitulasi total skor tampak tetap konsisten."
     ],
     "kunci": 0,
     "pembahasan": "Akuntabilitas dan tanggung jawab menuntut kesediaan mengakui kesalahan secara jujur, memperbaiki hasil kerja sesuai fakta hingga tuntas, dan tidak mengkambinghitamkan pihak lain (A)."
@@ -172,11 +172,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Integritas",
     "soal": "Seorang kepala bidang pengadaan barang baru mengetahui bahwa salah satu perusahaan peserta tender yang nilainya paling tinggi merupakan usaha milik adik iparnya. Meskipun harga penawaran perusahaan tersebut kompetitif, alasan utama ia wajib mendeklarasikan benturan kepentingan dan mundur dari tim penilai adalah...",
     "opsi": [
-      "Agar proses pelelangan tidak perlu mengikuti ketentuan e-katalog pemerintah.",
-      "Karena adanya hubungan kekerabatan menimbulkan potensi benturan kepentingan (conflict of interest) yang dapat memengaruhi objektivitas, keadilan persaingan, dan kepercayaan publik.",
-      "Supaya seluruh perusahaan milik kerabat pegawai dilarang ikut serta selamanya meskipun lewat prosedur terbuka.",
-      "Karena aturan pengendalian benturan kepentingan hanya berlaku bagi pejabat kementerian pusat.",
-      "Agar pemenang tender berikutnya otomatis diserahkan tanpa evaluasi penawaran ulang."
+      "Agar tahapan proses pelelangan barang di instansi tersebut tidak perlu lagi mengikuti ketentuan e-katalog pemerintah.",
+      "Karena hubungan kekerabatan memicu benturan kepentingan yang dapat mengganggu objektivitas dan kepercayaan publik.",
+      "Supaya seluruh perusahaan milik kerabat pegawai dilarang ikut serta selamanya meskipun lewat prosedur tender terbuka.",
+      "Karena ketentuan aturan pengendalian benturan kepentingan sebenarnya hanya berlaku bagi pejabat kementerian pusat.",
+      "Agar penetapan pemenang tender berikutnya dapat langsung diserahkan secara otomatis tanpa evaluasi penawaran ulang."
     ],
     "kunci": 1,
     "pembahasan": "Benturan kepentingan wajib dikendalikan sejak awal agar objektivitas, keadilan kompetisi usaha, dan kepercayaan publik terhadap keputusan aparatur tetap terjaga (B)."
@@ -187,11 +187,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Bela Negara",
     "soal": "Seorang peneliti muda Indonesia menemukan teknologi energi terbarukan yang sangat efisien dan ditawari kewarganegaraan asing serta gaji tinggi jika bersedia memindahkan hak paten temuannya ke luar negeri. Namun ia memilih bertahan di Indonesia untuk mengembangkan teknologi itu bagi kesejahteraan rakyat. Sikap peneliti tersebut paling tepat mencerminkan nilai dasar bela negara berupa...",
     "opsi": [
-      "Kemampuan awal bela negara secara fisik.",
-      "Kepatuhan administratif terhadap jadwal kerja.",
+      "Kemampuan awal bela negara dalam aspek ketahanan fisik militer.",
+      "Kepatuhan administratif formal terhadap jadwal dan jam kerja rutin.",
       "Cinta tanah air serta rela berkorban untuk bangsa dan negara.",
-      "Penolakan terhadap kemajuan ilmu pengetahuan global.",
-      "Chauvinisme ekonomi."
+      "Penolakan mutlak terhadap kemajuan ilmu pengetahuan tingkat global.",
+      "Chauvinisme ekonomi yang menolak kerja sama investasi luar negeri."
     ],
     "kunci": 2,
     "pembahasan": "Menolak tawaran materi pribadi demi mengabdikan karya strategis untuk kemajuan tanah air dan kesejahteraan rakyat merupakan wujud nyata cinta tanah air dan rela berkorban (C)."
@@ -202,11 +202,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Bela Negara",
     "soal": "Menurut Pasal 30 Ayat (1) dan Ayat (2) UUD NRI Tahun 1945, sistem pertahanan dan keamanan negara Indonesia adalah sistem pertahanan dan keamanan rakyat semesta (Sishankamrata), di mana pembagian peran yang tepat adalah...",
     "opsi": [
-      "Rakyat berperan sebagai kekuatan utama, sedangkan TNI dan Polri hanya sebagai cadangan.",
-      "Seluruh urusan pertahanan diserahkan kepada organisasi relawan sipil.",
-      "Polri bertugas menghadapi agresi militer asing, sedangkan TNI menangani ketertiban lalu lintas.",
-      "TNI dan Polri berperan sebagai kekuatan utama, sedangkan rakyat sebagai kekuatan pendukung dalam menjaga pertahanan dan keamanan negara.",
-      "Pemerintah daerah membentuk tentara daerah sendiri di setiap provinsi."
+      "Rakyat berperan sebagai kekuatan utama pertahanan, sedangkan TNI dan Polri bertindak sebagai cadangan.",
+      "Seluruh urusan pertahanan dan keamanan nasional diserahkan sepenuhnya kepada organisasi relawan sipil.",
+      "Polri bertugas menghadapi agresi militer asing, sedangkan TNI menangani ketertiban lalu lintas harian.",
+      "TNI dan Polri berperan sebagai kekuatan utama, sedangkan rakyat menjadi kekuatan pendukung pertahanan.",
+      "Setiap pemerintah daerah berwenang membentuk pasukan tentara daerah sendiri di wilayah provinsinya."
     ],
     "kunci": 3,
     "pembahasan": "Sesuai Pasal 30 Ayat (2) UUD NRI 1945, Sishankamrata menempatkan TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung (D)."
@@ -217,11 +217,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Bela Negara",
     "soal": "Salah satu ancaman nonmiliter yang kerap melemahkan persatuan bangsa adalah penyebaran disinformasi dan ujaran kebencian bernuansa SARA di media sosial. Langkah bela negara yang paling tepat bagi seorang ASN saat melihat berita provokatif di grup percakapan adalah...",
     "opsi": [
-      "Langsung meneruskannya agar anggota grup lain waspada meskipun belum tentu benar.",
-      "Menganggap hal tersebut hanya urusan kementerian komunikasi.",
-      "Membalas dengan komentar emosional yang menyerang pihak pengirim.",
-      "Menghapus akun media sosial seluruh anggota keluarga.",
-      "Menahan diri tidak menyebarkan, melakukan cek fakta melalui kanal resmi, dan meluruskan informasi secara santun agar masyarakat tidak terpecah belah."
+      "Langsung meneruskan pesan tersebut agar anggota grup lain waspada meskipun kebenarannya belum diverifikasi.",
+      "Menganggap penanganan kabar bohong tersebut semata-mata menjadi tugas kementerian komunikasi dan informatika.",
+      "Membalas pesan tersebut dengan komentar emosional yang menyerang pribadi pihak pengirim berita provokatif itu.",
+      "Menghapus seluruh akun media sosial milik anggota keluarga agar tidak lagi terpapar berita hoaks di internet.",
+      "Menahan diri tidak menyebarkan, mengecek fakta lewat kanal resmi, dan meluruskannya secara santun dan sejuk."
     ],
     "kunci": 4,
     "pembahasan": "Menjaga keutuhan sosial bangsa dari perang informasi/hoaks melalui literasi cek fakta dan komunikasi penyejuk adalah wujud bela negara nonmiliter ASN (E)."
@@ -232,11 +232,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Bela Negara",
     "soal": "Seorang guru ASN yang ditempatkan di wilayah terpencil berinisiatif membuka kelas literasi baca-tulis tambahan gratis bagi anak putus sekolah di luar jam mengajar agar mereka memiliki masa depan yang lebih baik. Pengabdian tersebut merupakan wujud bela negara melalui...",
     "opsi": [
-      "Pengabdian sesuai profesi untuk mencerdaskan kehidupan bangsa dan memperkuat ketahanan sumber daya manusia.",
-      "Pelatihan dasar kemiliteran secara wajib.",
-      "Mobilisasi pertahanan bersenjata.",
-      "Pelanggaran jam kerja pegawai negeri.",
-      "Upaya mencari popularitas di media lokal."
+      "Pengabdian sesuai profesi guna mencerdaskan kehidupan bangsa dan memperkuat ketahanan SDM.",
+      "Pelaksanaan pelatihan dasar kemiliteran wajib bagi seluruh aparatur sipil di daerah terpencil.",
+      "Program mobilisasi pertahanan bersenjata masyarakat sipil untuk menjaga wilayah perbatasan.",
+      "Bentuk pelanggaran aturan batas jam kerja resmi pegawai negeri di luar ketentuan tugas dinas.",
+      "Upaya pribadi aparatur untuk memperoleh penghargaan dan popularitas di berbagai media lokal."
     ],
     "kunci": 0,
     "pembahasan": "UU PSDN menetapkan pengabdian sesuai profesi sebagai salah satu bentuk keikutsertaan warga negara dalam bela negara, termasuk di bidang pendidikan (A)."
@@ -247,11 +247,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Bela Negara",
     "soal": "Kesadaran menjaga kelestarian lingkungan hidup dan mencegah perusakan hutan di wilayah kerja dinas kehutanan termasuk dalam upaya bela negara karena...",
     "opsi": [
-      "Hal tersebut diwajibkan hanya untuk memenuhi syarat wisata asing.",
-      "Sumber daya alam dan lingkungan hidup merupakan ruang hidup dan penyangga ketahanan nasional bagi generasi kini dan mendatang.",
-      "Kerusakan hutan tidak berdampak pada bencana maupun ekonomi nasional.",
-      "Pelestarian alam hanya menjadi tugas lembaga swadaya masyarakat internasional.",
-      "Lingkungan hidup tidak berkaitan dengan kedaulatan bangsa."
+      "Upaya tersebut hanya diwajibkan pemerintah demi memenuhi syarat kunjungan wisatawan mancanegara.",
+      "Sumber daya alam dan lingkungan merupakan ruang hidup penyangga ketahanan nasional lintas generasi.",
+      "Kerusakan kawasan hutan daerah tidak pernah berdampak pada risiko bencana maupun ekonomi nasional.",
+      "Tugas pelestarian ekosistem hutan hanya menjadi kewenangan lembaga swadaya masyarakat internasional.",
+      "Kelestarian lingkungan hidup dan kawasan hutan tidak berkaitan langsung dengan kedaulatan bangsa."
     ],
     "kunci": 1,
     "pembahasan": "Menjaga tanah air mencakup merawat ruang hidup, ekosistem, dan sumber daya alam nasional dari kerusakan demi ketahanan ekologis dan kesejahteraan rakyat (B)."
@@ -262,11 +262,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Bela Negara",
     "soal": "Dua pegawai di unit layanan publik selalu hadir tepat waktu, menyelesaikan berkas masyarakat sesuai janji waktu SOP tanpa meminta imbalan, dan menjaga kerapian arsip keuangan daerah, meskipun pekerjaan mereka tidak bersentuhan dengan tugas pertahanan bersenjata. Praktik kerja tersebut termasuk kontribusi bela negara karena...",
     "opsi": [
-      "Kedisiplinan aparatur hanya relevan apabila ditempatkan di kementerian sektor pertahanan.",
-      "Kepatuhan pada jam kerja menggantikan kewajiban seluruh warga negara di bidang ekonomi.",
-      "Birokrasi yang bersih, disiplin, dan melayani rakyat secara optimal memperkuat wibawa pemerintahan, stabilitas sosial, serta ketahanan nasional di era damai.",
-      "Pelayanan administrasi merupakan bentuk wajib militer sipil berseragam dinas.",
-      "Kerapian arsip dinas menjadi satu-satunya tolok ukur penilaian bela negara."
+      "Kedisiplinan kerja aparatur sipil sebenarnya hanya relevan apabila ditempatkan di kementerian sektor pertahanan.",
+      "Kepatuhan pegawai pada jam kerja dinas secara otomatis menggantikan kewajiban seluruh warga di bidang ekonomi.",
+      "Birokrasi bersih, disiplin, dan melayani optimal memperkuat wibawa pemerintah, stabilitas, dan ketahanan nasional.",
+      "Pelayanan administrasi yang tepat waktu merupakan bentuk wajib militer sipil berseragam dinas bagi para pegawai.",
+      "Kerapian penyimpanan arsip keuangan dinas menjadi satu-satunya indikator mutlak penilaian bela negara aparatur."
     ],
     "kunci": 2,
     "pembahasan": "Birokrasi yang bersih, disiplin, dan efektif melayani publik merupakan fondasi kepercayaan masyarakat dan ketahanan negara di masa damai (C)."
@@ -277,11 +277,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Empat Konsensus Kebangsaan",
     "soal": "Dalam sidang BPUPKI tahun 1945, para tokoh perumus dasar negara memiliki perbedaan pandangan yang cukup tajam mengenai dasar negara, namun akhirnya berhasil mencapai kesepakatan luhur yang mempersatukan seluruh golongan bangsa. Nilai keteladanan terpenting dari peristiwa tersebut adalah...",
     "opsi": [
-      "Memaksakan kehendak kelompok mayoritas tanpa membuka ruang dialog.",
-      "Menyerahkan penyusunan konstitusi kepada pemerintah kolonial.",
-      "Menghapus seluruh keragaman pendapat sejak awal sidang.",
-      "Mengedepankan musyawarah untuk mufakat, toleransi tinggi, dan jiwa besar demi persatuan bangsa.",
-      "Mengutamakan kepentingan golongan masing-masing di atas kesepakatan nasional."
+      "Memaksakan kehendak kelompok mayoritas dalam sidang tanpa membuka ruang dialog terbuka.",
+      "Menyerahkan penyusunan naskah konstitusi negara sepenuhnya kepada pihak pemerintah kolonial.",
+      "Menghapus seluruh keragaman pendapat peserta secara sepihak sejak awal persidangan dimulai.",
+      "Mengedepankan musyawarah mufakat, toleransi tinggi, dan jiwa besar demi persatuan bangsa.",
+      "Mengutamakan kepentingan golongan masing-masing di atas kesepakatan dasar nasional bersama."
     ],
     "kunci": 3,
     "pembahasan": "Perumusan Pancasila dan UUD 1945 di BPUPKI-PPKI menjadi teladan musyawarah, toleransi, dan kelapangan dada para pendiri bangsa demi persatuan Indonesia (D)."
@@ -322,11 +322,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Empat Konsensus Kebangsaan",
     "soal": "Dalam menjaga keutuhan NKRI, Pasal 25A UUD NRI Tahun 1945 menegaskan bahwa Indonesia adalah sebuah negara kepulauan yang berciri Nusantara dengan wilayah yang batas-batas dan hak-haknya ditetapkan dengan undang-undang. Makna strategis istilah \"berciri Nusantara\" adalah...",
     "opsi": [
-      "Lautan menjadi pemisah mutlak antarpulau sehingga tiap pulau berdaulat terpisah.",
-      "Lautan yang berada di antara pulau-pulau merupakan penghubung yang menyatukan seluruh wilayah Indonesia menjadi satu kesatuan utuh.",
-      "Wilayah udara di atas pulau-pulau tidak termasuk kedaulatan Indonesia.",
-      "Pulau-pulau kecil tidak memiliki batas zona ekonomi eksklusif.",
-      "Kedaulatan Indonesia hanya berlaku di pulau-pulau besar saja."
+      "Lautan menjadi pemisah mutlak antarpulau sehingga setiap pulau memiliki kedaulatan wilayah secara terpisah.",
+      "Lautan di antara pulau-pulau merupakan penghubung yang menyatukan seluruh wilayah Indonesia secara utuh.",
+      "Ruang wilayah udara di atas pulau-pulau Indonesia tidak termasuk dalam cakupan kedaulatan resmi negara.",
+      "Pulau-pulau kecil di kawasan terluar Indonesia tidak memiliki hak penetapan batas zona ekonomi eksklusif.",
+      "Wilayah kedaulatan hukum dan pemerintahan Indonesia hanya berlaku efektif di pulau-pulau berpenduduk besar."
     ],
     "kunci": 1,
     "pembahasan": "Konsep negara kepulauan berciri Nusantara (Deklarasi Djuanda & UNCLOS) memandang laut bukan sebagai pemisah, melainkan pemersatu wilayah darat, laut, dan udara NKRI (B)."
@@ -352,11 +352,11 @@ window.SKDApp.DATA_TWK_P3 = [
     "subtopik": "Empat Konsensus Kebangsaan",
     "soal": "Penerapan semboyan Bhinneka Tunggal Ika dalam penyelenggaraan pemerintahan daerah menuntut kepala daerah dan ASN untuk...",
     "opsi": [
-      "Menghilangkan seluruh perayaan budaya daerah dari kalender kegiatan daerah.",
-      "Memprioritaskan pembangunan infrastruktur hanya di kecamatan penduduk asli mayoritas.",
-      "Mewajibkan seluruh pegawai mengikuti adat istiadat satu suku tertentu.",
-      "Memberikan pelayanan publik yang sama baiknya kepada seluruh penduduk tanpa membedakan suku, agama, ras, maupun golongan.",
-      "Membentuk kawasan permukiman terpisah berdasarkan latar belakang suku."
+      "Menghilangkan seluruh perayaan budaya daerah dari kalender agenda resmi kegiatan pemerintah daerah.",
+      "Memprioritaskan pembangunan infrastruktur dasar hanya di kecamatan yang dihuni penduduk asli mayoritas.",
+      "Mewajibkan seluruh pegawai pemerintahan daerah mengikuti tata cara adat istiadat satu suku tertentu saja.",
+      "Memberikan pelayanan publik yang sama baiknya kepada seluruh warga tanpa membedakan suku, agama, atau ras.",
+      "Membentuk pembagian kawasan permukiman warga secara terpisah berdasarkan latar belakang suku masing-masing."
     ],
     "kunci": 3,
     "pembahasan": "Bhinneka Tunggal Ika menuntut pemerintahan yang inklusif, adil, dan bebas diskriminasi dalam melayani seluruh lapisan warga negara (D)."

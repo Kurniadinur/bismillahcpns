@@ -8,11 +8,11 @@ window.SKDApp.DATA_TIU_P5 = [
     subtopik: 'Verbal: Penalaran Induktif',
     soal: 'Dinas kesehatan memantau enam puskesmas yang beralih ke sistem rekam medis elektronik:\n• Lima puskesmas yang menerima pelatihan tatap muka operator disertai pendampingan teknis selama dua minggu mencatat pemangkasan waktu tunggu pasien sebesar 50%–58%.\n• Satu puskesmas yang langsung mengoperasikan sistem tanpa pendampingan teknis justru mengalami lonjakan antrean sebesar 10% pada bulan pertama.\n\nGeneralisasi induktif yang paling tepat berdasarkan data tersebut adalah...',
     opsi: [
-      'Pendampingan teknis dan pelatihan operator merupakan faktor penting dalam keberhasilan percepatan layanan pada rekam medis elektronik yang diamati.',
-      'Puskesmas yang tidak mendapat pendampingan teknis dipastikan tidak memiliki komputer yang berfungsi.',
-      'Seluruh pasien di Indonesia menolak penggunaan rekam medis elektronik di rumah sakit.',
-      'Penerapan rekam medis elektronik selalu meningkatkan waktu tunggu pasien di semua daerah.',
-      'Pelatihan operator selama dua minggu menjamin tidak ada satu pun kendala jaringan selamanya.'
+      'Pelatihan operator dan pendampingan teknis berperan besar mempercepat layanan rekam medis pada sampel.',
+      'Puskesmas tanpa pendampingan teknis dipastikan tidak memiliki perangkat komputer yang berfungsi baik.',
+      'Seluruh pasien di Indonesia menolak penerapan sistem rekam medis elektronik di semua fasilitas kesehatan.',
+      'Penerapan rekam medis elektronik selalu meningkatkan waktu tunggu pasien di seluruh puskesmas daerah.',
+      'Pelatihan operator selama dua minggu menjamin tidak akan muncul satu pun kendala jaringan selamanya.'
     ],
     kunci: 0,
     pembahasan: 'Generalisasi induktif yang sah merangkum hubungan empiris terukur pada kelompok sampel (5 puskesmas berhasil dengan pelatihan+pendampingan dibanding 1 yang gagal tanpa pendampingan) tanpa klaim absolut di luar data (A).'
@@ -38,11 +38,11 @@ window.SKDApp.DATA_TIU_P5 = [
     subtopik: 'Verbal: Penalaran Induktif',
     soal: 'Berdasarkan evaluasi lima sekolah menengah kejuruan, hanya sekolah yang memadukan bengkel praktik berstandar industri DAN program magang minimal enam bulan yang mencapai tingkat serapan kerja lulusan di atas 88%. Tahun ini, SMK Maju Jaya melengkapi bengkel praktik berstandar industri, namun program magangnya baru berjalan selama satu bulan. Prediksi induktif yang paling masuk akal adalah...',
     opsi: [
-      'Seluruh lulusan SMK Maju Jaya pasti langsung diterima bekerja di bulan pertama kelulusan.',
-      'Bengkel praktik berstandar industri tidak memberikan pengaruh apa pun terhadap keterampilan siswa.',
-      'SMK Maju Jaya belum tentu mencapai tingkat serapan kerja di atas 88% karena salah satu faktor kunci keberhasilan belum terpenuhi.',
-      'SMK Maju Jaya pasti memiliki tingkat serapan kerja sebesar 0% pada tahun ini.',
-      'Program magang enam bulan wajib digantikan seluruhnya dengan ujian teori di kelas.'
+      'Seluruh lulusan SMK Maju Jaya dipastikan langsung diterima bekerja pada bulan pertama setelah kelulusan.',
+      'Bengkel praktik berstandar industri tidak memberikan pengaruh apa pun terhadap kesiapan kerja lulusan.',
+      'SMK Maju Jaya belum tentu mencapai serapan kerja di atas 88% karena satu faktor kunci belum terpenuhi.',
+      'SMK Maju Jaya dipastikan mengalami tingkat serapan kerja sebesar 0% pada periode kelulusan tahun ini.',
+      'Program magang minimal enam bulan sebaiknya diganti seluruhnya dengan ujian teori tambahan di ruang kelas.'
     ],
     kunci: 2,
     pembahasan: 'Dari pola lima sekolah sebelumnya, keberhasilan >88% muncul saat DUA faktor terpenuhi bersamaan. Karena salah satu faktor belum terpenuhi di SMK Maju Jaya, simpulan induktif terkuat yang hati-hati ada pada opsi C.'
@@ -53,11 +53,11 @@ window.SKDApp.DATA_TIU_P5 = [
     subtopik: 'Verbal: Penalaran Induktif',
     soal: 'Uji coba empat metode verifikasi berkas perizinan terhadap 100 berkas uji menghasilkan data:\n• Metode W: 15 berkas/jam, 0 kesalahan verifikasi\n• Metode X: 18 berkas/jam, 4 kesalahan verifikasi\n• Metode Y: 22 berkas/jam, 6 kesalahan verifikasi\n• Metode Z: 20 berkas/jam, 0 kesalahan verifikasi\n\nKesimpulan induktif yang paling tepat berdasarkan hasil uji coba adalah...',
     opsi: [
-      'Metode W adalah metode dengan kecepatan tertinggi di antara keempat metode.',
-      'Metode Y paling layak dipilih karena memiliki tingkat kesalahan paling rendah.',
-      'Semakin tinggi kecepatan verifikasi, jumlah kesalahan selalu meningkat tanpa pengecualian.',
-      'Metode Z menunjukkan keseimbangan terbaik antara kecepatan tinggi dan ketepatan penuh (nol kesalahan) di antara metode yang diuji.',
-      'Keempat metode menghasilkan kecepatan pemrosesan dan akurasi yang identik.'
+      'Metode W adalah metode dengan kecepatan pemrosesan tertinggi sekaligus paling akurat di antara keempat metode.',
+      'Metode Y paling layak dipilih sebagai standar karena memiliki tingkat kesalahan verifikasi paling rendah.',
+      'Semakin tinggi kecepatan verifikasi berkas, jumlah kesalahan yang muncul selalu meningkat tanpa pengecualian.',
+      'Metode Z menawarkan kombinasi terbaik antara kecepatan tinggi dan akurasi penuh (nol kesalahan) dalam uji coba.',
+      'Keempat metode uji coba menghasilkan kecepatan pemrosesan dan tingkat akurasi yang sepenuhnya identik.'
     ],
     kunci: 3,
     pembahasan: 'Metode Z mencapai 20 berkas/jam dengan 0 kesalahan—lebih cepat daripada W (15 berkas/jam, 0 salah) sekaligus bebas kesalahan tidak seperti X dan Y (D).'
@@ -85,11 +85,11 @@ window.SKDApp.DATA_TIU_P5 = [
     subtopik: 'Verbal: Silogisme',
     soal: 'Cermati kedua premis berikut:\n• Semua pegawai fungsional perencana menguasai analisis anggaran.\n• Sebagian pegawai yang menguasai analisis anggaran mengikuti diklat keuangan negara.\n\nSimpulan yang PASTI SAH dari kedua premis di atas adalah...',
     opsi: [
-      'Semua pegawai fungsional perencana mengikuti diklat keuangan negara.',
-      'Sebagian pegawai fungsional perencana mengikuti diklat keuangan negara.',
-      'Semua peserta diklat keuangan negara adalah pegawai fungsional perencana.',
-      'Tidak ada pegawai fungsional perencana yang mengikuti diklat keuangan negara.',
-      'Tidak dapat ditarik kesimpulan pasti mengenai keikutsertaan pegawai fungsional perencana dalam diklat keuangan negara.'
+      'Semua pegawai fungsional perencana yang menguasai analisis anggaran mengikuti diklat keuangan negara.',
+      'Sebagian pegawai fungsional perencana yang menguasai analisis anggaran mengikuti diklat keuangan negara.',
+      'Semua pegawai yang mengikuti diklat keuangan negara dan menguasai analisis anggaran adalah perencana.',
+      'Tidak ada satu pun pegawai fungsional perencana yang menguasai analisis anggaran mengikuti diklat itu.',
+      'Tidak dapat ditarik kesimpulan pasti mengenai keikutsertaan fungsional perencana dalam diklat tersebut.'
     ],
     kunci: 4,
     pembahasan: 'Bentuk premis "Semua A adalah B" dan "Sebagian B adalah C" tidak menjamin irisan antara himpunan A dan C (sebagian B yang ikut C bisa seluruhnya berasal dari non-A). Jadi opsi A–D tidak pasti sah (E).'
@@ -115,11 +115,11 @@ window.SKDApp.DATA_TIU_P5 = [
     subtopik: 'Verbal: Silogisme',
     soal: 'Diketahui pernyataan: "Jika semua syarat berkas terverifikasi lengkap, maka pemohon berhak menerima nomor antrean wawancara atau jadwal uji praktik."\n\nIngkaran (negasi) yang tepat dari pernyataan implikasi majemuk tersebut adalah...',
     opsi: [
-      'Jika semua syarat berkas tidak terverifikasi lengkap, maka pemohon tidak menerima nomor antrean wawancara.',
-      'Semua syarat berkas tidak terverifikasi lengkap, atau pemohon menerima jadwal uji praktik.',
+      'Jika semua syarat berkas tidak terverifikasi lengkap, maka pemohon tidak menerima nomor antrean wawancara dan tidak menerima jadwal uji praktik.',
+      'Semua syarat berkas tidak terverifikasi lengkap, tetapi pemohon tetap menerima nomor antrean wawancara atau menerima jadwal uji praktik.',
       'Semua syarat berkas terverifikasi lengkap, tetapi pemohon tidak menerima nomor antrean wawancara dan tidak menerima jadwal uji praktik.',
-      'Pemohon berhak menerima nomor antrean wawancara dan jadwal uji praktik walaupun berkas belum lengkap.',
-      'Jika pemohon tidak menerima nomor antrean wawancara, maka syarat berkas belum lengkap.'
+      'Semua syarat berkas terverifikasi lengkap, tetapi pemohon tidak menerima nomor antrean wawancara atau tidak menerima jadwal uji praktik.',
+      'Jika pemohon tidak menerima nomor antrean wawancara dan tidak menerima jadwal uji praktik, maka syarat berkas tidak terverifikasi lengkap.'
     ],
     kunci: 2,
     pembahasan: 'Ingkaran implikasi P → (Q ∨ R) adalah P ∧ ¬(Q ∨ R) ≡ P ∧ (¬Q ∧ ¬R): syarat berkas terverifikasi lengkap, TETAPI pemohon tidak menerima nomor antrean wawancara DAN tidak menerima jadwal uji praktik (C).'

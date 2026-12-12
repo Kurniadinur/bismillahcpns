@@ -786,6 +786,15 @@ table.data-table tbody tr:nth-child(even) {
   border-color: #f87171;
 }
 
+.timer-pill.no-timer {
+  background: rgba(16, 185, 129, 0.2);
+  border-color: #34d399;
+  color: #ecfdf5;
+  font-family: inherit;
+  font-size: 13px;
+  letter-spacing: 0.2px;
+}
+
 .exam-layout {
   display: grid;
   grid-template-columns: 1fr 310px;

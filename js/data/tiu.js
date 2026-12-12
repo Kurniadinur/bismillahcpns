@@ -7,11 +7,11 @@ window.SKDApp.DATA_TIU = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Dalam tiga tahun terakhir, setiap kali suatu kementerian menerapkan tanda tangan elektronik tersertifikasi untuk dokumen perizinan, rata-rata waktu pengesahan berkas turun dari 5 hari kerja menjadi kurang dari 24 jam dan tingkat kehilangan dokumen fisik menjadi nol. Tahun ini, Dinas Perizinan Kota Z mulai menerapkan tanda tangan elektronik tersertifikasi pada seluruh layanan perizinannya. Kesimpulan induktif yang paling tepat adalah...",
     "opsi": [
-      "Dinas Perizinan Kota Z berpeluang besar mengalami percepatan waktu pengesahan berkas secara signifikan dan menekan risiko kehilangan dokumen.",
-      "Seluruh pegawai Dinas Perizinan Kota Z tidak lagi membutuhkan pengawasan atasan.",
-      "Semua pemohon perizinan di Kota Z pasti tidak akan pernah mengajukan komplain lagi.",
-      "Penggunaan tanda tangan elektronik otomatis menghapus seluruh biaya retribusi daerah.",
-      "Dinas lain yang belum memakai tanda tangan elektronik dipastikan mengalami kebocoran anggaran."
+      "Dinas Perizinan Kota Z berpeluang besar mempercepat pengesahan berkas dan menekan kehilangan dokumen.",
+      "Seluruh pegawai Dinas Perizinan Kota Z tidak lagi membutuhkan pengawasan atasan maupun evaluasi rutin.",
+      "Semua pemohon perizinan di Kota Z dipastikan tidak akan pernah mengajukan keluhan layanan daerah.",
+      "Penerapan tanda tangan elektronik secara otomatis menghapus seluruh biaya retribusi perizinan daerah.",
+      "Dinas lain yang belum memakai tanda tangan elektronik dipastikan mengalami kebocoran anggaran operasional."
     ],
     "kunci": 0,
     "pembahasan": "Penalaran induktif menarik prediksi beralasan berdasarkan pola konsisten pada kasus-kasus sebelumnya tanpa membuat klaim mutlak yang melampaui bukti (A)."
@@ -22,11 +22,11 @@ window.SKDApp.DATA_TIU = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Pengamatan terhadap lima kota percontohan transportasi publik menunjukkan fakta berikut:\n• Kota A menambah jalur khusus bus dan integrasi tarif → jumlah pengguna naik 34%.\n• Kota B hanya menambah armada tanpa jalur khusus → jumlah pengguna naik 4%.\n• Kota C menambah jalur khusus bus dan integrasi tarif → jumlah pengguna naik 38%.\n• Kota D hanya memperbarui halte tanpa integrasi tarif → jumlah pengguna naik 6%.\n• Kota E menambah jalur khusus bus dan integrasi tarif → jumlah pengguna naik 31%.\n\nGeneralisasi induktif yang paling akurat dari data tersebut adalah...",
     "opsi": [
-      "Pembaruan halte merupakan faktor tunggal penentu lonjakan penumpang transportasi publik.",
-      "Kombinasi jalur khusus bus dan integrasi tarif mendorong peningkatan jumlah pengguna jauh lebih tinggi dibandingkan perbaikan parsial.",
-      "Penambahan armada baru selalu gagal menarik penumpang di seluruh kota.",
-      "Kota B dan Kota D memiliki jumlah penduduk yang sama persis.",
-      "Setiap kota di dunia wajib menaikkan tarif transportasi agar penumpang bertambah."
+      "Pembaruan halte tanpa integrasi tarif merupakan faktor tunggal penentu lonjakan penumpang transportasi.",
+      "Kombinasi jalur khusus bus dan integrasi tarif meningkatkan penumpang jauh melebihi perbaikan parsial.",
+      "Penambahan armada baru tanpa jalur khusus selalu menyebabkan penurunan jumlah penumpang di seluruh kota.",
+      "Kota B dan Kota D memiliki jumlah penduduk serta lintasan transportasi publik yang sama persis.",
+      "Setiap kota wajib menaikkan tarif transportasi publik agar jumlah pengguna meningkat di atas 30%."
     ],
     "kunci": 1,
     "pembahasan": "Dari perbandingan kelima kasus, kota dengan kombinasi jalur khusus dan integrasi tarif (A, C, E) konsisten mencatat kenaikan >30%, jauh melampaui perbaikan parsial pada B dan D (B)."
@@ -128,10 +128,10 @@ window.SKDApp.DATA_TIU = [
     "soal": "Hasil pemantauan pada empat unit layanan terpadu yang menerapkan integrasi antrean digital menunjukkan penurunan rata-rata waktu tunggu dari 45 menit menjadi 12 menit. Sementara itu, dua unit pembanding dengan jumlah pemohon serupa yang belum terintegrasi tetap mencatat waktu tunggu 42 menit. Kesimpulan induktif yang paling kuat berdasarkan data tersebut adalah...",
     "opsi": [
       "Seluruh kantor pemerintah di Indonesia pasti memiliki waktu tunggu di bawah 15 menit setelah memakai aplikasi.",
-      "Aplikasi digital secara otomatis menghilangkan seluruh kendala sumber daya manusia.",
-      "Jumlah pemohon tidak memengaruhi lamanya waktu tunggu di seluruh instansi mana pun.",
-      "Integrasi antrean digital berkaitan erat dengan penurunan signifikan waktu tunggu pada unit layanan yang diamati.",
-      "Unit yang belum terintegrasi tidak memerlukan perbaikan prosedur kerja."
+      "Aplikasi digital secara otomatis menghilangkan seluruh kendala sumber daya manusia pada unit layanan.",
+      "Jumlah pemohon layanan tidak pernah memengaruhi lamanya waktu tunggu di seluruh instansi mana pun.",
+      "Integrasi antrean digital berkaitan erat dengan penurunan waktu tunggu pada unit layanan yang diamati.",
+      "Kedua unit pembanding yang belum terintegrasi tidak memerlukan perbaikan prosedur layanan sama sekali."
     ],
     "kunci": 3,
     "pembahasan": "Penalaran induktif menarik generalisasi terukur dari pola fakta pengamatan tanpa melompat pada klaim absolut (\"seluruh\", \"pasti\", \"menghilangkan seluruh\"). Pilihan D merangkum hubungan empiris data secara tepat dan proporsional."
@@ -142,11 +142,11 @@ window.SKDApp.DATA_TIU = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Dari lima proyek konstruksi daerah pada tahun sebelumnya, empat proyek yang mengalami keterlambatan penyelesaian selalu diawali oleh dua kondisi: proses lelang mundur lebih dari tiga minggu dan keterlambatan distribusi material lokal. Tahun ini, Proyek Jembatan X mengalami kemunduran proses lelang selama empat minggu dan gangguan distribusi material lokal. Prediksi induktif yang paling beralasan adalah...",
     "opsi": [
-      "Proyek Jembatan X pasti gagal diselesaikan selamanya.",
-      "Semua proyek yang tidak mengalami kemunduran lelang tidak membutuhkan material lokal.",
-      "Proses lelang tidak pernah berdampak pada jadwal konstruksi jembatan.",
-      "Proyek Jembatan X akan selesai lebih cepat dari jadwal awal.",
-      "Proyek Jembatan X berisiko tinggi mengalami keterlambatan penyelesaian jika tidak ada langkah mitigasi."
+      "Proyek Jembatan X dipastikan gagal total dan tidak pernah bisa diselesaikan selamanya.",
+      "Semua proyek yang lelangnya tepat waktu pasti tidak membutuhkan pasokan material lokal.",
+      "Kemunduran jadwal lelang dan distribusi material tidak pernah berdampak pada konstruksi.",
+      "Proyek Jembatan X pasti selesai lebih cepat dari jadwal awal tanpa langkah penyesuaian.",
+      "Proyek Jembatan X berisiko tinggi mengalami keterlambatan penyelesaian tanpa langkah mitigasi."
     ],
     "kunci": 4,
     "pembahasan": "Penalaran induktif bersifat probabilistik berdasarkan kesamaan pola kasus terdahulu. Karena kedua indikator risiko muncul pada Proyek Jembatan X, kesimpulan induktif terbaik adalah proyek berisiko tinggi terlambat tanpa mitigasi (E)."

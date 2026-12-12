@@ -7,11 +7,11 @@ window.SKDApp.DATA_TIU_P3 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Hasil evaluasi lima perpustakaan daerah menunjukkan bahwa tiga perpustakaan yang memperpanjang jam buka hingga pukul 20.00 dan menyediakan ruang diskusi kelompok mengalami kenaikan kunjungan pelajar sebesar 45%–52%. Sementara itu, dua perpustakaan yang tutup pukul 15.00 tetap stagnan. Kesimpulan induktif yang paling kuat adalah...",
     "opsi": [
-      "Perpanjangan jam operasional malam hari dan penyediaan ruang diskusi berkorelasi positif dengan peningkatan kunjungan pelajar pada perpustakaan yang diamati.",
-      "Seluruh pelajar di Indonesia tidak dapat belajar pada siang hari.",
-      "Perpustakaan yang tutup pukul 15.00 tidak memiliki koleksi buku pelajaran.",
-      "Penambahan buku baru tidak pernah memengaruhi minat baca masyarakat.",
-      "Setiap gedung pemerintah wajib buka 24 jam penuh."
+      "Jam buka hingga malam dan ruang diskusi berasosiasi dengan kenaikan kunjungan pelajar di perpustakaan sampel.",
+      "Seluruh pelajar di Indonesia dipastikan tidak mampu belajar secara efektif pada jam operasional siang hari.",
+      "Kedua perpustakaan yang tutup pukul 15.00 dipastikan tidak memiliki koleksi buku pelajaran yang memadai.",
+      "Penambahan koleksi buku terbaru tidak pernah memengaruhi tingkat kunjungan maupun minat baca para pelajar.",
+      "Setiap gedung layanan publik pemerintah wajib dibuka 24 jam penuh agar kunjungan masyarakat meningkat drastis."
     ],
     "kunci": 0,
     "pembahasan": "Generalisasi induktif yang sah merangkum pola hubungan pada kelompok yang diamati secara terukur tanpa klaim absolut di luar sampel (A)."
@@ -22,11 +22,11 @@ window.SKDApp.DATA_TIU_P3 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Dalam pemantauan empat tahun terakhir pada dinas kependudukan:\n• Tahun 2022: layanan loket manual penuh → 380 keluhan keterlambatan.\n• Tahun 2023: 30% layanan digital → 260 keluhan keterlambatan.\n• Tahun 2024: 60% layanan digital → 140 keluhan keterlambatan.\n• Tahun 2025: 90% layanan digital → 20 keluhan keterlambatan.\n\nSimpulan induktif yang paling tepat berdasarkan pola data tersebut adalah...",
     "opsi": [
-      "Semakin banyak layanan digital, semakin banyak warga yang tidak mengurus dokumen.",
-      "Peningkatan porsi layanan digital diiringi oleh penurunan jumlah keluhan keterlambatan secara konsisten.",
-      "Pada tahun 2022 tidak ada warga yang dilayani sama sekali.",
-      "Penurunan keluhan terjadi karena kantor dinas pindah lokasi.",
-      "Setiap tambahan 30% layanan digital meningkatkan 120 keluhan baru."
+      "Semakin besar porsi layanan digital yang diterapkan, semakin banyak warga enggan mengurus dokumen.",
+      "Peningkatan porsi layanan digital secara konsisten diiringi penurunan jumlah keluhan keterlambatan.",
+      "Pada tahun 2022 tidak ada warga yang dilayani karena seluruh loket kependudukan masih manual.",
+      "Penurunan jumlah keluhan keterlambatan sepenuhnya terjadi karena kantor dinas berpindah lokasi.",
+      "Setiap penambahan 30% porsi layanan digital selalu menimbulkan 120 keluhan keterlambatan baru."
     ],
     "kunci": 1,
     "pembahasan": "Setiap kenaikan +30% porsi digital konsisten diikuti penurunan 120 keluhan keterlambatan (380 → 260 → 140 → 20), mendukung simpulan induktif A."
@@ -37,11 +37,11 @@ window.SKDApp.DATA_TIU_P3 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Dari 10 proyek perbaikan jalan desa yang selesai lebih cepat dari target kontrak, sembilan di antaranya melakukan survei kondisi tanah sebelum lelang dan menjadwalkan pengiriman aspal dari dua pemasok cadangan. Bulan depan, Proyek Jalan Desa Makmur memulai survei kondisi tanah sebelum lelang dan menyiapkan dua pemasok cadangan. Prediksi induktif yang paling masuk akal adalah...",
     "opsi": [
-      "Proyek Jalan Desa Makmur pasti selesai dalam satu hari.",
-      "Tidak ada proyek jalan desa lain yang bisa selesai tepat waktu.",
-      "Proyek Jalan Desa Makmur memiliki peluang besar selesai tepat waktu atau lebih cepat dari jadwal kontrak.",
-      "Penggunaan dua pemasok cadangan menggandakan biaya pembangunan.",
-      "Survei kondisi tanah hanya diperlukan pada pembangunan jembatan."
+      "Proyek Jalan Desa Makmur dipastikan langsung selesai dalam satu hari kerja sejak tanda tangan kontrak.",
+      "Tidak ada satu pun proyek perbaikan jalan desa lain yang sanggup selesai sesuai jadwal target kontrak.",
+      "Proyek Jalan Desa Makmur berpeluang besar selesai tepat waktu atau lebih cepat dari target kontrak.",
+      "Penyediaan dua pemasok aspal cadangan secara otomatis menggandakan biaya pembangunan jalan desa.",
+      "Survei kondisi tanah sebelum lelang hanya diperlukan pada pembangunan jembatan, bukan jalan desa."
     ],
     "kunci": 2,
     "pembahasan": "Kesamaan dua faktor pendukung keberhasilan pada mayoritas proyek terdahulu menghasilkan prediksi probabilistik yang beralasan pada opsi C."
@@ -52,11 +52,11 @@ window.SKDApp.DATA_TIU_P3 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Pengamatan terhadap enam sekolah negeri memperlihatkan bahwa sekolah yang rutin mengadakan simulasi literasi numerasi mingguan rata-rata meraih skor asesmen di atas 82, sedangkan sekolah tanpa latihan rutin berada di rentang 64–69. Generalisasi induktif yang paling tepat adalah...",
     "opsi": [
-      "Seluruh sekolah negeri di provinsi tersebut pasti memiliki skor di atas 90.",
-      "Siswa di sekolah tanpa latihan rutin dilarang mengikuti ujian asesmen.",
-      "Skor asesmen siswa sepenuhnya ditentukan oleh luas gedung sekolah.",
+      "Seluruh sekolah negeri di provinsi tersebut pasti meraih skor asesmen di atas 90.",
+      "Siswa pada sekolah tanpa simulasi rutin dilarang mengikuti ujian asesmen nasional.",
+      "Capaian skor asesmen siswa sepenuhnya ditentukan oleh luas bangunan gedung sekolah.",
       "Latihan simulasi rutin berpotensi besar meningkatkan capaian literasi numerasi siswa.",
-      "Latihan mingguan tidak memberikan perbedaan berarti terhadap skor siswa."
+      "Pelaksanaan latihan mingguan tidak memberikan perbedaan berarti terhadap skor siswa."
     ],
     "kunci": 3,
     "pembahasan": "Perbedaan skor konsisten antara kedua kelompok mendukung generalisasi induktif probabilistik pada opsi D."

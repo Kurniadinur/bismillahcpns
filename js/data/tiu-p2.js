@@ -7,11 +7,11 @@ window.SKDApp.DATA_TIU_P2 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Empat pemerintah kabupaten yang menerapkan sistem e-retribusi pasar tradisional mencatat kenaikan penerimaan asli daerah sebesar 28%–35% dalam enam bulan pertama serta penurunan kebocoran karcis hingga di bawah 2%. Sementara itu, tiga kabupaten tetangga yang masih menggunakan karcis kertas hanya tumbuh 3%–5%. Generalisasi induktif yang paling sah adalah...",
     "opsi": [
-      "Penerapan e-retribusi berasosiasi kuat dengan peningkatan penerimaan daerah dan penekanan kebocoran pada kabupaten yang diamati.",
-      "Seluruh pasar tradisional di Indonesia tidak memerlukan petugas penarik retribusi lagi.",
-      "Karcis kertas secara pasti menyebabkan kerugian negara sebesar 35% di seluruh provinsi.",
-      "Tiga kabupaten yang memakai karcis kertas memiliki jumlah pedagang yang jauh lebih sedikit.",
-      "Setiap aplikasi pemerintah selalu menaikkan pendapatan daerah minimal 30%."
+      "Penerapan e-retribusi berasosiasi kuat dengan kenaikan PAD dan penurunan kebocoran di kabupaten sampel.",
+      "Seluruh pasar tradisional di Indonesia dipastikan tidak memerlukan petugas pemungut retribusi lagi sama sekali.",
+      "Penggunaan karcis kertas secara pasti menyebabkan kerugian negara sebesar 35% di seluruh provinsi Indonesia.",
+      "Ketiga kabupaten pengguna karcis kertas pasti memiliki jumlah pedagang pasar yang jauh lebih sedikit.",
+      "Setiap aplikasi layanan pemerintah pasti menaikkan pendapatan asli daerah minimal 30% dalam enam bulan."
     ],
     "kunci": 0,
     "pembahasan": "Penalaran induktif yang tepat merangkum pola empiris dari sampel pengamatan tanpa menyimpulkan secara mutlak di luar data (A)."
@@ -22,11 +22,11 @@ window.SKDApp.DATA_TIU_P2 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Data harian ruang layanan paspor selama lima hari kerja menunjukkan:\n• Senin: 4 loket buka → waktu rata-rata selesai 64 menit.\n• Selasa: 6 loket buka → waktu rata-rata selesai 44 menit.\n• Rabu: 8 loket buka → waktu rata-rata selesai 32 menit.\n• Kamis: 10 loket buka → waktu rata-rata selesai 25 menit.\n• Jumat: 12 loket buka → waktu rata-rata selesai 21 menit.\n\nKesimpulan induktif paling tepat dari tren data tersebut adalah...",
     "opsi": [
-      "Penambahan jumlah loket selalu memperlambat proses verifikasi paspor.",
-      "Penambahan loket buka menurunkan waktu layanan rata-rata, dengan laju penurunan yang semakin melandai saat loket semakin banyak.",
-      "Jika dibuka 14 loket, waktu layanan rata-rata pasti menjadi nol menit.",
-      "Jumlah pemohon pada hari Senin selalu dua kali lipat hari Jumat.",
-      "Membuka 4 loket lebih efisien daripada membuka 12 loket."
+      "Penambahan jumlah loket pelayanan secara konsisten memperlambat proses verifikasi paspor setiap hari kerja.",
+      "Penambahan jumlah loket menurunkan waktu layanan rata-rata, tetapi laju penurunannya makin melandai.",
+      "Apabila dibuka 14 loket pada hari berikutnya, waktu layanan rata-rata pasti langsung menjadi nol menit.",
+      "Jumlah pemohon paspor pada hari Senin dipastikan selalu dua kali lipat dibandingkan hari Jumat.",
+      "Membuka 4 loket jauh lebih efisien dan cepat memproses paspor dibandingkan membuka 12 loket."
     ],
     "kunci": 1,
     "pembahasan": "Dari data terlihat penurunan tajam di awal (−20 mnt, −12 mnt) lalu melandai (−7 mnt, −4 mnt). Pilihan B menangkap dua pola induktif tersebut secara akurat."
@@ -37,11 +37,11 @@ window.SKDApp.DATA_TIU_P2 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Dalam evaluasi tiga gelombang pelatihan dasar CPNS:\n• Gelombang I (ceramah penuh): skor rata-rata studi kasus akhir 66.\n• Gelombang II (ceramah + diskusi kelompok): skor rata-rata studi kasus akhir 78.\n• Gelombang III (simulasi praktik lapangan + diskusi kelompok): skor rata-rata studi kasus akhir 89.\n\nSimpulan induktif yang paling beralasan untuk perancangan pelatihan Gelombang IV adalah...",
     "opsi": [
-      "Materi teori harus dihapus 100% dari seluruh kurikulum pelatihan CPNS.",
-      "Peserta Gelombang I memiliki tingkat kecerdasan lebih rendah daripada Gelombang III.",
-      "Pelibatan metode aktif seperti diskusi dan simulasi praktik cenderung menghasilkan capaian pemecahan kasus yang lebih tinggi dibandingkan ceramah satu arah.",
-      "Skor studi kasus Gelombang IV pasti mencapai 100 apabila memakai simulasi praktik.",
-      "Diskusi kelompok tidak memberikan pengaruh apa pun terhadap pemahaman peserta."
+      "Seluruh materi teori wajib dihapus seratus persen dari kurikulum pelatihan dasar CPNS di semua instansi.",
+      "Peserta Gelombang I pasti memiliki tingkat kecerdasan awal jauh lebih rendah daripada peserta Gelombang III.",
+      "Metode aktif berupa diskusi dan simulasi praktik cenderung menaikkan skor studi kasus dibanding ceramah.",
+      "Skor rata-rata studi kasus Gelombang IV pasti mencapai nilai sempurna 100 apabila memakai simulasi praktik.",
+      "Penerapan diskusi kelompok tidak memberikan pengaruh nyata terhadap capaian pemecahan studi kasus peserta."
     ],
     "kunci": 2,
     "pembahasan": "Kenaikan berjenjang (66 → 78 → 89) seiring bertambahnya metode pembelajaran aktif mendukung simpulan probabilistik pada opsi C."
@@ -52,11 +52,11 @@ window.SKDApp.DATA_TIU_P2 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Pada enam laporan audit pengadaan daerah yang mengalami temuan pemborosan anggaran, lima di antaranya memiliki pola yang sama: penyusunan harga perkiraan sendiri (HPS) tidak membandingkan minimal tiga penyedia dan jadwal survei pasar diperpendek menjadi satu hari. Tahun ini, Pengadaan Alat Kesehatan Daerah Y menyusun HPS hanya dari satu brosur dan survei dilakukan dalam satu hari. Prediksi induktif yang paling tepat adalah...",
     "opsi": [
-      "Pengadaan Daerah Y dipastikan bebas dari segala temuan audit.",
-      "Survei satu hari menjamin harga paling murah di pasaran.",
-      "Seluruh pengadaan alat kesehatan di setiap daerah selalu bermasalah.",
-      "Pengadaan Daerah Y memiliki kerentanan tinggi terhadap temuan ketidakwajaran harga jika tidak segera direviu ulang.",
-      "HPS tidak memiliki hubungan dengan hasil audit keuangan."
+      "Pengadaan Alat Kesehatan Daerah Y dipastikan bebas dari segala temuan audit keuangan.",
+      "Pemendekan jadwal survei pasar menjadi satu hari menjamin perolehan harga paling murah dan wajar.",
+      "Seluruh kegiatan pengadaan alat kesehatan di setiap daerah dipastikan selalu mengalami pemborosan.",
+      "Pengadaan Daerah Y rentan mengalami temuan ketidakwajaran harga apabila tidak segera direviu ulang.",
+      "Cara penyusunan HPS dan durasi survei pasar tidak memiliki kaitan dengan hasil audit pengadaan."
     ],
     "kunci": 3,
     "pembahasan": "Kesamaan indikator risiko pada pola kasus terdahulu menghasilkan prediksi probabilistik tentang tingginya kerentanan temuan (D)."
@@ -67,11 +67,11 @@ window.SKDApp.DATA_TIU_P2 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Catatan layanan pengaduan daring instansi menunjukkan perkembangan tiap triwulan:\n• Triwulan I: 1.000 aduan masuk, rasio selesai digital 20%.\n• Triwulan II: 1.200 aduan masuk, rasio selesai digital 35%.\n• Triwulan III: 1.400 aduan masuk, rasio selesai digital 50%.\n• Triwulan IV: 1.600 aduan masuk, rasio selesai digital 65%.\n\nJika tren pertumbuhan linier tersebut berlanjut pada Triwulan I tahun berikutnya, perkiraan yang paling logis adalah...",
     "opsi": [
-      "Tidak ada lagi aduan masyarakat yang masuk ke instansi.",
-      "Sekitar 2.400 aduan masuk dengan rasio penyelesaian digital 100%.",
-      "Jumlah aduan turun menjadi 1.000 dengan rasio 50%.",
-      "Rasio penyelesaian digital turun kembali menjadi 20%.",
-      "Sekitar 1.800 aduan masuk dengan rasio penyelesaian digital sekitar 80%."
+      "Tidak ada lagi aduan masyarakat yang masuk karena seluruh persoalan layanan selesai.",
+      "Sekitar 2.400 aduan masuk dengan rasio penyelesaian digital mencapai tepat 100%.",
+      "Jumlah aduan masuk turun kembali menjadi 1.000 dengan rasio penyelesaian digital 50%.",
+      "Sekitar 1.800 aduan masuk, namun rasio penyelesaian digital turun kembali menjadi 20%.",
+      "Sekitar 1.800 aduan masuk dengan rasio penyelesaian digital mencapai sekitar 80%."
     ],
     "kunci": 4,
     "pembahasan": "Pola bertambah tetap +200 aduan/triwulan (1.600 → 1.800) dan +15% rasio penyelesaian digital (65% → 80%). Pilihan E konsisten dengan tren."
@@ -85,8 +85,8 @@ window.SKDApp.DATA_TIU_P2 = [
       "Jika layanan verifikasi daring terhambat, maka sistem server pusat tidak diperbarui secara berkala.",
       "Jika sistem server pusat tidak diperbarui secara berkala, maka layanan verifikasi daring terhambat.",
       "Jika layanan verifikasi daring tidak terhambat, maka sistem server pusat diperbarui secara berkala.",
-      "Sistem server pusat diperbarui secara berkala dan layanan verifikasi daring terhambat.",
-      "Layanan verifikasi daring selalu terhambat meskipun server diperbarui."
+      "Sistem server pusat diperbarui secara berkala, tetapi layanan verifikasi daring tetap saja terhambat.",
+      "Layanan verifikasi daring pasti selalu terhambat meskipun sistem server pusat diperbarui secara berkala."
     ],
     "kunci": 0,
     "pembahasan": "Ekuivalensi kontraposisi dari implikasi (P → ~Q) adalah (Q → ~P): \"Jika layanan verifikasi daring terhambat, maka sistem server pusat tidak diperbarui secara berkala\" (A)."
@@ -99,9 +99,9 @@ window.SKDApp.DATA_TIU_P2 = [
     "opsi": [
       "Jika peserta tidak lolos verifikasi administrasi, maka peserta tidak memperoleh kartu ujian dan tidak masuk daftar verifikasi ulang.",
       "Peserta lolos verifikasi administrasi, tetapi tidak memperoleh kartu ujian dan tidak masuk daftar verifikasi ulang.",
-      "Peserta tidak lolos verifikasi administrasi atau memperoleh kartu ujian.",
-      "Peserta lolos verifikasi administrasi, atau tidak memperoleh kartu ujian.",
-      "Jika peserta memperoleh kartu ujian, maka peserta lolos verifikasi administrasi."
+      "Peserta tidak lolos verifikasi administrasi, tetapi tetap memperoleh kartu ujian atau masuk daftar verifikasi ulang.",
+      "Peserta lolos verifikasi administrasi, tetapi tidak memperoleh kartu ujian atau tidak masuk daftar verifikasi ulang.",
+      "Jika peserta memperoleh kartu ujian atau masuk daftar verifikasi ulang, maka peserta lolos verifikasi administrasi."
     ],
     "kunci": 1,
     "pembahasan": "Ingkaran dari P → (Q ∨ R) adalah P ∧ ~(Q ∨ R) ≡ P ∧ (~Q ∧ ~R), yaitu \"Peserta lolos verifikasi administrasi, tetapi tidak memperoleh kartu ujian dan tidak masuk daftar verifikasi ulang\" (B)."
