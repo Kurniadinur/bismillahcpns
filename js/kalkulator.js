@@ -707,11 +707,21 @@
   const SKD38_DATA = window.SKD2024_38JURUSAN_DATA || { meta: {}, majors: [], rows: [] };
   const STAT_ACEH_DATA = window.STATISTISI2024_ACEH_DATA || { rows: [], integrasi: [] };
 
+  function isStrictlyAcehRow(r) {
+    const blob = `${r.i || ''} ${r.l || ''}`;
+    if (/sumatera\s+(ii|iii|iv)\b|pekanbaru|batam|tanjung\s*pinang|palembang|padang|jambi|bengkulu|lampung/i.test(blob) && !/aceh|banda aceh|sabang|lhokseumawe|langsa|pidie|simeulue/i.test(blob)) {
+      return false;
+    }
+    return true;
+  }
+
   const ACEH_INTEG_ROWS = (() => {
     const map = new Map();
-    (BENCH_DATA.integrasi || []).forEach((r) => map.set(r.np, { ...r }));
+    (BENCH_DATA.integrasi || []).forEach((r) => {
+      if (isStrictlyAcehRow(r)) map.set(r.np, { ...r });
+    });
     (STAT_ACEH_DATA.integrasi || []).forEach((r) => {
-      if (!map.has(r.np)) map.set(r.np, { ...r });
+      if (isStrictlyAcehRow(r) && !map.has(r.np)) map.set(r.np, { ...r });
     });
     return Array.from(map.values());
   })();
@@ -720,9 +730,10 @@
   const ACEH_SKD_ROWS = (() => {
     const map = new Map();
     (SKD38_DATA.rows || []).forEach((r) => {
-      if (r.a === 1) map.set(r.np, { ...r });
+      if (r.a === 1 && isStrictlyAcehRow(r)) map.set(r.np, { ...r });
     });
     (STAT_ACEH_DATA.rows || []).forEach((r) => {
+      if (!isStrictlyAcehRow(r)) return;
       const ex = map.get(r.np);
       if (ex) {
         if (r.skb != null && ex.skb == null) ex.skb = r.skb;
@@ -733,6 +744,7 @@
       }
     });
     ACEH_INTEG_ROWS.forEach((r) => {
+      if (!isStrictlyAcehRow(r)) return;
       const ex = map.get(r.np);
       if (ex) {
         ex.a = 1;
@@ -797,7 +809,36 @@
     if (/pemerintah.*banda aceh/i.test(s)) return 'Kota Banda Aceh';
     if (/pemerintah.*pidie/i.test(s)) return 'Kab. Pidie';
     if (/pemerintah.*aceh/i.test(s)) return 'Pemprov Aceh';
-    return s.length > 26 ? s.slice(0, 24) + '…' : s;
+    return s.replace(/^\d+\s+/, '').trim();
+  }
+
+  function cleanLokasiPart(seg) {
+    return seg
+      .replace(/\s+\d+\s+/g, ' ')
+      .replace(/^\d+\s+/, '')
+      .replace(/\s+\d+$/, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function formatDetailLokasi(r) {
+    const raw = String(r.l || '').trim();
+    if (!raw) return '';
+    const parts = raw
+      .split('|')
+      .map(cleanLokasiPart)
+      .filter((p) => {
+        if (!p) return false;
+        if (/^(ACEH|PEMERINTAH (KABUPATEN|KOTA|PROVINSI)?\s*[A-Z\s]*|KEMENTERIAN .*|BADAN KEPEGAWAIAN NEGARA|PERGURUAN TINGGI NEGERI)$/i.test(p)) {
+          return false;
+        }
+        if (/^Direktorat Jenderal /i.test(p)) return false;
+        if (/^ANAK PEMERINTAH /i.test(p)) return false;
+        if (/^Kementerian ATR\/BPN - /i.test(p)) return true;
+        return true;
+      });
+    const cleanParts = parts.length ? parts : [cleanLokasiPart(raw)];
+    return cleanParts.join(' • ');
   }
 
   const SAINGAN_PAGE_SIZE = 50;
@@ -1004,7 +1045,7 @@
       if (sState.status === 'PASS' && !isPass) return false;
       if (sState.status === 'FAIL' && isPass) return false;
       if (q) {
-        const hay = `${r.n} ${r.m} ${r.i} ${r.j} ${r.ket}`.toLowerCase();
+        const hay = `${r.n} ${r.m} ${r.i} ${shortInstansi(r.i)} ${r.l || ''} ${r.j} ${r.ket}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -1040,9 +1081,9 @@
     if (nextBtn) nextBtn.disabled = sState.page >= totalPages;
 
     if (sState.modeInteg) {
-      thead.innerHTML = '<tr><th>#</th><th>Peserta</th><th>Instansi</th><th>SKD</th><th>SKB</th><th>Akhir</th><th>Status</th><th></th></tr>';
+      thead.innerHTML = '<tr><th>#</th><th>Peserta</th><th>Instansi &amp; Lokasi</th><th>SKD</th><th>SKB</th><th>Akhir</th><th>Status</th><th></th></tr>';
     } else {
-      thead.innerHTML = '<tr><th>#</th><th>Peserta</th><th>Instansi</th><th>TWK</th><th>TIU</th><th>TKP</th><th>SKD</th><th>Status</th><th></th></tr>';
+      thead.innerHTML = '<tr><th>#</th><th>Peserta</th><th>Instansi &amp; Lokasi</th><th>TWK</th><th>TIU</th><th>TKP</th><th>SKD</th><th>Status</th><th></th></tr>';
     }
 
     if (!pageRows.length) {
@@ -1055,13 +1096,15 @@
         const isPass = sState.modeInteg ? !!r.lulus : String(r.ket || '').toUpperCase().startsWith('P/L');
         const statusCls = isPass ? 'badge-emerald' : r.ket === 'P' ? 'badge-blue' : 'badge-rose';
         const instShort = shortInstansi(r.i);
+        const lokDetail = formatDetailLokasi(r);
+        const instHtml = `<div class="bench-cell-title">${escHtml(instShort)}</div>${lokDetail ? `<div class="bench-cell-sub">${escHtml(lokDetail)}</div>` : ''}`;
         const actions = `<div class="bench-btn-row"><button type="button" class="btn btn-outline s-act-target">Target</button><button type="button" class="btn btn-outline s-act-rank">+Rank</button></div>`;
 
         if (sState.modeInteg) {
           return `<tr data-s-np="${escHtml(r.np)}">
             <td>${startIdx + idx + 1}</td>
             <td><div class="bench-cell-title">${escHtml(r.n)}</div><div class="bench-cell-sub">${escHtml(r.m)}</div></td>
-            <td>${escHtml(instShort)}</td>
+            <td>${instHtml}</td>
             <td>${r.skd ?? '-'}</td>
             <td>${r.skb != null ? fmt(r.skb, 1) : '-'}</td>
             <td><strong>${r.akhir != null ? fmt(r.akhir, 2) : '-'}</strong></td>
@@ -1073,7 +1116,7 @@
         return `<tr data-s-np="${escHtml(r.np)}">
           <td>${startIdx + idx + 1}</td>
           <td><div class="bench-cell-title">${escHtml(r.n)}</div><div class="bench-cell-sub">${escHtml(r.m)}</div></td>
-          <td>${escHtml(instShort)}</td>
+          <td>${instHtml}</td>
           <td>${r.twk ?? '-'}</td>
           <td>${r.tiu ?? '-'}</td>
           <td>${r.tkp ?? '-'}</td>
