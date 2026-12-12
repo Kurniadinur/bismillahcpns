@@ -349,19 +349,19 @@
 
       <!-- ==================== TAB 3: DATA SAINGAN 2024 ==================== -->
       <section id="calc-tab-data" class="calc-tab-panel hidden">
-        <div class="calc-subtab-bar" role="group" aria-label="Pilih dataset CPNS 2024">
-          <button type="button" class="chip active" data-bench-view="aceh">Integrasi Aceh &amp; Sum I (16 Jurusan)</button>
-          <button type="button" class="chip" data-bench-view="skd38">Bank Data SKD Nasional (38 Jurusan)</button>
+        <div class="calc-subtab-bar" role="group" aria-label="Pilih tampilan pembanding 2024">
+          <button type="button" class="chip active" data-bench-view="skd38">Ranking Jurusan &amp; Potensi Pakai SKD 2024</button>
+          <button type="button" class="chip" data-bench-view="aceh">Integrasi SKD+SKB Aceh (2024)</button>
         </div>
 
-        <!-- VIEW A: DATA ACEH & SUMATERA I -->
-        <section id="bench-view-aceh" class="panel-box calc-bench-panel" aria-labelledby="heading-bench-2024">
+        <!-- VIEW A: DATA INTEGRASI ACEH & SUMATERA I -->
+        <section id="bench-view-aceh" class="panel-box calc-bench-panel hidden" aria-labelledby="heading-bench-2024">
           <div class="panel-title-bar panel-title-bar-light">
-            <span class="step-heading" id="heading-bench-2024">Data Saingan CPNS 2024 — Aceh &amp; Sumatera I</span>
+            <span class="step-heading" id="heading-bench-2024">Integrasi SKD+SKB Aceh &amp; Sumatera I (2024)</span>
             <span id="bench-live-badge" class="badge badge-blue">Memuat data...</span>
           </div>
           <div class="panel-body">
-            <p class="calc-desc-sm">Data PDF resmi CPNS 2024 (Pemprov Aceh, PUPR, Kemenkes, Kemdikbud, ATR/BPN, Pemkab/Pemko Aceh). Skor kamu otomatis dibandingkan.</p>
+            <p class="calc-desc-sm">Kelompokkan berdasarkan kualifikasi jurusan formasi (tidak tergantung jabatan lamaran 2024).</p>
 
             <div class="calc-bench-summary" id="bench-summary-cards">
               <div class="calc-bench-stat">
@@ -391,11 +391,9 @@
                 <button type="button" class="seg-btn active" id="btn-ds-integrasi" data-bench-dataset="integrasi">Integrasi SKD+SKB (255)</button>
                 <button type="button" class="seg-btn" id="btn-ds-pidie" data-bench-dataset="skdPidie">SKD Pidie (175)</button>
               </div>
-              <div class="calc-bench-quick" role="group" aria-label="Kelompok ranking formasi">
-                <button type="button" id="btn-bench-all" class="btn btn-outline btn-sm-action active" data-bench-group="all">Semua</button>
-                <button type="button" id="btn-bench-sdma" class="btn btn-outline btn-sm-action" data-bench-group="sdma">Analis SDMA</button>
-                <button type="button" id="btn-bench-prakom38" class="btn btn-outline btn-sm-action" data-bench-group="prakom38">Prakom (38 Jurusan)</button>
-                <button type="button" id="btn-bench-prakom" class="btn btn-outline btn-sm-action" data-bench-group="prakom">Jabatan Prakom 2024</button>
+              <div class="calc-bench-quick" role="group" aria-label="Kelompok jurusan formasi">
+                <button type="button" id="btn-bench-sdma" class="btn btn-outline btn-sm-action active" data-bench-group="sdma">Analis SDMA (16 Jurusan)</button>
+                <button type="button" id="btn-bench-prakom" class="btn btn-outline btn-sm-action" data-bench-group="prakom">Pranata Komputer (38 Jurusan)</button>
                 <button type="button" id="btn-bench-reset" class="btn btn-ghost btn-sm-action">Reset</button>
               </div>
             </div>
@@ -466,43 +464,43 @@
           </div>
         </section>
 
-        <!-- VIEW B: BANK DATA SKD 38 JURUSAN -->
-        <section id="bench-view-skd38" class="panel-box calc-bench-panel hidden" aria-labelledby="heading-skd38-2024">
+        <!-- VIEW B: RANKING JURUSAN & POTENSI PAKAI SKD 2024 -->
+        <section id="bench-view-skd38" class="panel-box calc-bench-panel" aria-labelledby="heading-skd38-2024">
           <div class="panel-title-bar panel-title-bar-light">
-            <span class="step-heading" id="heading-skd38-2024">Bank Data Skor SKD 2024 — 38 Jurusan</span>
+            <span class="step-heading" id="heading-skd38-2024">Ranking Saingan Berdasarkan Jurusan Formasi (Nilai SKD 2024)</span>
             <span id="skd38-live-badge" class="badge badge-blue">Memuat data...</span>
           </div>
           <div class="panel-body">
-            <p class="calc-desc-sm">Dataset 38 prodi IT, Elektro, MIPA, Geodesi &amp; DKV dari PDF SKD murni dan finalis SKB CPNS 2024.</p>
+            <p class="calc-desc-sm">Mengurutkan seluruh kandidat lintas jabatan 2024 berdasarkan <strong>jurusan yang berhak melamar formasi tahun ini</strong> (termasuk potensi pemakai nilai SKD 2024).</p>
 
             <div class="calc-bench-summary" id="skd38-summary-cards">
               <div class="calc-bench-stat">
-                <span class="calc-bench-label">vs SKD Murni</span>
+                <span class="calc-bench-label">Potensi Pakai SKD 2024</span>
                 <strong id="skd38-beat-skd">-</strong>
-                <small id="skd38-beat-skd-sub">Peserta hadir 2024</small>
+                <small id="skd38-beat-skd-sub">Lulus PG &amp; belum P/L</small>
               </div>
               <div class="calc-bench-stat">
-                <span class="calc-bench-label">vs Lolos SKB</span>
+                <span class="calc-bench-label">Semua Kandidat Jurusan</span>
                 <strong id="skd38-beat-skb">-</strong>
-                <small id="skd38-beat-skb-sub">Finalis SKB</small>
+                <small id="skd38-beat-skb-sub">Lintas jabatan 2024</small>
               </div>
               <div class="calc-bench-stat">
                 <span class="calc-bench-label">Subset Aceh &amp; Sum I</span>
                 <strong id="skd38-beat-aceh">-</strong>
-                <small id="skd38-beat-aceh-sub">SKD murni vs SKB</small>
+                <small id="skd38-beat-aceh-sub">Potensi SKD / Semua</small>
               </div>
               <div class="calc-bench-stat">
-                <span class="calc-bench-label">Median (Murni / SKB)</span>
-                <strong id="skd38-med-nat">347 / 396</strong>
+                <span class="calc-bench-label">Median SKD (Potensi / Semua)</span>
+                <strong id="skd38-med-nat">-</strong>
                 <small id="skd38-med-nat-diff">-</small>
               </div>
             </div>
 
             <div class="calc-bench-controls">
-              <div class="calc-bench-tabs" role="group" aria-label="Kelompok ranking formasi 38 jurusan">
-                <button type="button" class="seg-btn active" id="btn-skd38-grp-all" data-skd38-group="all">Prakom • 38 Jurusan (4.000)</button>
-                <button type="button" class="seg-btn" id="btn-skd38-grp-sdma" data-skd38-group="sdma">Analis SDMA (376)</button>
-                <button type="button" class="seg-btn" id="btn-skd38-grp-prakom" data-skd38-group="prakom">Jabatan Prakom 2024 (975)</button>
+              <div class="calc-bench-tabs" role="group" aria-label="Pilih kelompok jurusan formasi">
+                <button type="button" class="seg-btn active" id="btn-skd38-grp-prakom" data-skd38-group="prakom">Pranata Komputer (38 Jurusan)</button>
+                <button type="button" class="seg-btn" id="btn-skd38-grp-sdma" data-skd38-group="sdma">Analis SDMA (16 Jurusan)</button>
+                <button type="button" class="seg-btn" id="btn-skd38-grp-all" data-skd38-group="all">Gabungan Semua</button>
               </div>
               <div class="calc-bench-quick">
                 <button type="button" id="btn-skd38-aceh" class="btn btn-outline btn-sm-action">Aceh &amp; Sum I</button>
@@ -512,14 +510,15 @@
             </div>
 
             <div class="calc-bench-controls calc-bench-controls-sub">
-              <div class="calc-bench-tabs" role="group" aria-label="Pilih tampilan dataset SKD 38 jurusan">
-                <button type="button" class="seg-btn active" id="btn-skd38-all" data-skd38-tab="all">Semua Tahap</button>
+              <div class="calc-bench-tabs" role="group" aria-label="Filter tahap/status SKD 2024">
+                <button type="button" class="seg-btn active" id="btn-skd38-elig" data-skd38-tab="elig">Potensi Pakai SKD 2024</button>
+                <button type="button" class="seg-btn" id="btn-skd38-all" data-skd38-tab="all">Semua</button>
                 <button type="button" class="seg-btn" id="btn-skd38-skd" data-skd38-tab="S">SKD Murni</button>
-                <button type="button" class="seg-btn" id="btn-skd38-skb" data-skd38-tab="I">Lolos SKB</button>
-                <button type="button" class="seg-btn" id="btn-skd38-majors" data-skd38-tab="majors">Rekap 38 Jurusan</button>
+                <button type="button" class="seg-btn" id="btn-skd38-skb" data-skd38-tab="I">Finalis SKB</button>
+                <button type="button" class="seg-btn" id="btn-skd38-majors" data-skd38-tab="majors">Rekap Jurusan</button>
               </div>
               <details class="prakom-majors-pop">
-                <summary>Daftar 38 Jurusan Pranata Komputer</summary>
+                <summary id="skd38-majors-pop-label">Daftar Jurusan Syarat Formasi</summary>
                 <div id="prakom-38-list" class="prakom-majors-chips"></div>
               </details>
             </div>
@@ -599,10 +598,10 @@
                 <thead>
                   <tr>
                     <th>No</th>
-                    <th>Jurusan Target (38 Prodi)</th>
+                    <th id="skd38-majors-col-head">Jurusan Syarat Formasi</th>
                     <th>Total</th>
-                    <th>SKD Murni</th>
-                    <th>Lolos SKB</th>
+                    <th>Potensi SKD 2024</th>
+                    <th>Finalis SKB</th>
                     <th>Median SKD</th>
                     <th>P75</th>
                     <th>Max</th>
