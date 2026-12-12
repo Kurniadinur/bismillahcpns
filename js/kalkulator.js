@@ -847,7 +847,10 @@
 
   function populateSainganMajors(resetSelection = false) {
     const listBox = document.getElementById('s-major-checklist');
-    const base = getSainganBaseRows();
+    const base = getSainganBaseRows().filter((r) => {
+      if (!sState.modeInteg && sState.onlyElig && !isEligibleCarryoverSkd(r)) return false;
+      return true;
+    });
     const counts = new Map();
     base.forEach((r) => {
       if (r.m) counts.set(r.m, (counts.get(r.m) || 0) + 1);
@@ -1098,6 +1101,7 @@
         sState.onlyElig = !sState.onlyElig;
         sState.showRekap = false;
         sState.page = 1;
+        populateSainganMajors(false);
         renderSainganPanel(computeMetrics());
       });
     }
@@ -1134,6 +1138,10 @@
       majorToggleBtn.addEventListener('click', () => {
         sState.majorPickerOpen = !sState.majorPickerOpen;
         renderSainganPanel(computeMetrics());
+        if (sState.majorPickerOpen) {
+          const p = document.getElementById('s-major-picker');
+          if (p && p.scrollIntoView) p.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
       });
     }
     if (btnMajClose) {
