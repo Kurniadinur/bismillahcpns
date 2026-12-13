@@ -21,6 +21,7 @@
   const DATA_DRILLING_TIU_VERBAL = appNs.DATA_DRILLING_TIU_VERBAL || [];
   const DATA_DRILLING_TIU_NUMERIK = appNs.DATA_DRILLING_TIU_NUMERIK || [];
   const DATA_DRILLING_TIU_FIGURAL = appNs.DATA_DRILLING_TIU_FIGURAL || [];
+  const MATERI_TWK = appNs.MATERI_TWK || null;
   const DATA_DRILLING_TIU = [
     ...DATA_DRILLING_TIU_VERBAL,
     ...DATA_DRILLING_TIU_NUMERIK,
@@ -188,6 +189,8 @@
     paket: 'paket1',
     jalur: 'umum',
     drillTab: 'TWK',
+    materiTwkTab: 'nasionalisme',
+    materiTwkSearch: '',
     shuffle: false,
     disabilitasNetra: false,
     fontSize: 'md',
@@ -376,6 +379,7 @@
     }
 
     if (viewName === 'home') renderResumeBanner();
+    if (viewName === 'materi-twk') renderMateriTwkView();
     if (viewName === 'kisi') renderKisiView();
     if (viewName === 'history') renderHistoryView();
 
@@ -550,13 +554,23 @@
 
     const totalCat = getDrillingQuestions(cat, 'ALL').length;
     const allModeKey = cat === 'TWK' ? 'drill-twk-all' : 'drill-tiu-all';
+    const studyBtnHtml =
+      cat === 'TWK'
+        ? '<button type="button" class="btn btn-outline btn-sm-action" id="btn-drill-goto-materi-twk">Baca Materi TWK Dulu →</button>'
+        : '';
     container.innerHTML = `
       ${groupsHtml}
       <div class="drilling-footer-bar">
         <span>Ingin maraton seluruh bank soal drilling <strong>${cat}</strong> sekaligus (${totalCat} soal FR &amp; HOTS)?</span>
-        <button type="button" class="btn btn-primary btn-sm-action" data-start-mode="${allModeKey}">Drilling Semua ${cat} (${totalCat} Soal)</button>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          ${studyBtnHtml}
+          <button type="button" class="btn btn-primary btn-sm-action" data-start-mode="${allModeKey}">Drilling Semua ${cat} (${totalCat} Soal)</button>
+        </div>
       </div>
     `;
+
+    const btnStudyTwk = document.getElementById('btn-drill-goto-materi-twk');
+    if (btnStudyTwk) btnStudyTwk.addEventListener('click', () => switchView('materi-twk'));
 
     container.querySelectorAll('[data-start-mode]').forEach((btn) => {
       btn.addEventListener('click', () => startNewSession(btn.dataset.startMode));
@@ -1559,6 +1573,308 @@
     if (btnKisiHome) btnKisiHome.addEventListener('click', () => switchView('home'));
   }
 
+  function renderMateriTwkBody() {
+    const bodyEl = document.getElementById('materi-twk-body');
+    if (!bodyEl || !MATERI_TWK) return;
+
+    const q = (state.materiTwkSearch || '').trim().toLowerCase();
+    const tab = state.materiTwkTab || 'nasionalisme';
+
+    document.querySelectorAll('[data-materi-tab]').forEach((btn) => {
+      const isAct = !q && btn.dataset.materiTab === tab;
+      btn.classList.toggle('active', isAct);
+      btn.setAttribute('aria-pressed', isAct ? 'true' : 'false');
+    });
+
+    if (q) {
+      const hits = [];
+      MATERI_TWK.modul.forEach((mod) => {
+        mod.konsepInti.forEach((sec) => {
+          const matchedPoin = sec.poin.filter(
+            (p) => p.toLowerCase().includes(q) || sec.judul.toLowerCase().includes(q) || mod.subtopik.toLowerCase().includes(q)
+          );
+          if (matchedPoin.length) {
+            hits.push({ mod, judul: sec.judul, poin: matchedPoin });
+          }
+        });
+        const matchedTrap = mod.jebakanBKN.filter((t) => t.toLowerCase().includes(q));
+        if (matchedTrap.length) {
+          hits.push({ mod, judul: 'Waspada Jebakan BKN', poin: matchedTrap });
+        }
+      });
+
+      const pasalHits = (MATERI_TWK.cheatsheets.pasalUUD || []).filter(
+        (r) => r.pasal.toLowerCase().includes(q) || r.isi.toLowerCase().includes(q)
+      );
+
+      if (!hits.length && !pasalHits.length) {
+        bodyEl.innerHTML = `<div class="card"><p style="margin:0;color:var(--text-muted);">Tidak ditemukan materi yang cocok dengan kata kunci "<strong>${escHtml(state.materiTwkSearch)}</strong>". Coba kata lain seperti <em>gratifikasi</em>, <em>24C</em>, <em>Sishankamrata</em>, <em>antre</em>, atau <em>pasca</em>.</p></div>`;
+        return;
+      }
+
+      const hitsHtml = hits
+        .map(
+          (h) => `
+          <div class="materi-section-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+              <span class="badge badge-rose">${escHtml(h.mod.nomor)} • ${escHtml(h.mod.subtopik)}</span>
+              <button type="button" class="btn btn-outline btn-sm-action" data-jump-materi="${escHtml(h.mod.id)}">Buka Modul Penuh →</button>
+            </div>
+            <h4>${escHtml(h.judul)}</h4>
+            <ul>${h.poin.map((p) => `<li>${escHtml(p)}</li>`).join('')}</ul>
+          </div>
+        `
+        )
+        .join('');
+
+      const pasalHtml = pasalHits.length
+        ? `
+          <div class="materi-section-box">
+            <h4>Pasal Kunci UUD NRI Tahun 1945</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Pasal</th><th>Ringkasan Muatan</th></tr></thead>
+                <tbody>${pasalHits.map((r) => `<tr><td><strong>${escHtml(r.pasal)}</strong></td><td>${escHtml(r.isi)}</td></tr>`).join('')}</tbody>
+              </table>
+            </div>
+          </div>
+        `
+        : '';
+
+      bodyEl.innerHTML = `
+        <div class="card">
+          <div class="materi-head-bar">
+            <div>
+              <span class="badge badge-blue">Hasil Pencarian</span>
+              <h3 style="margin:6px 0 0;color:var(--navy);">Ditemukan ${hits.length + (pasalHits.length ? 1 : 0)} bagian materi untuk "${escHtml(state.materiTwkSearch)}"</h3>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm-action" id="btn-clear-materi-search">Hapus Pencarian</button>
+          </div>
+          ${hitsHtml}
+          ${pasalHtml}
+        </div>
+      `;
+
+      const clearBtn = document.getElementById('btn-clear-materi-search');
+      if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+          state.materiTwkSearch = '';
+          const inp = document.getElementById('input-materi-twk-search');
+          if (inp) inp.value = '';
+          renderMateriTwkBody();
+        });
+      }
+      bodyEl.querySelectorAll('[data-jump-materi]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.materiTwkSearch = '';
+          state.materiTwkTab = btn.dataset.jumpMateri;
+          const inp = document.getElementById('input-materi-twk-search');
+          if (inp) inp.value = '';
+          renderMateriTwkBody();
+        });
+      });
+      return;
+    }
+
+    if (tab === 'pembeda') {
+      bodyEl.innerHTML = `
+        <div class="card">
+          <div class="materi-head-bar">
+            <div>
+              <span class="badge badge-amber">Cheat-Sheet Cepat</span>
+              <h3 style="margin:6px 0 4px;color:var(--navy);">Matriks Pembeda: Nasionalisme vs Integritas vs Bela Negara</h3>
+              <p style="margin:0;font-size:13.5px;color:var(--text-muted);">Gunakan tabel ini bila ragu menentukan konteks utama soal studi kasus TWK.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Aspek</th>
+                  <th>Nasionalisme</th>
+                  <th>Integritas</th>
+                  <th>Bela Negara</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${MATERI_TWK.cheatsheets.pembeda
+                  .map(
+                    (row) => `
+                  <tr>
+                    <td><strong>${escHtml(row.aspek)}</strong></td>
+                    <td>${escHtml(row.nasionalisme)}</td>
+                    <td>${escHtml(row.integritas)}</td>
+                    <td>${escHtml(row.belaNegara)}</td>
+                  </tr>
+                `
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    if (tab === 'pasal') {
+      bodyEl.innerHTML = `
+        <div class="card">
+          <div class="materi-head-bar">
+            <div>
+              <span class="badge badge-indigo">Cheat-Sheet Konstitusi</span>
+              <h3 style="margin:6px 0 4px;color:var(--navy);">Pasal-Pasal Kunci UUD NRI Tahun 1945 (Langganan FR)</h3>
+              <p style="margin:0;font-size:13.5px;color:var(--text-muted);">Ringkasan pasal yang paling sering diujikan pada kisi-kisi Empat Konsensus Kebangsaan &amp; Bela Negara.</p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm-action" data-drill-from-materi="drill:TWK|Empat Konsensus Kebangsaan">Drilling 15 Soal Konsensus →</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Pasal UUD NRI 1945</th>
+                  <th>Inti Ketentuan &amp; Penalaran</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${MATERI_TWK.cheatsheets.pasalUUD
+                  .map(
+                    (row) => `
+                  <tr>
+                    <td><strong>${escHtml(row.pasal)}</strong></td>
+                    <td>${escHtml(row.isi)}</td>
+                  </tr>
+                `
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+      bodyEl.querySelectorAll('[data-drill-from-materi]').forEach((btn) => {
+        btn.addEventListener('click', () => startNewSession(btn.dataset.drillFromMateri));
+      });
+      return;
+    }
+
+    const mod = MATERI_TWK.modul.find((m) => m.id === tab) || MATERI_TWK.modul[0];
+    const drillCount = getDrillingQuestions('TWK', mod.subtopik).length;
+    const drillMode = `drill:TWK|${mod.subtopik}`;
+
+    bodyEl.innerHTML = `
+      <div class="card">
+        <div class="materi-head-bar">
+          <div>
+            <span class="badge badge-rose">${escHtml(mod.nomor)} • ${escHtml(mod.subtopik)}</span>
+            <h3 style="margin:6px 0 4px;color:var(--navy);">${escHtml(mod.tagline)}</h3>
+            <p style="margin:0;font-size:13.5px;color:var(--text-muted);"><strong>Target Penguasaan:</strong> ${escHtml(mod.target)}</p>
+          </div>
+          <button type="button" class="btn btn-bkn-save" data-drill-from-materi="${escHtml(drillMode)}">Drilling ${drillCount} Soal ${escHtml(mod.subtopik)} →</button>
+        </div>
+
+        ${mod.konsepInti
+          .map(
+            (sec) => `
+          <div class="materi-section-box">
+            <h4>${escHtml(sec.judul)}</h4>
+            <ul>${sec.poin.map((p) => `<li>${escHtml(p)}</li>`).join('')}</ul>
+          </div>
+        `
+          )
+          .join('')}
+
+        <div class="materi-trap-box">
+          <h4>Waspada Jebakan Pengecoh BKN</h4>
+          <ul>${mod.jebakanBKN.map((t) => `<li>${escHtml(t)}</li>`).join('')}</ul>
+        </div>
+      </div>
+    `;
+
+    bodyEl.querySelectorAll('[data-drill-from-materi]').forEach((btn) => {
+      btn.addEventListener('click', () => startNewSession(btn.dataset.drillFromMateri));
+    });
+  }
+
+  function renderMateriTwkView() {
+    const container = document.getElementById('materi-twk-container');
+    if (!container || !MATERI_TWK) return;
+
+    if (!container.dataset.initialized) {
+      container.dataset.initialized = '1';
+      container.innerHTML = `
+        <div class="portal-header-strip portal-header-compact">
+          <div>
+            <h1>Materi Belajar TWK CPNS 2026</h1>
+            <p>${escHtml(MATERI_TWK.intro.ringkasan)}</p>
+          </div>
+          <div class="portal-mini-stats">
+            <div class="stat-chip"><strong>5</strong><span>Modul Kisi</span></div>
+            <div class="stat-chip"><strong>75</strong><span>Soal Drilling</span></div>
+            <div class="stat-chip stat-chip-accent"><strong>≥ 65</strong><span>PG Umum</span></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:14px;">
+          <strong style="display:block;margin-bottom:8px;color:var(--navy);">3 Prinsip Emas Menjawab Soal TWK:</strong>
+          <ul class="materi-strategy-list">
+            ${MATERI_TWK.intro.tipsUtama.map((t) => `<li>${escHtml(t)}</li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="panel-box" style="margin-bottom:14px;">
+          <div class="panel-title-bar panel-title-bar-light">
+            <span class="step-heading">Pilih Modul Materi atau Cari Kata Kunci</span>
+            <span class="badge badge-rose">Rujukan: LAN RI, KPK, BPIP &amp; EYD V</span>
+          </div>
+          <div class="panel-body">
+            <div class="materi-twk-toolbar">
+              <input type="search" id="input-materi-twk-search" class="text-input" placeholder="Cari topik, tokoh, pasal, atau kata baku (misal: gratifikasi, 24C, antre, Djuanda)..." aria-label="Cari materi TWK" />
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="btn btn-outline btn-sm-action" data-materi-tab="pembeda">Matriks Pembeda</button>
+                <button type="button" class="btn btn-outline btn-sm-action" data-materi-tab="pasal">Pasal Kunci UUD 1945</button>
+              </div>
+            </div>
+            <div class="materi-twk-pills">
+              ${MATERI_TWK.modul
+                .map(
+                  (mod) => `
+                <button type="button" class="materi-twk-pill" data-materi-tab="${escHtml(mod.id)}">
+                  <span class="materi-twk-pill-num">${escHtml(mod.nomor)}</span>
+                  <span class="materi-twk-pill-title">${escHtml(mod.subtopik)}</span>
+                </button>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        </div>
+
+        <div id="materi-twk-body" aria-live="polite"></div>
+      `;
+
+      const searchInp = document.getElementById('input-materi-twk-search');
+      if (searchInp) {
+        searchInp.value = state.materiTwkSearch || '';
+        searchInp.addEventListener('input', () => {
+          state.materiTwkSearch = searchInp.value;
+          renderMateriTwkBody();
+        });
+      }
+
+      container.querySelectorAll('[data-materi-tab]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.materiTwkSearch = '';
+          if (searchInp) searchInp.value = '';
+          state.materiTwkTab = btn.dataset.materiTab;
+          renderMateriTwkBody();
+        });
+      });
+    }
+
+    renderMateriTwkBody();
+  }
+
   function buildTransferBundle() {
     if (state.currentView === 'exam' && state.session) {
       syncTimerDelta();
@@ -2171,7 +2487,7 @@
 
     const params = new URLSearchParams(window.location.search);
     const reqView = params.get('view');
-    if (reqView === 'kisi' || reqView === 'history' || reqView === 'skb' || reqView === 'home') {
+    if (reqView === 'kisi' || reqView === 'materi-twk' || reqView === 'history' || reqView === 'skb' || reqView === 'home') {
       switchView(reqView);
     } else {
       renderResumeBanner();
