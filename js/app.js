@@ -17,6 +17,15 @@
   const DATA_TWK_P5 = appNs.DATA_TWK_P5 || [];
   const DATA_TIU_P5 = appNs.DATA_TIU_P5 || [];
   const DATA_TKP_P5 = appNs.DATA_TKP_P5 || [];
+  const DATA_DRILLING_TWK = appNs.DATA_DRILLING_TWK || [];
+  const DATA_DRILLING_TIU_VERBAL = appNs.DATA_DRILLING_TIU_VERBAL || [];
+  const DATA_DRILLING_TIU_NUMERIK = appNs.DATA_DRILLING_TIU_NUMERIK || [];
+  const DATA_DRILLING_TIU_FIGURAL = appNs.DATA_DRILLING_TIU_FIGURAL || [];
+  const DATA_DRILLING_TIU = [
+    ...DATA_DRILLING_TIU_VERBAL,
+    ...DATA_DRILLING_TIU_NUMERIK,
+    ...DATA_DRILLING_TIU_FIGURAL
+  ];
 
   if (!REGULASI_2026 || !Figural || !DATA_TWK.length || !DATA_TIU.length || !DATA_TKP.length) {
     document.addEventListener('DOMContentLoaded', () => {
@@ -123,15 +132,62 @@
     ...DATA_TKP_P4,
     ...DATA_TWK_P5,
     ...DATA_TIU_P5,
-    ...DATA_TKP_P5
+    ...DATA_TKP_P5,
+    ...DATA_DRILLING_TWK,
+    ...DATA_DRILLING_TIU
   ];
   const QUESTION_MAP = Object.fromEntries(ALL_QUESTIONS.map((q) => [q.id, q]));
+
+  const DRILLING_GROUPS = {
+    TWK: [
+      {
+        title: 'Tes Wawasan Kebangsaan (5 Kisi-Kisi × 15 Soal)',
+        items: [
+          { subtopik: 'Nasionalisme', desc: 'Sumpah Pemuda, P3DN/TKDN, tokoh nasional, dan nasionalisme sipil.' },
+          { subtopik: 'Integritas', desc: 'Gratifikasi, konflik kepentingan, WBS, SPJ akuntabel, dan teladan antikorupsi.' },
+          { subtopik: 'Bela Negara', desc: 'Sishankamrata, ancaman siber/nirmiliter, PDRI, dan bela negara profesi ASN.' },
+          { subtopik: 'Empat Konsensus Kebangsaan', desc: 'Pancasila, pasal kunci UUD 1945, NKRI, Deklarasi Djuanda, dan Bhinneka Tunggal Ika.' },
+          { subtopik: 'Bahasa Indonesia', desc: 'EYD V, penulisan gelar, kalimat efektif, kata baku KBBI, dan penalaran paragraf.' }
+        ]
+      }
+    ],
+    TIU: [
+      {
+        title: 'Kemampuan Verbal (3 Kisi-Kisi × 15 Soal)',
+        items: [
+          { subtopik: 'Verbal: Penalaran Induktif', desc: 'Generalisasi data teks & tabel, tren logis, serta kewaspadaan kausalitas.' },
+          { subtopik: 'Verbal: Silogisme', desc: 'Modus ponens/tollens, ekuivalensi implikasi, hukum De Morgan, dan kuantor.' },
+          { subtopik: 'Verbal: Penalaran Analitis', desc: 'Urutan linier, meja bundar/persegi, jadwal shift, dan kombinasi syarat.' }
+        ]
+      },
+      {
+        title: 'Kemampuan Numerik (6 Kisi-Kisi × 15 Soal)',
+        items: [
+          { subtopik: 'Numerik: Berhitung', desc: 'Pecahan istimewa, identitas aljabar, akar/eksponen, dan hitung cepat.' },
+          { subtopik: 'Numerik: Deret Angka', desc: 'Deret 2–3 larik, bertingkat, Tribonacci, pecahan, dan operasi bergantian.' },
+          { subtopik: 'Numerik: Deret Angka Bentuk Tabel', desc: 'Pola aritmetis baris, kolom, dan diagonal pada tabel angka 3×3 / 3×4.' },
+          { subtopik: 'Numerik: Perbandingan Kuantitatif', desc: 'Perbandingan P vs Q aljabar bersyarat, persentase, geometri, dan tak tentu.' },
+          { subtopik: 'Numerik: Soal Cerita', desc: 'Pekerja terhenti, berpapasan/menyusul, bruto-tara-neto, himpunan, dan peluang.' },
+          { subtopik: 'Numerik: Kecukupan Data', desc: 'Evaluasi kecukupan pernyataan (1) dan (2) pada aljabar, geometri, & bilangan.' }
+        ]
+      },
+      {
+        title: 'Kemampuan Figural (3 Kisi-Kisi × 15 Soal)',
+        items: [
+          { subtopik: 'Figural: Serial Gambar', desc: 'Rotasi bertahap, pergerakan berlawanan arah, dan siklus elemen/arsiran.' },
+          { subtopik: 'Figural: Analogi Gambar', desc: 'Tukar luar-dalam, pencerminan, penambahan sisi, dan transformasi berpasangan.' },
+          { subtopik: 'Figural: Penalaran Matriks', desc: 'Matriks 3×3 Latin square, superposisi, XOR/irisan, dan rotasi multi-aturan.' }
+        ]
+      }
+    ]
+  };
 
   let state = {
     currentView: 'home',
     participantName: '',
     paket: 'paket1',
     jalur: 'umum',
+    drillTab: 'TWK',
     shuffle: false,
     disabilitasNetra: false,
     fontSize: 'md',
@@ -440,9 +496,86 @@
     });
   }
 
+  function getDrillingQuestions(cat, subtopik) {
+    const pool = cat === 'TWK' ? DATA_DRILLING_TWK : DATA_DRILLING_TIU;
+    if (!subtopik || subtopik === 'ALL') return pool;
+    return pool.filter((q) => q.subtopik === subtopik);
+  }
+
+  function renderDrillingGrid() {
+    const container = document.getElementById('drilling-grid-container');
+    if (!container) return;
+    const cat = state.drillTab === 'TIU' ? 'TIU' : 'TWK';
+    const groups = DRILLING_GROUPS[cat] || [];
+    const badgeCls = cat === 'TWK' ? 'badge-rose' : 'badge-indigo';
+
+    document.querySelectorAll('[data-drill-tab]').forEach((tab) => {
+      const isAct = tab.dataset.drillTab === cat;
+      tab.classList.toggle('active', isAct);
+      tab.setAttribute('aria-selected', isAct ? 'true' : 'false');
+    });
+
+    const groupsHtml = groups
+      .map((grp) => {
+        const cardsHtml = grp.items
+          .map((item) => {
+            const count = getDrillingQuestions(cat, item.subtopik).length;
+            const modeKey = `drill:${cat}|${item.subtopik}`;
+            return `
+              <article class="drilling-card">
+                <div>
+                  <div class="drilling-card-top">
+                    <span class="badge ${badgeCls}">${cat}</span>
+                    <span class="mode-meta">${count} Soal • FR/HOTS</span>
+                  </div>
+                  <h4>${escHtml(item.subtopik)}</h4>
+                  <p>${escHtml(item.desc)}</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-block" data-start-mode="${escHtml(modeKey)}">Mulai Drilling (${count})</button>
+              </article>
+            `;
+          })
+          .join('');
+
+        return `
+          <div class="drilling-group">
+            <div class="drilling-group-head">
+              <span class="drilling-group-title">${escHtml(grp.title)}</span>
+            </div>
+            <div class="drilling-grid">${cardsHtml}</div>
+          </div>
+        `;
+      })
+      .join('');
+
+    const totalCat = getDrillingQuestions(cat, 'ALL').length;
+    const allModeKey = cat === 'TWK' ? 'drill-twk-all' : 'drill-tiu-all';
+    container.innerHTML = `
+      ${groupsHtml}
+      <div class="drilling-footer-bar">
+        <span>Ingin maraton seluruh bank soal drilling <strong>${cat}</strong> sekaligus (${totalCat} soal FR &amp; HOTS)?</span>
+        <button type="button" class="btn btn-primary btn-sm-action" data-start-mode="${allModeKey}">Drilling Semua ${cat} (${totalCat} Soal)</button>
+      </div>
+    `;
+
+    container.querySelectorAll('[data-start-mode]').forEach((btn) => {
+      btn.addEventListener('click', () => startNewSession(btn.dataset.startMode));
+    });
+  }
+
   function buildQuestionIdsForMode(mode) {
     const pkg = PACKAGES[state.paket] || PACKAGES.paket1;
     const maybeShuffle = (list) => (state.shuffle ? shuffleArray(list) : list);
+
+    if (mode === 'drill-twk-all') return maybeShuffle(DATA_DRILLING_TWK.map((q) => q.id));
+    if (mode === 'drill-tiu-all') return maybeShuffle(DATA_DRILLING_TIU.map((q) => q.id));
+    if (mode.startsWith('drill:')) {
+      const rest = mode.slice(6);
+      const sepIdx = rest.indexOf('|');
+      const cat = sepIdx >= 0 ? rest.slice(0, sepIdx) : 'TWK';
+      const subtopik = sepIdx >= 0 ? rest.slice(sepIdx + 1) : '';
+      return maybeShuffle(getDrillingQuestions(cat, subtopik).map((q) => q.id));
+    }
 
     if (mode === 'twk') return maybeShuffle(pkg.twk.map((q) => q.id));
     if (mode === 'tiu') return maybeShuffle(pkg.tiu.map((q) => q.id));
@@ -462,6 +595,21 @@
   }
 
   function getModeMeta(mode) {
+    if (mode === 'drill-twk-all') {
+      return { title: `Drilling Lengkap TWK FR & HOTS (${DATA_DRILLING_TWK.length} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
+    }
+    if (mode === 'drill-tiu-all') {
+      return { title: `Drilling Lengkap TIU FR & HOTS (${DATA_DRILLING_TIU.length} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
+    }
+    if (mode.startsWith('drill:')) {
+      const rest = mode.slice(6);
+      const sepIdx = rest.indexOf('|');
+      const cat = sepIdx >= 0 ? rest.slice(0, sepIdx) : 'TWK';
+      const subtopik = sepIdx >= 0 ? rest.slice(sepIdx + 1) : '';
+      const count = getDrillingQuestions(cat, subtopik).length;
+      return { title: `Drilling ${cat}: ${subtopik} (${count} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
+    }
+
     const pkgTag =
       state.paket === 'paket2'
         ? 'Paket 2 HOTS'
@@ -1747,6 +1895,14 @@
     document.querySelectorAll('[data-start-mode]').forEach((btn) => {
       btn.addEventListener('click', () => startNewSession(btn.dataset.startMode));
     });
+
+    document.querySelectorAll('[data-drill-tab]').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        state.drillTab = tab.dataset.drillTab;
+        renderDrillingGrid();
+      });
+    });
+    renderDrillingGrid();
 
     const btnNavMobile = document.getElementById('btn-toggle-nav-mobile');
     if (btnNavMobile) {

@@ -1,0 +1,750 @@
+window.SKDApp = window.SKDApp || {};
+
+window.SKDApp.DATA_DRILLING_TIU_VERBAL = [
+  // ================= 1. VERBAL: PENALARAN INDUKTIF (15 Soal) =================
+  {
+    id: 'DRL-TIU-01',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Dalam evaluasi empat tahun program magang kerja di enam politeknik negeri, seluruh politeknik yang mewajibkan proyek industri riil minimal satu semester mencatat tingkat penempatan kerja lulusan di atas 85% dalam tiga bulan pertama. Sebaliknya, dua politeknik yang hanya menyelenggarakan simulasi laboratorium kampus mencatat tingkat penempatan di bawah 62%. Tahun ini, Politeknik Negeri X mengganti simulasi laboratorium dengan program proyek industri riil selama satu semester penuh. Kesimpulan induktif yang paling tepat adalah...',
+    opsi: [
+      'Tingkat penempatan kerja lulusan Politeknik Negeri X berpeluang besar meningkat melampaui capaian politeknik berbasis simulasi.',
+      'Politeknik Negeri X pasti memperoleh peringkat pertama serapan kerja nasional pada bulan pertama kelulusan.',
+      'Simulasi laboratorium kampus terbukti tidak memberikan manfaat akademik apa pun bagi mahasiswa politeknik.',
+      'Seluruh mahasiswa Politeknik Negeri X akan langsung diterima bekerja sebelum wisuda dilaksanakan.',
+      'Politeknik yang menyelenggarakan proyek industri riil memiliki biaya operasional dua kali lebih tinggi.'
+    ],
+    kunci: 0,
+    pembahasan: 'Penalaran induktif menarik prediksi yang proporsional dan hati-hati berdasarkan pola konsisten pada sampel terdahulu. Karena Politeknik X menerapkan faktor pembeda (proyek industri riil 1 semester), peluang serapan kerjanya cenderung naik melampaui model simulasi tanpa klaim absolut "pasti peringkat 1" atau "100% sebelum wisuda" (A).'
+  },
+  {
+    id: 'DRL-TIU-02',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Data pemantauan kualitas air sungai di lima zona setelah pemasangan sensor otomatis dan sanksi denda progresif terhadap pabrik disajikan pada tabel berikut.\n\nSimpulan induktif yang paling akurat berdasarkan tabel tersebut adalah...',
+    visual: {
+      kind: 'data-table',
+      caption: 'Kualitas Air Sungai (Indeks Pencemaran) di 5 Zona',
+      headers: ['Zona', 'Jumlah Pabrik Diawasi', 'Kepatuhan IPAL', 'Penurunan Polutan (1 Tahun)'],
+      rows: [
+        ['Zona A', '14 pabrik', '93%', '-48%'],
+        ['Zona B', '12 pabrik', '50%', '-9%'],
+        ['Zona C', '18 pabrik', '94%', '-52%'],
+        ['Zona D', '10 pabrik', '40%', '-6%'],
+        ['Zona E', '16 pabrik', '90%', '-45%']
+      ]
+    },
+    opsi: [
+      'Semakin banyak jumlah pabrik yang diawasi di suatu zona, semakin kecil tingkat penurunan polutan sungainya.',
+      'Tingkat kepatuhan IPAL yang tinggi (≥90%) berkorelasi kuat dengan penurunan polutan sungai yang jauh lebih tajam.',
+      'Zona B dan Zona D mengalami penurunan polutan kecil semata-mata karena jumlah pabriknya lebih sedikit dari Zona C.',
+      'Pemasangan sensor otomatis tanpa sanksi denda sudah cukup menurunkan polutan hingga 50% dalam enam bulan.',
+      'Jika Zona D menambah jumlah pabrik menjadi 18 pabrik, maka penurunan polutannya otomatis mencapai -52%.'
+    ],
+    kunci: 1,
+    pembahasan: 'Pada tabel, Zona A, C, dan E memiliki kepatuhan IPAL 90%–94% dan konsisten mencatat penurunan polutan tajam (-45% hingga -52%), sedangkan Zona B dan D dengan kepatuhan 40%–50% hanya turun 6%–9%. Jadi B paling tepat dan akurat.'
+  },
+  {
+    id: 'DRL-TIU-03',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Selama lima periode berturut-turut, setiap kali cabang perpustakaan daerah memperpanjang jam buka hingga pukul 21.00 WITA tanpa menambah ruang baca yang nyaman dan akses Wi-Fi stabil, jumlah kunjungan malam hari tidak pernah melebihi 15% dari kunjungan siang hari. Sebaliknya, tiga cabang yang menambah ruang baca nyaman sekaligus akses Wi-Fi stabil meskipun hanya buka hingga pukul 20.00 WITA mengalami lonjakan kunjungan sore–malam hingga 60%. Generalisasi induktif yang paling sah adalah...',
+    opsi: [
+      'Perpanjangan jam buka hingga larut malam adalah faktor terpenting dalam menarik pengunjung perpustakaan.',
+      'Kualitas fasilitas ruang baca dan konektivitas internet lebih menentukan tingginya kunjungan sore–malam dibanding sekadar memperpanjang jam buka.',
+      'Cabang perpustakaan yang tutup pukul 20.00 WITA memiliki koleksi buku tiga kali lebih lengkap daripada cabang yang tutup pukul 21.00 WITA.',
+      'Pengunjung perpustakaan hanya datang pada malam hari apabila tersedia layanan pinjam perangkat komputer gratis.',
+      'Jika seluruh cabang buka hingga pukul 22.00 WITA, kunjungan malam hari akan turun di bawah 5%.'
+    ],
+    kunci: 1,
+    pembahasan: 'Membandingkan dua kelompok perlakuan: tambahan jam buka tanpa fasilitas (kunjungan ≤15%) vs fasilitas nyaman + Wi-Fi meski jam tutup lebih awal (60%). Ini mendukung simpulan induktif bahwa kualitas fasilitas & konektivitas lebih menentukan daripada sekadar durasi jam buka (B).'
+  },
+  {
+    id: 'DRL-TIU-04',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Hasil uji coba empat formulasi pupuk organik pada lahan padi seluas 1 hektare masing-masing ditunjukkan pada tabel berikut.\n\nBerdasarkan data tersebut, kesimpulan induktif yang paling tepat adalah...',
+    visual: {
+      kind: 'data-table',
+      caption: 'Uji Coba 4 Formulasi Pupuk Organik (Per Hektare)',
+      headers: ['Formulasi', 'Biaya Pupuk', 'Hasil Panen', 'Serangan Hama'],
+      rows: [
+        ['P1', 'Rp2,0 juta', '6,2 ton', 'Sedang'],
+        ['P2', 'Rp2,4 juta', '7,4 ton', 'Rendah'],
+        ['P3', 'Rp3,2 juta', '7,5 ton', 'Rendah'],
+        ['P4', 'Rp1,8 juta', '5,4 ton', 'Tinggi']
+      ]
+    },
+    opsi: [
+      'Setiap kenaikan biaya pupuk sebesar Rp400 ribu selalu menghasilkan tambahan panen tepat 1,2 ton per hektare.',
+      'Formulasi P3 memberikan efisiensi biaya tambahan yang jauh lebih baik dibandingkan Formulasi P2.',
+      'Formulasi P2 menawarkan rasio kenaikan hasil panen terhadap tambahan biaya yang paling efisien dengan tingkat serangan hama rendah.',
+      'Formulasi P4 lebih menguntungkan bagi petani karena biaya pupuknya paling murah di antara keempat formulasi.',
+      'Tingkat serangan hama tidak memiliki hubungan sama sekali dengan jenis formulasi pupuk yang digunakan.'
+    ],
+    kunci: 2,
+    pembahasan: 'Dari P1 ke P2: tambahan biaya Rp0,4 juta menaikkan panen +1,2 ton dan menekan hama ke Rendah. Dari P2 ke P3: tambahan biaya Rp0,8 juta hanya menambah +0,1 ton dengan hama tetap Rendah. Jadi P2 paling efisien (C).'
+  },
+  {
+    id: 'DRL-TIU-05',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Peneliti pertanian mengamati bahwa di tujuh desa sentra cabai, panen gagal total terjadi bukan pada desa dengan curah hujan tertinggi, melainkan pada empat desa yang sistem drainase lahannya tersumbat sedimen sehingga air hujan menggenang lebih dari 48 jam. Sementara itu, tiga desa dengan curah hujan sama tingginya tetapi rutin membersihkan saluran drainase sebelum musim hujan tetap memperoleh panen normal. Simpulan induktif yang paling akurat adalah...',
+    opsi: [
+      'Curah hujan tinggi tidak berpengaruh sedikit pun terhadap pertumbuhan tanaman cabai di wilayah dataran rendah.',
+      'Kegagalan panen cabai pada desa yang diamati berkaitan erat dengan genangan air akibat drainase tersumbat, bukan curah hujan tinggi semata.',
+      'Desa yang rutin membersihkan drainase pasti mengalami peningkatan hasil panen cabai sebesar dua kali lipat setiap tahun.',
+      'Penanaman cabai hanya layak dilakukan pada musim kemarau dengan sistem irigasi tetes tertutup.',
+      'Seluruh desa yang mengalami panen normal memiliki jenis tanah berpasir yang tidak mampu menahan air hujan.'
+    ],
+    kunci: 1,
+    pembahasan: 'Dengan metode perbedaan (method of difference): faktor curah hujan tinggi hadir di kedua kelompok, sedangkan faktor pembeda (drainase tersumbat → genangan >48 jam) hanya hadir pada desa yang gagal panen. Kesimpulan paling sah adalah B.'
+  },
+  {
+    id: 'DRL-TIU-06',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Rekapitulasi penyelesaian laporan aduan warga pada pusat layanan terpadu kota sepanjang empat kuartal tertera pada tabel berikut.\n\nGeneralisasi induktif yang paling tepat dari pola data tabel tersebut adalah...',
+    visual: {
+      kind: 'data-table',
+      caption: 'Kinerja Penyelesaian Aduan Warga per Kuartal',
+      headers: ['Kuartal', 'Aduan Masuk', 'Selesai ≤ 3 Hari', 'Rata-rata Kepuasan'],
+      rows: [
+        ['TW I', '400', '220 (55%)', '3,4 / 5,0'],
+        ['TW II', '500', '350 (70%)', '3,9 / 5,0'],
+        ['TW III', '600', '480 (80%)', '4,3 / 5,0'],
+        ['TW IV', '700', '630 (90%)', '4,7 / 5,0']
+      ]
+    },
+    opsi: [
+      'Lonjakan jumlah aduan masuk setiap kuartal menurunkan kecepatan petugas menyelesaikan laporan warga.',
+      'Meskipun volume aduan masuk terus meningkat dari TW I hingga TW IV, persentase penyelesaian cepat dan indeks kepuasan warga konsisten membaik.',
+      'Rata-rata kepuasan warga mencapai angka 5,0 apabila jumlah aduan masuk berada di atas 800 laporan.',
+      'Peningkatan kepuasan warga terutama disebabkan oleh berkurangnya jumlah aduan berat yang masuk pada TW IV.',
+      'Persentase penyelesaian tepat waktu naik tetap sebesar 15 poin persentase pada setiap perpindahan kuartal.'
+    ],
+    kunci: 1,
+    pembahasan: 'Aduan naik 400→500→600→700, sementara persentase selesai ≤3 hari naik 55%→70%→80%→90% (bukan tetap +15 poin, karena 70→80 naik 10 poin), dan kepuasan naik 3,4→3,9→4,3→4,7. Jadi B akurat sepenuhnya.'
+  },
+  {
+    id: 'DRL-TIU-07',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Sebuah studi terhadap 120 sekolah dasar menemukan bahwa sekolah yang menerapkan program sarapan bergizi gratis di pagi hari mencatat penurunan angka keterlambatan dan peningkatan nilai numerasi, namun tim peneliti juga mencatat bahwa sekolah-sekolah tersebut secara bersamaan mendapat pendampingan metode mengajar baru dan perbaikan sanitasi sekolah. Kelemahan induktif terbesar jika langsung menyimpulkan bahwa "sarapan bergizi adalah satu-satunya penyebab kenaikan nilai numerasi" adalah...',
+    opsi: [
+      'Jumlah sampel 120 sekolah dasar terlalu besar untuk dianalisis menggunakan metode statistik deskriptif.',
+      'Terdapat variabel perancu (confounding variables) berupa metode mengajar baru dan perbaikan sanitasi yang bekerja bersamaan.',
+      'Nilai numerasi siswa sekolah dasar hanya dipengaruhi oleh ketersediaan buku paket matematika di rumah.',
+      'Program sarapan pagi hanya berdampak pada kehadiran siswa perempuan dan tidak memengaruhi siswa laki-laki.',
+      'Sanitasi sekolah yang baik selalu menyebabkan penurunan anggaran pembelian bahan makanan bergizi.'
+    ],
+    kunci: 1,
+    pembahasan: 'Ini menguji kesadaran akan bias/variabel perancu dalam penalaran induktif kausal: karena ada intervensi lain bersamaan (metode mengajar baru & perbaikan sanitasi), mengklaim satu faktor sebagai satu-satunya penyebab adalah kesesatan induktif (B).'
+  },
+  {
+    id: 'DRL-TIU-08',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Dari hasil audit keamanan siber terhadap delapan instansi daerah:\n• Tiga instansi yang menerapkan autentikasi dua faktor (2FA) dan pelatihan simulasi phishing berkala tidak mengalami kebocoran akun pegawai selama 18 bulan.\n• Lima instansi yang hanya mewajibkan penggantian kata sandi tiap tiga bulan tanpa 2FA dan pelatihan simulasi mengalami rata-rata 4 insiden pengambilalihan akun.\n\nSimpulan induktif yang paling dapat dipertanggungjawabkan adalah...',
+    opsi: [
+      'Penggantian kata sandi berkala tanpa dukungan 2FA dan simulasi phishing kurang efektif mencegah pengambilalihan akun pada sampel instansi.',
+      'Instansi yang menerapkan 2FA dijamin kebal terhadap seluruh jenis kerusakan perangkat keras server selama lima tahun.',
+      'Lima instansi yang mengalami insiden pasti memiliki jumlah pegawai lebih dari seribu orang.',
+      'Pelatihan simulasi phishing sudah cukup menggantikan seluruh perangkat lunak antivirus pada komputer kantor.',
+      'Kewajiban mengganti kata sandi setiap tiga bulan justru mempermudah peretas menebak kata sandi pegawai.'
+    ],
+    kunci: 0,
+    pembahasan: 'Data menunjukkan kelompok tanpa 2FA & simulasi phishing tetap mengalami insiden meski mengganti sandi tiap 3 bulan, sedangkan kelompok dengan 2FA + simulasi phishing mencatat 0 insiden pada periode 18 bulan. Opsi A merangkum temuan ini secara akurat tanpa generalisasi berlebihan.'
+  },
+  {
+    id: 'DRL-TIU-09',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Data perbandingan waktu tempuh dan biaya logistik pengiriman bahan pokok antarpulau sebelum dan sesudah beroperasinya tol laut di empat pelabuhan disajikan dalam tabel berikut.\n\nSimpulan induktif yang paling tepat berdasarkan tabel tersebut adalah...',
+    visual: {
+      kind: 'data-table',
+      caption: 'Dampak Pengoperasian Tol Laut di 4 Pelabuhan (1 Tahun)',
+      headers: ['Pelabuhan', 'Waktu Tunggu Kapal', 'Biaya Logistik/Kontainer', 'Stabilitas Harga Beras'],
+      rows: [
+        ['Pelabuhan K', 'Turun 40%', 'Turun 24%', 'Fluktuasi turun tajam'],
+        ['Pelabuhan L', 'Turun 35%', 'Turun 21%', 'Fluktuasi turun tajam'],
+        ['Pelabuhan M', 'Turun 8%', 'Turun 5%', 'Masih berfluktuasi'],
+        ['Pelabuhan N', 'Turun 42%', 'Turun 26%', 'Fluktuasi turun tajam']
+      ]
+    },
+    opsi: [
+      'Penurunan waktu tunggu kapal di bawah 10% sudah cukup menstabilkan harga beras secara tajam.',
+      'Pada sampel pelabuhan, penurunan waktu tunggu kapal yang signifikan (≥35%) sejalan dengan penurunan biaya logistik di atas 20% dan stabilitas harga beras yang lebih baik.',
+      'Pelabuhan M memiliki volume bongkar muat barang lebih besar daripada gabungan Pelabuhan K, L, dan N.',
+      'Tol laut hanya menurunkan biaya logistik apabila jarak antarpulau kurang dari 200 mil laut.',
+      'Biaya logistik di Pelabuhan N pada tahun depan dipastikan turun lagi tepat sebesar 26%.'
+    ],
+    kunci: 1,
+    pembahasan: 'Pelabuhan K, L, N mencatat penurunan waktu tunggu 35%–42%, biaya turun 21%–26%, dan fluktuasi harga beras turun tajam; sementara Pelabuhan M hanya turun 8% waktu tunggu dan 5% biaya sehingga harga masih berfluktuasi (B).'
+  },
+  {
+    id: 'DRL-TIU-10',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Dalam survei kepuasan pasien di sepuluh klinik pratama, skor keramahan dokter relatif seragam tinggi (4,6–4,8 dari 5,0) di seluruh klinik. Namun, tiga klinik yang waktu tunggu pendaftarannya lebih dari 45 menit mendapat skor kepuasan keseluruhan di bawah 3,2, sedangkan tujuh klinik dengan waktu tunggu di bawah 15 menit mendapat skor kepuasan keseluruhan di atas 4,4. Kesimpulan induktif yang paling tepat adalah...',
+    opsi: [
+      'Keramahan dokter tidak memengaruhi kepuasan pasien di klinik mana pun di Indonesia.',
+      'Waktu tunggu pendaftaran yang lama menjadi faktor pembeda utama yang menekan kepuasan keseluruhan pasien meski layanan dokter ramah.',
+      'Pasien akan selalu memberi skor 5,0 apabila waktu tunggu pendaftaran dikurangi menjadi 10 menit tanpa memperdulikan mutu medis.',
+      'Tujuh klinik dengan waktu tunggu singkat pasti memiliki jumlah dokter spesialis dua kali lebih banyak.',
+      'Pasien lebih menyukai klinik yang proses pendaftarannya cepat daripada dokter yang mampu mendiagnosis penyakit dengan tepat.'
+    ],
+    kunci: 1,
+    pembahasan: 'Keramahan dokter bernilai tinggi di semua klinik (konstan), sehingga variabel pembeda antara skor kepuasan <3,2 dan >4,4 adalah lamanya waktu tunggu pendaftaran (B).'
+  },
+  {
+    id: 'DRL-TIU-11',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Selama lima tahun terakhir, setiap bulan November–Januari di Kota S selalu terjadi peningkatan kasus demam berdarah tiga minggu setelah curah hujan mingguan melampaui 150 mm dan indeks bebas jentik (ABJ) turun di bawah 85%. Pada awal Desember tahun ini, curah hujan mingguan di Kota S tercatat 175 mm dan ABJ turun menjadi 80%. Prediksi induktif yang paling rasional adalah...',
+    opsi: [
+      'Kasus demam berdarah di Kota S tidak akan meningkat selama suhu siang hari tetap di bawah 32 derajat Celsius.',
+      'Sekitar tiga minggu ke depan, Kota S berisiko tinggi mengalami peningkatan kasus demam berdarah jika tidak ada intervensi pengendalian jentik.',
+      'Jumlah penderita demam berdarah pada akhir Desember pasti meningkat tepat 175 kasus.',
+      'Penurunan indeks bebas jentik selalu disebabkan oleh tingginya curah hujan pada bulan November.',
+      'Peningkatan kasus demam berdarah hanya terjadi di kelurahan yang berada di dekat aliran sungai utama.'
+    ],
+    kunci: 1,
+    pembahasan: 'Kedua indikator pemicu pada pola lima tahunan (>150 mm hujan mingguan dan ABJ <85%) terpenuhi pada awal Desember (175 mm dan 80%). Maka prediksi induktif paling tepat dan terukur adalah risiko tinggi kenaikan kasus sekitar 3 minggu kemudian bila tidak ada intervensi (B).'
+  },
+  {
+    id: 'DRL-TIU-12',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Pengamatan efektivitas empat kanal pengumuman informasi rekrutmen aparatur daerah terhadap ketepatan pengumpulan berkas pelamar dirangkum pada tabel berikut.\n\nBerdasarkan data tabel, generalisasi induktif yang paling akurat adalah...',
+    visual: {
+      kind: 'data-table',
+      caption: 'Korelasi Kanal Informasi & Kelengkapan Berkas Pelamar',
+      headers: ['Kanal Informasi', 'Pelamar Terjangkau', 'Berkas Lengkap Tahap 1', 'Pertanyaan Berulang ke Helpdesk'],
+      rows: [
+        ['PDF Pengumuman Panjang Saja', '2.000', '64%', 'Tinggi'],
+        ['PDF + Infografis Alur', '2.000', '81%', 'Sedang'],
+        ['PDF + Infografis + Video Tutorial', '2.000', '94%', 'Rendah'],
+        ['Pengumuman Lisan Radio Lokal', '800', '58%', 'Tinggi']
+      ]
+    },
+    opsi: [
+      'Penyajian informasi dalam format multimodal (teks resmi, infografis alur, dan video tutorial) paling efektif meningkatkan kelengkapan berkas dan menekan beban helpdesk.',
+      'Penggunaan infografis alur tanpa teks PDF sudah mampu mendorong kelengkapan berkas pelamar melampaui 94%.',
+      'Pengumuman radio lokal lebih efektif menjangkau pelamar dibanding media visual daring.',
+      'Semakin rendah pertanyaan ke helpdesk, semakin sedikit jumlah pelamar yang mendaftar pada tahap awal.',
+      'Pelamar yang hanya membaca PDF pengumuman memiliki latar belakang pendidikan yang lebih rendah.'
+    ],
+    kunci: 0,
+    pembahasan: 'Pada jangkauan sama (2.000 pelamar), penambahan visual bertahap menaikkan kelengkapan berkas dari 64% → 81% → 94% sekaligus menurunkan pertanyaan berulang ke helpdesk dari Tinggi → Sedang → Rendah (A).'
+  },
+  {
+    id: 'DRL-TIU-13',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Seorang pengamat ekonomi membaca berita bahwa kota-kota dengan jumlah kedai kopi modern terbanyak memiliki rata-rata pendapatan per kapita tertinggi, lalu ia menyimpulkan bahwa memperbanyak izin kedai kopi akan otomatis menaikkan pendapatan warga di kota tertinggal. Kekeliruan penalaran induktif dalam argumen pengamat tersebut adalah...',
+    opsi: [
+      'Menjadikan angka rata-rata pendapatan per kapita sebagai indikator kesejahteraan sosial seluruh warga.',
+      'Menyimpulkan hubungan sebab-akibat terbalik atau mencampuradukkan korelasi dengan kausalitas tanpa menguji faktor penentu ekonomi lainnya.',
+      'Mengabaikan perbedaan selera minuman tradisional antara penduduk wilayah pesisir dan wilayah pegunungan.',
+      'Tidak mencantumkan jumlah kursi dan luas bangunan tiap kedai kopi dalam analisis statistiknya.',
+      'Mengasumsikan bahwa semua pemilik kedai kopi modern berasal dari luar daerah yang berpendapatan tinggi.'
+    ],
+    kunci: 1,
+    pembahasan: 'Kedai kopi modern biasanya tumbuh karena daya beli warga sudah tinggi (kausalitas terbalik atau disebabkan faktor ketiga seperti pertumbuhan industri/jasa), bukan sebaliknya. Menganggap korelasi langsung sebagai sebab-akibat adalah kesalahan induktif klasik (B).'
+  },
+  {
+    id: 'DRL-TIU-14',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Catatan uji ketahanan jalan beraspal di enam ruas jalan provinsi selama tiga tahun menunjukkan:\n1) Tiga ruas jalan yang menggunakan aspal buton termodifikasi dan drainase tepi terawat tetap berkondisi baik (kerusakan <5%) meski dilalui truk bermuatan sedang–berat.\n2) Dua ruas jalan yang memakai aspal konvensional tanpa perawatan drainase mengalami retak buaya dan lubang (>25%) pada tahun kedua.\n3) Satu ruas jalan dengan aspal buton termodifikasi tetapi drainase tepinya tertutup bangunan liar mengalami kerusakan 18%.\n\nKesimpulan induktif yang paling tepat dari ketiga temuan tersebut adalah...',
+    opsi: [
+      'Aspal buton termodifikasi tidak memiliki keunggulan ketahanan sama sekali dibanding aspal konvensional.',
+      'Ketahanan optimal jalan memerlukan kombinasi mutu material perkerasan yang baik dan fungsi drainase tepi yang terjaga.',
+      'Bangunan liar di tepi jalan tidak memengaruhi kualitas jalan selama ketebalan aspal minimal 10 sentimeter.',
+      'Kerusakan jalan di atas 25% hanya terjadi apabila truk bermuatan sedang dilarang melintas.',
+      'Perawatan drainase tepi tanpa pengaspalan ulang dapat memperbaiki lubang jalan secara alami.'
+    ],
+    kunci: 1,
+    pembahasan: 'Dari ketiga kasus, ruas dengan aspal bagus + drainase buruk tetap rusak 18%, aspal biasa + drainase buruk rusak >25%, sedangkan aspal bagus + drainase terawat rusak <5%. Ini membuktikan perlunya kombinasi material bagus dan drainase terjaga (B).'
+  },
+  {
+    id: 'DRL-TIU-15',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Induktif',
+    soal: 'Data tingkat pengembalian pinjaman UMKM daerah berdasarkan skema pendampingan usaha disajikan pada tabel berikut.\n\nKesimpulan induktif yang paling sah berdasarkan data tabel tersebut adalah...',
+    visual: {
+      kind: 'data-table',
+      caption: 'Kinerja Pengembalian Pinjaman UMKM per Skema',
+      headers: ['Skema', 'Jumlah Debitur', 'Lancar Bayar', 'Kenaikan Omzet ≥20%'],
+      rows: [
+        ['Kredit Saja', '300', '71%', '28%'],
+        ['Kredit + Pelatihan Pembukuan', '300', '84%', '49%'],
+        ['Kredit + Pembukuan + Akses Pasar Digital', '300', '95%', '76%']
+      ]
+    },
+    opsi: [
+      'Pemberian kredit tanpa pendampingan menghasilkan tingkat kelancaran bayar yang setara dengan skema terpadu.',
+      'Integrasi akses kredit dengan pelatihan pembukuan dan akses pasar digital secara bertahap meningkatkan kelancaran pengembalian maupun pertumbuhan omzet UMKM.',
+      'Pelatihan pembukuan menyumbang kenaikan omzet yang lebih besar daripada gabungan pembukuan dan akses pasar digital.',
+      'Jika jumlah debitur ditingkatkan menjadi 600 orang pada skema Kredit Saja, tingkat kelancaran bayar akan menjadi 95%.',
+      'Sebanyak 95% debitur pada skema ketiga mengalami kenaikan omzet minimal sebesar 76%.'
+    ],
+    kunci: 1,
+    pembahasan: 'Dengan jumlah debitur setara (300), penambahan komponen pendampingan secara bertahap menaikkan lancar bayar (71% → 84% → 95%) dan kenaikan omzet ≥20% (28% → 49% → 76%) (B). Opsi E membalik angka persentase.'
+  },
+
+  // ================= 2. VERBAL: SILOGISME (15 Soal) =================
+  {
+    id: 'DRL-TIU-16',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Perhatikan premis berikut:\n• Jika pegawai menguasai analisis data spasial, maka ia ditugaskan dalam tim pemetaan wilayah.\n• Jika pegawai ditugaskan dalam tim pemetaan wilayah, maka ia memperoleh pelatihan perangkat lunak GIS.\n• Raka tidak memperoleh pelatihan perangkat lunak GIS.\n\nKesimpulan yang paling sah adalah...',
+    opsi: [
+      'Raka bukan pegawai yang menguasai analisis data spasial.',
+      'Raka ditugaskan dalam tim pemetaan wilayah secara administratif.',
+      'Sebagian pegawai di tim pemetaan wilayah tidak menguasai analisis data spasial.',
+      'Jika Raka memperoleh pelatihan GIS, maka ia pasti menguasai analisis data spasial.',
+      'Raka menguasai analisis data spasial tetapi menolak masuk tim pemetaan wilayah.'
+    ],
+    kunci: 0,
+    pembahasan: 'Misal P = menguasai analisis data spasial, Q = ditugaskan di tim pemetaan, R = memperoleh pelatihan GIS. Premis: P → Q dan Q → R, maka P → R. Diketahui ~R. Dengan modus tollens diperoleh ~P, yaitu Raka bukan pegawai yang menguasai analisis data spasial (A).'
+  },
+  {
+    id: 'DRL-TIU-17',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Diketahui premis:\n• Semua arsiparis ahli menguasai klasifikasi dokumen elektronik.\n• Sebagian pegawai Dinas Kearsipan adalah arsiparis ahli.\n• Tidak ada pegawai yang menguasai klasifikasi dokumen elektronik yang mengabaikan standar keamanan data.\n\nKesimpulan yang paling tepat dan pasti sah adalah...',
+    opsi: [
+      'Semua pegawai Dinas Kearsipan tidak mengabaikan standar keamanan data.',
+      'Sebagian pegawai Dinas Kearsipan tidak mengabaikan standar keamanan data.',
+      'Semua arsiparis ahli bekerja di Dinas Kearsipan.',
+      'Sebagian pegawai yang tidak mengabaikan standar keamanan data adalah arsiparis ahli yang tidak bekerja di Dinas Kearsipan.',
+      'Tidak ada pegawai Dinas Kearsipan yang menguasai klasifikasi dokumen elektronik.'
+    ],
+    kunci: 1,
+    pembahasan: 'Sebagian pegawai Dinas Kearsipan ∈ Arsiparis ahli ⊂ Menguasai klasifikasi elektronik ⊂ Tidak mengabaikan standar keamanan data. Maka irisan tersebut memastikan sebagian pegawai Dinas Kearsipan tidak mengabaikan standar keamanan data (B).'
+  },
+  {
+    id: 'DRL-TIU-18',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Pernyataan: "Jika tingkat literasi digital ASN meningkat DAN infrastruktur jaringan stabil, maka waktu layanan publik menjadi lebih singkat."\nIngkaran (negasi) yang paling tepat secara logika dari pernyataan implikasi tersebut adalah...',
+    opsi: [
+      'Jika tingkat literasi digital ASN tidak meningkat, maka waktu layanan publik tidak menjadi lebih singkat.',
+      'Tingkat literasi digital ASN meningkat atau infrastruktur jaringan stabil, namun waktu layanan publik menjadi lebih singkat.',
+      'Tingkat literasi digital ASN meningkat dan infrastruktur jaringan stabil, tetapi waktu layanan publik tidak menjadi lebih singkat.',
+      'Tingkat literasi digital ASN tidak meningkat atau infrastruktur jaringan tidak stabil, maka waktu layanan publik tidak menjadi lebih singkat.',
+      'Waktu layanan publik menjadi lebih singkat meskipun tingkat literasi digital ASN tidak meningkat.'
+    ],
+    kunci: 2,
+    pembahasan: 'Negasi dari implikasi (A ∧ B) → C adalah (A ∧ B) ∧ ~C. Jadi negasinya adalah: tingkat literasi digital ASN meningkat DAN infrastruktur jaringan stabil, tetapi waktu layanan publik TIDAK menjadi lebih singkat (C).'
+  },
+  {
+    id: 'DRL-TIU-19',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Diketahui premis:\n• Jika anggaran perawatan gedung dicairkan tepat waktu, maka atap aula diperbaiki atau saluran air dibersihkan.\n• Kenyataannya, atap aula tidak diperbaiki dan saluran air tidak dibersihkan.\n\nKesimpulan yang sah dari kedua premis tersebut adalah...',
+    opsi: [
+      'Anggaran perawatan gedung dicairkan tepat waktu, tetapi kontraktor lalai.',
+      'Anggaran perawatan gedung tidak dicairkan tepat waktu.',
+      'Sebagian atap aula diperbaiki pada bulan berikutnya.',
+      'Jika saluran air dibersihkan, maka anggaran perawatan gedung dicairkan tepat waktu.',
+      'Atap aula akan diperbaiki setelah anggaran tahun depan disahkan.'
+    ],
+    kunci: 1,
+    pembahasan: 'Bentuk logika: P → (Q ∨ R). Fakta: ~Q ∧ ~R, yang menurut hukum De Morgan ekuivalen dengan ~(Q ∨ R). Dengan modus tollens diperoleh ~P, yakni anggaran perawatan gedung tidak dicairkan tepat waktu (B).'
+  },
+  {
+    id: 'DRL-TIU-20',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Perhatikan dua premis berikut:\n• Semua peserta diklat kepemimpinan wajib menyusun proyek perubahan.\n• Tidak ada penyusun proyek perubahan yang bebas dari ujian seminar rancangan.\n• Nita adalah peserta diklat kepemimpinan.\n\nKesimpulan yang pasti benar adalah...',
+    opsi: [
+      'Nita tidak mengikuti ujian seminar rancangan.',
+      'Nita wajib mengikuti ujian seminar rancangan.',
+      'Sebagian peserta diklat kepemimpinan bebas dari ujian seminar rancangan.',
+      'Semua peserta ujian seminar rancangan adalah peserta diklat kepemimpinan.',
+      'Nita menyusun proyek perubahan tanpa seminar rancangan.'
+    ],
+    kunci: 1,
+    pembahasan: 'Nita ∈ Peserta diklat ⊂ Wajib menyusun proyek perubahan. Karena tidak ada penyusun proyek perubahan yang bebas dari ujian seminar rancangan, maka semua penyusun proyek perubahan wajib mengikuti ujian seminar rancangan. Jadi Nita wajib mengikuti ujian seminar rancangan (B).'
+  },
+  {
+    id: 'DRL-TIU-21',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Manakah pernyataan berikut yang secara logika EKUIVALEN dengan pernyataan: "Jika auditor menemukan selisih kas, maka kepala unit wajib membuat berita acara klarifikasi"?',
+    opsi: [
+      'Jika kepala unit membuat berita acara klarifikasi, maka auditor menemukan selisih kas.',
+      'Jika auditor tidak menemukan selisih kas, maka kepala unit tidak wajib membuat berita acara klarifikasi.',
+      'Auditor menemukan selisih kas dan kepala unit tidak wajib membuat berita acara klarifikasi.',
+      'Auditor tidak menemukan selisih kas atau kepala unit wajib membuat berita acara klarifikasi.',
+      'Kepala unit wajib membuat berita acara klarifikasi hanya jika tidak ditemukan selisih kas.'
+    ],
+    kunci: 3,
+    pembahasan: 'Secara logika proposisional, implikasi P → Q ekuivalen dengan kontraposisi (~Q → ~P) dan juga ekuivalen dengan disjungsi (~P ∨ Q). Jadi "Jika auditor menemukan selisih kas (P), maka kepala unit wajib membuat berita acara (Q)" ekuivalen dengan "~P ∨ Q" (D).'
+  },
+  {
+    id: 'DRL-TIU-22',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Perhatikan premis berikut:\n• Semua dokumen bernomor register genap diperiksa oleh Tim Verifikasi A.\n• Sebagian dokumen hibah daerah bernomor register ganjil.\n• Tidak satu pun dokumen bernomor register ganjil diperiksa oleh Tim Verifikasi A.\n\nKesimpulan yang pasti sah adalah...',
+    opsi: [
+      'Semua dokumen hibah daerah diperiksa oleh Tim Verifikasi A.',
+      'Tidak ada dokumen hibah daerah yang diperiksa oleh Tim Verifikasi A.',
+      'Sebagian dokumen hibah daerah tidak diperiksa oleh Tim Verifikasi A.',
+      'Sebagian dokumen bernomor register genap tidak diperiksa oleh Tim Verifikasi A.',
+      'Semua dokumen yang diperiksa oleh Tim Verifikasi A adalah dokumen hibah daerah.'
+    ],
+    kunci: 2,
+    pembahasan: 'Sebagian dokumen hibah bernomor ganjil, dan tidak ada dokumen bernomor ganjil yang diperiksa Tim Verifikasi A. Oleh karena itu, sebagian dokumen hibah daerah (yakni yang bernomor ganjil tersebut) pasti tidak diperiksa oleh Tim Verifikasi A (C).'
+  },
+  {
+    id: 'DRL-TIU-23',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Diketahui:\n• Jika hari ini hujan deras atau listrik padam, maka rapat koordinasi dipindahkan ke ruang daring.\n• Rapat koordinasi hari ini tidak dipindahkan ke ruang daring.\n\nKesimpulan yang paling sah adalah...',
+    opsi: [
+      'Hari ini hujan deras tetapi listrik tidak padam.',
+      'Hari ini tidak hujan deras atau listrik tidak padam.',
+      'Hari ini tidak hujan deras dan listrik tidak padam.',
+      'Jika listrik tidak padam, maka hari ini hujan deras.',
+      'Rapat koordinasi dibatalkan karena cuaca buruk.'
+    ],
+    kunci: 2,
+    pembahasan: 'Premis: (H ∨ L) → D. Fakta: ~D. Dengan modus tollens diperoleh ~(H ∨ L). Menurut hukum De Morgan, ~(H ∨ L) ≡ (~H ∧ ~L), yakni hari ini tidak hujan deras DAN listrik tidak padam (C).'
+  },
+  {
+    id: 'DRL-TIU-24',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Cermati premis-premis berikut:\n• Semua calon analis kebijakan lulus uji kompetensi penulisan esai.\n• Beberapa lulusan jurusan ekonomi tidak lulus uji kompetensi penulisan esai.\n\nKesimpulan yang paling sah dari kedua premis tersebut adalah...',
+    opsi: [
+      'Tidak ada lulusan jurusan ekonomi yang menjadi calon analis kebijakan.',
+      'Beberapa calon analis kebijakan bukan lulusan jurusan ekonomi.',
+      'Beberapa lulusan jurusan ekonomi bukan calon analis kebijakan.',
+      'Semua lulusan jurusan ekonomi yang lulus esai pasti menjadi calon analis kebijakan.',
+      'Semua calon analis kebijakan bukan lulusan jurusan ekonomi.'
+    ],
+    kunci: 2,
+    pembahasan: 'Misal K = calon analis kebijakan, L = lulus uji esai, E = lulusan ekonomi. Premis 1: K ⊂ L (ekuivalen: tidak lulus esai → bukan K). Premis 2: ada anggota E yang ~L. Maka anggota E yang ~L tersebut pasti bukan K: beberapa lulusan ekonomi bukan calon analis kebijakan (C).'
+  },
+  {
+    id: 'DRL-TIU-25',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Diketahui:\n• Jika laporan keuangan diaudit tepat waktu, maka opini penilaian instansi meningkat.\n• Jika opini penilaian instansi meningkat, maka tunjangan kinerja pegawai tidak dipotong.\n• Pada tahun ini, tunjangan kinerja pegawai mengalami pemotongan atau alokasi belanja modal ditunda.\n• Alokasi belanja modal tahun ini tidak ditunda.\n\nKesimpulan yang paling tepat adalah...',
+    opsi: [
+      'Laporan keuangan diaudit tepat waktu meskipun opini penilaian turun.',
+      'Laporan keuangan tahun ini tidak diaudit tepat waktu.',
+      'Opini penilaian instansi tahun ini meningkat tajam.',
+      'Tunjangan kinerja pegawai tahun ini tidak dipotong.',
+      'Alokasi belanja modal tahun ini ditunda dua triwulan.'
+    ],
+    kunci: 1,
+    pembahasan: 'Dari (Potong ∨ Tunda) dan ~Tunda → Potong (tunjangan dipotong, yaitu negasi dari "tidak dipotong"). Dari (Audit → Opini) dan (Opini → ~Pencabutan/Tidak dipotong) diperoleh (Audit → ~Pencabutan). Karena tunjangan dipotong, dengan modus tollens diperoleh ~Audit: laporan keuangan tahun ini tidak diaudit tepat waktu (B).'
+  },
+  {
+    id: 'DRL-TIU-26',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Pernyataan: "Semua aplikasi pelayanan publik yang terintegrasi dengan SSO nasional mudah dipantau keamanannya."\nIngkaran yang paling tepat dari pernyataan berkuantor tersebut adalah...',
+    opsi: [
+      'Semua aplikasi pelayanan publik yang terintegrasi dengan SSO nasional sulit dipantau keamanannya.',
+      'Tidak ada aplikasi pelayanan publik yang terintegrasi dengan SSO nasional yang mudah dipantau keamanannya.',
+      'Ada aplikasi pelayanan publik yang terintegrasi dengan SSO nasional yang tidak mudah dipantau keamanannya.',
+      'Sebagian aplikasi pelayanan publik yang tidak terintegrasi dengan SSO nasional mudah dipantau keamanannya.',
+      'Semua aplikasi yang mudah dipantau keamanannya pasti terintegrasi dengan SSO nasional.'
+    ],
+    kunci: 2,
+    pembahasan: 'Negasi dari kuantor universal "Semua X bersifat Y" (∀x, P(x)) adalah kuantor eksistensial "Ada/Beberapa X yang tidak bersifat Y" (∃x, ~P(x)). Maka jawabannya adalah C.'
+  },
+  {
+    id: 'DRL-TIU-27',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Diketahui premis:\n• Setiap peserta ujian yang membawa kartu identitas dan datang sebelum pukul 07.30 diperbolehkan masuk ruang CAT.\n• Hari ini Bima datang pukul 07.15 dan diperbolehkan masuk ruang CAT.\n\nKesimpulan yang paling sah mengenai Bima adalah...',
+    opsi: [
+      'Bima pasti membawa kartu identitas.',
+      'Bima mungkin membawa kartu identitas, tetapi belum tentu dapat disimpulkan secara pasti hanya dari kedua premis tersebut.',
+      'Bima tidak membawa kartu identitas karena hanya syarat jam datang yang terpenuhi.',
+      'Jika Bima tidak datang pukul 07.15, ia pasti tidak diperbolehkan masuk ruang CAT.',
+      'Semua peserta yang datang pukul 07.15 pasti membawa kartu identitas.'
+    ],
+    kunci: 1,
+    pembahasan: 'Aturan berbentuk P → Q (Syarat → Masuk ruang CAT). Fakta menyebut Q terjadi (Bima masuk ruang CAT). Menyimpulkan P pasti terjadi dari Q adalah kesesatan menegaskan konsekuen (affirming the consequent), karena premis tidak menyatakan "Hanya jika...". Jadi status kartu identitas Bima belum dapat dipastikan hanya dari premis itu (B).'
+  },
+  {
+    id: 'DRL-TIU-28',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Diketahui tiga premis:\n• Semua anggota tim tanggap darurat telah lulus pelatihan pertolongan pertama.\n• Sebagian anggota tim tanggap darurat adalah pegawai bagian logistik.\n• Tidak ada pegawai bagian logistik yang bertugas di meja resepsionis.\n\nManakah kesimpulan yang PALING SAH?',
+    opsi: [
+      'Semua anggota tim tanggap darurat adalah pegawai bagian logistik.',
+      'Sebagian pegawai yang telah lulus pelatihan pertolongan pertama tidak bertugas di meja resepsionis.',
+      'Tidak ada anggota tim tanggap darurat yang bertugas di meja resepsionis.',
+      'Semua pegawai yang bertugas di meja resepsionis tidak lulus pelatihan pertolongan pertama.',
+      'Sebagian pegawai bagian logistik bertugas di meja resepsionis setelah lulus pelatihan.'
+    ],
+    kunci: 1,
+    pembahasan: 'Ada pegawai bagian logistik yang merupakan anggota tim tanggap darurat. Karena semua anggota tim tanggap darurat lulus pelatihan P3K, kelompok irisan itu pasti lulus pelatihan P3K. Dan karena tidak ada pegawai logistik di meja resepsionis, kelompok irisan itu pasti tidak bertugas di resepsionis (B).'
+  },
+  {
+    id: 'DRL-TIU-29',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Perhatikan pernyataan berikut:\n• Apabila server utama diperbarui malam ini, maka portal pengaduan tidak dapat diakses selama dua jam.\n• Apabila portal pengaduan tidak dapat diakses selama dua jam, maka petugas piket mengaktifkan formulir cadangan.\n• Kenyataannya, petugas piket tidak mengaktifkan formulir cadangan atau server utama tetap memerlukan pemeliharaan besok pagi.\n• Diketahui server utama tidak memerlukan pemeliharaan besok pagi.\n\nKesimpulan yang pasti benar adalah...',
+    opsi: [
+      'Server utama diperbarui malam ini.',
+      'Portal pengaduan tidak dapat diakses selama dua jam malam ini.',
+      'Server utama tidak diperbarui malam ini.',
+      'Petugas piket mengaktifkan formulir cadangan malam ini.',
+      'Portal pengaduan dapat diakses apabila server utama diperbarui.'
+    ],
+    kunci: 2,
+    pembahasan: 'Dari (~F ∨ M) dan ~M diperoleh ~F (petugas piket tidak mengaktifkan formulir cadangan). Karena Update → Tutup → AktifForm (jadi Update → AktifForm), dengan modus tollens atas ~AktifForm diperoleh ~Update: server utama tidak diperbarui malam ini (C).'
+  },
+  {
+    id: 'DRL-TIU-30',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Silogisme',
+    soal: 'Diketahui:\n• Tidak ada inovasi layanan yang berhasil tanpa dukungan pimpinan dan kesiapan pegawai.\n• Layanan S berhasil menjadi inovasi unggulan tahun ini.\n\nKesimpulan yang paling tepat adalah...',
+    opsi: [
+      'Layanan S mendapat dukungan pimpinan dan kesiapan pegawai.',
+      'Layanan S mendapat dukungan pimpinan, atau kesiapan pegawai saja tanpa dukungan pimpinan.',
+      'Semua layanan yang mendapat dukungan pimpinan pasti berhasil menjadi inovasi unggulan.',
+      'Layanan selain Layanan S tidak mendapat dukungan pimpinan.',
+      'Kesiapan pegawai bukan faktor penentu keberhasilan Layanan S.'
+    ],
+    kunci: 0,
+    pembahasan: 'Premis "Tidak ada inovasi yang berhasil tanpa (A ∧ B)" berarti Berhasil → (A ∧ B). Karena Layanan S berhasil, maka Layanan S pasti memiliki keduanya: dukungan pimpinan DAN kesiapan pegawai (A).'
+  },
+
+  // ================= 3. VERBAL: PENALARAN ANALITIS (15 Soal) =================
+  {
+    id: 'DRL-TIU-31',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Enam kandidat pegawai teladan (A, B, C, D, E, dan F) diwawancarai secara berurutan dari giliran ke-1 sampai ke-6 dengan ketentuan:\n1) D diwawancarai tepat sebelum A.\n2) Ada tepat dua kandidat yang diwawancarai di antara C dan F.\n3) E bukan kandidat pertama dan bukan kandidat terakhir.\n4) F diwawancarai pada giliran ke-1.\n5) B diwawancarai setelah A.\n\nKandidat yang diwawancarai pada urutan ke-3 adalah...',
+    opsi: [
+      'A',
+      'B',
+      'C',
+      'D',
+      'E'
+    ],
+    kunci: 0,
+    pembahasan: 'Urutan 1 sampai 6: F = 1 (syarat 4). Karena ada tepat dua orang di antara F(1) dan C, maka C = 4. Tersisa posisi 2, 3, 5, 6 untuk D, A, E, B. Pasangan berurutan (D, A) hanya bisa menempati posisi (2, 3) atau (5, 6). Namun B harus setelah A (syarat 5), sehingga (D, A) tidak mungkin di (5, 6). Jadi D = 2 dan A = 3. Sisa posisi 5 dan 6 diisi E dan B; karena E bukan posisi terakhir (syarat 3), maka E = 5 dan B = 6. Susunan lengkap: F – D – A – C – E – B. Urutan ke-3 adalah A (A).'
+  },
+  {
+    id: 'DRL-TIU-32',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Enam orang pejabat (P, Q, R, S, T, U) duduk mengelilingi meja bundar dengan enam kursi berjarak sama menghadap ke pusat meja:\n1) P duduk berhadapan langsung dengan S.\n2) Q duduk tepat di sebelah kanan P.\n3) T duduk tepat di sebelah kiri S.\n4) U tidak duduk bersebelahan dengan S.\n\nSiapakah yang duduk tepat berhadapan dengan R?',
+    opsi: [
+      'P',
+      'Q',
+      'T',
+      'U',
+      'S'
+    ],
+    kunci: 1,
+    pembahasan: 'Misalkan kursi 1 sampai 6 berurutan searah jarum jam dan semua menghadap pusat meja. Letakkan P di kursi 1, maka S (berhadapan dengan P) di kursi 4. Sebelah kanan P (menghadap pusat) adalah kursi 6 → Q = 6. Sebelah kiri S (menghadap pusat) adalah kursi 5 → T = 5. Tersisa kursi 2 dan 3 untuk R dan U. Karena U tidak bersebelahan dengan S(4) (syarat 4), maka U tidak boleh di kursi 3, sehingga U = 2 dan R = 3. Kursi yang berhadapan dengan kursi 3 (R) adalah kursi 6, yaitu Q (B).'
+  },
+  {
+    id: 'DRL-TIU-33',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Lima desa (K, L, M, N, dan O) dievaluasi skor indeks inovasi daerahnya dengan hasil:\n1) Skor desa M lebih tinggi daripada skor desa K, tetapi lebih rendah daripada skor desa L.\n2) Skor desa N lebih tinggi daripada skor desa L.\n3) Skor desa O lebih tinggi daripada skor desa K, namun lebih rendah daripada skor desa M.\n\nUrutan desa dari skor TERTINGGI ke TERENDAH adalah...',
+    opsi: [
+      'N – L – M – O – K',
+      'L – N – M – O – K',
+      'N – L – O – M – K',
+      'N – M – L – O – K',
+      'L – M – N – K – O'
+    ],
+    kunci: 0,
+    pembahasan: 'Dari (1): L > M > K. Dari (2): N > L, sehingga N > L > M > K. Dari (3): M > O > K. Menggabungkan seluruh ketidaksamaan menghasilkan urutan tunggal dari tertinggi ke terendah: N – L – M – O – K (A).'
+  },
+  {
+    id: 'DRL-TIU-34',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Lima jadwal rapat bidang (Anggaran, Hukum, Kepegawaian, Pengadaan, dan Umum) berlangsung dari Senin sampai Jumat (satu bidang per hari) dengan aturan:\n1) Rapat Kepegawaian dilaksanakan dua hari setelah rapat Hukum.\n2) Rapat Anggaran dilaksanakan sebelum rapat Umum, tetapi bukan pada hari Senin.\n3) Rapat Pengadaan dilaksanakan pada hari Senin.\n4) Rapat Hukum tidak dilaksanakan pada hari Senin maupun hari Selasa.\n\nPada hari apakah rapat Umum dilaksanakan?',
+    opsi: [
+      'Senin',
+      'Selasa',
+      'Rabu',
+      'Kamis',
+      'Jumat'
+    ],
+    kunci: 3,
+    pembahasan: 'Pengadaan = Senin (3). Karena Hukum bukan Senin maupun Selasa (4) dan Kepegawaian berlangsung dua hari setelah Hukum (1), satu-satunya hari untuk Hukum adalah Rabu sehingga Kepegawaian jatuh pada hari Jumat. Tersisa hari Selasa dan Kamis untuk Anggaran dan Umum; karena Anggaran sebelum Umum (2), maka Anggaran = Selasa dan Umum = Kamis (D).'
+  },
+  {
+    id: 'DRL-TIU-35',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Enam staf (F, G, H, J, K, dan L) dibagi ke dalam dua tim: Tim Audit (3 orang) dan Tim Evaluasi (3 orang) dengan ketentuan:\n1) F dan G harus berada pada tim yang berbeda.\n2) H dan J harus selalu berada dalam satu tim yang sama.\n3) Jika F berada di Tim Audit, maka K berada di Tim Evaluasi.\n4) L selalu bertugas di Tim Evaluasi.\n\nJika F ditugaskan di Tim Audit, siapa sajakah seluruh anggota Tim Audit?',
+    opsi: [
+      'F, G, dan H',
+      'F, H, dan J',
+      'F, K, dan L',
+      'F, J, dan K',
+      'F, G, dan L'
+    ],
+    kunci: 1,
+    pembahasan: 'Diketahui F di Tim Audit. Dari (1), G di Tim Evaluasi. Dari (3), K di Tim Evaluasi. Dari (4), L di Tim Evaluasi. Tim Evaluasi sudah penuh beranggotakan 3 orang: {G, K, L}. Oleh karena itu, tiga orang tersisa yaitu F, H, dan J semuanya berada di Tim Audit (sekaligus memenuhi syarat 2 bahwa H dan J satu tim) (B).'
+  },
+  {
+    id: 'DRL-TIU-36',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Seorang kurir dinas harus mengantar berkas ke lima kantor (P, Q, R, S, dan T) secara berurutan dari urutan ke-1 hingga ke-5 dengan ketentuan:\n1) P dikunjungi setelah T, tetapi sebelum R.\n2) Q dikunjungi tepat setelah S.\n3) T bukan kantor yang pertama dikunjungi.\n4) R dikunjungi paling akhir.\n\nKantor yang dikunjungi pada urutan ke-2 adalah...',
+    opsi: [
+      'P',
+      'Q',
+      'R',
+      'S',
+      'T'
+    ],
+    kunci: 1,
+    pembahasan: 'Dari (4), R = urutan 5. Dari (1), urutan relatifnya T sebelum P sebelum R. Karena T ≠ 1 (3), pasangan (T, P) berada di antara urutan 2, 3, atau 4. Sementara itu, (S, Q) harus bersebelahan (2). Jika T = 2 dan P = 3 (atau T = 2 dan P = 4), slot tersisa adalah (1, 4) atau (1, 3) yang tidak bersebelahan sehingga (S, Q) gagal ditempatkan. Jadi wajib T = 3 dan P = 4, menyisakan slot bersebelahan (1, 2) untuk S = 1 dan Q = 2. Urutan lengkap: S – Q – T – P – R. Urutan ke-2 adalah Q (B).'
+  },
+  {
+    id: 'DRL-TIU-37',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Lima pelamar (Dina, Eko, Fajar, Gita, dan Hadi) mengikuti uji kompetensi dengan skor bilangan bulat yang seluruhnya berbeda:\n1) Skor Dina lebih tinggi daripada Eko, tetapi lebih rendah daripada Fajar.\n2) Selisih skor Gita dan Fajar adalah 4 poin, dengan skor Gita lebih tinggi daripada Fajar.\n3) Skor Hadi lebih tinggi daripada Eko, tetapi lebih rendah daripada Dina.\n4) Skor Eko adalah 78 dan skor Fajar adalah 88.\n\nBerdasarkan data tersebut, pelamar pada peringkat ke-4 beserta skor tertinggi berturut-turut adalah...',
+    opsi: [
+      'Eko dan 92',
+      'Hadi dan 92',
+      'Dina dan 92',
+      'Hadi dan 88',
+      'Dina dan 84'
+    ],
+    kunci: 1,
+    pembahasan: 'Dari (1) dan (3): Fajar > Dina > Hadi > Eko. Dari (2): Gita = Fajar + 4 = 88 + 4 = 92, sehingga urutan lengkap dari tertinggi ke terendah adalah Gita (92) > Fajar (88) > Dina > Hadi > Eko (78). Peringkat ke-4 adalah Hadi dan skor tertinggi adalah 92 (B).'
+  },
+  {
+    id: 'DRL-TIU-38',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Empat unit kerja (Arsip, Keuangan, Layanan, dan Pengawasan) menempati lantai 1 sampai lantai 4 suatu gedung kantor (satu unit per lantai) dengan aturan:\n1) Unit Keuangan berada tepat satu lantai di atas Unit Layanan.\n2) Unit Pengawasan tidak berada di lantai 1 dan tidak bersebelahan lantai dengan Unit Keuangan.\n3) Unit Arsip berada tepat di antara lantai Unit Keuangan dan Unit Pengawasan.\n\nUnit kerja yang menempati lantai 1 dan lantai 3 berturut-turut adalah...',
+    opsi: [
+      'Layanan dan Arsip',
+      'Arsip dan Layanan',
+      'Layanan dan Keuangan',
+      'Keuangan dan Pengawasan',
+      'Arsip dan Pengawasan'
+    ],
+    kunci: 0,
+    pembahasan: 'Pasangan berurutan (Layanan, Keuangan) yang mungkin adalah (1,2), (2,3), atau (3,4). Jika (2,3), Pengawasan tidak bisa menghindari lantai 1 maupun tetangga lantai 3 (2 dan 4), mustahil. Jika (3,4), Pengawasan harus di lantai 2 sehingga Arsip di lantai 1—melanggar syarat 3 bahwa Arsip di antara Keuangan dan Pengawasan. Satu-satunya susunan valid adalah Layanan = 1, Keuangan = 2, Arsip = 3, dan Pengawasan = 4. Jadi lantai 1 = Layanan dan lantai 3 = Arsip (A).'
+  },
+  {
+    id: 'DRL-TIU-39',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Tiga petugas layanan (Ayu, Beni, dan Cici) dijadwalkan piket dari Senin hingga Rabu. Setiap hari terdapat dua shift (Pagi dan Siang) yang diisi petugas berbeda, dan selama tiga hari setiap petugas mendapat tepat satu kali shift Pagi dan satu kali shift Siang:\n1) Ayu bertugas pada Senin Pagi.\n2) Beni tidak bertugas pada hari Senin.\n3) Cici bertugas pada Selasa Pagi.\n4) Tidak ada petugas yang mendapat dua shift pada hari yang sama.\n\nSiapakah yang bertugas pada Rabu Pagi dan Senin Siang berturut-turut?',
+    opsi: [
+      'Ayu dan Beni',
+      'Beni dan Cici',
+      'Cici dan Beni',
+      'Beni dan Ayu',
+      'Ayu dan Cici'
+    ],
+    kunci: 1,
+    pembahasan: 'Senin Pagi = Ayu (1). Karena Beni tidak bertugas Senin (2) dan Ayu tidak boleh 2 shift sehari (4), maka Senin Siang = Cici. Selasa Pagi = Cici (3), sehingga Cici sudah menuntaskan jatah 1 Pagi dan 1 Siang. Dengan demikian Selasa Siang tidak mungkin Cici, dan karena Ayu/Beni tersisa (namun Beni hanya hadir Selasa & Rabu dengan jatah 1 Pagi dan 1 Siang), Beni wajib mengisi Selasa Siang dan Rabu Pagi, sedangkan Ayu mengisi Rabu Siang. Jadi Rabu Pagi = Beni dan Senin Siang = Cici (B).'
+  },
+  {
+    id: 'DRL-TIU-40',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Dalam diklat teknis, peserta harus memilih tepat 3 dari 6 modul pilihan (A, B, C, D, E, dan F) dengan ketentuan:\n1) Jika memilih modul A, peserta wajib memilih modul C.\n2) Modul B dan modul D tidak boleh dipilih secara bersamaan.\n3) Jika memilih modul E, peserta dilarang memilih modul C.\n4) Peserta wajib memilih paling sedikit satu di antara modul B atau modul F.\n\nApabila seorang peserta telah memilih modul D dan modul E, modul ketiga yang HARUS dipilihnya adalah...',
+    opsi: [
+      'Modul A',
+      'Modul B',
+      'Modul C',
+      'Modul F',
+      'Tidak dapat ditentukan antara A dan F'
+    ],
+    kunci: 3,
+    pembahasan: 'Karena D dipilih, modul B tidak boleh dipilih (syarat 2). Karena B tidak dipilih, syarat 4 mewajibkan pemilihan modul F. Sebagai pemeriksaan konsistensi: karena E dipilih, C tidak boleh dipilih (syarat 3) sehingga A juga tidak boleh dipilih (kontraposisi syarat 1). Maka paket 3 modul yang sah dan tunggal adalah {D, E, F}, sehingga modul ketiga yang harus dipilih adalah Modul F (D).'
+  },
+  {
+    id: 'DRL-TIU-41',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Enam peserta rapat (K, L, M, N, O, dan P) duduk pada meja persegi panjang: sisi utara berisi kursi U1, U2, U3 dari barat ke timur, dan sisi selatan berisi kursi S1, S2, S3 dari barat ke timur (U1 berhadapan dengan S1, U2 dengan S2, dan U3 dengan S3):\n1) K duduk di kursi U1 dan N duduk di kursi S1.\n2) L duduk tepat berhadapan dengan M.\n3) P duduk di sisi utara, tetapi tidak bersebelahan dengan K.\n4) O tidak duduk di sisi utara.\n5) L duduk di sebelah timur K.\n\nSiapakah yang duduk di kursi S3 (ujung timur sisi selatan)?',
+    opsi: [
+      'L',
+      'M',
+      'N',
+      'O',
+      'P'
+    ],
+    kunci: 3,
+    pembahasan: 'Dari (1), U1 = K dan S1 = N. Dari (3), P di sisi utara namun tidak bersebelahan dengan K(U1), maka P = U3. Dari (5), L di sebelah timur K dan satu-satunya kursi utara tersisa adalah U2, sehingga L = U2. Dari (2), M berhadapan langsung dengan L(U2), sehingga M = S2. Satu-satunya kursi tersisa adalah S3 yang ditempati oleh O (sekaligus memenuhi syarat 4 bahwa O di sisi selatan) (D).'
+  },
+  {
+    id: 'DRL-TIU-42',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Tujuh kendaraan dinas (A, B, C, D, E, F, dan G) diparkir sejajar pada slot 1 sampai 7 dari kiri ke kanan dengan ketentuan:\n1) Kendaraan D berada tepat di tengah barisan (slot 4).\n2) Kendaraan A berada tepat di sebelah kiri D.\n3) Kendaraan B dan F menempati kedua ujung barisan (slot 1 dan slot 7).\n4) Terdapat tepat dua kendaraan di antara C dan E, dengan posisi C di sebelah kiri E.\n5) Kendaraan G tidak bersebelahan dengan kendaraan B.\n\nKendaraan yang terparkir pada slot 1 dan slot 6 berturut-turut adalah...',
+    opsi: [
+      'F dan G',
+      'B dan G',
+      'B dan E',
+      'F dan C',
+      'B dan C'
+    ],
+    kunci: 1,
+    pembahasan: 'Posisi tetap: D = 4 (1), A = 3 (2), serta {1, 7} ditempati B dan F (3). Slot tersisa adalah 2, 5, dan 6 untuk C, E, dan G. Karena ada tepat 2 kendaraan di antara C dan E dengan C di kiri E (4), maka nomor(E) - nomor(C) = 3. Dari {2, 5, 6}, hanya pasangan C = 2 dan E = 5 yang memenuhi. Dengan demikian G = 6. Karena G(6) tidak bersebelahan dengan B (5), maka B tidak boleh di slot 7, sehingga B = 1 dan F = 7. Jadi slot 1 = B dan slot 6 = G (B).'
+  },
+  {
+    id: 'DRL-TIU-43',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Empat inspektur (I, J, K, dan L) ditugaskan memeriksa empat kota berbeda (W, X, Y, dan Z), masing-masing tepat satu kota:\n1) Jika I ditugaskan ke kota W, maka J ditugaskan ke kota X.\n2) Jika K tidak ditugaskan ke kota Z, maka L ditugaskan ke kota W.\n3) Diketahui I ditugaskan ke kota W dan L ditugaskan ke kota Y.\n\nKota yang diperiksa oleh J dan K berturut-turut adalah...',
+    opsi: [
+      'X dan Z',
+      'Z dan X',
+      'X dan Y',
+      'Z dan W',
+      'Y dan Z'
+    ],
+    kunci: 0,
+    pembahasan: 'Dari (3), I = W dan L = Y. Karena I = W, syarat (1) memastikan J = X. Karena L = Y (berarti L ≠ W), kontraposisi syarat (2) memastikan K = Z. Penugasan lengkap: I→W, J→X, K→Z, L→Y. Jadi J ke X dan K ke Z (A).'
+  },
+  {
+    id: 'DRL-TIU-44',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Lima paket pengadaan perangkat kerja (M, N, O, P, dan Q) dibandingkan harga dan kecepatan kinerjanya:\n1) Harga M lebih mahal daripada N, tetapi lebih murah daripada O.\n2) Harga P paling murah di antara kelimanya.\n3) Harga Q lebih mahal daripada M, tetapi lebih murah daripada O.\n4) Kecepatan P lebih tinggi daripada Q, tetapi lebih rendah daripada M.\n5) Kecepatan O lebih tinggi daripada M, sedangkan kecepatan N paling rendah.\n\nPaket yang menempati urutan ke-3 termahal sekaligus ke-2 tercepat adalah...',
+    opsi: [
+      'M',
+      'N',
+      'O',
+      'P',
+      'Q'
+    ],
+    kunci: 0,
+    pembahasan: 'Urutan harga dari termahal ke termurah: O > Q > M > N > P, sehingga urutan ke-3 termahal adalah M. Urutan kecepatan dari tercepat ke terlambat: O > M > P > Q > N, sehingga urutan ke-2 tercepat adalah M. Jadi paket yang memenuhi keduanya adalah M (A).'
+  },
+  {
+    id: 'DRL-TIU-45',
+    kategori: 'TIU',
+    subtopik: 'Verbal: Penalaran Analitis',
+    soal: 'Lima tim inovasi pelayanan publik (V, W, X, Y, dan Z) mempresentasikan proyeknya secara berurutan dari urutan ke-1 sampai ke-5:\n1) Tim V tampil sebelum Tim X, dan terdapat tepat satu tim yang tampil di antara mereka.\n2) Tim W tampil tepat setelah Tim Z.\n3) Tim Y tampil pada urutan ke-2.\n4) Tim X bukan tim yang tampil paling akhir.\n\nTim yang tampil pada urutan ke-1 dan urutan ke-4 berturut-turut adalah...',
+    opsi: [
+      'V dan Z',
+      'Z dan W',
+      'V dan W',
+      'W dan X',
+      'Z dan V'
+    ],
+    kunci: 0,
+    pembahasan: 'Diketahui Y = 2 (3). Slot tersisa: 1, 3, 4, 5. Dari (1), V < X dengan selisih posisi 2. Pasangan yang mungkin di {1, 3, 4, 5} adalah (1, 3) atau (3, 5). Karena X ≠ 5 (4), maka V = 1 dan X = 3. Slot tersisa 4 dan 5 ditempati berurutan oleh Z = 4 dan W = 5 (2). Urutan lengkap: V – Y – X – Z – W. Jadi urutan ke-1 = V dan ke-4 = Z (A).'
+  }
+];
