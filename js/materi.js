@@ -24,11 +24,9 @@
     ...(appNs.DATA_SKB_SDMA || [])
   ];
   const Q_BY_ID = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));
+  const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
   const SKD_SUBTOPIC_MAP = {
-    'skd-twk-nasionalisme': ['Nasionalisme', 'Bela Negara'],
-    'skd-twk-integritas-konsensus': ['Integritas', 'Empat Konsensus Kebangsaan'],
-    'skd-twk-bahasa': ['Bahasa Indonesia'],
     'skd-tiu-induktif': ['Verbal: Penalaran Induktif'],
     'skd-tiu-silogisme-analitis': ['Verbal: Silogisme', 'Verbal: Penalaran Analitis'],
     'skd-tiu-berhitung-deret': ['Numerik: Berhitung', 'Numerik: Deret Angka', 'Numerik: Deret Angka Bentuk Tabel'],
@@ -36,24 +34,51 @@
     'skd-tiu-figural': ['Figural: Serial Gambar', 'Figural: Analogi Gambar', 'Figural: Penalaran Matriks']
   };
 
+  const TWK_MODULES = (MATERI_TWK && Array.isArray(MATERI_TWK.modul) ? MATERI_TWK.modul : []).map((m) => ({
+    id: `skd-twk-${m.id}`,
+    klaster: 'TWK',
+    subtopikKey: m.subtopik,
+    nomorReg: `TWK • ${m.nomor}`,
+    judul: m.subtopik,
+    subLabel: m.tagline,
+    ringkasan: m.target,
+    konsepInti: m.konsepInti || [],
+    jebakanBKN: m.jebakanBKN || [],
+    tableType:
+      m.id === 'konsensus'
+        ? 'pasalUUD'
+        : m.id === 'nasionalisme' || m.id === 'integritas' || m.id === 'bela-negara'
+          ? 'pembedaTwk'
+          : null
+  }));
+
+  const ALL_SKD_MODULES = [
+    ...TWK_MODULES,
+    ...(SKD_STUDY && Array.isArray(SKD_STUDY.modul) ? SKD_STUDY.modul.filter((m) => m.klaster !== 'TWK') : [])
+  ];
+
+  const state = {
+    group: 'skd',
+    skdSubFilter: 'ALL',
+    query: '',
+    activeId: null,
+    detailTab: 'materi',
+    drillIndex: {},
+    drillAnswers: {},
+    glossaryQuery: '',
+    glossaryCat: 'ALL'
+  };
+
   function getSkdDrillIds(mod) {
+    if (mod.klaster === 'TWK' && mod.subtopikKey) {
+      return ALL_QUESTIONS.filter((q) => q.kategori === 'TWK' && q.subtopik === mod.subtopikKey).map((q) => q.id);
+    }
     const base = Array.isArray(mod.drillIds) ? mod.drillIds : [];
     const subs = SKD_SUBTOPIC_MAP[mod.id] || [];
     if (!subs.length) return base;
     const extra = DRILL_BANK.filter((q) => subs.includes(q.subtopik)).map((q) => q.id);
     return [...new Set([...base, ...extra])];
   }
-  const LETTERS = ['A', 'B', 'C', 'D', 'E'];
-
-  const state = {
-    group: 'all',
-    query: '',
-    activeId: null,
-    drillAnswers: {},
-    drillExpanded: {},
-    glossaryQuery: '',
-    glossaryCat: 'ALL'
-  };
 
   function escHtml(str) {
     return String(str == null ? '' : str)
@@ -76,19 +101,25 @@
   }
 
   function renderEmbeddedTable(tableType) {
-    if (tableType === 'twk' && MATERI_TWK && MATERI_TWK.cheatsheets) {
+    if (tableType === 'pembedaTwk' && MATERI_TWK && MATERI_TWK.cheatsheets) {
       const pembeda = MATERI_TWK.cheatsheets.pembeda || [];
-      const pasal = MATERI_TWK.cheatsheets.pasalUUD || [];
       return `
       <div class="skb-detail-table-wrap">
         <h4 class="skb-mini-heading">Matriks Pembeda Nasionalisme vs Integritas vs Bela Negara</h4>
-        <div class="table-wrap" style="margin-bottom:14px;">
+        <div class="table-wrap">
           <table class="data-table skb-mini-table">
             <thead><tr><th>Aspek</th><th>Nasionalisme</th><th>Integritas</th><th>Bela Negara</th></tr></thead>
             <tbody>${pembeda.map((r) => `<tr><td><strong>${escHtml(r.aspek)}</strong></td><td>${escHtml(r.nasionalisme)}</td><td>${escHtml(r.integritas)}</td><td>${escHtml(r.belaNegara)}</td></tr>`).join('')}</tbody>
           </table>
         </div>
-        <h4 class="skb-mini-heading">Pasal Kunci UUD NRI 1945 (Wajib Hafal)</h4>
+      </div>`;
+    }
+
+    if (tableType === 'pasalUUD' && MATERI_TWK && MATERI_TWK.cheatsheets) {
+      const pasal = MATERI_TWK.cheatsheets.pasalUUD || [];
+      return `
+      <div class="skb-detail-table-wrap">
+        <h4 class="skb-mini-heading">Pasal Kunci UUD NRI 1945 (Langganan FR)</h4>
         <div class="table-wrap">
           <table class="data-table skb-mini-table">
             <thead><tr><th>Pasal</th><th>Pokok Ketentuan</th></tr></thead>
@@ -105,14 +136,7 @@
         <div class="table-wrap">
           <table class="data-table skb-mini-table">
             <thead>
-              <tr>
-                <th>Pecahan</th>
-                <th>Desimal</th>
-                <th>Persen</th>
-                <th>Pecahan</th>
-                <th>Desimal</th>
-                <th>Persen</th>
-              </tr>
+              <tr><th>Pecahan</th><th>Desimal</th><th>Persen</th><th>Pecahan</th><th>Desimal</th><th>Persen</th></tr>
             </thead>
             <tbody>
               <tr><td><strong>1/2</strong></td><td>0,50</td><td>50%</td><td><strong>1/6</strong></td><td>0,1667</td><td>16,67%</td></tr>
@@ -133,14 +157,7 @@
         <div class="table-wrap">
           <table class="data-table skb-mini-table">
             <thead>
-              <tr>
-                <th>Predikat Kinerja</th>
-                <th>Pengali</th>
-                <th>Ahli Pertama (12,5)</th>
-                <th>Ahli Muda (25)</th>
-                <th>Ahli Madya (37,5)</th>
-                <th>Ahli Utama (50)</th>
-              </tr>
+              <tr><th>Predikat Kinerja</th><th>Pengali</th><th>Ahli Pertama (12,5)</th><th>Ahli Muda (25)</th><th>Ahli Madya (37,5)</th><th>Ahli Utama (50)</th></tr>
             </thead>
             <tbody>
               <tr><td><span class="badge badge-emerald">Sangat Baik</span></td><td>150%</td><td><strong>18,75</strong></td><td>37,50</td><td>56,25</td><td>75,00</td></tr>
@@ -161,12 +178,7 @@
         <div class="table-wrap">
           <table class="data-table skb-mini-table">
             <thead>
-              <tr>
-                <th>Hasil Kerja \\ Perilaku Kerja</th>
-                <th>Di Bawah Ekspektasi</th>
-                <th>Sesuai Ekspektasi</th>
-                <th>Di Atas Ekspektasi</th>
-              </tr>
+              <tr><th>Hasil Kerja \\ Perilaku Kerja</th><th>Di Bawah Ekspektasi</th><th>Sesuai Ekspektasi</th><th>Di Atas Ekspektasi</th></tr>
             </thead>
             <tbody>
               <tr><td><strong>Di Atas Ekspektasi</strong></td><td><span class="badge badge-rose">Kurang / Misconduct</span></td><td><strong>Baik</strong></td><td><span class="badge badge-emerald">Sangat Baik</span></td></tr>
@@ -185,11 +197,7 @@
         <div class="table-wrap">
           <table class="data-table skb-mini-table">
             <thead>
-              <tr>
-                <th>Tingkat</th>
-                <th>Akumulasi Hari / Tahun</th>
-                <th>Jenis Hukuman Disiplin</th>
-              </tr>
+              <tr><th>Tingkat</th><th>Akumulasi Hari / Tahun</th><th>Jenis Hukuman Disiplin</th></tr>
             </thead>
             <tbody>
               <tr><td><span class="badge badge-blue">Ringan</span></td><td>3 • 4–6 • 7–10 hari</td><td>Teguran lisan • Teguran tertulis • Pernyataan tidak puas secara tertulis</td></tr>
@@ -202,154 +210,6 @@
     }
 
     return '';
-  }
-
-  function getMenuCardsHtml() {
-    const q = state.query.trim().toLowerCase();
-    const skdMods = (SKD_STUDY ? SKD_STUDY.modul : []).filter((m) => {
-      if (!q) return true;
-      return [m.klaster, m.nomorReg, m.judul, m.subLabel, m.ringkasan, m.catatanFr, ...(m.poinKunci || [])]
-        .join(' ')
-        .toLowerCase()
-        .includes(q);
-    });
-
-    const skbMods = (SKB_STUDY ? SKB_STUDY.modul : []).filter((m) => {
-      if (!q) return true;
-      return [m.nomorReg, m.judul, m.subLabel, m.ringkasan, m.catatanFr, ...(m.poinKunci || [])]
-        .join(' ')
-        .toLowerCase()
-        .includes(q);
-    });
-
-    const showCheatTiu =
-      !q ||
-      (SKD_STUDY && SKD_STUDY.cheatSheetTiu.some((r) => `${r.item} ${r.nilai}`.toLowerCase().includes(q))) ||
-      'rumus cepat pecahan logika tiu tkp passing grade'.includes(q);
-    const showKisi =
-      !q || 'kisi-kisi kepmenpanrb 674 2026 passing grade ambang batas umum cum laude disabilitas'.includes(q);
-    const showCheatSkb =
-      !q ||
-      (SKB_STUDY && SKB_STUDY.cheatSheetAngka.some((r) => `${r.item} ${r.nilai}`.toLowerCase().includes(q))) ||
-      'cheat-sheet angka wajib hafal skb batas waktu'.includes(q);
-    const showGlosSkb =
-      !q ||
-      (SKB_STUDY && SKB_STUDY.glosarium.some((g) => `${g.singkatan} ${g.kepanjangan} ${g.keterangan}`.toLowerCase().includes(q))) ||
-      'kamus singkatan glosarium istilah kepegawaian'.includes(q);
-
-    const blocks = [];
-
-    if (state.group === 'all' || state.group === 'skd') {
-      const skdCards = skdMods
-        .map((m) => {
-          const isActive = state.activeId === m.id;
-          const cnt = getSkdDrillIds(m).length;
-          return `
-          <button type="button" class="skb-reg-menu-btn ${isActive ? 'active' : ''}" data-mat-id="${escHtml(m.id)}" role="listitem">
-            <div class="skb-reg-menu-top">
-              <span class="badge ${klasterBadgeClass(m.klaster)}">${escHtml(m.nomorReg)}</span>
-              <span class="skb-reg-menu-state">${isActive ? 'Dibuka' : `${cnt} Drill →`}</span>
-            </div>
-            <div class="skb-reg-menu-title">${escHtml(m.judul)}</div>
-            <div class="skb-reg-menu-sub">${escHtml(m.subLabel)}</div>
-          </button>`;
-        })
-        .join('');
-
-      const toolTiu = showCheatTiu
-        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${state.activeId === 'tool-cheat-tiu' ? 'active' : ''}" data-mat-id="tool-cheat-tiu" role="listitem">
-            <div class="skb-reg-menu-top">
-              <span class="badge badge-amber">Rumus Cepat SKD</span>
-              <span class="skb-reg-menu-state">${state.activeId === 'tool-cheat-tiu' ? 'Dibuka' : 'Lihat →'}</span>
-            </div>
-            <div class="skb-reg-menu-title">Cheat-Sheet Rumus Cepat TIU, Logika &amp; Trik TKP</div>
-            <div class="skb-reg-menu-sub">Pecahan istimewa, aljabar, ekuivalensi, kecukupan data &amp; PG 2026</div>
-          </button>`
-        : '';
-
-      const toolKisi = showKisi
-        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${state.activeId === 'tool-kisi-2026' ? 'active' : ''}" data-mat-id="tool-kisi-2026" role="listitem">
-            <div class="skb-reg-menu-top">
-              <span class="badge badge-blue">KepmenPANRB 674/2026</span>
-              <span class="skb-reg-menu-state">${state.activeId === 'tool-kisi-2026' ? 'Dibuka' : 'Lihat →'}</span>
-            </div>
-            <div class="skb-reg-menu-title">Kisi-Kisi Resmi &amp; Nilai Ambang Batas SKD 2026</div>
-            <div class="skb-reg-menu-sub">Rincian submateri baru 2026 &amp; tabel PG tiap jalur formasi</div>
-          </button>`
-        : '';
-
-      if (skdCards || toolTiu || toolKisi) {
-        blocks.push(`
-          <div class="mat-section-block">
-            <div class="mat-section-head">
-              <h3>A. Materi &amp; Drill SKD (TWK, TIU &amp; TKP)</h3>
-              <span class="badge badge-indigo">${skdMods.length} Modul + Trik Cepat</span>
-            </div>
-            <div class="skb-reg-menu-grid" role="list">${skdCards}${toolTiu}${toolKisi}</div>
-          </div>
-        `);
-      }
-    }
-
-    if (state.group === 'all' || state.group === 'skb') {
-      const skbCards = skbMods
-        .map((m) => {
-          const isActive = state.activeId === m.id;
-          const cnt = (m.sampleQuestionIds || []).length;
-          return `
-          <button type="button" class="skb-reg-menu-btn ${isActive ? 'active' : ''}" data-mat-id="${escHtml(m.id)}" role="listitem">
-            <div class="skb-reg-menu-top">
-              <span class="badge badge-blue">${escHtml(m.nomorReg)}</span>
-              <span class="skb-reg-menu-state">${isActive ? 'Dibuka' : `${cnt} Drill →`}</span>
-            </div>
-            <div class="skb-reg-menu-title">${escHtml(m.judul)}</div>
-            <div class="skb-reg-menu-sub">${escHtml(m.subLabel)}</div>
-          </button>`;
-        })
-        .join('');
-
-      const toolCheatSkb = showCheatSkb
-        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${state.activeId === 'tool-cheat-skb' ? 'active' : ''}" data-mat-id="tool-cheat-skb" role="listitem">
-            <div class="skb-reg-menu-top">
-              <span class="badge badge-amber">Hafalan Cepat SKB</span>
-              <span class="skb-reg-menu-state">${state.activeId === 'tool-cheat-skb' ? 'Dibuka' : 'Lihat →'}</span>
-            </div>
-            <div class="skb-reg-menu-title">Cheat-Sheet Angka Kunci &amp; Batas Waktu SKB</div>
-            <div class="skb-reg-menu-sub">15 angka wajib hafal: AK, BUP, Cuti, Bolos, BPASN &amp; 5 Thn Pindah</div>
-          </button>`
-        : '';
-
-      const toolGlosSkb = showGlosSkb
-        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${state.activeId === 'tool-glos-skb' ? 'active' : ''}" data-mat-id="tool-glos-skb" role="listitem">
-            <div class="skb-reg-menu-top">
-              <span class="badge badge-emerald">46 Istilah Resmi</span>
-              <span class="skb-reg-menu-state">${state.activeId === 'tool-glos-skb' ? 'Dibuka' : 'Lihat →'}</span>
-            </div>
-            <div class="skb-reg-menu-title">Kamus Singkatan Kepegawaian &amp; SDMA</div>
-            <div class="skb-reg-menu-sub">JPT, NSPK, CLTN, DPCP, PDHTAPS, MHPK, FES, I-Dis, BPASN, SPIP, dll.</div>
-          </button>`
-        : '';
-
-      if (skbCards || toolCheatSkb || toolGlosSkb) {
-        blocks.push(`
-          <div class="mat-section-block">
-            <div class="mat-section-head">
-              <h3>B. Materi &amp; Drill SKB — Analis SDM Aparatur Ahli Pertama</h3>
-              <span class="badge badge-blue">${skbMods.length} Regulasi + Kamus</span>
-            </div>
-            <div class="skb-reg-menu-grid" role="list">${skbCards}${toolCheatSkb}${toolGlosSkb}</div>
-          </div>
-        `);
-      }
-    }
-
-    if (state.group === 'kisi') {
-      blocks.push(renderKisiFullHtml());
-    }
-
-    return blocks.length
-      ? blocks.join('')
-      : '<p style="color:var(--text-muted);margin:8px 0;">Tidak ada modul atau istilah yang cocok dengan kata kunci pencarian.</p>';
   }
 
   function renderKisiFullHtml() {
@@ -378,7 +238,7 @@
       .join('');
 
     return `
-      <div style="margin-top:6px;">
+      <div style="margin-top:4px;">
         <div style="margin-bottom:14px;">
           <span class="badge badge-blue">${escHtml(REG_2026.nama)} (${escHtml(REG_2026.tanggal)})</span>
           <h3 style="margin:8px 0 4px;color:var(--navy);">Ambang Batas Resmi &amp; Kisi-Kisi SKD CPNS 2026</h3>
@@ -386,18 +246,12 @@
           <div class="table-wrap">
             <table class="data-table skb-mini-table">
               <thead>
-                <tr>
-                  <th>Jalur Formasi</th>
-                  <th>TWK (30 Soal)</th>
-                  <th>TIU (35 Soal)</th>
-                  <th>TKP (45 Soal)</th>
-                  <th>Total Kumulatif Minimal</th>
-                </tr>
+                <tr><th>Jalur Formasi</th><th>TWK (30 Soal)</th><th>TIU (35 Soal)</th><th>TKP (45 Soal)</th><th>Total Minimal</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong>Kebutuhan Umum</strong></td><td>≥ 65 (Benar +5, Salah 0)</td><td>≥ 80 (Benar +5, Salah 0)</td><td>≥ 166 (Skala 1–5, Kosong 0)</td><td>Memenuhi ketiga PG subtes</td></tr>
+                <tr><td><strong>Kebutuhan Umum</strong></td><td>≥ 65 (+5 / 0)</td><td>≥ 80 (+5 / 0)</td><td>≥ 166 (Skala 1–5)</td><td>Memenuhi ketiga PG subtes</td></tr>
                 <tr><td><strong>Cum Laude &amp; Diaspora</strong></td><td>Mengikuti kumulatif</td><td>≥ 85</td><td>Mengikuti kumulatif</td><td><strong>≥ 311</strong></td></tr>
-                <tr><td><strong>Disabilitas &amp; Putra/Putri Papua</strong></td><td>Mengikuti kumulatif</td><td>≥ 60</td><td>Mengikuti kumulatif</td><td><strong>≥ 286</strong></td></tr>
+                <tr><td><strong>Disabilitas &amp; Papua</strong></td><td>Mengikuti kumulatif</td><td>≥ 60</td><td>Mengikuti kumulatif</td><td><strong>≥ 286</strong></td></tr>
               </tbody>
             </table>
           </div>
@@ -406,154 +260,347 @@
       </div>`;
   }
 
+  function getMenuCardsHtml() {
+    const q = state.query.trim().toLowerCase();
+    const skdMods = ALL_SKD_MODULES.filter((m) => {
+      if (state.skdSubFilter !== 'ALL' && m.klaster !== state.skdSubFilter) return false;
+      if (!q) return true;
+      const nestedPts = (m.konsepInti || []).flatMap((sec) => [sec.judul, ...(sec.poin || [])]);
+      return [
+        m.klaster,
+        m.nomorReg,
+        m.judul,
+        m.subLabel,
+        m.ringkasan,
+        m.catatanFr || '',
+        ...(m.jebakanBKN || []),
+        ...(m.poinKunci || []),
+        ...nestedPts
+      ]
+        .join(' ')
+        .toLowerCase()
+        .includes(q);
+    });
+
+    const skbMods = (SKB_STUDY ? SKB_STUDY.modul : []).filter((m) => {
+      if (!q) return true;
+      return [m.nomorReg, m.judul, m.subLabel, m.ringkasan, m.catatanFr, ...(m.poinKunci || [])]
+        .join(' ')
+        .toLowerCase()
+        .includes(q);
+    });
+
+    const showCheatTiu =
+      state.skdSubFilter === 'ALL' &&
+      (!q ||
+        (SKD_STUDY && SKD_STUDY.cheatSheetTiu.some((r) => `${r.item} ${r.nilai}`.toLowerCase().includes(q))) ||
+        'rumus cepat pecahan logika tiu tkp passing grade'.includes(q));
+    const showKisi =
+      state.skdSubFilter === 'ALL' &&
+      (!q || 'kisi-kisi kepmenpanrb 674 2026 passing grade ambang batas umum cum laude disabilitas'.includes(q));
+    const showCheatSkb =
+      !q ||
+      (SKB_STUDY && SKB_STUDY.cheatSheetAngka.some((r) => `${r.item} ${r.nilai}`.toLowerCase().includes(q))) ||
+      'cheat-sheet angka wajib hafal skb batas waktu'.includes(q);
+    const showGlosSkb =
+      !q ||
+      (SKB_STUDY && SKB_STUDY.glosarium.some((g) => `${g.singkatan} ${g.kepanjangan} ${g.keterangan}`.toLowerCase().includes(q))) ||
+      'kamus singkatan glosarium istilah kepegawaian'.includes(q);
+
+    const blocks = [];
+
+    if (state.group === 'all' || state.group === 'skd') {
+      const skdCards = skdMods
+        .map((m) => {
+          const cnt = getSkdDrillIds(m).length;
+          return `
+          <button type="button" class="skb-reg-menu-btn" data-mat-id="${escHtml(m.id)}" role="listitem">
+            <div class="skb-reg-menu-top">
+              <span class="badge ${klasterBadgeClass(m.klaster)}">${escHtml(m.nomorReg)}</span>
+              <span class="skb-reg-menu-state">${cnt} Drill →</span>
+            </div>
+            <div class="skb-reg-menu-title">${escHtml(m.judul)}</div>
+            <div class="skb-reg-menu-sub mat-clamp-2">${escHtml(m.subLabel)}</div>
+          </button>`;
+        })
+        .join('');
+
+      const toolTiu = showCheatTiu
+        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool" data-mat-id="tool-cheat-tiu" role="listitem">
+            <div class="skb-reg-menu-top">
+              <span class="badge badge-amber">Rumus Cepat SKD</span>
+              <span class="skb-reg-menu-state">Buka →</span>
+            </div>
+            <div class="skb-reg-menu-title">Cheat-Sheet Rumus Cepat TIU, Logika &amp; TKP</div>
+            <div class="skb-reg-menu-sub mat-clamp-2">Pecahan istimewa, aljabar cepat, ekuivalensi logika &amp; trik skor 5</div>
+          </button>`
+        : '';
+
+      const toolKisi = showKisi
+        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool" data-mat-id="tool-kisi-2026" role="listitem">
+            <div class="skb-reg-menu-top">
+              <span class="badge badge-blue">KepmenPANRB 674/2026</span>
+              <span class="skb-reg-menu-state">Buka →</span>
+            </div>
+            <div class="skb-reg-menu-title">Kisi-Kisi Resmi &amp; Nilai Ambang Batas 2026</div>
+            <div class="skb-reg-menu-sub mat-clamp-2">Rincian pembaruan submateri 2026 &amp; tabel PG semua jalur</div>
+          </button>`
+        : '';
+
+      if (skdCards || toolTiu || toolKisi) {
+        blocks.push(`
+          <div class="mat-section-block">
+            <div class="mat-section-head">
+              <h3>Materi &amp; Drill SKD (TWK, TIU &amp; TKP)</h3>
+              <span class="badge badge-indigo">${skdMods.length} Modul</span>
+            </div>
+            <div class="skb-reg-menu-grid" role="list">${skdCards}${toolTiu}${toolKisi}</div>
+          </div>
+        `);
+      }
+    }
+
+    if (state.group === 'all' || state.group === 'skb') {
+      const skbCards = skbMods
+        .map((m) => {
+          const cnt = (m.sampleQuestionIds || []).length;
+          return `
+          <button type="button" class="skb-reg-menu-btn" data-mat-id="${escHtml(m.id)}" role="listitem">
+            <div class="skb-reg-menu-top">
+              <span class="badge badge-blue">${escHtml(m.nomorReg)}</span>
+              <span class="skb-reg-menu-state">${cnt} Drill →</span>
+            </div>
+            <div class="skb-reg-menu-title">${escHtml(m.judul)}</div>
+            <div class="skb-reg-menu-sub mat-clamp-2">${escHtml(m.subLabel)}</div>
+          </button>`;
+        })
+        .join('');
+
+      const toolCheatSkb = showCheatSkb
+        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool" data-mat-id="tool-cheat-skb" role="listitem">
+            <div class="skb-reg-menu-top">
+              <span class="badge badge-amber">Hafalan Cepat SKB</span>
+              <span class="skb-reg-menu-state">Buka →</span>
+            </div>
+            <div class="skb-reg-menu-title">Cheat-Sheet Angka Kunci &amp; Batas Waktu SKB</div>
+            <div class="skb-reg-menu-sub mat-clamp-2">15 angka wajib hafal: AK, BUP, Cuti, Bolos, BPASN &amp; 5 Thn Pindah</div>
+          </button>`
+        : '';
+
+      const toolGlosSkb = showGlosSkb
+        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool" data-mat-id="tool-glos-skb" role="listitem">
+            <div class="skb-reg-menu-top">
+              <span class="badge badge-emerald">46 Istilah Resmi</span>
+              <span class="skb-reg-menu-state">Buka →</span>
+            </div>
+            <div class="skb-reg-menu-title">Kamus Singkatan Kepegawaian &amp; SDMA</div>
+            <div class="skb-reg-menu-sub mat-clamp-2">JPT, NSPK, CLTN, DPCP, PDHTAPS, MHPK, FES, I-Dis, BPASN, SPIP</div>
+          </button>`
+        : '';
+
+      if (skbCards || toolCheatSkb || toolGlosSkb) {
+        blocks.push(`
+          <div class="mat-section-block">
+            <div class="mat-section-head">
+              <h3>Materi &amp; Drill SKB — Analis SDM Aparatur Ahli Pertama</h3>
+              <span class="badge badge-blue">${skbMods.length} Regulasi + Kamus</span>
+            </div>
+            <div class="skb-reg-menu-grid" role="list">${skbCards}${toolCheatSkb}${toolGlosSkb}</div>
+          </div>
+        `);
+      }
+    }
+
+    if (state.group === 'kisi') {
+      blocks.push(renderKisiFullHtml());
+    }
+
+    return blocks.length
+      ? blocks.join('')
+      : '<p style="color:var(--text-muted);margin:10px 0;">Tidak ada modul atau istilah yang cocok dengan kata kunci pencarian.</p>';
+  }
+
   function renderMenuSection() {
+    const catalog = document.getElementById('materi-catalog-box');
+    const tabsBar = document.getElementById('materi-tabs-bar');
+    const subPills = document.getElementById('mat-subfilter-pills');
     const container = document.getElementById('materi-menu-container');
-    if (!container) return;
+    const badge = document.getElementById('materi-count-badge');
+
+    const isFocused = !!state.activeId;
+    if (catalog) catalog.classList.toggle('hidden', isFocused);
+    if (tabsBar) tabsBar.classList.toggle('hidden', isFocused);
+    if (isFocused || !container) return;
+
+    const showSkdSubs = state.group === 'skd' || state.group === 'all';
+    if (subPills) subPills.classList.toggle('hidden', !showSkdSubs);
+    const searchEl = document.getElementById('input-materi-search');
+    if (searchEl) searchEl.closest('.mat-toolbar-row').classList.toggle('hidden', state.group === 'kisi');
+
+    if (badge) {
+      if (state.group === 'skd') badge.textContent = '13 Modul + 2 Alat';
+      else if (state.group === 'skb') badge.textContent = '12 Regulasi + Kamus';
+      else if (state.group === 'kisi') badge.textContent = 'KepmenPANRB 674/2026';
+      else badge.textContent = '25 Modul + 4 Alat Bantu';
+    }
+
     container.innerHTML = getMenuCardsHtml();
   }
 
-  function renderDrillBlock(modObj, drillIds) {
+  function renderDrillStepper(modObj, drillIds) {
     const host = document.getElementById('materi-inline-drill');
     if (!host) return;
 
     const items = (drillIds || []).map((id) => Q_BY_ID.get(id)).filter(Boolean);
     if (!items.length) {
-      host.innerHTML = '';
+      host.innerHTML = '<p style="color:var(--text-muted);">Belum ada soal drill untuk modul ini.</p>';
       return;
     }
 
-    const isExpanded = !!state.drillExpanded[modObj.id];
-    const shownItems = isExpanded ? items : items.slice(0, 4);
+    let curIdx = Number(state.drillIndex[modObj.id] || 0);
+    if (curIdx < 0 || curIdx >= items.length) curIdx = 0;
+    state.drillIndex[modObj.id] = curIdx;
 
     let answeredCount = 0;
-    let maxPossible = 0;
-    let earnedScore = 0;
     let nonTkpCorrect = 0;
     let nonTkpAnswered = 0;
+    let tkpEarned = 0;
+    let tkpMax = 0;
 
-    for (const q of items) {
+    items.forEach((q) => {
       const picked = state.drillAnswers[q.id];
       if (typeof picked === 'number') {
         answeredCount += 1;
         if (q.kategori === 'TKP' && Array.isArray(q.bobot)) {
-          maxPossible += 5;
-          earnedScore += Number(q.bobot[picked] || 0);
+          tkpMax += 5;
+          tkpEarned += Number(q.bobot[picked] || 0);
         } else {
           nonTkpAnswered += 1;
           if (picked === q.kunci) nonTkpCorrect += 1;
         }
       }
-    }
+    });
 
-    const scoreBadge =
+    const summaryText =
       answeredCount === 0
-        ? 'Klik opsi A–E untuk uji pemahaman &amp; lihat pembahasan'
-        : maxPossible > 0 && nonTkpAnswered === 0
-          ? `Skor TKP sementara: <strong>${earnedScore}/${maxPossible}</strong> (${answeredCount}/${items.length} soal)`
-          : `Skor sementara: <strong>${nonTkpCorrect} benar</strong> dari ${answeredCount} dijawab (${items.length} total)`;
+        ? 'Pilih jawaban A–E untuk cek pembahasan langsung'
+        : tkpMax > 0 && nonTkpAnswered === 0
+          ? `Skor TKP: <strong>${tkpEarned}/${tkpMax}</strong> (${answeredCount}/${items.length} dijawab)`
+          : `Benar <strong>${nonTkpCorrect}</strong> dari ${answeredCount} dijawab (${items.length} soal)`;
 
-    const cardsHtml = shownItems
-      .map((q, idx) => {
-        const picked = state.drillAnswers[q.id];
+    const navChips = items
+      .map((item, idx) => {
+        const picked = state.drillAnswers[item.id];
         const hasAns = typeof picked === 'number';
-        const isTkp = q.kategori === 'TKP' && Array.isArray(q.bobot);
-        const bestIdx = isTkp ? q.bobot.indexOf(5) : q.kunci;
-        const isRight = hasAns && picked === bestIdx;
-        const tkpWeight = isTkp && hasAns ? q.bobot[picked] : 0;
-        const isVisualOpts = Array.isArray(q.opsiVisual) && Figural;
-
-        const visualHtml = q.visual && Figural ? `<div class="question-visual" style="margin-bottom:10px;">${Figural.renderPromptVisual(q.visual)}</div>` : '';
-
-        const optsHtml = q.opsi
-          .map((optText, oIdx) => {
-            let cls = 'option-item';
-            if (isVisualOpts) cls += ' option-visual-card';
-            if (hasAns) {
-              if (oIdx === bestIdx) cls += ' option-correct';
-              else if (oIdx === picked && oIdx !== bestIdx) cls += ' option-wrong';
-            }
-            const weightTag = hasAns && isTkp ? `<span class="badge ${q.bobot[oIdx] === 5 ? 'badge-emerald' : q.bobot[oIdx] === 4 ? 'badge-blue' : 'badge-amber'}" style="margin-left:auto;">Poin ${q.bobot[oIdx]}</span>` : '';
-            if (isVisualOpts) {
-              return `
-              <button type="button" class="${cls}" data-drill-qid="${escHtml(q.id)}" data-drill-opt="${oIdx}">
-                <div style="display:flex;align-items:center;gap:6px;">
-                  <span class="opt-radio"></span>
-                  <span class="opt-letter">${LETTERS[oIdx]}.</span>
-                </div>
-                <div>${Figural.renderCellSvg(q.opsiVisual[oIdx], 76)}</div>
-              </button>`;
-            }
-            return `
-            <button type="button" class="${cls}" data-drill-qid="${escHtml(q.id)}" data-drill-opt="${oIdx}">
-              <span class="opt-radio"></span>
-              <span class="opt-letter">${LETTERS[oIdx]}.</span>
-              <span class="opt-text">${escHtml(optText)}</span>
-              ${weightTag}
-            </button>`;
-          })
-          .join('');
-
-        let explainHtml = '';
+        const isTkp = item.kategori === 'TKP' && Array.isArray(item.bobot);
+        const bestIdx = isTkp ? item.bobot.indexOf(5) : item.kunci;
+        let stateCls = '';
         if (hasAns) {
-          const statusCls = isTkp
-            ? tkpWeight === 5
-              ? 'badge-emerald'
-              : tkpWeight === 4
-                ? 'badge-blue'
-                : 'badge-amber'
-            : isRight
-              ? 'badge-emerald'
-              : 'badge-rose';
-          const statusTxt = isTkp
-            ? `Poin ${tkpWeight}/5 • Jawaban Kamu ${LETTERS[picked]}`
-            : isRight
-              ? 'Tepat!'
-              : `Kurang Tepat (Kamu: ${LETTERS[picked]})`;
-
-          explainHtml = `
-          <div class="instant-explain" style="margin-top:10px;">
-            <div class="explain-head">
-              <span class="badge ${statusCls}">${statusTxt}</span>
-              <strong>${isTkp ? `Skor 5: ${LETTERS[bestIdx]}` : `Kunci: ${LETTERS[bestIdx]}`}</strong>
-            </div>
-            <p class="explain-body">${escHtml(q.pembahasan)}</p>
-          </div>`;
+          stateCls = picked === bestIdx ? 'mat-dot-ok' : isTkp && item.bobot[picked] >= 4 ? 'mat-dot-mid' : 'mat-dot-bad';
         }
-
-        return `
-        <article class="skb-inline-qcard">
-          <div class="skb-inline-qhead">
-            <span class="badge badge-blue">Drill #${idx + 1}</span>
-            <span class="calc-hint" style="display:inline;">${escHtml(q.subtopik || q.kategori)} • ${escHtml(q.id)}</span>
-          </div>
-          <p class="skb-inline-qstem">${formatSoalHtml(q.soal)}</p>
-          ${visualHtml}
-          <div class="${isVisualOpts ? 'options-list options-visual-grid' : 'options-list'}">${optsHtml}</div>
-          ${explainHtml}
-        </article>`;
+        return `<button type="button" class="mat-drill-num ${stateCls} ${idx === curIdx ? 'current' : ''}" data-drill-jump="${idx}">${idx + 1}</button>`;
       })
       .join('');
 
-    const toggleBtn =
-      items.length > 4
-        ? `<button type="button" id="btn-toggle-drill-all" class="btn btn-outline btn-sm-action">${
-            isExpanded ? 'Ringkas ke 4 Drill ▲' : `Tampilkan Semua ${items.length} Drill (+${items.length - 4} Lagi) ▼`
-          }</button>`
-        : '';
+    const q = items[curIdx];
+    const picked = state.drillAnswers[q.id];
+    const hasAns = typeof picked === 'number';
+    const isTkp = q.kategori === 'TKP' && Array.isArray(q.bobot);
+    const bestIdx = isTkp ? q.bobot.indexOf(5) : q.kunci;
+    const isRight = hasAns && picked === bestIdx;
+    const tkpWeight = isTkp && hasAns ? q.bobot[picked] : 0;
+    const isVisualOpts = Array.isArray(q.opsiVisual) && Figural;
+
+    const visualHtml =
+      q.visual && Figural ? `<div class="question-visual" style="margin-bottom:12px;">${Figural.renderPromptVisual(q.visual)}</div>` : '';
+
+    const optsHtml = q.opsi
+      .map((optText, oIdx) => {
+        let cls = 'option-item';
+        if (isVisualOpts) cls += ' option-visual-card';
+        if (hasAns) {
+          if (oIdx === bestIdx) cls += ' option-correct';
+          else if (oIdx === picked && oIdx !== bestIdx) cls += ' option-wrong';
+        }
+        const weightTag =
+          hasAns && isTkp
+            ? `<span class="badge ${q.bobot[oIdx] === 5 ? 'badge-emerald' : q.bobot[oIdx] === 4 ? 'badge-blue' : 'badge-amber'}" style="margin-left:auto;">Poin ${q.bobot[oIdx]}</span>`
+            : '';
+
+        if (isVisualOpts) {
+          return `
+          <button type="button" class="${cls}" data-drill-qid="${escHtml(q.id)}" data-drill-opt="${oIdx}">
+            <div style="display:flex;align-items:center;gap:6px;">
+              <span class="opt-radio"></span>
+              <span class="opt-letter">${LETTERS[oIdx]}.</span>
+            </div>
+            <div>${Figural.renderCellSvg(q.opsiVisual[oIdx], 76)}</div>
+          </button>`;
+        }
+        return `
+        <button type="button" class="${cls}" data-drill-qid="${escHtml(q.id)}" data-drill-opt="${oIdx}">
+          <span class="opt-radio"></span>
+          <span class="opt-letter">${LETTERS[oIdx]}.</span>
+          <span class="opt-text">${escHtml(optText)}</span>
+          ${weightTag}
+        </button>`;
+      })
+      .join('');
+
+    let explainHtml = '';
+    if (hasAns) {
+      const statusCls = isTkp
+        ? tkpWeight === 5
+          ? 'badge-emerald'
+          : tkpWeight === 4
+            ? 'badge-blue'
+            : 'badge-amber'
+        : isRight
+          ? 'badge-emerald'
+          : 'badge-rose';
+      const statusTxt = isTkp
+        ? `Poin ${tkpWeight}/5 • Pilihan Kamu ${LETTERS[picked]}`
+        : isRight
+          ? 'Jawaban Tepat!'
+          : `Kurang Tepat (Pilihan Kamu: ${LETTERS[picked]})`;
+
+      explainHtml = `
+      <div class="instant-explain" style="margin-top:14px;">
+        <div class="explain-head">
+          <span class="badge ${statusCls}">${statusTxt}</span>
+          <strong>${isTkp ? `Poin 5: ${LETTERS[bestIdx]}` : `Kunci: ${LETTERS[bestIdx]}`}</strong>
+        </div>
+        <p class="explain-body">${escHtml(q.pembahasan)}</p>
+      </div>`;
+    }
 
     host.innerHTML = `
-      <div class="skb-inline-quiz-box">
-        <div class="skb-inline-quiz-head">
+      <div class="mat-drill-workspace">
+        <div class="mat-drill-topbar">
           <div>
-            <h3>Drill Soal Topik Ini (${items.length} Soal)</h3>
-            <p>${scoreBadge}</p>
+            <strong>Drill #${curIdx + 1} dari ${items.length}</strong>
+            <span class="mat-drill-score-txt">${summaryText}</span>
           </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            ${toggleBtn}
-            ${answeredCount > 0 ? '<button type="button" id="btn-reset-drill" class="btn btn-ghost btn-sm-action">Ulangi Drill</button>' : ''}
-          </div>
+          ${answeredCount > 0 ? '<button type="button" id="btn-reset-drill" class="btn btn-ghost btn-sm-action">Ulangi Drill</button>' : ''}
         </div>
-        <div class="skb-inline-qlist">${cardsHtml}</div>
+
+        <div class="mat-drill-numstrip" aria-label="Nomor soal drill">${navChips}</div>
+
+        <article class="mat-drill-card">
+          <div class="skb-inline-qhead">
+            <span class="badge badge-blue">Soal ${curIdx + 1}/${items.length}</span>
+            <span class="calc-hint" style="display:inline;">${escHtml(q.subtopik || q.kategori)} • ${escHtml(q.id)}</span>
+          </div>
+          <p class="mat-drill-stem">${formatSoalHtml(q.soal)}</p>
+          ${visualHtml}
+          <div class="${isVisualOpts ? 'options-list options-visual-grid' : 'options-list'}">${optsHtml}</div>
+          ${explainHtml}
+        </article>
+
+        <div class="mat-drill-footer-nav">
+          <button type="button" id="btn-drill-prev" class="btn btn-outline" ${curIdx === 0 ? 'disabled' : ''}>← Soal Sebelumnya</button>
+          <button type="button" id="btn-drill-next" class="btn btn-bkn-save" ${curIdx === items.length - 1 ? 'disabled' : ''}>Soal Berikutnya →</button>
+        </div>
       </div>
     `;
   }
@@ -591,7 +638,7 @@
 
   function findActiveModule(id) {
     if (!id) return null;
-    const skd = (SKD_STUDY && SKD_STUDY.modul.find((m) => m.id === id)) || null;
+    const skd = ALL_SKD_MODULES.find((m) => m.id === id) || null;
     if (skd) return { kind: 'skd', mod: skd };
     const skb = (SKB_STUDY && SKB_STUDY.modul.find((m) => m.id === id)) || null;
     if (skb) return { kind: 'skb', mod: skb };
@@ -613,10 +660,12 @@
     if (state.activeId === 'tool-cheat-tiu') {
       panel.innerHTML = `
         <div class="panel-title-bar">
-          <span class="step-heading">Cheat-Sheet Rumus Cepat TIU, Logika &amp; Trik TKP</span>
-          <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">Tutup Materi ✕</button>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">← Daftar Modul</button>
+            <span class="step-heading">Cheat-Sheet Rumus Cepat TIU, Logika &amp; Trik TKP</span>
+          </div>
         </div>
-        <div class="panel-body">
+        <div class="panel-body mat-reading-body">
           <p class="skb-mod-desc">Ringkasan rumus hafalan cepat agar pengerjaan TIU &amp; TKP di simulasi CAT tetap di bawah 50 detik per soal.</p>
           <div class="table-wrap">
             <table class="data-table">
@@ -634,8 +683,10 @@
     if (state.activeId === 'tool-kisi-2026') {
       panel.innerHTML = `
         <div class="panel-title-bar">
-          <span class="step-heading">Kisi-Kisi Resmi &amp; Nilai Ambang Batas SKD 2026</span>
-          <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">Tutup Materi ✕</button>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">← Daftar Modul</button>
+            <span class="step-heading">Kisi-Kisi Resmi &amp; Nilai Ambang Batas SKD 2026</span>
+          </div>
         </div>
         <div class="panel-body">${renderKisiFullHtml()}</div>`;
       return;
@@ -644,10 +695,12 @@
     if (state.activeId === 'tool-cheat-skb') {
       panel.innerHTML = `
         <div class="panel-title-bar">
-          <span class="step-heading">Cheat-Sheet Angka Kunci &amp; Batas Waktu SKB SDMA</span>
-          <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">Tutup Materi ✕</button>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">← Daftar Modul</button>
+            <span class="step-heading">Cheat-Sheet Angka Kunci &amp; Batas Waktu SKB SDMA</span>
+          </div>
         </div>
-        <div class="panel-body">
+        <div class="panel-body mat-reading-body">
           <p class="skb-mod-desc">Angka batas waktu, BUP, AK, dan hukuman disiplin paling sering muncul di CAT SKB Analis SDMA.</p>
           <div class="table-wrap">
             <table class="data-table">
@@ -664,11 +717,11 @@
     if (state.activeId === 'tool-glos-skb') {
       panel.innerHTML = `
         <div class="panel-title-bar">
-          <span class="step-heading">Kamus Singkatan Resmi Kepegawaian &amp; SDMA</span>
-          <div style="display:flex;align-items:center;gap:8px;">
-            <span class="badge badge-emerald" id="materi-glos-count">${SKB_STUDY.glosarium.length} Istilah</span>
-            <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">Tutup Materi ✕</button>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">← Daftar Modul</button>
+            <span class="step-heading">Kamus Singkatan Resmi Kepegawaian &amp; SDMA</span>
           </div>
+          <span class="badge badge-emerald" id="materi-glos-count">${SKB_STUDY.glosarium.length} Istilah</span>
         </div>
         <div class="panel-body">
           <div class="skb-glossary-toolbar">
@@ -696,49 +749,93 @@
     const m = found.mod;
     const drillIds = found.kind === 'skd' ? getSkdDrillIds(m) : m.sampleQuestionIds;
     const ctaHref = found.kind === 'skd' ? 'index.html' : 'skb.html';
-    const ctaText = found.kind === 'skd' ? 'Lanjut Tryout Full CAT SKD →' : 'Lanjut Tryout CAT SKB →';
+    const ctaText = found.kind === 'skd' ? 'Simulasi CAT SKD →' : 'Simulasi CAT SKB →';
+    const isDrillTab = state.detailTab === 'drill';
+
+    const bodyContentHtml =
+      Array.isArray(m.konsepInti) && m.konsepInti.length
+        ? m.konsepInti
+            .map(
+              (sec, idx) => `
+            <details class="mat-sec-collapse" ${idx === 0 ? 'open' : ''}>
+              <summary>${escHtml(sec.judul)} <span class="badge badge-blue">${(sec.poin || []).length} poin</span></summary>
+              <div class="mat-sec-collapse-body">
+                <ul>${(sec.poin || []).map((pt) => `<li>${escHtml(pt)}</li>`).join('')}</ul>
+              </div>
+            </details>`
+            )
+            .join('')
+        : `<ul class="skb-mod-list mat-clean-list">${(m.poinKunci || []).map((p) => `<li>${escHtml(p)}</li>`).join('')}</ul>`;
+
+    const trapHtml =
+      Array.isArray(m.jebakanBKN) && m.jebakanBKN.length
+        ? `<div class="materi-trap-box"><h4>Waspada Jebakan BKN</h4><ul>${m.jebakanBKN.map((j) => `<li>${escHtml(j)}</li>`).join('')}</ul></div>`
+        : `<div class="skb-fr-callout"><strong>Fokus &amp; Jebakan BKN:</strong> ${escHtml(m.catatanFr)}</div>`;
 
     panel.innerHTML = `
       <div class="panel-title-bar">
-        <span class="step-heading">${escHtml(m.nomorReg)}</span>
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <a href="${ctaHref}" class="btn btn-bkn-save btn-sm-action">${ctaText}</a>
-          <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">Tutup Materi ✕</button>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">← Daftar Modul</button>
+          <span class="step-heading">${escHtml(m.nomorReg)}</span>
         </div>
+        <a href="${ctaHref}" class="btn btn-bkn-save btn-sm-action">${ctaText}</a>
       </div>
       <div class="panel-body">
-        <h2 class="skb-detail-title">${escHtml(m.judul)}</h2>
-        <p class="skb-mod-desc">${escHtml(m.ringkasan)}</p>
-        <ul class="skb-mod-list">
-          ${m.poinKunci.map((p) => `<li>${escHtml(p)}</li>`).join('')}
-        </ul>
-        ${renderEmbeddedTable(m.tableType)}
-        <div class="skb-fr-callout">
-          <strong>Fokus &amp; Jebakan BKN:</strong> ${escHtml(m.catatanFr)}
+        <div class="mat-detail-header">
+          <div>
+            <h2 class="skb-detail-title">${escHtml(m.judul)}</h2>
+            <p class="skb-mod-desc" style="margin-bottom:0;">${escHtml(m.ringkasan)}</p>
+          </div>
+          <div class="skb-module-subtabs" role="tablist" aria-label="Tampilan materi atau drill">
+            <button type="button" class="skb-tab-btn ${!isDrillTab ? 'active' : ''}" data-detail-tab="materi" role="tab" aria-selected="${!isDrillTab}">1. Ringkasan Materi</button>
+            <button type="button" class="skb-tab-btn ${isDrillTab ? 'active' : ''}" data-detail-tab="drill" role="tab" aria-selected="${isDrillTab}">2. Drill Soal (${drillIds.length})</button>
+          </div>
         </div>
-        <div id="materi-inline-drill"></div>
+
+        <div class="mat-reading-body ${isDrillTab ? 'hidden' : ''}">
+          ${bodyContentHtml}
+          ${renderEmbeddedTable(m.tableType)}
+          ${trapHtml}
+          <div class="mat-bottom-drill-cta">
+            <span>Sudah selesai membaca ringkasan materi? Uji pemahaman langsung di <strong>${drillIds.length} soal drill</strong>.</span>
+            <button type="button" class="btn btn-primary btn-sm-action" data-detail-tab="drill">Kerjakan ${drillIds.length} Drill Soal →</button>
+          </div>
+        </div>
+
+        <div id="materi-inline-drill" class="${isDrillTab ? '' : 'hidden'}"></div>
       </div>
     `;
 
-    renderDrillBlock(m, drillIds);
+    if (isDrillTab) {
+      renderDrillStepper(m, drillIds);
+    }
   }
 
   function bindEvents() {
     document.querySelectorAll('[data-mat-group]').forEach((btn) => {
       btn.addEventListener('click', () => {
         state.group = btn.dataset.matGroup;
+        state.skdSubFilter = 'ALL';
+        document.querySelectorAll('[data-skd-sub]').forEach((c) => c.classList.toggle('active', c.dataset.skdSub === 'ALL'));
         document.querySelectorAll('[data-mat-group]').forEach((b) => {
           const on = b === btn;
           b.classList.toggle('active', on);
           b.setAttribute('aria-selected', String(on));
         });
-        if (state.group === 'kisi') {
-          state.activeId = null;
-          renderDetailPanel();
-        }
         renderMenuSection();
       });
     });
+
+    const subPills = document.getElementById('mat-subfilter-pills');
+    if (subPills) {
+      subPills.addEventListener('click', (e) => {
+        const chip = e.target.closest('[data-skd-sub]');
+        if (!chip) return;
+        state.skdSubFilter = chip.dataset.skdSub;
+        subPills.querySelectorAll('[data-skd-sub]').forEach((c) => c.classList.toggle('active', c === chip));
+        renderMenuSection();
+      });
+    }
 
     document.getElementById('input-materi-search').addEventListener('input', (e) => {
       state.query = e.target.value;
@@ -748,16 +845,11 @@
     document.getElementById('materi-menu-container').addEventListener('click', (e) => {
       const btn = e.target.closest('[data-mat-id]');
       if (!btn) return;
-      const picked = btn.dataset.matId;
-      state.activeId = state.activeId === picked ? null : picked;
+      state.activeId = btn.dataset.matId;
+      state.detailTab = 'materi';
       renderMenuSection();
       renderDetailPanel();
-      if (state.activeId) {
-        const panel = document.getElementById('materi-detail-panel');
-        if (panel && panel.scrollIntoView) {
-          panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        }
-      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
     const detailPanel = document.getElementById('materi-detail-panel');
@@ -766,14 +858,33 @@
         state.activeId = null;
         renderMenuSection();
         renderDetailPanel();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
         return;
       }
 
-      if (e.target.id === 'btn-toggle-drill-all') {
+      const dTabBtn = e.target.closest('[data-detail-tab]');
+      if (dTabBtn) {
+        state.detailTab = dTabBtn.dataset.detailTab;
+        renderDetailPanel();
+        return;
+      }
+
+      const jumpBtn = e.target.closest('[data-drill-jump]');
+      if (jumpBtn) {
         const found = findActiveModule(state.activeId);
         if (found) {
-          state.drillExpanded[found.mod.id] = !state.drillExpanded[found.mod.id];
-          renderDrillBlock(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds);
+          state.drillIndex[found.mod.id] = Number(jumpBtn.dataset.drillJump);
+          renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds);
+        }
+        return;
+      }
+
+      if (e.target.id === 'btn-drill-prev' || e.target.id === 'btn-drill-next') {
+        const found = findActiveModule(state.activeId);
+        if (found) {
+          const cur = Number(state.drillIndex[found.mod.id] || 0);
+          state.drillIndex[found.mod.id] = e.target.id === 'btn-drill-next' ? cur + 1 : Math.max(0, cur - 1);
+          renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds);
         }
         return;
       }
@@ -783,7 +894,8 @@
         if (found) {
           const ids = found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds;
           (ids || []).forEach((id) => delete state.drillAnswers[id]);
-          renderDrillBlock(found.mod, ids);
+          state.drillIndex[found.mod.id] = 0;
+          renderDrillStepper(found.mod, ids);
         }
         return;
       }
@@ -793,7 +905,7 @@
         state.drillAnswers[optBtn.dataset.drillQid] = Number(optBtn.dataset.drillOpt);
         const found = findActiveModule(state.activeId);
         if (found) {
-          renderDrillBlock(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds);
+          renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds);
         }
         return;
       }
@@ -817,7 +929,7 @@
   function init() {
     const params = new URLSearchParams(window.location.search);
     const g = params.get('group');
-    if (g === 'skd' || g === 'skb' || g === 'kisi') {
+    if (g === 'skd' || g === 'skb' || g === 'kisi' || g === 'all') {
       state.group = g;
       document.querySelectorAll('[data-mat-group]').forEach((b) => {
         const on = b.dataset.matGroup === g;

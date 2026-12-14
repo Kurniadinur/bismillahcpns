@@ -14,60 +14,6 @@ window.SKDApp.SKD_MATERI_STUDY = {
     { item: 'Passing Grade SKD Umum (KepmenPANRB 674/2026)', nilai: 'TWK ≥ 65 (13 benar) • TIU ≥ 80 (16 benar) • TKP ≥ 166 (rata-rata ≥ 3,69/soal)' }
   ],
   modul: [
-    // ==================== TWK (3 MODUL) ====================
-    {
-      id: 'skd-twk-nasionalisme',
-      klaster: 'TWK',
-      nomorReg: 'TWK • Pilar 1 & 3',
-      judul: 'Nasionalisme & Bela Negara dalam Konteks ASN',
-      subLabel: 'Identitas Nasional, Sumpah Pemuda 1928, Bela Negara Non-Fisik & Profesi ASN',
-      ringkasan: 'Menilai kemampuan ASN mengimplementasikan semangat persatuan bangsa, cinta tanah air, dan bela negara secara proporsional di dunia kerja modern tanpa sikap otoriter.',
-      poinKunci: [
-        'Nasionalisme Modern vs Chauvinisme: Nasionalisme menempatkan kepentingan persatuan bangsa dan kemajuan produk/budaya lokal di atas ego golongan atau daerah, tanpa membenci bangsa lain secara membabi buta.',
-        'Sumpah Pemuda 28 Oktober 1928: Menggeser perjuangan kedaerahan menjadi persatuan nasional (Satu Nusa, Satu Bangsa, Satu Bahasa) — bagi ASN berarti mengutamakan pelayanan publik lintas suku dan daerah.',
-        'Makna Bela Negara (Pasal 27 ayat 3 & Pasal 30 UUD 1945 + UU 23/2019 PSDN): Keikutsertaan warga negara sesuai profesi. Bagi ASN meliputi dedikasi melayani, menjaga rahasia negara/data siber, taat pajak, serta menyaring hoaks.',
-        '5 Nilai Dasar Bela Negara: (1) Cinta tanah air, (2) Sadar berbangsa dan bernegara, (3) Setia pada Pancasila sebagai ideologi negara, (4) Rela berkorban untuk bangsa dan negara, (5) Kemampuan awal bela negara.',
-        'Trik Soal TWK Nasionalisme/Bela Negara: Jika opsi berisi pemaksaan/pemblokiran sepihak atau sanksi di luar wewenang vs solusi kolaboratif pemberdayaan yang sesuai koridor hukum, pilih opsi solutif yang memperkuat daya saing nasional.'
-      ],
-      catatanFr: 'Jebakan BKN: Soal TWK sering mengadu opsi yang "terdengar tegas tapi melanggar kebebasan/wewenang" (mis. memaksa warga/memblokir sepihak) melawan opsi pemberdayaan strategis yang tetap inklusif.',
-      drillIds: ['TWK-01', 'TWK-02', 'TWK-03', 'TWK-13', 'TWK-14', 'TWK-15', 'P2-TWK-01', 'P2-TWK-13']
-    },
-    {
-      id: 'skd-twk-integritas-konsensus',
-      klaster: 'TWK',
-      nomorReg: 'TWK • Pilar 2 & 4',
-      judul: 'Integritas Antikorupsi & Empat Konsensus Kebangsaan',
-      subLabel: '9 Nilai Integritas KPK, Pancasila Sila 1–5, Pasal Kunci UUD 1945, NKRI & Bhinneka Tunggal Ika',
-      ringkasan: 'Membedah implementasi sikap antikorupsi/integritas pegawai serta pemahaman mendalam Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika (Pembaruan 2026).',
-      poinKunci: [
-        '9 Nilai Integritas (KPK): Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, dan Adil. Integritas berarti keselarasan ucapan dan perbuatan bahkan saat tidak diawasi atasan.',
-        'Gratifikasi vs Suap vs Pemerasan: Gratifikasi berhubungan dengan jabatan wajib dilaporkan ke UPG/KPK maksimal 30 hari kerja; Suap melibatkan kesepakatan timbal balik; Pemerasan disertai paksaan sepihak oleh pejabat.',
-        'Implementasi Sila Pancasila: Sila 1 (toleransi beragama, tidak memaksakan keyakinan), Sila 2 (kemanusiaan setara tanpa diskriminasi), Sila 3 (persatuan di atas ego kelompok), Sila 4 (musyawarah mufakat tanpa monopoli), Sila 5 (keadilan sosial & keseimbangan hak-kewajiban).',
-        'Pasal Kunci UUD NRI 1945: Pasal 1 (Kedaulatan rakyat, negara hukum), Pasal 18 (Otonomi daerah), Pasal 27–34 (HAM, pertahanan, pendidikan min 20% anggaran, perekonomian & kesejahteraan sosial).',
-        'Empat Konsensus Kebangsaan (Pembaruan Nomenklatur 2026): Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika. Bhinneka Tunggal Ika menekankan harmonisasi dalam keberagaman (bukan penyeragaman budaya).'
-      ],
-      catatanFr: 'Jebakan BKN: Jangan tertukar penerapan Sila 2 (keadilan perlakuan antarmanusia/HAM individu) dengan Sila 5 (keadilan distribusi sumber daya/kesejahteraan sosial masyarakat luas).',
-      tableType: 'twk',
-      drillIds: ['TWK-07', 'TWK-08', 'TWK-09', 'TWK-19', 'TWK-20', 'TWK-21', 'P2-TWK-07', 'P2-TWK-19']
-    },
-    {
-      id: 'skd-twk-bahasa',
-      klaster: 'TWK',
-      nomorReg: 'TWK • Pilar 5 (2026)',
-      judul: 'Bahasa Indonesia: EYD V, Kalimat Efektif & Penalaran Teks',
-      subLabel: 'Imbuhan vs Kata Depan, Huruf Miring/Kapital, Kalimat Baku, Ide Pokok & Simpulan Paragraf',
-      ringkasan: 'Penguasaan kaidah ejaan yang disempurnakan (EYD V), struktur kalimat efektif dalam naskah dinas, serta analisis ketepatan gagasan utama dan kesimpulan bacaan.',
-      poinKunci: [
-        'Penulisan "di-" Sebagai Imbuhan vs Kata Depan: Digabung jika kata kerja pasif ("ditulis", "diubah", "diatur"), dipisah jika menunjukkan tempat/arah ("di kantor", "di atas", "ke dalam").',
-        'Huruf Kapital & Miring (EYD V): Huruf kapital dipakai untuk nama jabatan yang diikuti nama orang/instansi ("Menteri Keuangan", "Presiden Republik Indonesia"), namun huruf kecil jika berdiri sendiri ("seorang menteri"). Huruf miring dipakai untuk kata asing yang belum diserap ("online", "input").',
-        'Syarat Kalimat Efektif: Minimal memiliki Subjek (S) dan Predikat (P) jelas, tidak diawali kata depan di depan Subjek ("Bagi para peserta harap..." → Salah!), hemat kata/tidak pleonasme ("para hadirin" / "saling bantu-membantu" → Salah!), dan sejajar bentuk katanya.',
-        'Cara Cepat Mencari Ide Pokok: Periksa kalimat pertama (deduktif) atau kalimat terakhir yang diawali konjungsi penyimpul ("oleh karena itu", "dengan demikian" — induktif).',
-        'Trik Simpulan Teks BKN: Jawaban benar merangkum keseluruhan isi paragraf secara proporsional tanpa menambah opini pribadi di luar bacaan.'
-      ],
-      catatanFr: 'Jebakan BKN: Hati-hati jebakan pleonasme ("adalah merupakan", "agar supaya", "sejak dari") serta kalimat tanpa Subjek karena diawali preposisi ("Dalam rapat tersebut membahas..." → seharusnya "Rapat tersebut membahas...").',
-      drillIds: ['TWK-25', 'TWK-26', 'TWK-27', 'TWK-28', 'TWK-29', 'TWK-30', 'P2-TWK-25', 'P2-TWK-26']
-    },
-
     // ==================== TIU (5 MODUL LENGKAP) ====================
     {
       id: 'skd-tiu-induktif',

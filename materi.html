@@ -31,44 +31,49 @@
 
   <main class="main-wrap">
     <div class="container">
-      <div class="portal-header-strip">
+      <div class="portal-header-strip portal-header-compact">
         <div>
-          <h1>Pusat Materi, Kisi-Kisi &amp; Drill Soal</h1>
-          <p>Pelajari materi inti TWK, TIU (Verbal, Numerik, Figural), TKP (Skor 5), 12 regulasi SKB Analis SDMA, serta kerjakan drill soal langsung di tiap modul.</p>
+          <h1>Pusat Materi &amp; Drill Soal</h1>
+          <p>Ringkasan materi terstruktur SKD (TWK, TIU, TKP) &amp; SKB Analis SDMA, dilengkapi drill soal per modul.</p>
         </div>
         <div class="portal-mini-stats">
-          <div class="stat-chip"><strong>11</strong><span>Modul SKD</span></div>
+          <div class="stat-chip"><strong>13</strong><span>Modul SKD</span></div>
           <div class="stat-chip"><strong>12</strong><span>Modul SKB</span></div>
-          <div class="stat-chip"><strong>479</strong><span>Drill Soal</span></div>
+          <div class="stat-chip"><strong>515</strong><span>Drill Soal</span></div>
           <div class="stat-chip stat-chip-accent"><strong>46</strong><span>Istilah Kamus</span></div>
         </div>
       </div>
 
       <!-- Segmented Switcher Kategori Materi -->
-      <div class="skb-mode-tabs" role="tablist" aria-label="Kelompok Materi Belajar">
-        <button type="button" class="skb-tab-btn active" data-mat-group="all" role="tab" aria-selected="true">Semua Materi (23 Modul)</button>
-        <button type="button" class="skb-tab-btn" data-mat-group="skd" role="tab" aria-selected="false">SKD: TWK, TIU &amp; TKP</button>
-        <button type="button" class="skb-tab-btn" data-mat-group="skb" role="tab" aria-selected="false">SKB: Analis SDMA</button>
+      <div id="materi-tabs-bar" class="skb-mode-tabs mat-filter-tabs" role="tablist" aria-label="Kelompok Materi Belajar">
+        <button type="button" class="skb-tab-btn active" data-mat-group="skd" role="tab" aria-selected="true">SKD (13 Modul)</button>
+        <button type="button" class="skb-tab-btn" data-mat-group="skb" role="tab" aria-selected="false">SKB SDMA (12 Modul)</button>
         <button type="button" class="skb-tab-btn" data-mat-group="kisi" role="tab" aria-selected="false">Kisi-Kisi &amp; PG 2026</button>
+        <button type="button" class="skb-tab-btn" data-mat-group="all" role="tab" aria-selected="false">Semua (25)</button>
       </div>
 
-      <div class="panel-box" style="margin-bottom:14px;">
+      <!-- Katalog Modul (Disembunyikan saat Modul Dibuka agar Fokus & Tidak Semak) -->
+      <div class="panel-box" id="materi-catalog-box">
         <div class="panel-title-bar panel-title-bar-light">
-          <span class="step-heading" id="materi-grid-heading">Pilih Topik atau Regulasi untuk Membuka Ringkasan &amp; Drill Soal</span>
-          <span class="badge badge-blue" id="materi-count-badge">23 Modul + 4 Alat Bantu</span>
+          <span class="step-heading" id="materi-grid-heading">Pilih Topik atau Regulasi untuk Membuka Materi &amp; Drill</span>
+          <span class="badge badge-blue" id="materi-count-badge">13 Modul + Alat Bantu</span>
         </div>
         <div class="panel-body">
-          <div class="skb-study-toolbar">
-            <input type="search" id="input-materi-search" class="text-input" placeholder="Cari topik, rumus, pasal, atau istilah (misal: Figural, Silogisme, TKP TIK, BPASN, 94/2021, CLTN)..." aria-label="Cari materi dan drill" />
-            <a href="index.html" class="btn btn-outline">Ujian Tryout SKD →</a>
-            <a href="skb.html" class="btn btn-bkn-save">Ujian Tryout SKB →</a>
+          <div class="mat-toolbar-row">
+            <input type="search" id="input-materi-search" class="text-input" placeholder="Cari topik, rumus, pasal, atau istilah (misal: Figural, Silogisme, EYD V, BPASN)..." aria-label="Cari materi dan drill" />
+            <div id="mat-subfilter-pills" class="nav-filter-row" style="margin:0;">
+              <button type="button" class="chip active" data-skd-sub="ALL">Semua</button>
+              <button type="button" class="chip" data-skd-sub="TWK">TWK (5)</button>
+              <button type="button" class="chip" data-skd-sub="TIU">TIU (5)</button>
+              <button type="button" class="chip" data-skd-sub="TKP">TKP (3)</button>
+            </div>
           </div>
 
           <div id="materi-menu-container"></div>
         </div>
       </div>
 
-      <!-- Panel Detail Materi & Drill Soal (Muncul Saat Kartu Diklik) -->
+      <!-- Panel Fokus Materi & Drill Soal (Menggantikan Katalog Saat Kartu Diklik) -->
       <section id="materi-detail-panel" class="panel-box skb-detail-panel hidden" aria-live="polite"></section>
     </div>
   </main>
@@ -76,7 +81,7 @@
   <footer id="site-footer" class="site-footer">
     <div class="container site-footer-inner">
       <div><strong>Portal CAT CPNS 2026</strong> • Materi terpadu SKD (KepmenPANRB No. 674/2026) &amp; SKB Analis SDM Aparatur Ahli Pertama.</div>
-      <div>Gunakan halaman ini untuk belajar &amp; drill per topik; gunakan menu <strong>Tryout SKD</strong> / <strong>Tryout SKB</strong> untuk simulasi ujian penuh ber-timer.</div>
+      <div>Gunakan menu <strong>Tryout SKD</strong> / <strong>Tryout SKB</strong> di atas apabila siap mengerjakan simulasi CAT penuh ber-timer.</div>
     </div>
   </footer>
 
