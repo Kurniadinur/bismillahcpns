@@ -245,7 +245,7 @@
           const isActive = state.activeId === m.id;
           const cnt = getSkdDrillIds(m).length;
           return `
-          <button type="button" class="skb-reg-menu-card ${isActive ? 'active' : ''}" data-mat-id="${escHtml(m.id)}" role="listitem">
+          <button type="button" class="skb-reg-menu-btn ${isActive ? 'active' : ''}" data-mat-id="${escHtml(m.id)}" role="listitem">
             <div class="skb-reg-menu-top">
               <span class="badge ${klasterBadgeClass(m.klaster)}">${escHtml(m.nomorReg)}</span>
               <span class="skb-reg-menu-state">${isActive ? 'Dibuka' : `${cnt} Drill →`}</span>
@@ -257,7 +257,7 @@
         .join('');
 
       const toolTiu = showCheatTiu
-        ? `<button type="button" class="skb-reg-menu-card skb-reg-menu-tool ${state.activeId === 'tool-cheat-tiu' ? 'active' : ''}" data-mat-id="tool-cheat-tiu" role="listitem">
+        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${state.activeId === 'tool-cheat-tiu' ? 'active' : ''}" data-mat-id="tool-cheat-tiu" role="listitem">
             <div class="skb-reg-menu-top">
               <span class="badge badge-amber">Rumus Cepat SKD</span>
               <span class="skb-reg-menu-state">${state.activeId === 'tool-cheat-tiu' ? 'Dibuka' : 'Lihat →'}</span>
@@ -268,7 +268,7 @@
         : '';
 
       const toolKisi = showKisi
-        ? `<button type="button" class="skb-reg-menu-card skb-reg-menu-tool ${state.activeId === 'tool-kisi-2026' ? 'active' : ''}" data-mat-id="tool-kisi-2026" role="listitem">
+        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${state.activeId === 'tool-kisi-2026' ? 'active' : ''}" data-mat-id="tool-kisi-2026" role="listitem">
             <div class="skb-reg-menu-top">
               <span class="badge badge-blue">KepmenPANRB 674/2026</span>
               <span class="skb-reg-menu-state">${state.activeId === 'tool-kisi-2026' ? 'Dibuka' : 'Lihat →'}</span>
@@ -297,7 +297,7 @@
           const isActive = state.activeId === m.id;
           const cnt = (m.sampleQuestionIds || []).length;
           return `
-          <button type="button" class="skb-reg-menu-card ${isActive ? 'active' : ''}" data-mat-id="${escHtml(m.id)}" role="listitem">
+          <button type="button" class="skb-reg-menu-btn ${isActive ? 'active' : ''}" data-mat-id="${escHtml(m.id)}" role="listitem">
             <div class="skb-reg-menu-top">
               <span class="badge badge-blue">${escHtml(m.nomorReg)}</span>
               <span class="skb-reg-menu-state">${isActive ? 'Dibuka' : `${cnt} Drill →`}</span>
@@ -309,7 +309,7 @@
         .join('');
 
       const toolCheatSkb = showCheatSkb
-        ? `<button type="button" class="skb-reg-menu-card skb-reg-menu-tool ${state.activeId === 'tool-cheat-skb' ? 'active' : ''}" data-mat-id="tool-cheat-skb" role="listitem">
+        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${state.activeId === 'tool-cheat-skb' ? 'active' : ''}" data-mat-id="tool-cheat-skb" role="listitem">
             <div class="skb-reg-menu-top">
               <span class="badge badge-amber">Hafalan Cepat SKB</span>
               <span class="skb-reg-menu-state">${state.activeId === 'tool-cheat-skb' ? 'Dibuka' : 'Lihat →'}</span>
@@ -320,7 +320,7 @@
         : '';
 
       const toolGlosSkb = showGlosSkb
-        ? `<button type="button" class="skb-reg-menu-card skb-reg-menu-tool ${state.activeId === 'tool-glos-skb' ? 'active' : ''}" data-mat-id="tool-glos-skb" role="listitem">
+        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool ${state.activeId === 'tool-glos-skb' ? 'active' : ''}" data-mat-id="tool-glos-skb" role="listitem">
             <div class="skb-reg-menu-top">
               <span class="badge badge-emerald">46 Istilah Resmi</span>
               <span class="skb-reg-menu-state">${state.activeId === 'tool-glos-skb' ? 'Dibuka' : 'Lihat →'}</span>
