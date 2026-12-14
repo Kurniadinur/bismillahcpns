@@ -1148,6 +1148,8 @@
           <p style="margin:0;opacity:0.95;font-size:14px;">${escHtml(statusDesc)}</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="progres.html" class="btn btn-outline" style="background:#fff;color:#0f172a;">Lihat Progres &amp; Nilai</a>
+          <a href="kalkulator.html" class="btn btn-outline" style="background:#fff;color:#0f172a;">Hitung SKD + SKB</a>
           <button class="btn btn-outline" style="background:#fff;color:#0f172a;" id="btn-copy-result">Salin Ringkasan</button>
           <button class="btn btn-outline" style="background:#fff;color:#0f172a;" id="btn-download-result">Unduh (.txt)</button>
           <button class="btn btn-outline" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.4);" id="btn-back-home">Beranda</button>
@@ -1659,17 +1661,24 @@
     applySavedProfileToInputs();
 
     document.querySelectorAll('.nav-btn').forEach((btn) => {
-      btn.addEventListener('click', () => switchView(btn.dataset.view));
+      if (btn.dataset.view) {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          switchView(btn.dataset.view);
+        });
+      }
     });
 
     const brandHome = document.getElementById('brand-home');
-    brandHome.addEventListener('click', () => switchView('home'));
-    brandHome.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        switchView('home');
-      }
-    });
+    if (brandHome) {
+      brandHome.addEventListener('click', () => switchView('home'));
+      brandHome.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          switchView('home');
+        }
+      });
+    }
 
     document.querySelectorAll('[data-goto-home]').forEach((btn) => {
       btn.addEventListener('click', () => switchView('home'));

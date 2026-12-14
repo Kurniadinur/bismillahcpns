@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Pusat Materi Belajar, Kisi-Kisi 2026, Trik Cepat TIU & TKP, 12 Regulasi SKB Analis SDMA, Kamus Singkatan, dan Drill Soal Langsung." />
+  <title>Materi &amp; Drill SKD + SKB CPNS 2026 — Portal CAT</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar" id="main-topbar">
+    <div class="container topbar-inner">
+      <a href="materi.html" class="brand" style="text-decoration:none;">
+        <div class="brand-badge">CAT</div>
+        <div>
+          <div class="brand-title">Portal CAT CPNS 2026</div>
+          <div class="brand-sub">SKD &amp; SKB Analis SDM Aparatur Ahli Pertama</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="materi.html" class="nav-btn active">Materi &amp; Drill</a>
+        <a href="index.html" class="nav-btn">Tryout SKD</a>
+        <a href="skb.html" class="nav-btn">Tryout SKB</a>
+        <a href="progres.html" class="nav-btn">Progres &amp; Nilai</a>
+        <a href="kalkulator.html" class="nav-btn">Kalkulator Skor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <div class="container">
+      <div class="portal-header-strip">
+        <div>
+          <h1>Pusat Materi, Kisi-Kisi &amp; Drill Soal</h1>
+          <p>Pelajari materi inti TWK, TIU (Verbal, Numerik, Figural), TKP (Skor 5), 12 regulasi SKB Analis SDMA, serta kerjakan drill soal langsung di tiap modul.</p>
+        </div>
+        <div class="portal-mini-stats">
+          <div class="stat-chip"><strong>11</strong><span>Modul SKD</span></div>
+          <div class="stat-chip"><strong>12</strong><span>Modul SKB</span></div>
+          <div class="stat-chip"><strong>224</strong><span>Drill Soal</span></div>
+          <div class="stat-chip stat-chip-accent"><strong>46</strong><span>Istilah Kamus</span></div>
+        </div>
+      </div>
+
+      <!-- Segmented Switcher Kategori Materi -->
+      <div class="skb-mode-tabs" role="tablist" aria-label="Kelompok Materi Belajar">
+        <button type="button" class="skb-tab-btn active" data-mat-group="all" role="tab" aria-selected="true">Semua Materi (23 Modul)</button>
+        <button type="button" class="skb-tab-btn" data-mat-group="skd" role="tab" aria-selected="false">SKD: TWK, TIU &amp; TKP</button>
+        <button type="button" class="skb-tab-btn" data-mat-group="skb" role="tab" aria-selected="false">SKB: Analis SDMA</button>
+        <button type="button" class="skb-tab-btn" data-mat-group="kisi" role="tab" aria-selected="false">Kisi-Kisi &amp; PG 2026</button>
+      </div>
+
+      <div class="panel-box" style="margin-bottom:14px;">
+        <div class="panel-title-bar panel-title-bar-light">
+          <span class="step-heading" id="materi-grid-heading">Pilih Topik atau Regulasi untuk Membuka Ringkasan &amp; Drill Soal</span>
+          <span class="badge badge-blue" id="materi-count-badge">23 Modul + 4 Alat Bantu</span>
+        </div>
+        <div class="panel-body">
+          <div class="skb-study-toolbar">
+            <input type="search" id="input-materi-search" class="text-input" placeholder="Cari topik, rumus, pasal, atau istilah (misal: Figural, Silogisme, TKP TIK, BPASN, 94/2021, CLTN)..." aria-label="Cari materi dan drill" />
+            <a href="index.html" class="btn btn-outline">Ujian Tryout SKD →</a>
+            <a href="skb.html" class="btn btn-bkn-save">Ujian Tryout SKB →</a>
+          </div>
+
+          <div id="materi-menu-container"></div>
+        </div>
+      </div>
+
+      <!-- Panel Detail Materi & Drill Soal (Muncul Saat Kartu Diklik) -->
+      <section id="materi-detail-panel" class="panel-box skb-detail-panel hidden" aria-live="polite"></section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer">
+    <div class="container site-footer-inner">
+      <div><strong>Portal CAT CPNS 2026</strong> • Materi terpadu SKD (KepmenPANRB No. 674/2026) &amp; SKB Analis SDM Aparatur Ahli Pertama.</div>
+      <div>Gunakan halaman ini untuk belajar &amp; drill per topik; gunakan menu <strong>Tryout SKD</strong> / <strong>Tryout SKB</strong> untuk simulasi ujian penuh ber-timer.</div>
+    </div>
+  </footer>
+
+  <script src="js/kisi2026.js"></script>
+  <script src="js/figural.js"></script>
+  <script src="js/data/twk.js"></script>
+  <script src="js/data/twk-p2.js"></script>
+  <script src="js/data/tiu.js"></script>
+  <script src="js/data/tiu-p2.js"></script>
+  <script src="js/data/tkp.js"></script>
+  <script src="js/data/tkp-p2.js"></script>
+  <script src="js/data/skd-materi.js"></script>
+  <script src="js/data/skb-sdma.js"></script>
+  <script src="js/materi.js"></script>
+</body>
+</html>

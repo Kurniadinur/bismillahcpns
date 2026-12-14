@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Dasbor Progres Harian & Riwayat Nilai Tryout SKD serta SKB Analis SDM Aparatur Ahli Pertama CPNS 2026." />
+  <title>Progres Harian &amp; Riwayat Nilai CPNS 2026 — Portal CAT</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar" id="main-topbar">
+    <div class="container topbar-inner">
+      <a href="materi.html" class="brand" style="text-decoration:none;">
+        <div class="brand-badge">CAT</div>
+        <div>
+          <div class="brand-title">Portal CAT CPNS 2026</div>
+          <div class="brand-sub">SKD &amp; SKB Analis SDM Aparatur Ahli Pertama</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="materi.html" class="nav-btn">Materi &amp; Drill</a>
+        <a href="index.html" class="nav-btn">Tryout SKD</a>
+        <a href="skb.html" class="nav-btn">Tryout SKB</a>
+        <a href="progres.html" class="nav-btn active">Progres &amp; Nilai</a>
+        <a href="kalkulator.html" class="nav-btn">Kalkulator Skor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <div class="container">
+      <div class="portal-header-strip">
+        <div>
+          <h1>Progres Harian &amp; Riwayat Nilai Tryout</h1>
+          <p>Pantau perkembangan nilai harian Tryout SKB (4 Paket × 50 soal), riwayat skor Tryout SKD, serta klaster materi yang masih perlu diulang.</p>
+        </div>
+        <div class="portal-mini-stats">
+          <div class="stat-chip"><strong id="prog-hero-skd-best">-</strong><span>SKD Terbaik</span></div>
+          <div class="stat-chip"><strong id="prog-hero-skb-best">-</strong><span>SKB Terbaik</span></div>
+          <div class="stat-chip stat-chip-accent"><strong id="prog-hero-integrasi">-</strong><span>Est. Integrasi</span></div>
+        </div>
+      </div>
+
+      <!-- Switcher SKB Progres vs Riwayat SKD -->
+      <div class="skb-mode-tabs" role="tablist" aria-label="Kategori Progres Ujian">
+        <button type="button" class="skb-tab-btn active" data-prog-tab="skb" role="tab" aria-selected="true">Progres Harian Tryout SKB (<span id="prog-count-skb">0</span>)</button>
+        <button type="button" class="skb-tab-btn" data-prog-tab="skd" role="tab" aria-selected="false">Riwayat Tryout SKD (<span id="prog-count-skd">0</span>)</button>
+        <a href="kalkulator.html" class="btn btn-outline btn-sm-action" style="margin-left:auto;">Simulasi Integrasi 40% + 60% →</a>
+      </div>
+
+      <section id="progres-view-skb" aria-live="polite"></section>
+      <section id="progres-view-skd" class="hidden" aria-live="polite"></section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer">
+    <div class="container site-footer-inner">
+      <div><strong>Portal CAT CPNS 2026</strong> • Rekaman progres harian SKD &amp; SKB tersimpan aman secara lokal di browser perangkat Anda.</div>
+      <div>Gunakan tombol <strong>Pindah Perangkat</strong> di Tryout SKD atau unduh JSON bila ingin mencadangkan riwayat SKD.</div>
+    </div>
+  </footer>
+
+  <script src="js/progres.js"></script>
+</body>
+</html>
