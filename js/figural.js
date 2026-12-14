@@ -191,6 +191,23 @@ window.SKDApp = window.SKDApp || {};
       return `<div class="num-table-wrap"><table class="num-table" aria-label="Tabel deret angka">${rowsHtml}</table></div>`;
     }
 
+    if (visual.kind === 'data-table') {
+      const esc = (v) =>
+        String(v)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      const capHtml = visual.caption ? `<caption class="data-table-cap">${esc(visual.caption)}</caption>` : '';
+      const headHtml = Array.isArray(visual.headers)
+        ? `<thead><tr>${visual.headers.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead>`
+        : '';
+      const bodyHtml = (visual.rows || [])
+        .map((row) => `<tr>${row.map((cell) => `<td>${esc(cell)}</td>`).join('')}</tr>`)
+        .join('');
+      return `<div class="data-table-wrap"><table class="data-table" aria-label="Tabel data soal">${capHtml}${headHtml}<tbody>${bodyHtml}</tbody></table></div>`;
+    }
+
     return '';
   }
 

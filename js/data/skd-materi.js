@@ -47,6 +47,7 @@ window.SKDApp.SKD_MATERI_STUDY = {
         'Empat Konsensus Kebangsaan (Pembaruan Nomenklatur 2026): Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika. Bhinneka Tunggal Ika menekankan harmonisasi dalam keberagaman (bukan penyeragaman budaya).'
       ],
       catatanFr: 'Jebakan BKN: Jangan tertukar penerapan Sila 2 (keadilan perlakuan antarmanusia/HAM individu) dengan Sila 5 (keadilan distribusi sumber daya/kesejahteraan sosial masyarakat luas).',
+      tableType: 'twk',
       drillIds: ['TWK-07', 'TWK-08', 'TWK-09', 'TWK-19', 'TWK-20', 'TWK-21', 'P2-TWK-07', 'P2-TWK-19']
     },
     {

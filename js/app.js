@@ -17,6 +17,16 @@
   const DATA_TWK_P5 = appNs.DATA_TWK_P5 || [];
   const DATA_TIU_P5 = appNs.DATA_TIU_P5 || [];
   const DATA_TKP_P5 = appNs.DATA_TKP_P5 || [];
+  const DATA_DRILLING_TWK = appNs.DATA_DRILLING_TWK || [];
+  const DATA_DRILLING_TIU_VERBAL = appNs.DATA_DRILLING_TIU_VERBAL || [];
+  const DATA_DRILLING_TIU_NUMERIK = appNs.DATA_DRILLING_TIU_NUMERIK || [];
+  const DATA_DRILLING_TIU_FIGURAL = appNs.DATA_DRILLING_TIU_FIGURAL || [];
+  const MATERI_TWK = appNs.MATERI_TWK || null;
+  const DATA_DRILLING_TIU = [
+    ...DATA_DRILLING_TIU_VERBAL,
+    ...DATA_DRILLING_TIU_NUMERIK,
+    ...DATA_DRILLING_TIU_FIGURAL
+  ];
 
   if (!REGULASI_2026 || !Figural || !DATA_TWK.length || !DATA_TIU.length || !DATA_TKP.length) {
     document.addEventListener('DOMContentLoaded', () => {
@@ -123,15 +133,64 @@
     ...DATA_TKP_P4,
     ...DATA_TWK_P5,
     ...DATA_TIU_P5,
-    ...DATA_TKP_P5
+    ...DATA_TKP_P5,
+    ...DATA_DRILLING_TWK,
+    ...DATA_DRILLING_TIU
   ];
   const QUESTION_MAP = Object.fromEntries(ALL_QUESTIONS.map((q) => [q.id, q]));
+
+  const DRILLING_GROUPS = {
+    TWK: [
+      {
+        title: 'Tes Wawasan Kebangsaan (5 Kisi-Kisi × 15 Soal)',
+        items: [
+          { subtopik: 'Nasionalisme', desc: 'Sumpah Pemuda, P3DN/TKDN, tokoh nasional, dan nasionalisme sipil.' },
+          { subtopik: 'Integritas', desc: 'Gratifikasi, konflik kepentingan, WBS, SPJ akuntabel, dan teladan antikorupsi.' },
+          { subtopik: 'Bela Negara', desc: 'Sishankamrata, ancaman siber/nirmiliter, PDRI, dan bela negara profesi ASN.' },
+          { subtopik: 'Empat Konsensus Kebangsaan', desc: 'Pancasila, pasal kunci UUD 1945, NKRI, Deklarasi Djuanda, dan Bhinneka Tunggal Ika.' },
+          { subtopik: 'Bahasa Indonesia', desc: 'EYD V, penulisan gelar, kalimat efektif, kata baku KBBI, dan penalaran paragraf.' }
+        ]
+      }
+    ],
+    TIU: [
+      {
+        title: 'Kemampuan Verbal (3 Kisi-Kisi × 15 Soal)',
+        items: [
+          { subtopik: 'Verbal: Penalaran Induktif', desc: 'Generalisasi data teks & tabel, tren logis, serta kewaspadaan kausalitas.' },
+          { subtopik: 'Verbal: Silogisme', desc: 'Modus ponens/tollens, ekuivalensi implikasi, hukum De Morgan, dan kuantor.' },
+          { subtopik: 'Verbal: Penalaran Analitis', desc: 'Urutan linier, meja bundar/persegi, jadwal shift, dan kombinasi syarat.' }
+        ]
+      },
+      {
+        title: 'Kemampuan Numerik (6 Kisi-Kisi × 15 Soal)',
+        items: [
+          { subtopik: 'Numerik: Berhitung', desc: 'Pecahan istimewa, identitas aljabar, akar/eksponen, dan hitung cepat.' },
+          { subtopik: 'Numerik: Deret Angka', desc: 'Deret 2–3 larik, bertingkat, Tribonacci, pecahan, dan operasi bergantian.' },
+          { subtopik: 'Numerik: Deret Angka Bentuk Tabel', desc: 'Pola aritmetis baris, kolom, dan diagonal pada tabel angka 3×3 / 3×4.' },
+          { subtopik: 'Numerik: Perbandingan Kuantitatif', desc: 'Perbandingan P vs Q aljabar bersyarat, persentase, geometri, dan tak tentu.' },
+          { subtopik: 'Numerik: Soal Cerita', desc: 'Pekerja terhenti, berpapasan/menyusul, bruto-tara-neto, himpunan, dan peluang.' },
+          { subtopik: 'Numerik: Kecukupan Data', desc: 'Evaluasi kecukupan pernyataan (1) dan (2) pada aljabar, geometri, & bilangan.' }
+        ]
+      },
+      {
+        title: 'Kemampuan Figural (3 Kisi-Kisi × 15 Soal)',
+        items: [
+          { subtopik: 'Figural: Serial Gambar', desc: 'Rotasi bertahap, pergerakan berlawanan arah, dan siklus elemen/arsiran.' },
+          { subtopik: 'Figural: Analogi Gambar', desc: 'Tukar luar-dalam, pencerminan, penambahan sisi, dan transformasi berpasangan.' },
+          { subtopik: 'Figural: Penalaran Matriks', desc: 'Matriks 3×3 Latin square, superposisi, XOR/irisan, dan rotasi multi-aturan.' }
+        ]
+      }
+    ]
+  };
 
   let state = {
     currentView: 'home',
     participantName: '',
     paket: 'paket1',
     jalur: 'umum',
+    drillTab: 'TWK',
+    materiTwkTab: 'nasionalisme',
+    materiTwkSearch: '',
     shuffle: false,
     disabilitasNetra: false,
     fontSize: 'md',
@@ -320,6 +379,7 @@
     }
 
     if (viewName === 'home') renderResumeBanner();
+    if (viewName === 'materi-twk') renderMateriTwkView();
     if (viewName === 'kisi') renderKisiView();
     if (viewName === 'history') renderHistoryView();
 
@@ -394,14 +454,12 @@
     document.getElementById('jalur-desc').textContent = info ? info.deskripsi : '';
     const mult = state.disabilitasNetra ? 1.3 : 1;
     document.getElementById('full-duration-label').textContent = String(Math.round(100 * mult));
-    const twkDur = document.getElementById('twk-duration-label');
-    const tiuDur = document.getElementById('tiu-duration-label');
-    const tkpDur = document.getElementById('tkp-duration-label');
-    if (twkDur) twkDur.textContent = String(Math.round(27 * mult));
-    if (tiuDur) tiuDur.textContent = String(Math.round(32 * mult));
-    if (tkpDur) tkpDur.textContent = String(Math.round(41 * mult));
 
     saveProfile();
+  }
+
+  function isSessionNoTimer(s) {
+    return !!(s && (s.noTimer || (s.mode && s.mode !== 'full')));
   }
 
   function renderResumeBanner() {
@@ -415,14 +473,17 @@
 
     const answered = Object.values(saved.answers || {}).filter((v) => v !== null && v !== undefined).length;
     const nameTag = saved.participantName ? ` (${escHtml(saved.participantName)})` : '';
+    const timeText = isSessionNoTimer(saved) ? 'Tanpa Timer' : `Sisa waktu ${formatTime(saved.remainingSeconds)}`;
+    const sessionLabel = isSessionNoTimer(saved) ? 'Sesi Latihan Belum Selesai:' : 'Sesi Ujian Belum Selesai:';
+    const resumeBtnLabel = isSessionNoTimer(saved) ? 'Lanjutkan Latihan' : 'Lanjutkan Ujian';
     banner.innerHTML = `
       <div>
-        <strong>Sesi Ujian Belum Selesai:</strong> ${escHtml(saved.title)}${nameTag}
-        — ${answered} / ${saved.questionIds.length} soal terjawab • Sisa waktu ${formatTime(saved.remainingSeconds)}
+        <strong>${sessionLabel}</strong> ${escHtml(saved.title)}${nameTag}
+        — ${answered} / ${saved.questionIds.length} soal terjawab • ${timeText}
       </div>
       <div class="resume-banner-actions">
         <button class="btn btn-outline" id="btn-discard-session">Hapus Sesi</button>
-        <button class="btn btn-primary" id="btn-resume-session">Lanjutkan Ujian</button>
+        <button class="btn btn-primary" id="btn-resume-session">${resumeBtnLabel}</button>
       </div>
     `;
     banner.classList.remove('hidden');
@@ -439,9 +500,96 @@
     });
   }
 
+  function getDrillingQuestions(cat, subtopik) {
+    const pool = cat === 'TWK' ? DATA_DRILLING_TWK : DATA_DRILLING_TIU;
+    if (!subtopik || subtopik === 'ALL') return pool;
+    return pool.filter((q) => q.subtopik === subtopik);
+  }
+
+  function renderDrillingGrid() {
+    const container = document.getElementById('drilling-grid-container');
+    if (!container) return;
+    const cat = state.drillTab === 'TIU' ? 'TIU' : 'TWK';
+    const groups = DRILLING_GROUPS[cat] || [];
+    const badgeCls = cat === 'TWK' ? 'badge-rose' : 'badge-indigo';
+
+    document.querySelectorAll('[data-drill-tab]').forEach((tab) => {
+      const isAct = tab.dataset.drillTab === cat;
+      tab.classList.toggle('active', isAct);
+      tab.setAttribute('aria-selected', isAct ? 'true' : 'false');
+    });
+
+    const groupsHtml = groups
+      .map((grp) => {
+        const cardsHtml = grp.items
+          .map((item) => {
+            const count = getDrillingQuestions(cat, item.subtopik).length;
+            const modeKey = `drill:${cat}|${item.subtopik}`;
+            return `
+              <article class="drilling-card">
+                <div>
+                  <div class="drilling-card-top">
+                    <span class="badge ${badgeCls}">${cat}</span>
+                    <span class="mode-meta">${count} Soal • FR/HOTS</span>
+                  </div>
+                  <h4>${escHtml(item.subtopik)}</h4>
+                  <p>${escHtml(item.desc)}</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-block" data-start-mode="${escHtml(modeKey)}">Mulai Drilling (${count})</button>
+              </article>
+            `;
+          })
+          .join('');
+
+        return `
+          <div class="drilling-group">
+            <div class="drilling-group-head">
+              <span class="drilling-group-title">${escHtml(grp.title)}</span>
+            </div>
+            <div class="drilling-grid">${cardsHtml}</div>
+          </div>
+        `;
+      })
+      .join('');
+
+    const totalCat = getDrillingQuestions(cat, 'ALL').length;
+    const allModeKey = cat === 'TWK' ? 'drill-twk-all' : 'drill-tiu-all';
+    const studyBtnHtml =
+      cat === 'TWK'
+        ? '<button type="button" class="btn btn-outline btn-sm-action" id="btn-drill-goto-materi-twk">Baca Materi TWK Dulu →</button>'
+        : '';
+    container.innerHTML = `
+      ${groupsHtml}
+      <div class="drilling-footer-bar">
+        <span>Ingin maraton seluruh bank soal drilling <strong>${cat}</strong> sekaligus (${totalCat} soal FR &amp; HOTS)?</span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          ${studyBtnHtml}
+          <button type="button" class="btn btn-primary btn-sm-action" data-start-mode="${allModeKey}">Drilling Semua ${cat} (${totalCat} Soal)</button>
+        </div>
+      </div>
+    `;
+
+    const btnStudyTwk = document.getElementById('btn-drill-goto-materi-twk');
+    if (btnStudyTwk) btnStudyTwk.addEventListener('click', () => switchView('materi-twk'));
+
+    container.querySelectorAll('[data-start-mode]').forEach((btn) => {
+      btn.addEventListener('click', () => startNewSession(btn.dataset.startMode));
+    });
+  }
+
   function buildQuestionIdsForMode(mode) {
     const pkg = PACKAGES[state.paket] || PACKAGES.paket1;
     const maybeShuffle = (list) => (state.shuffle ? shuffleArray(list) : list);
+
+    if (mode === 'drill-twk-all') return maybeShuffle(DATA_DRILLING_TWK.map((q) => q.id));
+    if (mode === 'drill-tiu-all') return maybeShuffle(DATA_DRILLING_TIU.map((q) => q.id));
+    if (mode.startsWith('drill:')) {
+      const rest = mode.slice(6);
+      const sepIdx = rest.indexOf('|');
+      const cat = sepIdx >= 0 ? rest.slice(0, sepIdx) : 'TWK';
+      const subtopik = sepIdx >= 0 ? rest.slice(sepIdx + 1) : '';
+      return maybeShuffle(getDrillingQuestions(cat, subtopik).map((q) => q.id));
+    }
 
     if (mode === 'twk') return maybeShuffle(pkg.twk.map((q) => q.id));
     if (mode === 'tiu') return maybeShuffle(pkg.tiu.map((q) => q.id));
@@ -461,6 +609,21 @@
   }
 
   function getModeMeta(mode) {
+    if (mode === 'drill-twk-all') {
+      return { title: `Drilling Lengkap TWK FR & HOTS (${DATA_DRILLING_TWK.length} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
+    }
+    if (mode === 'drill-tiu-all') {
+      return { title: `Drilling Lengkap TIU FR & HOTS (${DATA_DRILLING_TIU.length} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
+    }
+    if (mode.startsWith('drill:')) {
+      const rest = mode.slice(6);
+      const sepIdx = rest.indexOf('|');
+      const cat = sepIdx >= 0 ? rest.slice(0, sepIdx) : 'TWK';
+      const subtopik = sepIdx >= 0 ? rest.slice(sepIdx + 1) : '';
+      const count = getDrillingQuestions(cat, subtopik).length;
+      return { title: `Drilling ${cat}: ${subtopik} (${count} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
+    }
+
     const pkgTag =
       state.paket === 'paket2'
         ? 'Paket 2 HOTS'
@@ -473,11 +636,11 @@
               : 'Paket 1';
     const mult = state.disabilitasNetra ? 1.3 : 1;
     const map = {
-      full: { title: `Simulasi Full CAT SKD 2026 — ${pkgTag}`, minutes: Math.round(100 * mult), instantExplain: false },
-      twk: { title: `Latihan Subtes TWK — ${pkgTag}`, minutes: Math.round(27 * mult), instantExplain: false },
-      tiu: { title: `Latihan Subtes TIU — ${pkgTag}`, minutes: Math.round(32 * mult), instantExplain: false },
-      tkp: { title: `Latihan Subtes TKP — ${pkgTag}`, minutes: Math.round(41 * mult), instantExplain: false },
-      quick2026: { title: `Latihan Kilat Pembaruan 2026 — ${pkgTag}`, minutes: Math.round(25 * mult), instantExplain: true }
+      full: { title: `Simulasi Full CAT SKD 2026 — ${pkgTag}`, minutes: Math.round(100 * mult), instantExplain: false, noTimer: false },
+      twk: { title: `Latihan Subtes TWK — ${pkgTag}`, minutes: 0, instantExplain: true, noTimer: true },
+      tiu: { title: `Latihan Subtes TIU — ${pkgTag}`, minutes: 0, instantExplain: true, noTimer: true },
+      tkp: { title: `Latihan Subtes TKP — ${pkgTag}`, minutes: 0, instantExplain: true, noTimer: true },
+      quick2026: { title: `Latihan Kilat Pembaruan 2026 — ${pkgTag}`, minutes: 0, instantExplain: true, noTimer: true }
     };
     return map[mode] || map.full;
   }
@@ -507,14 +670,16 @@
       title: meta.title,
       jalur: state.jalur,
       instantExplain: meta.instantExplain,
+      noTimer: !!meta.noTimer,
       questionIds,
       currentIndex: 0,
       answers: {},
       ragu: {},
       showExplain: {},
       catTimeSpent: { TWK: 0, TIU: 0, TKP: 0 },
-      totalSeconds: meta.minutes * 60,
-      remainingSeconds: meta.minutes * 60,
+      elapsedSeconds: 0,
+      totalSeconds: meta.noTimer ? 0 : meta.minutes * 60,
+      remainingSeconds: meta.noTimer ? 0 : meta.minutes * 60,
       startedAt: new Date().toISOString()
     };
     state.navFilter = 'ALL';
@@ -533,6 +698,13 @@
   function updateTimerDisplay() {
     const el = document.getElementById('exam-timer');
     if (!state.session || !el) return;
+    if (isSessionNoTimer(state.session)) {
+      el.textContent = 'Tanpa Timer';
+      el.classList.remove('warn', 'danger');
+      el.classList.add('no-timer');
+      return;
+    }
+    el.classList.remove('no-timer');
     const sec = state.session.remainingSeconds;
     el.textContent = formatTime(sec);
     el.classList.toggle('warn', sec <= 600 && sec > 180);
@@ -546,11 +718,22 @@
     if (elapsedSec <= 0) return;
 
     const s = state.session;
-    const activeDelta = Math.min(elapsedSec, s.remainingSeconds);
     if (!s.catTimeSpent || typeof s.catTimeSpent !== 'object') {
       s.catTimeSpent = { TWK: 0, TIU: 0, TKP: 0 };
     }
     const curQ = getCurrentQuestion();
+
+    if (isSessionNoTimer(s)) {
+      if (curQ && curQ.kategori) {
+        s.catTimeSpent[curQ.kategori] = (s.catTimeSpent[curQ.kategori] || 0) + elapsedSec;
+      }
+      s.elapsedSeconds = (s.elapsedSeconds || 0) + elapsedSec;
+      state.lastTickMs += elapsedSec * 1000;
+      saveActiveSession();
+      return;
+    }
+
+    const activeDelta = Math.min(elapsedSec, s.remainingSeconds);
     if (curQ && curQ.kategori && activeDelta > 0) {
       s.catTimeSpent[curQ.kategori] = (s.catTimeSpent[curQ.kategori] || 0) + activeDelta;
     }
@@ -579,16 +762,23 @@
     if (typeof s.currentIndex !== 'number' || s.currentIndex < 0 || s.currentIndex >= s.questionIds.length) {
       s.currentIndex = 0;
     }
-    if (s.remainingSeconds <= 0) {
+    if (!isSessionNoTimer(s) && s.remainingSeconds <= 0) {
       finishExam(true);
       return;
     }
     const jalurInfo = REGULASI_2026.jalur[s.jalur] || REGULASI_2026.jalur.umum;
     const namePrefix = s.participantName ? `${s.participantName} • ` : '';
+    const modeSuffix = isSessionNoTimer(s)
+      ? ' • Latihan Tanpa Timer'
+      : s.instantExplain
+        ? ' • Mode Belajar'
+        : '';
     document.getElementById('exam-title').textContent = s.title;
     document.getElementById('exam-subtitle').textContent =
-      `${namePrefix}Jalur ${jalurInfo.label}${s.shuffled ? ' • Soal Diacak' : ''}${s.instantExplain ? ' • Mode Belajar' : ''}`;
+      `${namePrefix}Jalur ${jalurInfo.label}${s.shuffled ? ' • Soal Diacak' : ''}${modeSuffix}`;
     document.getElementById('exam-total-count').textContent = String(s.questionIds.length);
+    const finishBtn = document.getElementById('btn-finish-exam');
+    if (finishBtn) finishBtn.textContent = isSessionNoTimer(s) ? 'Selesai Latihan' : 'Selesai Ujian';
 
     const navPanel = document.getElementById('navigator-panel');
     if (navPanel) navPanel.classList.add('mobile-collapsed');
@@ -707,7 +897,12 @@
     document.getElementById('btn-prev').disabled = idx === 0;
     document.getElementById('btn-clear').disabled = selected === undefined || selected === null;
     const nextBtn = document.getElementById('btn-save-next');
-    nextBtn.textContent = idx === total - 1 ? 'Simpan & Selesai Ujian' : 'Simpan dan Lanjutkan';
+    nextBtn.textContent =
+      idx === total - 1
+        ? isSessionNoTimer(s)
+          ? 'Simpan & Selesai Latihan'
+          : 'Simpan & Selesai Ujian'
+        : 'Simpan dan Lanjutkan';
 
     const answeredCount = Object.values(s.answers).filter((v) => v !== null && v !== undefined).length;
     document.getElementById('exam-answered-count').textContent = String(answeredCount);
@@ -803,8 +998,15 @@
     const ragu = s.questionIds.filter((id) => !!s.ragu[id]).length;
     const empty = total - answered;
 
-    document.getElementById('modal-desc').textContent =
-      `Anda telah menjawab ${answered} dari ${total} soal (${empty} belum dijawab, ${ragu} ditandai ragu-ragu). Sisa waktu ${formatTime(s.remainingSeconds)}. Yakin ingin mengakhiri ujian sekarang?`;
+    const noTimer = isSessionNoTimer(s);
+    document.getElementById('modal-title').textContent = noTimer
+      ? 'Akhiri & Lihat Hasil Latihan?'
+      : 'Akhiri & Selesaikan Ujian?';
+    document.getElementById('modal-desc').textContent = noTimer
+      ? `Anda telah menjawab ${answered} dari ${total} soal (${empty} belum dijawab, ${ragu} ditandai ragu-ragu). Mode latihan ini tanpa batas waktu. Yakin ingin mengakhiri latihan sekarang?`
+      : `Anda telah menjawab ${answered} dari ${total} soal (${empty} belum dijawab, ${ragu} ditandai ragu-ragu). Sisa waktu ${formatTime(s.remainingSeconds)}. Yakin ingin mengakhiri ujian sekarang?`;
+    document.getElementById('modal-cancel').textContent = noTimer ? 'Lanjutkan Latihan' : 'Lanjutkan Ujian';
+    document.getElementById('modal-confirm').textContent = noTimer ? 'Ya, Selesai Latihan' : 'Ya, Selesai Ujian';
     document.getElementById('confirm-modal').classList.remove('hidden');
   }
 
@@ -878,12 +1080,15 @@
       }
     }
 
-    const durationUsed = Math.max(0, s.totalSeconds - s.remainingSeconds);
+    const durationUsed = isSessionNoTimer(s)
+      ? Math.max(0, s.elapsedSeconds || (s.totalSeconds > 0 ? s.totalSeconds - s.remainingSeconds : 0))
+      : Math.max(0, s.totalSeconds - s.remainingSeconds);
 
     return {
       id: s.id,
       finishedAt: new Date().toISOString(),
       isTimeout: !!isTimeout,
+      noTimer: isSessionNoTimer(s),
       mode: s.mode,
       paket: s.paket || 'paket1',
       participantName: s.participantName || '',
@@ -1370,6 +1575,308 @@
     if (btnKisiHome) btnKisiHome.addEventListener('click', () => switchView('home'));
   }
 
+  function renderMateriTwkBody() {
+    const bodyEl = document.getElementById('materi-twk-body');
+    if (!bodyEl || !MATERI_TWK) return;
+
+    const q = (state.materiTwkSearch || '').trim().toLowerCase();
+    const tab = state.materiTwkTab || 'nasionalisme';
+
+    document.querySelectorAll('[data-materi-tab]').forEach((btn) => {
+      const isAct = !q && btn.dataset.materiTab === tab;
+      btn.classList.toggle('active', isAct);
+      btn.setAttribute('aria-pressed', isAct ? 'true' : 'false');
+    });
+
+    if (q) {
+      const hits = [];
+      MATERI_TWK.modul.forEach((mod) => {
+        mod.konsepInti.forEach((sec) => {
+          const matchedPoin = sec.poin.filter(
+            (p) => p.toLowerCase().includes(q) || sec.judul.toLowerCase().includes(q) || mod.subtopik.toLowerCase().includes(q)
+          );
+          if (matchedPoin.length) {
+            hits.push({ mod, judul: sec.judul, poin: matchedPoin });
+          }
+        });
+        const matchedTrap = mod.jebakanBKN.filter((t) => t.toLowerCase().includes(q));
+        if (matchedTrap.length) {
+          hits.push({ mod, judul: 'Waspada Jebakan BKN', poin: matchedTrap });
+        }
+      });
+
+      const pasalHits = (MATERI_TWK.cheatsheets.pasalUUD || []).filter(
+        (r) => r.pasal.toLowerCase().includes(q) || r.isi.toLowerCase().includes(q)
+      );
+
+      if (!hits.length && !pasalHits.length) {
+        bodyEl.innerHTML = `<div class="card"><p style="margin:0;color:var(--text-muted);">Tidak ditemukan materi yang cocok dengan kata kunci "<strong>${escHtml(state.materiTwkSearch)}</strong>". Coba kata lain seperti <em>gratifikasi</em>, <em>24C</em>, <em>Sishankamrata</em>, <em>antre</em>, atau <em>pasca</em>.</p></div>`;
+        return;
+      }
+
+      const hitsHtml = hits
+        .map(
+          (h) => `
+          <div class="materi-section-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+              <span class="badge badge-rose">${escHtml(h.mod.nomor)} • ${escHtml(h.mod.subtopik)}</span>
+              <button type="button" class="btn btn-outline btn-sm-action" data-jump-materi="${escHtml(h.mod.id)}">Buka Modul Penuh →</button>
+            </div>
+            <h4>${escHtml(h.judul)}</h4>
+            <ul>${h.poin.map((p) => `<li>${escHtml(p)}</li>`).join('')}</ul>
+          </div>
+        `
+        )
+        .join('');
+
+      const pasalHtml = pasalHits.length
+        ? `
+          <div class="materi-section-box">
+            <h4>Pasal Kunci UUD NRI Tahun 1945</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Pasal</th><th>Ringkasan Muatan</th></tr></thead>
+                <tbody>${pasalHits.map((r) => `<tr><td><strong>${escHtml(r.pasal)}</strong></td><td>${escHtml(r.isi)}</td></tr>`).join('')}</tbody>
+              </table>
+            </div>
+          </div>
+        `
+        : '';
+
+      bodyEl.innerHTML = `
+        <div class="card">
+          <div class="materi-head-bar">
+            <div>
+              <span class="badge badge-blue">Hasil Pencarian</span>
+              <h3 style="margin:6px 0 0;color:var(--navy);">Ditemukan ${hits.length + (pasalHits.length ? 1 : 0)} bagian materi untuk "${escHtml(state.materiTwkSearch)}"</h3>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm-action" id="btn-clear-materi-search">Hapus Pencarian</button>
+          </div>
+          ${hitsHtml}
+          ${pasalHtml}
+        </div>
+      `;
+
+      const clearBtn = document.getElementById('btn-clear-materi-search');
+      if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+          state.materiTwkSearch = '';
+          const inp = document.getElementById('input-materi-twk-search');
+          if (inp) inp.value = '';
+          renderMateriTwkBody();
+        });
+      }
+      bodyEl.querySelectorAll('[data-jump-materi]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.materiTwkSearch = '';
+          state.materiTwkTab = btn.dataset.jumpMateri;
+          const inp = document.getElementById('input-materi-twk-search');
+          if (inp) inp.value = '';
+          renderMateriTwkBody();
+        });
+      });
+      return;
+    }
+
+    if (tab === 'pembeda') {
+      bodyEl.innerHTML = `
+        <div class="card">
+          <div class="materi-head-bar">
+            <div>
+              <span class="badge badge-amber">Cheat-Sheet Cepat</span>
+              <h3 style="margin:6px 0 4px;color:var(--navy);">Matriks Pembeda: Nasionalisme vs Integritas vs Bela Negara</h3>
+              <p style="margin:0;font-size:13.5px;color:var(--text-muted);">Gunakan tabel ini bila ragu menentukan konteks utama soal studi kasus TWK.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Aspek</th>
+                  <th>Nasionalisme</th>
+                  <th>Integritas</th>
+                  <th>Bela Negara</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${MATERI_TWK.cheatsheets.pembeda
+                  .map(
+                    (row) => `
+                  <tr>
+                    <td><strong>${escHtml(row.aspek)}</strong></td>
+                    <td>${escHtml(row.nasionalisme)}</td>
+                    <td>${escHtml(row.integritas)}</td>
+                    <td>${escHtml(row.belaNegara)}</td>
+                  </tr>
+                `
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    if (tab === 'pasal') {
+      bodyEl.innerHTML = `
+        <div class="card">
+          <div class="materi-head-bar">
+            <div>
+              <span class="badge badge-indigo">Cheat-Sheet Konstitusi</span>
+              <h3 style="margin:6px 0 4px;color:var(--navy);">Pasal-Pasal Kunci UUD NRI Tahun 1945 (Langganan FR)</h3>
+              <p style="margin:0;font-size:13.5px;color:var(--text-muted);">Ringkasan pasal yang paling sering diujikan pada kisi-kisi Empat Konsensus Kebangsaan &amp; Bela Negara.</p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm-action" data-drill-from-materi="drill:TWK|Empat Konsensus Kebangsaan">Drilling 15 Soal Konsensus →</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Pasal UUD NRI 1945</th>
+                  <th>Inti Ketentuan &amp; Penalaran</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${MATERI_TWK.cheatsheets.pasalUUD
+                  .map(
+                    (row) => `
+                  <tr>
+                    <td><strong>${escHtml(row.pasal)}</strong></td>
+                    <td>${escHtml(row.isi)}</td>
+                  </tr>
+                `
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+      bodyEl.querySelectorAll('[data-drill-from-materi]').forEach((btn) => {
+        btn.addEventListener('click', () => startNewSession(btn.dataset.drillFromMateri));
+      });
+      return;
+    }
+
+    const mod = MATERI_TWK.modul.find((m) => m.id === tab) || MATERI_TWK.modul[0];
+    const drillCount = getDrillingQuestions('TWK', mod.subtopik).length;
+    const drillMode = `drill:TWK|${mod.subtopik}`;
+
+    bodyEl.innerHTML = `
+      <div class="card">
+        <div class="materi-head-bar">
+          <div>
+            <span class="badge badge-rose">${escHtml(mod.nomor)} • ${escHtml(mod.subtopik)}</span>
+            <h3 style="margin:6px 0 4px;color:var(--navy);">${escHtml(mod.tagline)}</h3>
+            <p style="margin:0;font-size:13.5px;color:var(--text-muted);"><strong>Target Penguasaan:</strong> ${escHtml(mod.target)}</p>
+          </div>
+          <button type="button" class="btn btn-bkn-save" data-drill-from-materi="${escHtml(drillMode)}">Drilling ${drillCount} Soal ${escHtml(mod.subtopik)} →</button>
+        </div>
+
+        ${mod.konsepInti
+          .map(
+            (sec) => `
+          <div class="materi-section-box">
+            <h4>${escHtml(sec.judul)}</h4>
+            <ul>${sec.poin.map((p) => `<li>${escHtml(p)}</li>`).join('')}</ul>
+          </div>
+        `
+          )
+          .join('')}
+
+        <div class="materi-trap-box">
+          <h4>Waspada Jebakan Pengecoh BKN</h4>
+          <ul>${mod.jebakanBKN.map((t) => `<li>${escHtml(t)}</li>`).join('')}</ul>
+        </div>
+      </div>
+    `;
+
+    bodyEl.querySelectorAll('[data-drill-from-materi]').forEach((btn) => {
+      btn.addEventListener('click', () => startNewSession(btn.dataset.drillFromMateri));
+    });
+  }
+
+  function renderMateriTwkView() {
+    const container = document.getElementById('materi-twk-container');
+    if (!container || !MATERI_TWK) return;
+
+    if (!container.dataset.initialized) {
+      container.dataset.initialized = '1';
+      container.innerHTML = `
+        <div class="portal-header-strip portal-header-compact">
+          <div>
+            <h1>Materi Belajar TWK CPNS 2026</h1>
+            <p>${escHtml(MATERI_TWK.intro.ringkasan)}</p>
+          </div>
+          <div class="portal-mini-stats">
+            <div class="stat-chip"><strong>5</strong><span>Modul Kisi</span></div>
+            <div class="stat-chip"><strong>75</strong><span>Soal Drilling</span></div>
+            <div class="stat-chip stat-chip-accent"><strong>≥ 65</strong><span>PG Umum</span></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:14px;">
+          <strong style="display:block;margin-bottom:8px;color:var(--navy);">3 Prinsip Emas Menjawab Soal TWK:</strong>
+          <ul class="materi-strategy-list">
+            ${MATERI_TWK.intro.tipsUtama.map((t) => `<li>${escHtml(t)}</li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="panel-box" style="margin-bottom:14px;">
+          <div class="panel-title-bar panel-title-bar-light">
+            <span class="step-heading">Pilih Modul Materi atau Cari Kata Kunci</span>
+            <span class="badge badge-rose">Rujukan: LAN RI, KPK, BPIP &amp; EYD V</span>
+          </div>
+          <div class="panel-body">
+            <div class="materi-twk-toolbar">
+              <input type="search" id="input-materi-twk-search" class="text-input" placeholder="Cari topik, tokoh, pasal, atau kata baku (misal: gratifikasi, 24C, antre, Djuanda)..." aria-label="Cari materi TWK" />
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="btn btn-outline btn-sm-action" data-materi-tab="pembeda">Matriks Pembeda</button>
+                <button type="button" class="btn btn-outline btn-sm-action" data-materi-tab="pasal">Pasal Kunci UUD 1945</button>
+              </div>
+            </div>
+            <div class="materi-twk-pills">
+              ${MATERI_TWK.modul
+                .map(
+                  (mod) => `
+                <button type="button" class="materi-twk-pill" data-materi-tab="${escHtml(mod.id)}">
+                  <span class="materi-twk-pill-num">${escHtml(mod.nomor)}</span>
+                  <span class="materi-twk-pill-title">${escHtml(mod.subtopik)}</span>
+                </button>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        </div>
+
+        <div id="materi-twk-body" aria-live="polite"></div>
+      `;
+
+      const searchInp = document.getElementById('input-materi-twk-search');
+      if (searchInp) {
+        searchInp.value = state.materiTwkSearch || '';
+        searchInp.addEventListener('input', () => {
+          state.materiTwkSearch = searchInp.value;
+          renderMateriTwkBody();
+        });
+      }
+
+      container.querySelectorAll('[data-materi-tab]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.materiTwkSearch = '';
+          if (searchInp) searchInp.value = '';
+          state.materiTwkTab = btn.dataset.materiTab;
+          renderMateriTwkBody();
+        });
+      });
+    }
+
+    renderMateriTwkBody();
+  }
+
   function buildTransferBundle() {
     if (state.currentView === 'exam' && state.session) {
       syncTimerDelta();
@@ -1501,7 +2008,7 @@
     const histCount = (bundle.history || []).length;
     const ses = bundle.activeSession;
     const sesDesc = ses
-      ? `1 sesi ujian aktif (${ses.title}, sisa ${formatTime(ses.remainingSeconds)})`
+      ? `1 sesi aktif (${ses.title}, ${isSessionNoTimer(ses) ? 'tanpa timer' : `sisa ${formatTime(ses.remainingSeconds)}`})`
       : 'tidak ada sesi ujian aktif';
     document.getElementById('transfer-summary-desc').textContent =
       `Data perangkat ini yang siap dibawa: ${sesDesc} dan ${histCount} riwayat skor.`;
@@ -1713,6 +2220,14 @@
     document.querySelectorAll('[data-start-mode]').forEach((btn) => {
       btn.addEventListener('click', () => startNewSession(btn.dataset.startMode));
     });
+
+    document.querySelectorAll('[data-drill-tab]').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        state.drillTab = tab.dataset.drillTab;
+        renderDrillingGrid();
+      });
+    });
+    renderDrillingGrid();
 
     const btnNavMobile = document.getElementById('btn-toggle-nav-mobile');
     if (btnNavMobile) {
@@ -1959,7 +2474,11 @@
         } catch {
           // ignore
         }
-        showToast('Ujian sedang berlangsung. Gunakan tombol "Akhiri Ujian" jika ingin selesai.');
+        showToast(
+          isSessionNoTimer(state.session)
+            ? 'Latihan sedang berlangsung. Gunakan tombol "Selesai Latihan" jika ingin selesai.'
+            : 'Ujian sedang berlangsung. Gunakan tombol "Selesai Ujian" jika ingin selesai.'
+        );
       }
     });
 
@@ -1977,7 +2496,7 @@
 
     const params = new URLSearchParams(window.location.search);
     const reqView = params.get('view');
-    if (reqView === 'kisi' || reqView === 'history' || reqView === 'skb' || reqView === 'home') {
+    if (reqView === 'kisi' || reqView === 'materi-twk' || reqView === 'history' || reqView === 'skb' || reqView === 'home') {
       switchView(reqView);
     } else {
       renderResumeBanner();

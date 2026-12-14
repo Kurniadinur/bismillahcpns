@@ -2,8 +2,16 @@
   const appNs = window.SKDApp || {};
   const SKD_STUDY = appNs.SKD_MATERI_STUDY;
   const SKB_STUDY = appNs.SKB_SDMA_STUDY;
+  const MATERI_TWK = appNs.MATERI_TWK || null;
   const REG_2026 = appNs.REGULASI_2026;
   const Figural = appNs.Figural;
+
+  const DRILL_BANK = [
+    ...(appNs.DATA_DRILLING_TWK || []),
+    ...(appNs.DATA_DRILLING_TIU_VERBAL || []),
+    ...(appNs.DATA_DRILLING_TIU_NUMERIK || []),
+    ...(appNs.DATA_DRILLING_TIU_FIGURAL || [])
+  ];
 
   const ALL_QUESTIONS = [
     ...(appNs.DATA_TWK || []),
@@ -12,9 +20,29 @@
     ...(appNs.DATA_TIU_P2 || []),
     ...(appNs.DATA_TKP || []),
     ...(appNs.DATA_TKP_P2 || []),
+    ...DRILL_BANK,
     ...(appNs.DATA_SKB_SDMA || [])
   ];
   const Q_BY_ID = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));
+
+  const SKD_SUBTOPIC_MAP = {
+    'skd-twk-nasionalisme': ['Nasionalisme', 'Bela Negara'],
+    'skd-twk-integritas-konsensus': ['Integritas', 'Empat Konsensus Kebangsaan'],
+    'skd-twk-bahasa': ['Bahasa Indonesia'],
+    'skd-tiu-induktif': ['Verbal: Penalaran Induktif'],
+    'skd-tiu-silogisme-analitis': ['Verbal: Silogisme', 'Verbal: Penalaran Analitis'],
+    'skd-tiu-berhitung-deret': ['Numerik: Berhitung', 'Numerik: Deret Angka', 'Numerik: Deret Angka Bentuk Tabel'],
+    'skd-tiu-kuantitatif-kecukupan': ['Numerik: Perbandingan Kuantitatif', 'Numerik: Soal Cerita', 'Numerik: Kecukupan Data'],
+    'skd-tiu-figural': ['Figural: Serial Gambar', 'Figural: Analogi Gambar', 'Figural: Penalaran Matriks']
+  };
+
+  function getSkdDrillIds(mod) {
+    const base = Array.isArray(mod.drillIds) ? mod.drillIds : [];
+    const subs = SKD_SUBTOPIC_MAP[mod.id] || [];
+    if (!subs.length) return base;
+    const extra = DRILL_BANK.filter((q) => subs.includes(q.subtopik)).map((q) => q.id);
+    return [...new Set([...base, ...extra])];
+  }
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
   const state = {
@@ -48,6 +76,28 @@
   }
 
   function renderEmbeddedTable(tableType) {
+    if (tableType === 'twk' && MATERI_TWK && MATERI_TWK.cheatsheets) {
+      const pembeda = MATERI_TWK.cheatsheets.pembeda || [];
+      const pasal = MATERI_TWK.cheatsheets.pasalUUD || [];
+      return `
+      <div class="skb-detail-table-wrap">
+        <h4 class="skb-mini-heading">Matriks Pembeda Nasionalisme vs Integritas vs Bela Negara</h4>
+        <div class="table-wrap" style="margin-bottom:14px;">
+          <table class="data-table skb-mini-table">
+            <thead><tr><th>Aspek</th><th>Nasionalisme</th><th>Integritas</th><th>Bela Negara</th></tr></thead>
+            <tbody>${pembeda.map((r) => `<tr><td><strong>${escHtml(r.aspek)}</strong></td><td>${escHtml(r.nasionalisme)}</td><td>${escHtml(r.integritas)}</td><td>${escHtml(r.belaNegara)}</td></tr>`).join('')}</tbody>
+          </table>
+        </div>
+        <h4 class="skb-mini-heading">Pasal Kunci UUD NRI 1945 (Wajib Hafal)</h4>
+        <div class="table-wrap">
+          <table class="data-table skb-mini-table">
+            <thead><tr><th>Pasal</th><th>Pokok Ketentuan</th></tr></thead>
+            <tbody>${pasal.map((r) => `<tr><td><strong>${escHtml(r.pasal)}</strong></td><td>${escHtml(r.isi)}</td></tr>`).join('')}</tbody>
+          </table>
+        </div>
+      </div>`;
+    }
+
     if (tableType === 'tiu') {
       return `
       <div class="skb-detail-table-wrap">
@@ -193,7 +243,7 @@
       const skdCards = skdMods
         .map((m) => {
           const isActive = state.activeId === m.id;
-          const cnt = (m.drillIds || []).length;
+          const cnt = getSkdDrillIds(m).length;
           return `
           <button type="button" class="skb-reg-menu-card ${isActive ? 'active' : ''}" data-mat-id="${escHtml(m.id)}" role="listitem">
             <div class="skb-reg-menu-top">
@@ -644,7 +694,7 @@
     }
 
     const m = found.mod;
-    const drillIds = found.kind === 'skd' ? m.drillIds : m.sampleQuestionIds;
+    const drillIds = found.kind === 'skd' ? getSkdDrillIds(m) : m.sampleQuestionIds;
     const ctaHref = found.kind === 'skd' ? 'index.html' : 'skb.html';
     const ctaText = found.kind === 'skd' ? 'Lanjut Tryout Full CAT SKD →' : 'Lanjut Tryout CAT SKB →';
 
@@ -723,7 +773,7 @@
         const found = findActiveModule(state.activeId);
         if (found) {
           state.drillExpanded[found.mod.id] = !state.drillExpanded[found.mod.id];
-          renderDrillBlock(found.mod, found.kind === 'skd' ? found.mod.drillIds : found.mod.sampleQuestionIds);
+          renderDrillBlock(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds);
         }
         return;
       }
@@ -731,7 +781,7 @@
       if (e.target.id === 'btn-reset-drill') {
         const found = findActiveModule(state.activeId);
         if (found) {
-          const ids = found.kind === 'skd' ? found.mod.drillIds : found.mod.sampleQuestionIds;
+          const ids = found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds;
           (ids || []).forEach((id) => delete state.drillAnswers[id]);
           renderDrillBlock(found.mod, ids);
         }
@@ -743,7 +793,7 @@
         state.drillAnswers[optBtn.dataset.drillQid] = Number(optBtn.dataset.drillOpt);
         const found = findActiveModule(state.activeId);
         if (found) {
-          renderDrillBlock(found.mod, found.kind === 'skd' ? found.mod.drillIds : found.mod.sampleQuestionIds);
+          renderDrillBlock(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds);
         }
         return;
       }

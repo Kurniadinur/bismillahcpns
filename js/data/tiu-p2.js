@@ -7,29 +7,65 @@ window.SKDApp.DATA_TIU_P2 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Empat pemerintah kabupaten yang menerapkan sistem e-retribusi pasar tradisional mencatat kenaikan penerimaan asli daerah sebesar 28%–35% dalam enam bulan pertama serta penurunan kebocoran karcis hingga di bawah 2%. Sementara itu, tiga kabupaten tetangga yang masih menggunakan karcis kertas hanya tumbuh 3%–5%. Generalisasi induktif yang paling sah adalah...",
     "opsi": [
-      "Penerapan e-retribusi berasosiasi kuat dengan peningkatan penerimaan daerah dan penekanan kebocoran pada kabupaten yang diamati.",
-      "Seluruh pasar tradisional di Indonesia tidak memerlukan petugas penarik retribusi lagi.",
-      "Karcis kertas secara pasti menyebabkan kerugian negara sebesar 35% di seluruh provinsi.",
-      "Tiga kabupaten yang memakai karcis kertas memiliki jumlah pedagang yang jauh lebih sedikit.",
-      "Setiap aplikasi pemerintah selalu menaikkan pendapatan daerah minimal 30%."
+      "Penerapan e-retribusi berasosiasi kuat dengan kenaikan PAD dan penurunan kebocoran di kabupaten sampel.",
+      "Kabupaten pengguna karcis kertas mengalami pertumbuhan PAD rendah terutama karena jumlah pedagangnya menurun.",
+      "Penerapan e-retribusi di pasar tradisional lebih berdampak pada pengurangan pegawai daripada kenaikan pendapatan.",
+      "Pertumbuhan PAD sebesar 28%–35% juga akan terjadi secara merata pada sektor pajak hotel dan restoran.",
+      "Sistem karcis kertas tetap lebih efektif bagi pasar desa yang jumlah pedagangnya di bawah seratus orang."
     ],
     "kunci": 0,
-    "pembahasan": "Penalaran induktif yang tepat merangkum pola empiris dari sampel pengamatan tanpa menyimpulkan secara mutlak di luar data (A)."
+    "pembahasan": "Generalisasi induktif harus proporsional dengan cakupan bukti: data hanya menunjukkan asosiasi kuat antara e-retribusi pasar tradisional dengan kenaikan PAD dan penurunan kebocoran pada kabupaten sampel (A). Opsi B–E menyimpulkan faktor atau sektor di luar data."
   },
   {
     "id": "P2-TIU-02",
     "kategori": "TIU",
     "subtopik": "Verbal: Penalaran Induktif",
-    "soal": "Data harian ruang layanan paspor selama lima hari kerja menunjukkan:\n• Senin: 4 loket buka → waktu rata-rata selesai 64 menit.\n• Selasa: 6 loket buka → waktu rata-rata selesai 44 menit.\n• Rabu: 8 loket buka → waktu rata-rata selesai 32 menit.\n• Kamis: 10 loket buka → waktu rata-rata selesai 25 menit.\n• Jumat: 12 loket buka → waktu rata-rata selesai 21 menit.\n\nKesimpulan induktif paling tepat dari tren data tersebut adalah...",
+    "soal": "Data harian ruang layanan paspor dengan beban kedatangan pemohon yang relatif sama selama lima hari kerja disajikan pada tabel berikut.\n\nKesimpulan induktif yang paling tepat berdasarkan pola data tersebut adalah...",
     "opsi": [
-      "Penambahan jumlah loket selalu memperlambat proses verifikasi paspor.",
-      "Penambahan loket buka menurunkan waktu layanan rata-rata, dengan laju penurunan yang semakin melandai saat loket semakin banyak.",
-      "Jika dibuka 14 loket, waktu layanan rata-rata pasti menjadi nol menit.",
-      "Jumlah pemohon pada hari Senin selalu dua kali lipat hari Jumat.",
-      "Membuka 4 loket lebih efisien daripada membuka 12 loket."
+      "Setiap penambahan 2 loket secara konstan memangkas waktu layanan rata-rata sebesar 20 menit.",
+      "Penambahan jumlah loket menurunkan waktu layanan rata-rata, tetapi laju penurunannya makin melandai.",
+      "Penambahan dari 10 ke 12 loket menghasilkan penghematan waktu lebih besar dibanding dari 4 ke 6 loket.",
+      "Pengurangan waktu layanan pada hari Jumat terutama disebabkan oleh lebih sedikitnya jumlah pemohon.",
+      "Membuka 8 loket sudah menghasilkan waktu layanan yang lebih cepat dibanding membuka 12 loket."
     ],
     "kunci": 1,
-    "pembahasan": "Dari data terlihat penurunan tajam di awal (−20 mnt, −12 mnt) lalu melandai (−7 mnt, −4 mnt). Pilihan B menangkap dua pola induktif tersebut secara akurat."
+    "pembahasan": "Perhatikan selisih penurunan tiap tambahan 2 loket: −20 menit (64→44), −12 menit (44→32), −7 menit (32→25), lalu −4 menit (25→21). Artinya waktu layanan terus turun namun manfaat marjinalnya makin melandai/diminishing returns (B).",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Kinerja Loket Layanan Paspor (5 Hari Kerja)",
+      "headers": [
+        "Hari",
+        "Loket Aktif",
+        "Waktu Layanan Rata-Rata"
+      ],
+      "rows": [
+        [
+          "Senin",
+          "4 loket",
+          "64 menit"
+        ],
+        [
+          "Selasa",
+          "6 loket",
+          "44 menit"
+        ],
+        [
+          "Rabu",
+          "8 loket",
+          "32 menit"
+        ],
+        [
+          "Kamis",
+          "10 loket",
+          "25 menit"
+        ],
+        [
+          "Jumat",
+          "12 loket",
+          "21 menit"
+        ]
+      ]
+    }
   },
   {
     "id": "P2-TIU-03",
@@ -37,44 +73,75 @@ window.SKDApp.DATA_TIU_P2 = [
     "subtopik": "Verbal: Penalaran Induktif",
     "soal": "Dalam evaluasi tiga gelombang pelatihan dasar CPNS:\n• Gelombang I (ceramah penuh): skor rata-rata studi kasus akhir 66.\n• Gelombang II (ceramah + diskusi kelompok): skor rata-rata studi kasus akhir 78.\n• Gelombang III (simulasi praktik lapangan + diskusi kelompok): skor rata-rata studi kasus akhir 89.\n\nSimpulan induktif yang paling beralasan untuk perancangan pelatihan Gelombang IV adalah...",
     "opsi": [
-      "Materi teori harus dihapus 100% dari seluruh kurikulum pelatihan CPNS.",
-      "Peserta Gelombang I memiliki tingkat kecerdasan lebih rendah daripada Gelombang III.",
-      "Pelibatan metode aktif seperti diskusi dan simulasi praktik cenderung menghasilkan capaian pemecahan kasus yang lebih tinggi dibandingkan ceramah satu arah.",
-      "Skor studi kasus Gelombang IV pasti mencapai 100 apabila memakai simulasi praktik.",
-      "Diskusi kelompok tidak memberikan pengaruh apa pun terhadap pemahaman peserta."
+      "Materi ceramah sebaiknya dihapus dari kurikulum pelatihan dasar karena tidak memberi kontribusi nilai apa pun.",
+      "Peserta Gelombang III memiliki latar belakang pendidikan yang lebih unggul dibandingkan peserta Gelombang I.",
+      "Metode pembelajaran aktif berupa diskusi dan simulasi praktik cenderung meningkatkan skor studi kasus dibanding ceramah saja.",
+      "Jika Gelombang IV memakai simulasi praktik, skor rata-rata studi kasus akan naik tepat 11 poin menjadi 100.",
+      "Diskusi kelompok memberikan kenaikan skor lebih tinggi daripada simulasi praktik lapangan."
     ],
     "kunci": 2,
-    "pembahasan": "Kenaikan berjenjang (66 → 78 → 89) seiring bertambahnya metode pembelajaran aktif mendukung simpulan probabilistik pada opsi C."
+    "pembahasan": "Data tiga gelombang memperlihatkan kenaikan konsisten dari ceramah penuh (66) → tambah diskusi (78) → simulasi praktik + diskusi (89). Simpulan induktif yang paling terukur dan didukung data adalah C."
   },
   {
     "id": "P2-TIU-04",
     "kategori": "TIU",
     "subtopik": "Verbal: Penalaran Induktif",
-    "soal": "Pada enam laporan audit pengadaan daerah yang mengalami temuan pemborosan anggaran, lima di antaranya memiliki pola yang sama: penyusunan harga perkiraan sendiri (HPS) tidak membandingkan minimal tiga penyedia dan jadwal survei pasar diperpendek menjadi satu hari. Tahun ini, Pengadaan Alat Kesehatan Daerah Y menyusun HPS hanya dari satu brosur dan survei dilakukan dalam satu hari. Prediksi induktif yang paling tepat adalah...",
+    "soal": "Pada enam laporan audit pengadaan daerah yang mengalami temuan ketidakwajaran harga, lima di antaranya memiliki pola yang sama: penyusunan harga perkiraan sendiri (HPS) tidak membandingkan minimal tiga penyedia dan durasi survei pasar diperpendek menjadi satu hari. Tahun ini, Pengadaan Alat Kesehatan Daerah Y menyusun HPS hanya dari satu brosur dan survei dilakukan dalam satu hari.\n\nManakah informasi tambahan berikut yang paling MEMPERKUAT prediksi bahwa Pengadaan Daerah Y berisiko tinggi menimbulkan temuan ketidakwajaran harga?",
     "opsi": [
-      "Pengadaan Daerah Y dipastikan bebas dari segala temuan audit.",
-      "Survei satu hari menjamin harga paling murah di pasaran.",
-      "Seluruh pengadaan alat kesehatan di setiap daerah selalu bermasalah.",
-      "Pengadaan Daerah Y memiliki kerentanan tinggi terhadap temuan ketidakwajaran harga jika tidak segera direviu ulang.",
-      "HPS tidak memiliki hubungan dengan hasil audit keuangan."
+      "Panitia pengadaan Daerah Y sudah menyusun jadwal pengumuman pemenang lelang secara daring di portal LPSE.",
+      "Jenis alat kesehatan yang dibeli Daerah Y merupakan perangkat standar yang banyak tersedia di katalog nasional.",
+      "Dokumen spesifikasi teknis pengadaan Daerah Y telah ditandatangani kepala dinas satu minggu sebelum survei.",
+      "Satu-satunya brosur acuan HPS tersebut berasal dari distributor yang terafiliasi dengan calon peserta lelang.",
+      "Anggaran pengadaan alat kesehatan Daerah Y bersumber dari dana alokasi khusus bidang kesehatan tahun berjalan."
     ],
     "kunci": 3,
-    "pembahasan": "Kesamaan indikator risiko pada pola kasus terdahulu menghasilkan prediksi probabilistik tentang tingginya kerentanan temuan (D)."
+    "pembahasan": "Jika satu-satunya brosur acuan HPS berasal dari pihak terafiliasi dengan calon peserta lelang (D), objektivitas pembandingan harga pasar makin lemah sehingga risiko mark-up dan temuan audit ketidakwajaran harga jauh menguat."
   },
   {
     "id": "P2-TIU-05",
     "kategori": "TIU",
     "subtopik": "Verbal: Penalaran Induktif",
-    "soal": "Catatan layanan pengaduan daring instansi menunjukkan perkembangan tiap triwulan:\n• Triwulan I: 1.000 aduan masuk, rasio selesai digital 20%.\n• Triwulan II: 1.200 aduan masuk, rasio selesai digital 35%.\n• Triwulan III: 1.400 aduan masuk, rasio selesai digital 50%.\n• Triwulan IV: 1.600 aduan masuk, rasio selesai digital 65%.\n\nJika tren pertumbuhan linier tersebut berlanjut pada Triwulan I tahun berikutnya, perkiraan yang paling logis adalah...",
+    "soal": "Catatan layanan pengaduan daring sebuah instansi sepanjang tahun lalu ditampilkan pada tabel berikut.\n\nApabila laju pertumbuhan aduan dan kapasitas penyelesaian digital berlanjut secara linier pada Triwulan I tahun berikutnya, perkiraan yang paling logis adalah...",
     "opsi": [
-      "Tidak ada lagi aduan masyarakat yang masuk ke instansi.",
-      "Sekitar 2.400 aduan masuk dengan rasio penyelesaian digital 100%.",
-      "Jumlah aduan turun menjadi 1.000 dengan rasio 50%.",
-      "Rasio penyelesaian digital turun kembali menjadi 20%.",
-      "Sekitar 1.800 aduan masuk dengan rasio penyelesaian digital sekitar 80%."
+      "Sekitar 1.800 aduan masuk dengan rasio penyelesaian digital mencapai sekitar 75%.",
+      "Sekitar 1.900 aduan masuk dengan rasio penyelesaian digital mencapai sekitar 80%.",
+      "Sekitar 1.750 aduan masuk dengan rasio penyelesaian digital mencapai sekitar 85%.",
+      "Sekitar 2.000 aduan masuk dengan rasio penyelesaian digital mencapai sekitar 80%.",
+      "Sekitar 1.800 aduan masuk dengan rasio penyelesaian digital mencapai sekitar 80%."
     ],
     "kunci": 4,
-    "pembahasan": "Pola bertambah tetap +200 aduan/triwulan (1.600 → 1.800) dan +15% rasio penyelesaian digital (65% → 80%). Pilihan E konsisten dengan tren."
+    "pembahasan": "Tren linier aduan bertambah +200 per triwulan (1.000 → 1.200 → 1.400 → 1.600 → 1.800) dan rasio selesai digital naik +15% per triwulan (20% → 35% → 50% → 65% → 80%). Proyeksi konsisten ada pada E.",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Perkembangan Layanan Pengaduan Daring",
+      "headers": [
+        "Periode",
+        "Aduan Masuk",
+        "Rasio Selesai Digital"
+      ],
+      "rows": [
+        [
+          "Triwulan I",
+          "1.000",
+          "20%"
+        ],
+        [
+          "Triwulan II",
+          "1.200",
+          "35%"
+        ],
+        [
+          "Triwulan III",
+          "1.400",
+          "50%"
+        ],
+        [
+          "Triwulan IV",
+          "1.600",
+          "65%"
+        ]
+      ]
+    }
   },
   {
     "id": "P2-TIU-06",
@@ -85,8 +152,8 @@ window.SKDApp.DATA_TIU_P2 = [
       "Jika layanan verifikasi daring terhambat, maka sistem server pusat tidak diperbarui secara berkala.",
       "Jika sistem server pusat tidak diperbarui secara berkala, maka layanan verifikasi daring terhambat.",
       "Jika layanan verifikasi daring tidak terhambat, maka sistem server pusat diperbarui secara berkala.",
-      "Sistem server pusat diperbarui secara berkala dan layanan verifikasi daring terhambat.",
-      "Layanan verifikasi daring selalu terhambat meskipun server diperbarui."
+      "Sistem server pusat diperbarui secara berkala, tetapi layanan verifikasi daring tetap saja terhambat.",
+      "Layanan verifikasi daring pasti selalu terhambat meskipun sistem server pusat diperbarui secara berkala."
     ],
     "kunci": 0,
     "pembahasan": "Ekuivalensi kontraposisi dari implikasi (P → ~Q) adalah (Q → ~P): \"Jika layanan verifikasi daring terhambat, maka sistem server pusat tidak diperbarui secara berkala\" (A)."
@@ -99,9 +166,9 @@ window.SKDApp.DATA_TIU_P2 = [
     "opsi": [
       "Jika peserta tidak lolos verifikasi administrasi, maka peserta tidak memperoleh kartu ujian dan tidak masuk daftar verifikasi ulang.",
       "Peserta lolos verifikasi administrasi, tetapi tidak memperoleh kartu ujian dan tidak masuk daftar verifikasi ulang.",
-      "Peserta tidak lolos verifikasi administrasi atau memperoleh kartu ujian.",
-      "Peserta lolos verifikasi administrasi, atau tidak memperoleh kartu ujian.",
-      "Jika peserta memperoleh kartu ujian, maka peserta lolos verifikasi administrasi."
+      "Peserta tidak lolos verifikasi administrasi, tetapi tetap memperoleh kartu ujian atau masuk daftar verifikasi ulang.",
+      "Peserta lolos verifikasi administrasi, tetapi tidak memperoleh kartu ujian atau tidak masuk daftar verifikasi ulang.",
+      "Jika peserta memperoleh kartu ujian atau masuk daftar verifikasi ulang, maka peserta lolos verifikasi administrasi."
     ],
     "kunci": 1,
     "pembahasan": "Ingkaran dari P → (Q ∨ R) adalah P ∧ ~(Q ∨ R) ≡ P ∧ (~Q ∧ ~R), yaitu \"Peserta lolos verifikasi administrasi, tetapi tidak memperoleh kartu ujian dan tidak masuk daftar verifikasi ulang\" (B)."
@@ -173,13 +240,13 @@ window.SKDApp.DATA_TIU_P2 = [
     "soal": "Nilai dari (2026² − 2022²) ÷ (2024 × 4) adalah...",
     "opsi": [
       "1",
-      "2",
       "4",
       "8",
-      "16"
+      "16",
+      "2"
     ],
-    "kunci": 1,
-    "pembahasan": "Gunakan selisih kuadrat a² − b² = (a − b)(a + b): (2026 − 2022)(2026 + 2022) = 4 × 4048. Maka (4 × 4048) ÷ (2024 × 4) = 4048 ÷ 2024 = 2 (B)."
+    "kunci": 4,
+    "pembahasan": "Gunakan selisih kuadrat a² − b² = (a − b)(a + b): (2026 − 2022)(2026 + 2022) = 4 × 4048. Dibagi (2024 × 4) = 4048 ÷ 2024 = 2 (E)."
   },
   {
     "id": "P2-TIU-13",
@@ -333,22 +400,38 @@ window.SKDApp.DATA_TIU_P2 = [
     "id": "P2-TIU-20",
     "kategori": "TIU",
     "subtopik": "Numerik: Perbandingan Kuantitatif",
-    "soal": "Jika P = 1 / 37,5% dan Q = 8 / 3, maka hubungan yang tepat antara P dan Q adalah...",
+    "soal": "Perhatikan tiga besaran laju kerja verifikasi dokumen (berkas per jam) pada tabel berikut.\n\nHubungan yang tepat antara X, Y, dan Z adalah...",
     "opsi": [
-      "P > Q",
-      "P < Q",
-      "Hubungan tidak dapat ditentukan",
-      "3P = Q",
-      "P = Q"
+      "X > Y > Z",
+      "X < Y < Z",
+      "Y < X = Z",
+      "X = Y < Z",
+      "X = Z < Y"
     ],
     "kunci": 4,
-    "pembahasan": "Ubah 37,5% menjadi pecahan istimewa 3/8, sehingga P = 1 ÷ (3/8) = 8/3. Karena Q = 8/3, maka P = Q (E)."
+    "pembahasan": "Hitung laju tiap tim: X = 180 ÷ 3 = 60 berkas/jam; Y = 260 ÷ 4 = 65 berkas/jam; Z = 300 ÷ 5 = 60 berkas/jam. Jadi X = Z < Y (E).",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Perbandingan Laju Verifikasi Tiga Tim",
+      "headers": [
+        "X (Tim I)",
+        "Y (Tim II)",
+        "Z (Tim III)"
+      ],
+      "rows": [
+        [
+          "180 berkas dalam 3 jam",
+          "260 berkas dalam 4 jam",
+          "300 berkas dalam 5 jam"
+        ]
+      ]
+    }
   },
   {
     "id": "P2-TIU-21",
     "kategori": "TIU",
     "subtopik": "Numerik: Perbandingan Kuantitatif",
-    "soal": "Diketahui a > 1 dan b > 0. Jika P = a × b dan Q = a + b, maka hubungan yang tepat antara P dan Q adalah...",
+    "soal": "Diketahui a > 1 dan b > 0. Berdasarkan informasi tersebut, hubungan yang tepat antara P dan Q pada tabel berikut adalah...",
     "opsi": [
       "Hubungan P dan Q tidak dapat ditentukan",
       "P < Q",
@@ -357,7 +440,20 @@ window.SKDApp.DATA_TIU_P2 = [
       "P > Q"
     ],
     "kunci": 0,
-    "pembahasan": "Uji nilai yang memenuhi syarat: jika a = 2, b = 1 → P = 2 dan Q = 3 (P < Q). Jika a = 3, b = 3 → P = 9 dan Q = 6 (P > Q). Karena hasilnya berubah-ubah, hubungan P dan Q tidak dapat ditentukan (A)."
+    "pembahasan": "Uji dua pasangan nilai yang memenuhi a > 1 dan b > 0: jika a = 2 dan b = 1, maka P = 2 < Q = 3. Jika a = 3 dan b = 2, maka P = 6 > Q = 5. Karena hasil perbandingan berubah-ubah, hubungan P dan Q tidak dapat ditentukan (A).",
+    "visual": {
+      "kind": "data-table",
+      "headers": [
+        "P",
+        "Q"
+      ],
+      "rows": [
+        [
+          "a × b",
+          "a + b"
+        ]
+      ]
+    }
   },
   {
     "id": "P2-TIU-22",
@@ -393,31 +489,31 @@ window.SKDApp.DATA_TIU_P2 = [
     "id": "P2-TIU-24",
     "kategori": "TIU",
     "subtopik": "Numerik: Kecukupan Data",
-    "soal": "Berapakah nilai bilangan real x?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) x² = 25\n(2) x > 0",
+    "soal": "Apakah bilangan bulat x bernilai positif?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) x² = 25\n(2) x³ = 125",
     "opsi": [
       "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
-      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
       "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
       "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
     ],
-    "kunci": 3,
-    "pembahasan": "Dari (1) saja: x = 5 atau x = −5 (tidak tunggal). Dari (2) saja: banyak nilai x positif (tidak cukup). Jika (1) dan (2) digunakan bersama-sama, maka x = 5 tunggal. Jadi DUA pernyataan BERSAMA-SAMA cukup (D)."
+    "kunci": 1,
+    "pembahasan": "Dari (1) saja: x² = 25 menghasilkan x = 5 (positif) atau x = −5 (negatif), sehingga belum cukup menjawab \"ya/tidak\" secara tunggal. Dari (2) saja: x³ = 125 hanya dipenuhi oleh x = 5 (positif), sehingga jawaban \"ya\" pasti tunggal. Jadi pernyataan (2) SAJA cukup (B)."
   },
   {
     "id": "P2-TIU-25",
     "kategori": "TIU",
     "subtopik": "Numerik: Kecukupan Data",
-    "soal": "Berapakah rata-rata hitung dari empat bilangan a, b, c, dan d?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) a + b = 18 dan c + d = 22\n(2) a = 6 dan b = 12",
+    "soal": "Berapakah luas bangun persegi ABCD?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Keliling persegi ABCD adalah 32 cm.\n(2) Panjang diagonal AC adalah 8√2 cm.",
     "opsi": [
-      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
       "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
       "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
-      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup."
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
     ],
-    "kunci": 4,
-    "pembahasan": "Dari (1) saja: rata-rata = (a + b + c + d)/4 = (18 + 22)/4 = 10 (tunggal, cukup!). Dari (2) saja: nilai c dan d belum diketahui (tidak cukup). Jadi pernyataan (1) SAJA cukup (E)."
+    "kunci": 3,
+    "pembahasan": "Dari (1) saja: keliling 4s = 32 → s = 8 cm → luas = 64 cm² (CUKUP). Dari (2) saja: diagonal persegi s√2 = 8√2 → s = 8 cm → luas = 64 cm² (CUKUP). Jadi pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup (D)."
   },
   {
     "id": "P2-TIU-26",
