@@ -9,8 +9,8 @@ from collections import Counter
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
-import fitz
 import pdfplumber
+from pypdf import PdfReader
 
 BASE_DIR = Path(__file__).resolve().parent
 ROOT_DIR = BASE_DIR.parent
@@ -45,7 +45,7 @@ STATISTISI_24 = [
     "S-1 SAINS DATA",
 ]
 
-ACEH_PDF_PREFIXES = ("aceh", "bandaaceh", "pidie", "simeulue")
+ACEH_PDF_PREFIXES = ("aceh", "bandaaceh", "pidie", "simeulue", "abdya", "bireuen", "gayolues", "naganraya", "sabang")
 ACEH_KEYWORDS = (
     "ACEH",
     "PIDIE",
@@ -76,6 +76,9 @@ ACEH_KEYWORDS = (
     "MALIKUSSALEH",
     "SAMUDRA",
     "ISBI ACEH",
+    "SINGKIL",
+    "KUTACANE",
+    "PANWASLIH",
 )
 
 MAJORS_SORTED = sorted(STATISTISI_24, key=len, reverse=True)
@@ -154,25 +157,22 @@ def is_aceh_blob(blob: str) -> bool:
 
 def scan_pdf_pages(args: tuple[str, int, int, bool]) -> list[int]:
     pdf_path_str, start_idx, end_idx, is_aceh_pdf = args
-    doc = fitz.open(pdf_path_str)
+    reader = PdfReader(pdf_path_str)
     matched = []
     in_aceh = is_aceh_pdf
     if not is_aceh_pdf and start_idx > 0:
         for b in range(1, min(16, start_idx + 1)):
-            pt = doc[start_idx - b].get_text("text") or ""
-            hdr = extract_block_header(pt)
-            if hdr.get("jabatan") or hdr.get("lokasi"):
-                in_aceh = is_aceh_blob(f"{hdr.get('instansi', '')} {hdr.get('lokasi', '')}")
+            pt = reader.pages[start_idx - b].extract_text() or ""
+            if "Lokasi Formasi" in pt or "Jabatan Formasi" in pt:
+                in_aceh = is_aceh_blob(pt)
                 break
 
     for idx in range(start_idx, end_idx):
-        raw_txt = doc[idx].get_text("text") or ""
+        raw_txt = reader.pages[idx].extract_text() or ""
         if "REKAP HASIL" in raw_txt or "(RINCIAN)" in raw_txt:
             continue
-        if not is_aceh_pdf:
-            hdr = extract_block_header(raw_txt)
-            if hdr.get("jabatan") or hdr.get("lokasi"):
-                in_aceh = is_aceh_blob(f"{hdr.get('instansi', '')} {hdr.get('lokasi', '')}")
+        if not is_aceh_pdf and ("Lokasi Formasi" in raw_txt or "Jabatan Formasi" in raw_txt):
+            in_aceh = is_aceh_blob(raw_txt)
         if not in_aceh:
             continue
         if not PARTICIPANT_NO_RE.search(raw_txt):
@@ -180,7 +180,6 @@ def scan_pdf_pages(args: tuple[str, int, int, bool]) -> list[int]:
         up = norm_text(raw_txt).upper()
         if prescan_matches(up):
             matched.append(idx)
-    doc.close()
     return matched
 
 
@@ -222,6 +221,8 @@ def extract_batch(args: tuple[str, list[int], bool, bool, str, bool]) -> list[di
                 inst = ctx.get("instansi", "")
                 if not inst and pdf_name.startswith("kemkes_skd_1"):
                     inst = "3011 Kementerian Kesehatan"
+                elif not inst and pdf_name.startswith("kejaksaan_1"):
+                    inst = "Kejaksaan Agung"
                 lok = ctx.get("lokasi", "")
                 if not is_aceh_pdf and not is_aceh_blob(f"{inst} {lok} {pdf_name}"):
                     continue
@@ -301,11 +302,10 @@ def extract_batch(args: tuple[str, list[int], bool, bool, str, bool]) -> list[di
 
 
 def process_pdf(pdf_path: Path) -> list[dict]:
-    doc = fitz.open(str(pdf_path))
-    n_pages = len(doc)
+    reader = PdfReader(str(pdf_path))
+    n_pages = len(reader.pages)
     sample_idxs = [i for i in (0, 1, 2, 3, 5, 10, 15, 20, 25) if i < n_pages]
-    samples = " ".join((doc[i].get_text("text") or "") for i in sample_idxs)
-    doc.close()
+    samples = " ".join((reader.pages[i].extract_text() or "") for i in sample_idxs)
 
     is_rincian = "HASIL INTEGRASI SKD DAN SKB (RINCIAN)" in samples
     is_integ = ("HASIL INTEGRASI SKD DAN SKB" in samples or "REKAP HASIL INTEGRASI SKD DAN SKB" in samples) and not is_rincian

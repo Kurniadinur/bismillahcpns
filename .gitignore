@@ -1,0 +1,8 @@
+# Raw downloaded CPNS PDFs & extraction caches (kept locally only; web uses js/data/*.js)
+cpns2024_analisis/pdfs/
+cpns2024_analisis/pdfs_skd/
+cpns2024_analisis/pdfs_extra_archive/
+cpns2024_analisis/cache_38/
+cpns2024_analisis/cache_38_v2/
+cpns2024_analisis/__pycache__/
+*.pdf

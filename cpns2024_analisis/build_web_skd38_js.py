@@ -35,6 +35,17 @@ ACEH_KEYWORDS = (
     "MALIKUSSALEH",
     "SAMUDRA",
     "ISBI ACEH",
+    "BIREUEN",
+    "NAGAN RAYA",
+    "GAYO LUES",
+    "SINGKIL",
+    "KUTACANE",
+    "BLANGPIDIE",
+    "TAPAKTUAN",
+    "BENER MERIAH",
+    "REDELONG",
+    "PIDIE JAYA",
+    "PANWASLIH",
 )
 
 
@@ -53,8 +64,12 @@ def main() -> None:
     with open(CSV_PATH, encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
             inst = (r["instansi"] or "").strip()
-            if not inst and (r["source_pdf"] or "").startswith("kemkes_skd_1"):
-                inst = "3011 Kementerian Kesehatan"
+            if not inst:
+                src_fn = r["source_pdf"] or ""
+                if src_fn.startswith("kemkes_skd_1"):
+                    inst = "3011 Kementerian Kesehatan"
+                elif src_fn.startswith("kejaksaan_1"):
+                    inst = "Kejaksaan Agung"
             lok = (r["lokasi"] or "").strip()
             blob = f"{inst} {lok} {r['source_pdf']}".upper()
             is_aceh = 1 if any(k in blob for k in ACEH_KEYWORDS) else 0
