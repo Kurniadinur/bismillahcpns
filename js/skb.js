@@ -426,7 +426,7 @@
           </div>
           <div class="result-actions-top">
             <button type="button" id="btn-send-to-calc" class="btn btn-bkn-save">Kirim Skor ${scoreFormatted} ke Kalkulator →</button>
-            <a href="progres.html" class="btn btn-outline">Lihat Progres &amp; Grafik →</a>
+            <a href="progres.html?tab=skb" class="btn btn-outline">Lihat Progres &amp; Grafik →</a>
             <button type="button" id="btn-retry-skb" class="btn btn-outline">Ulangi Try Out</button>
             <a href="materi.html?group=skb" class="btn btn-ghost">Pelajari Ulang Materi</a>
           </div>

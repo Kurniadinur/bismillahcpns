@@ -50,6 +50,8 @@
     ...(SKD_STUDY && Array.isArray(SKD_STUDY.modul) ? SKD_STUDY.modul.filter((m) => m.klaster !== 'TWK') : [])
   ];
 
+  const STORAGE_DRILL_PROGRESS = 'skd2026_drill_progress_v1';
+
   const state = {
     group: 'skd',
     skdSubFilter: 'ALL',
@@ -58,9 +60,125 @@
     detailTab: 'materi',
     drillIndex: {},
     drillAnswers: {},
+    drillProgress: { answers: {}, catalog: [] },
     glossaryQuery: '',
     glossaryCat: 'ALL'
   };
+
+  function getLocalDateKey(dateObj) {
+    const d = dateObj instanceof Date ? dateObj : new Date(dateObj || Date.now());
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return `${y}-${m}-${day}`;
+  }
+
+  function buildModuleCatalogSnapshot() {
+    const skdList = ALL_SKD_MODULES.map((m) => {
+      const ids = getSkdDrillIds(m);
+      return {
+        id: m.id,
+        kind: 'skd',
+        klaster: m.klaster || 'SKD',
+        nomorReg: m.nomorReg || m.klaster,
+        judul: m.judul,
+        drillIds: ids,
+        totalDrill: ids.length
+      };
+    });
+    const skbList = (SKB_STUDY && Array.isArray(SKB_STUDY.modul) ? SKB_STUDY.modul : []).map((m) => {
+      const ids = getSkbDrillIds(m);
+      return {
+        id: m.id,
+        kind: 'skb',
+        klaster: 'SKB',
+        nomorReg: m.nomorReg || 'SKB',
+        judul: m.judul,
+        drillIds: ids,
+        totalDrill: ids.length
+      };
+    });
+    return [...skdList, ...skbList];
+  }
+
+  function loadDrillProgress() {
+    let parsed = null;
+    try {
+      const raw = localStorage.getItem(STORAGE_DRILL_PROGRESS);
+      if (raw) parsed = JSON.parse(raw);
+    } catch {
+      parsed = null;
+    }
+    const answers = parsed && parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : {};
+    state.drillProgress = {
+      answers,
+      catalog: buildModuleCatalogSnapshot()
+    };
+    state.drillAnswers = {};
+    Object.keys(answers).forEach((qid) => {
+      const rec = answers[qid];
+      if (rec && typeof rec.picked === 'number') {
+        state.drillAnswers[qid] = rec.picked;
+      }
+    });
+  }
+
+  function saveDrillProgress() {
+    try {
+      state.drillProgress.catalog = buildModuleCatalogSnapshot();
+      localStorage.setItem(
+        STORAGE_DRILL_PROGRESS,
+        JSON.stringify({
+          updatedAt: new Date().toISOString(),
+          catalog: state.drillProgress.catalog,
+          answers: state.drillProgress.answers || {}
+        })
+      );
+    } catch {
+      // ignore storage quota/private mode errors
+    }
+  }
+
+  function recordDrillAnswer(modObj, kind, qid, picked) {
+    const q = Q_BY_ID.get(qid);
+    if (!q) return;
+    const isTkp = q.kategori === 'TKP' && Array.isArray(q.bobot);
+    const bestIdx = isTkp ? q.bobot.indexOf(5) : q.kunci;
+    const tkpScore = isTkp ? Number(q.bobot[picked] || 0) : null;
+    const isRight = isTkp ? tkpScore === 5 : picked === q.kunci;
+    const klaster = kind === 'skb' ? 'SKB' : (q.kategori || (modObj && modObj.klaster) || 'SKD');
+    const now = new Date();
+
+    state.drillAnswers[qid] = picked;
+    state.drillProgress.answers[qid] = {
+      picked,
+      bestIdx,
+      isRight,
+      isTkp,
+      tkpScore,
+      klaster,
+      modulId: modObj ? modObj.id : '',
+      subtopik: q.subtopik || '',
+      dateKey: getLocalDateKey(now),
+      updatedAt: now.toISOString()
+    };
+    saveDrillProgress();
+  }
+
+  function getModuleDrillDoneCount(ids) {
+    let done = 0;
+    (ids || []).forEach((id) => {
+      if (typeof state.drillAnswers[id] === 'number') done += 1;
+    });
+    return done;
+  }
+
+  function formatCardDrillState(done, total) {
+    if (!total) return '0 Drill →';
+    if (done >= total) return `<span class="badge badge-emerald">✓ ${done}/${total}</span>`;
+    if (done > 0) return `<span class="badge badge-blue">${done}/${total} Drill</span>`;
+    return `${total} Drill →`;
+  }
 
   function getSkdDrillIds(mod) {
     if (mod.klaster === 'TWK' && mod.subtopikKey) {
@@ -311,12 +429,13 @@
     if (state.group === 'all' || state.group === 'skd') {
       const skdCards = skdMods
         .map((m) => {
-          const cnt = getSkdDrillIds(m).length;
+          const ids = getSkdDrillIds(m);
+          const done = getModuleDrillDoneCount(ids);
           return `
           <button type="button" class="skb-reg-menu-btn" data-mat-id="${escHtml(m.id)}" role="listitem">
             <div class="skb-reg-menu-top">
               <span class="badge ${klasterBadgeClass(m.klaster)}">${escHtml(m.nomorReg)}</span>
-              <span class="skb-reg-menu-state">${cnt} Drill →</span>
+              <span class="skb-reg-menu-state">${formatCardDrillState(done, ids.length)}</span>
             </div>
             <div class="skb-reg-menu-title">${escHtml(m.judul)}</div>
             <div class="skb-reg-menu-sub mat-clamp-2">${escHtml(m.subLabel)}</div>
@@ -362,12 +481,13 @@
     if (state.group === 'all' || state.group === 'skb') {
       const skbCards = skbMods
         .map((m) => {
-          const cnt = getSkbDrillIds(m).length;
+          const ids = getSkbDrillIds(m);
+          const done = getModuleDrillDoneCount(ids);
           return `
           <button type="button" class="skb-reg-menu-btn" data-mat-id="${escHtml(m.id)}" role="listitem">
             <div class="skb-reg-menu-top">
               <span class="badge badge-blue">${escHtml(m.nomorReg)}</span>
-              <span class="skb-reg-menu-state">${cnt} Drill →</span>
+              <span class="skb-reg-menu-state">${formatCardDrillState(done, ids.length)}</span>
             </div>
             <div class="skb-reg-menu-title">${escHtml(m.judul)}</div>
             <div class="skb-reg-menu-sub mat-clamp-2">${escHtml(m.subLabel)}</div>
@@ -580,7 +700,10 @@
             <strong>Drill #${curIdx + 1} dari ${items.length}</strong>
             <span class="mat-drill-score-txt">${summaryText}</span>
           </div>
-          ${answeredCount > 0 ? '<button type="button" id="btn-reset-drill" class="btn btn-ghost btn-sm-action">Ulangi Drill</button>' : ''}
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <a href="progres.html?tab=drill" class="btn btn-outline btn-sm-action">Progres Drill →</a>
+            ${answeredCount > 0 ? '<button type="button" id="btn-reset-drill" class="btn btn-ghost btn-sm-action">Ulangi Drill</button>' : ''}
+          </div>
         </div>
 
         <div class="mat-drill-numstrip" aria-label="Nomor soal drill">${navChips}</div>
@@ -892,7 +1015,11 @@
         const found = findActiveModule(state.activeId);
         if (found) {
           const ids = found.kind === 'skd' ? getSkdDrillIds(found.mod) : getSkbDrillIds(found.mod);
-          (ids || []).forEach((id) => delete state.drillAnswers[id]);
+          (ids || []).forEach((id) => {
+            delete state.drillAnswers[id];
+            delete state.drillProgress.answers[id];
+          });
+          saveDrillProgress();
           state.drillIndex[found.mod.id] = 0;
           renderDrillStepper(found.mod, ids);
         }
@@ -901,8 +1028,10 @@
 
       const optBtn = e.target.closest('[data-drill-qid]');
       if (optBtn) {
-        state.drillAnswers[optBtn.dataset.drillQid] = Number(optBtn.dataset.drillOpt);
         const found = findActiveModule(state.activeId);
+        const qid = optBtn.dataset.drillQid;
+        const picked = Number(optBtn.dataset.drillOpt);
+        recordDrillAnswer(found ? found.mod : null, found ? found.kind : 'skd', qid, picked);
         if (found) {
           renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : getSkbDrillIds(found.mod));
         }
@@ -926,6 +1055,9 @@
   }
 
   function init() {
+    loadDrillProgress();
+    saveDrillProgress();
+
     const params = new URLSearchParams(window.location.search);
     const g = params.get('group');
     if (g === 'skd' || g === 'skb' || g === 'kisi' || g === 'all') {
@@ -938,6 +1070,7 @@
     }
     const openMod = params.get('modul');
     if (openMod) state.activeId = openMod;
+    if (params.get('tab') === 'drill') state.detailTab = 'drill';
 
     renderMenuSection();
     renderDetailPanel();

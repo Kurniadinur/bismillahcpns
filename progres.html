@@ -38,7 +38,7 @@
             <button type="button" class="info-help-btn" data-help-target="help-prog-hero" aria-expanded="false" aria-label="Info halaman progres dan riwayat nilai">?</button>
           </div>
           <div id="help-prog-hero" class="info-help-box hidden" role="region">
-            Rekaman perkembangan nilai harian Tryout SKB (4 Paket × 50 soal), riwayat skor Tryout SKD, serta klaster materi yang masih perlu diulang tersimpan otomatis di browser perangkat ini.
+            Progres Harian <strong>Tryout SKD</strong>, <strong>Tryout SKB</strong>, dan <strong>Drill / Contoh Soal</strong> dipisahkan sepenuhnya agar nilai simulasi ujian CAT tidak tercampur dengan latihan belajar materi.
           </div>
         </div>
         <div class="portal-mini-stats">
@@ -48,15 +48,17 @@
         </div>
       </div>
 
-      <!-- Switcher SKB Progres vs Riwayat SKD -->
-      <div class="skb-mode-tabs" role="tablist" aria-label="Kategori Progres Ujian">
-        <button type="button" class="skb-tab-btn active" data-prog-tab="skb" role="tab" aria-selected="true">Progres Harian Tryout SKB (<span id="prog-count-skb">0</span>)</button>
-        <button type="button" class="skb-tab-btn" data-prog-tab="skd" role="tab" aria-selected="false">Riwayat Tryout SKD (<span id="prog-count-skd">0</span>)</button>
+      <!-- Switcher Terpisah: SKD vs SKB vs Drill / Contoh Soal -->
+      <div class="skb-mode-tabs" role="tablist" aria-label="Kategori Progres Terpisah">
+        <button type="button" class="skb-tab-btn active" data-prog-tab="skd" role="tab" aria-selected="true">Progres Harian SKD (<span id="prog-count-skd">0</span>)</button>
+        <button type="button" class="skb-tab-btn" data-prog-tab="skb" role="tab" aria-selected="false">Progres Harian SKB (<span id="prog-count-skb">0</span>)</button>
+        <button type="button" class="skb-tab-btn" data-prog-tab="drill" role="tab" aria-selected="false">Progres Drill &amp; Contoh Soal (<span id="prog-count-drill">0</span>)</button>
         <a href="kalkulator.html" class="btn btn-outline btn-sm-action" style="margin-left:auto;">Simulasi Integrasi 40% + 60% →</a>
       </div>
 
-      <section id="progres-view-skb" aria-live="polite"></section>
-      <section id="progres-view-skd" class="hidden" aria-live="polite"></section>
+      <section id="progres-view-skd" aria-live="polite"></section>
+      <section id="progres-view-skb" class="hidden" aria-live="polite"></section>
+      <section id="progres-view-drill" class="hidden" aria-live="polite"></section>
     </div>
   </main>
 
@@ -67,7 +69,7 @@
     </div>
   </footer>
 
-  <script src="js/progres.js?v=20261218"></script>
+  <script src="js/progres.js?v=20261218p8"></script>
   <script src="js/ui-help.js?v=20261218"></script>
 </body>
 </html>

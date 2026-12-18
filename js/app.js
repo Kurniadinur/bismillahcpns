@@ -20,6 +20,9 @@
   const DATA_TWK_P6 = appNs.DATA_TWK_P6 || [];
   const DATA_TIU_P6 = appNs.DATA_TIU_P6 || [];
   const DATA_TKP_P6 = appNs.DATA_TKP_P6 || [];
+  const DATA_TWK_P7 = appNs.DATA_TWK_P7 || [];
+  const DATA_TIU_P7 = appNs.DATA_TIU_P7 || [];
+  const DATA_TKP_P7 = appNs.DATA_TKP_P7 || [];
   const DATA_DRILLING_TWK = appNs.DATA_DRILLING_TWK || [];
   const DATA_DRILLING_TIU_VERBAL = appNs.DATA_DRILLING_TIU_VERBAL || [];
   const DATA_DRILLING_TIU_NUMERIK = appNs.DATA_DRILLING_TIU_NUMERIK || [];
@@ -132,6 +135,20 @@
         'P6-TIU-01', 'P6-TIU-02', 'P6-TIU-13', 'P6-TIU-18', 'P6-TIU-25', 'P6-TIU-30', 'P6-TIU-33',
         'P6-TKP-02', 'P6-TKP-24', 'P6-TKP-31', 'P6-TKP-38'
       ]
+    },
+    paket7: {
+      id: 'paket7',
+      shortLabel: 'Paket 7 • Pola Campuran',
+      label: 'Paket 7 (Variasi Baru 2026 — Pola Campuran & HOTS Lanjutan)',
+      deskripsi: 'Bank soal variasi terbaru 110 soal acak: Perppu/Pemakzulan/BPK, EYD V & paralelisme, penguatan argumen & asumsi kritis, logika ekuivalensi, P vs Q, matriks XOR 3×3, serta 45 dilema TKP acak berimbang.',
+      twk: DATA_TWK_P7,
+      tiu: DATA_TIU_P7,
+      tkp: DATA_TKP_P7,
+      quickIds: [
+        'P7-TWK-01', 'P7-TWK-05', 'P7-TWK-07', 'P7-TWK-18',
+        'P7-TIU-02', 'P7-TIU-06', 'P7-TIU-15', 'P7-TIU-19', 'P7-TIU-22', 'P7-TIU-30', 'P7-TIU-33',
+        'P7-TKP-03', 'P7-TKP-12', 'P7-TKP-25', 'P7-TKP-39'
+      ]
     }
   };
 
@@ -154,6 +171,9 @@
     ...DATA_TWK_P6,
     ...DATA_TIU_P6,
     ...DATA_TKP_P6,
+    ...DATA_TWK_P7,
+    ...DATA_TIU_P7,
+    ...DATA_TKP_P7,
     ...DATA_DRILLING_TWK,
     ...DATA_DRILLING_TIU
   ];
@@ -459,7 +479,9 @@
               ? 'badge badge-rose'
               : state.paket === 'paket6'
                 ? 'badge badge-indigo'
-                : 'badge badge-blue';
+                : state.paket === 'paket7'
+                  ? 'badge badge-emerald'
+                  : 'badge badge-blue';
     const pillText = `Paket Aktif: ${pkg.shortLabel}`;
     const pill = document.getElementById('active-package-pill');
     if (pill) {
@@ -657,6 +679,8 @@
               ? 'Paket 5 Prediksi Tinggi 2026'
               : state.paket === 'paket6'
                 ? 'Paket 6 Model Baru 2026'
+                : state.paket === 'paket7'
+                  ? 'Paket 7 Pola Campuran'
               : 'Paket 1';
     const mult = state.disabilitasNetra ? 1.3 : 1;
     const map = {
@@ -1377,7 +1401,7 @@
           <p style="margin:0;opacity:0.95;font-size:14px;">${escHtml(statusDesc)}</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <a href="progres.html" class="btn btn-outline" style="background:#fff;color:#0f172a;">Lihat Progres &amp; Nilai</a>
+          <a href="progres.html?tab=skd" class="btn btn-outline" style="background:#fff;color:#0f172a;">Lihat Progres &amp; Nilai</a>
           <a href="kalkulator.html" class="btn btn-outline" style="background:#fff;color:#0f172a;">Hitung SKD + SKB</a>
           <button class="btn btn-outline" style="background:#fff;color:#0f172a;" id="btn-copy-result">Salin Ringkasan</button>
           <button class="btn btn-outline" style="background:#fff;color:#0f172a;" id="btn-download-result">Unduh (.txt)</button>
