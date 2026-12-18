@@ -1872,5 +1872,172 @@ window.SKDApp.DATA_DRILLING_TIU_NUMERIK = [
     ],
     "kunci": 0,
     "pembahasan": "Dari (1) saja: 2x − 1 > 7 → 2x > 8 → x > 4 (pasti Ya, cukup). Dari (2) saja: (x − 3)(x − 4) > 0 → x < 3 atau x > 4, sehingga x bisa 2 (tidak > 4) atau 5 (> 4) (tidak cukup). Jadi pernyataan (1) SAJA cukup (A)."
+  },
+  {
+    "id": "DRL-TIU-186",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Berhitung",
+    "soal": "Hasil dari (499 × 182) ÷ 14 yang paling mendekati dengan pilihan bilangan berikut adalah...",
+    "opsi": [
+      "6.350",
+      "6.400",
+      "6.450",
+      "6.500",
+      "6.550"
+    ],
+    "kunci": 3,
+    "pembahasan": "Gunakan aproksimasi selektif tanpa mengubah penyebut: 182 ÷ 14 = 13 (habis terbagi tepat!). Lalu kalikan 499 × 13 = (500 − 1) × 13 = 6.500 − 13 = 6.487. Nilai 6.487 paling dekat ke 6.500 (selisih hanya 13 dibanding 37 ke 6.450) (D)."
+  },
+  {
+    "id": "DRL-TIU-187",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Berhitung",
+    "soal": "Manakah operasi pembagian berikut yang menghasilkan nilai SAMA PERSIS dengan 348 ÷ 12?",
+    "opsi": [
+      "468 ÷ 18",
+      "522 ÷ 18",
+      "432 ÷ 16",
+      "448 ÷ 14",
+      "405 ÷ 15"
+    ],
+    "kunci": 1,
+    "pembahasan": "Hitung target: 348 ÷ 12 = 29. Cek digit satuan atau perkalian tiap penyebut dengan 29: pada opsi B, 18 × 29 = 18 × (30 − 1) = 540 − 18 = 522 (tepat 29). Cek opsi lain: 468 ÷ 18 = 26; 432 ÷ 16 = 27; 448 ÷ 14 = 32; 405 ÷ 15 = 27 (B)."
+  },
+  {
+    "id": "DRL-TIU-188",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka Bentuk Tabel",
+    "soal": "Perhatikan pola operasi antar-sel pada setiap baris tabel berikut. Bilangan bulat positif yang tepat untuk menggantikan tanda (?) pada baris pertama adalah...",
+    "visual": {
+      "kind": "number-table",
+      "rows": [
+        [
+          "?",
+          7,
+          32
+        ],
+        [
+          6,
+          5,
+          41
+        ],
+        [
+          8,
+          9,
+          73
+        ]
+      ]
+    },
+    "opsi": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "kunci": 1,
+    "pembahasan": "Rumuskan pola dari baris 2 dan baris 3: Kolom 3 = (Kolom 1)² + Kolom 2. Cek baris 2: 6² + 5 = 36 + 5 = 41. Cek baris 3: 8² + 9 = 64 + 9 = 73. Maka pada baris 1: ?² + 7 = 32 → ?² = 25 → ? = 5 (B)."
+  },
+  {
+    "id": "DRL-TIU-189",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka Bentuk Tabel",
+    "soal": "Tabel berikut mencatat posisi suku ke-n beserta nilai Uₙ pada sebuah barisan aritmetika dengan beberapa indeks terlewati. Nilai indeks n (?) yang menghasilkan Uₙ = 71 adalah...",
+    "visual": {
+      "kind": "data-table",
+      "headers": [
+        "Indeks Suku (n)",
+        "Nilai Suku (Uₙ)"
+      ],
+      "rows": [
+        [
+          "2",
+          "11"
+        ],
+        [
+          "5",
+          "26"
+        ],
+        [
+          "9",
+          "46"
+        ],
+        [
+          "?",
+          "71"
+        ]
+      ]
+    },
+    "opsi": [
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "kunci": 2,
+    "pembahasan": "Beda sejati barisan = (U₅ − U₂) ÷ (5 − 2) = (26 − 11) ÷ 3 = 5. Cek ke suku ke-9: 26 + (9 − 5) × 5 = 46 (konsisten). Suku awal a = 11 − 5 = 6, sehingga Uₙ = 6 + 5(n − 1) = 5n + 1. Untuk Uₙ = 71: 5n + 1 = 71 → 5n = 70 → n = 14 (C)."
+  },
+  {
+    "id": "DRL-TIU-190",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Kecukupan Data",
+    "soal": "Harga label awal sebuah tas kerja sebelum diskon adalah Rp200.000. Berapakah persentase diskon yang diberikan toko?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Pembeli cukup membayar 72% dari harga label awal tas tersebut.\n(2) Harga tas setelah didiskon menjadi Rp144.000.",
+    "opsi": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "kunci": 3,
+    "pembahasan": "Dari (1) saja: jika yang dibayar 72%, maka diskon = 100% − 72% = 28% (cukup). Dari (2) saja: besar potongan = Rp200.000 − Rp144.000 = Rp56.000, sehingga persentase diskon = (56.000 / 200.000) × 100% = 28% (cukup). Jadi pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup (D)."
+  },
+  {
+    "id": "DRL-TIU-191",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Kecukupan Data",
+    "soal": "Sebanyak 6 unit printer identik bekerja bersamaan mencetak satu bundel lengkap dokumen rapat. Berapa menit waktu yang dibutuhkan keenam printer untuk menyelesaikan seluruh bundel tersebut?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Sebanyak 3 unit printer dapat menyelesaikan sebagian bundel dokumen dalam waktu 12 menit.\n(2) Sebanyak 4 unit printer dapat menyelesaikan sebagian lainnya dari bundel dokumen yang sama dalam waktu 15 menit.",
+    "opsi": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "kunci": 4,
+    "pembahasan": "Baik pernyataan (1) maupun pernyataan (2) hanya menyebut ukuran pekerjaan sebagai \"sebagian\" dan \"sebagian lainnya\" tanpa angka pecahan atau persentase pasti dari total bundel (tidak diketahui apakah gabungan keduanya tepat 100% atau baru 60%/75%). Karena total beban kerja tetap tidak terdefinisi, keduanya bersama-sama tetap TIDAK cukup (E)."
+  },
+  {
+    "id": "DRL-TIU-192",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Kecukupan Data",
+    "soal": "Tabel berikut menampilkan tarif tiket masuk wahana edukasi sains pada hari kerja. Berapakah total pendapatan penjualan tiket pada sesi pagi tersebut?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Jumlah keseluruhan pengunjung anak dan dewasa tercatat sebanyak 80 orang.\n(2) Pengunjung dewasa tercatat lebih banyak 16 orang dibandingkan pengunjung anak-anak.",
+    "visual": {
+      "kind": "data-table",
+      "headers": [
+        "Kategori Tiket",
+        "Tarif per Orang"
+      ],
+      "rows": [
+        [
+          "Anak-anak",
+          "Rp15.000"
+        ],
+        [
+          "Dewasa",
+          "Rp25.000"
+        ]
+      ]
+    },
+    "opsi": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "kunci": 2,
+    "pembahasan": "Misal banyak anak = m dan dewasa = n, maka total pendapatan = 15.000m + 25.000n. Dari (1) saja: m + n = 80 tidak cukup karena harga tiket berbeda. Dari (2) saja: n − m = 16 tidak cukup menentukan jumlah pasti. Jika (1) dan (2) digabung: 2n = 96 → n = 48 dan m = 32, sehingga pendapatan = Rp1.680.000 dapat ditentukan unik. Jadi DUA pernyataan BERSAMA-SAMA cukup (C)."
   }
 ];

@@ -8652,5 +8652,192 @@ window.SKDApp.DATA_DRILLING_TIU_FIGURAL = [
     ],
     "kunci": 4,
     "pembahasan": "Pertama, bentuk luar dan corak isian masing-masing mengikuti pola Latin 3×3: pada baris ke-3 yang belum muncul adalah persegi berwarna abu-abu (muted). Kedua, panah berputar +45° tiap langkah ke kanan dan +90° ke bawah, sehingga pada baris ke-3 berurutan 180° → 225° → 270° (mengarah ke kiri) (E)."
+  },
+  {
+    "id": "DRL-TIU-193",
+    "kategori": "TIU",
+    "subtopik": "Figural: Analogi Gambar",
+    "soal": "Empat dari lima gambar berikut terbentuk dari dua pola dasar yang diputar 90° searah jarum jam tanpa mengubah tata letak relatif bagiannya. Tentukan SATU gambar yang TIDAK sepola dengan keempat gambar lainnya!",
+    "visual": null,
+    "opsiVisual": [
+      [
+        { "type": "triangle", "cx": 45, "cy": 45, "r": 20, "rot": 0, "fill": "none" },
+        { "type": "dot", "cx": 20, "cy": 20, "r": 5 },
+        { "type": "square", "cx": 70, "cy": 70, "r": 7, "fill": "solid" }
+      ],
+      [
+        { "type": "triangle", "cx": 45, "cy": 45, "r": 20, "rot": 180, "fill": "striped" },
+        { "type": "dot", "cx": 20, "cy": 20, "r": 5 },
+        { "type": "circle", "cx": 70, "cy": 20, "r": 7, "fill": "none" }
+      ],
+      [
+        { "type": "triangle", "cx": 45, "cy": 45, "r": 20, "rot": 90, "fill": "none" },
+        { "type": "dot", "cx": 70, "cy": 20, "r": 5 },
+        { "type": "square", "cx": 20, "cy": 70, "r": 7, "fill": "solid" }
+      ],
+      [
+        { "type": "triangle", "cx": 45, "cy": 45, "r": 20, "rot": 90, "fill": "none" },
+        { "type": "dot", "cx": 20, "cy": 70, "r": 5 },
+        { "type": "square", "cx": 20, "cy": 20, "r": 7, "fill": "solid" }
+      ],
+      [
+        { "type": "triangle", "cx": 45, "cy": 45, "r": 20, "rot": 270, "fill": "striped" },
+        { "type": "dot", "cx": 70, "cy": 20, "r": 5 },
+        { "type": "circle", "cx": 70, "cy": 70, "r": 7, "fill": "none" }
+      ]
+    ],
+    "opsi": [
+      "Gambar A",
+      "Gambar B",
+      "Gambar C",
+      "Gambar D",
+      "Gambar E"
+    ],
+    "kunci": 3,
+    "pembahasan": "A dan C merupakan pasangan rotasi 90° searah jarum jam (segitiga putih 0° → 90°, titik kiri-atas → kanan-atas, persegi hitam kanan-bawah → kiri-bawah). B dan E juga pasangan rotasi 90° searah jarum jam (segitiga arsir 180° → 270°, titik kiri-atas → kanan-atas, lingkaran kanan-atas → kanan-bawah). Pada D, posisi titik dan persegi hitam salah tempat terhadap arah segitiga 90° (D)."
+  },
+  {
+    "id": "DRL-TIU-194",
+    "kategori": "TIU",
+    "subtopik": "Figural: Serial Gambar",
+    "soal": "Amati lima langkah rangkaian gambar berikut secara berurutan. Gambar yang paling tepat untuk mengisi posisi ke-4 (?) adalah...",
+    "visual": {
+      "kind": "serial",
+      "hasInlineQuestion": true,
+      "panels": [
+        [
+          { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "none" },
+          { "type": "dot", "cx": 18, "cy": 18, "r": 5.5 },
+          { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 0 }
+        ],
+        [
+          { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "muted" },
+          { "type": "dot", "cx": 72, "cy": 18, "r": 5.5 },
+          { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 315 }
+        ],
+        [
+          { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "none" },
+          { "type": "dot", "cx": 72, "cy": 72, "r": 5.5 },
+          { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 270 }
+        ],
+        { "questionMark": true },
+        [
+          { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "none" },
+          { "type": "dot", "cx": 18, "cy": 18, "r": 5.5 },
+          { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 180 }
+        ]
+      ]
+    },
+    "opsiVisual": [
+      [
+        { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "none" },
+        { "type": "dot", "cx": 18, "cy": 72, "r": 5.5 },
+        { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 225 }
+      ],
+      [
+        { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "muted" },
+        { "type": "dot", "cx": 18, "cy": 72, "r": 5.5 },
+        { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 225 }
+      ],
+      [
+        { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "muted" },
+        { "type": "dot", "cx": 72, "cy": 72, "r": 5.5 },
+        { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 225 }
+      ],
+      [
+        { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "muted" },
+        { "type": "dot", "cx": 18, "cy": 72, "r": 5.5 },
+        { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 135 }
+      ],
+      [
+        { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "muted" },
+        { "type": "dot", "cx": 18, "cy": 18, "r": 5.5 },
+        { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 315 }
+      ]
+    ],
+    "opsi": [
+      "Gambar A",
+      "Gambar B",
+      "Gambar C",
+      "Gambar D",
+      "Gambar E"
+    ],
+    "kunci": 1,
+    "pembahasan": "Cek tiga pola sekaligus ke langkah ke-4 (dan cocokkan ke langkah ke-5): (1) Titik hitam berpindah sudut searah jarum jam: kiri-atas → kanan-atas → kanan-bawah → kiri-bawah (langkah 4) → kiri-atas (langkah 5). (2) Warna persegi bergantian putih → abu-abu → putih → abu-abu (langkah 4) → putih (langkah 5). (3) Panah berputar 45° berlawanan jarum jam: 0° → 315° → 270° → 225° (kiri-bawah, langkah 4) → 180° (langkah 5) (B)."
+  },
+  {
+    "id": "DRL-TIU-195",
+    "kategori": "TIU",
+    "subtopik": "Figural: Penalaran Matriks",
+    "soal": "Tentukan gambar paling tepat untuk melengkapi sel kanan bawah (?) pada matriks 3×3 berikut berdasarkan konsistensi pola baris dan kolom!",
+    "visual": {
+      "kind": "matrix",
+      "grid": [
+        [
+          { "type": "triangle", "cx": 45, "cy": 45, "r": 24, "fill": "none" },
+          { "type": "dot", "cx": 18, "cy": 18, "r": 5.2 }
+        ],
+        [
+          { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "muted" },
+          { "type": "dot", "cx": 72, "cy": 18, "r": 5.2 }
+        ],
+        [
+          { "type": "hexagon", "cx": 45, "cy": 45, "r": 24, "fill": "striped" },
+          { "type": "dot", "cx": 72, "cy": 72, "r": 5.2 }
+        ],
+        [
+          { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "muted" },
+          { "type": "dot", "cx": 72, "cy": 18, "r": 5.2 }
+        ],
+        [
+          { "type": "hexagon", "cx": 45, "cy": 45, "r": 24, "fill": "striped" },
+          { "type": "dot", "cx": 72, "cy": 72, "r": 5.2 }
+        ],
+        [
+          { "type": "triangle", "cx": 45, "cy": 45, "r": 24, "fill": "none" },
+          { "type": "dot", "cx": 18, "cy": 72, "r": 5.2 }
+        ],
+        [
+          { "type": "hexagon", "cx": 45, "cy": 45, "r": 24, "fill": "striped" },
+          { "type": "dot", "cx": 72, "cy": 72, "r": 5.2 }
+        ],
+        [
+          { "type": "triangle", "cx": 45, "cy": 45, "r": 24, "fill": "none" },
+          { "type": "dot", "cx": 18, "cy": 72, "r": 5.2 }
+        ],
+        { "questionMark": true }
+      ]
+    },
+    "opsiVisual": [
+      [
+        { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "none" },
+        { "type": "dot", "cx": 18, "cy": 18, "r": 5.2 }
+      ],
+      [
+        { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "muted" },
+        { "type": "dot", "cx": 72, "cy": 18, "r": 5.2 }
+      ],
+      [
+        { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "muted" },
+        { "type": "dot", "cx": 18, "cy": 18, "r": 5.2 }
+      ],
+      [
+        { "type": "hexagon", "cx": 45, "cy": 45, "r": 24, "fill": "muted" },
+        { "type": "dot", "cx": 18, "cy": 18, "r": 5.2 }
+      ],
+      [
+        { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "striped" },
+        { "type": "dot", "cx": 18, "cy": 72, "r": 5.2 }
+      ]
+    ],
+    "opsi": [
+      "Gambar A",
+      "Gambar B",
+      "Gambar C",
+      "Gambar D",
+      "Gambar E"
+    ],
+    "kunci": 2,
+    "pembahasan": "Setiap baris dan kolom memuat tepat satu pasangan bentuk-isian lengkap: {segitiga putih, belah ketupat abu-abu, segi enam arsir}. Pada baris ke-3 yang belum muncul adalah belah ketupat abu-abu. Selain itu, titik sudut berpindah +1 sudut searah jarum jam tiap ke kanan dan +1 sudut ke bawah: baris ke-3 kanan-bawah → kiri-bawah → kiri-atas (C)."
   }
 ];

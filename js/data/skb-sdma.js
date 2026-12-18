@@ -46,21 +46,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       ],
       "catatanFr": "Jebakan FR: Pengawas sistem merit saat ini bukan lagi KASN melainkan BKN + KemenPANRB; jangan tertukar wewenang PPK (penetap SK: Kepala Daerah/Menteri) dengan PyB (pemroses administratif: Sekda/Sekjen).",
       "sampleQuestionIds": [
-        "SKB-SDMA-01",
-        "SKB-SDMA-02",
-        "SKB-SDMA-03",
-        "SKB-SDMA-04",
-        "SKB-SDMA-05",
-        "SKB-SDMA-07",
-        "SKB-SDMA-08",
-        "SKB-SDMA-09",
-        "SKB-SDMA-10",
-        "SKB-SDMA-49",
-        "SKB-SDMA-51",
-        "SKB-SDMA-53",
-        "SKB-SDMA-54",
-        "SKB-SDMA-101",
-        "SKB-SDMA-115"
+        "DRL-SKB-01",
+        "DRL-SKB-02",
+        "DRL-SKB-03",
+        "DRL-SKB-04",
+        "DRL-SKB-05",
+        "DRL-SKB-06",
+        "DRL-SKB-07",
+        "DRL-SKB-08",
+        "DRL-SKB-09",
+        "DRL-SKB-10"
       ]
     },
     {
@@ -82,16 +77,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       ],
       "catatanFr": "Jebakan FR: Soal sering menguji mana tugas teknis analitis Analis SDMA Ahli Pertama versus kewenangan penetapan hukum (PPK) atau kewenangan BKN pusat.",
       "sampleQuestionIds": [
-        "SKB-SDMA-11",
-        "SKB-SDMA-12",
-        "SKB-SDMA-15",
-        "SKB-SDMA-16",
-        "SKB-SDMA-20",
-        "SKB-SDMA-59",
-        "SKB-SDMA-60",
-        "SKB-SDMA-119",
-        "SKB-SDMA-125",
-        "SKB-SDMA-127"
+        "DRL-SKB-11",
+        "DRL-SKB-12",
+        "DRL-SKB-13",
+        "DRL-SKB-14",
+        "DRL-SKB-15",
+        "DRL-SKB-16",
+        "DRL-SKB-17",
+        "DRL-SKB-18",
+        "DRL-SKB-19",
+        "DRL-SKB-20"
       ]
     },
     {
@@ -117,21 +112,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       "tableType": "konversi",
       "catatanFr": "Jebakan FR: Sering muncul hitungan gabungan 2–3 tahun (contoh: Baik 12,5 + Sangat Baik 18,75 + Baik 12,5 = 43,75 AK) dan jebakan bahwa 100 AK saja tidak otomatis naik ke Ahli Muda tanpa formasi & lulus Uji Kompetensi.",
       "sampleQuestionIds": [
-        "SKB-SDMA-13",
-        "SKB-SDMA-14",
-        "SKB-SDMA-17",
-        "SKB-SDMA-18",
-        "SKB-SDMA-19",
-        "SKB-SDMA-39",
-        "SKB-SDMA-56",
-        "SKB-SDMA-57",
-        "SKB-SDMA-58",
-        "SKB-SDMA-116",
-        "SKB-SDMA-117",
-        "SKB-SDMA-118",
-        "SKB-SDMA-121",
-        "SKB-SDMA-122",
-        "SKB-SDMA-128"
+        "DRL-SKB-21",
+        "DRL-SKB-22",
+        "DRL-SKB-23",
+        "DRL-SKB-24",
+        "DRL-SKB-25",
+        "DRL-SKB-26",
+        "DRL-SKB-27",
+        "DRL-SKB-28",
+        "DRL-SKB-29",
+        "DRL-SKB-30"
       ]
     },
     {
@@ -161,22 +151,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       ],
       "catatanFr": "Jebakan FR 2026: Ikatan pengabdian pindah instansi dipangkas menjadi 5 tahun sejak diangkat CPNS (PermenPANRB 18/2026, bukan lagi 10 tahun). Ingat juga anak ke-4 melahirkan memakai Cuti Besar dan Cuti Bersama tidak memotong Cuti Tahunan.",
       "sampleQuestionIds": [
-        "SKB-SDMA-21",
-        "SKB-SDMA-23",
-        "SKB-SDMA-26",
-        "SKB-SDMA-29",
-        "SKB-SDMA-30",
-        "SKB-SDMA-33",
-        "SKB-SDMA-35",
-        "SKB-SDMA-36",
-        "SKB-SDMA-37",
-        "SKB-SDMA-40",
-        "SKB-SDMA-61",
-        "SKB-SDMA-63",
-        "SKB-SDMA-131",
-        "SKB-SDMA-132",
-        "SKB-SDMA-136",
-        "SKB-SDMA-155"
+        "DRL-SKB-31",
+        "DRL-SKB-32",
+        "DRL-SKB-33",
+        "DRL-SKB-34",
+        "DRL-SKB-35",
+        "DRL-SKB-36",
+        "DRL-SKB-37",
+        "DRL-SKB-38",
+        "DRL-SKB-39",
+        "DRL-SKB-40"
       ]
     },
     {
@@ -197,14 +181,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       ],
       "catatanFr": "Jebakan FR: Pelamar berusia 50–55 tahun masih memenuhi syarat mendaftar PPPK Ahli Pertama karena batas maksimalnya adalah BUP dikurangi 1 tahun (58 - 1 = 57 tahun).",
       "sampleQuestionIds": [
-        "SKB-SDMA-22",
-        "SKB-SDMA-28",
-        "SKB-SDMA-34",
-        "SKB-SDMA-70",
-        "SKB-SDMA-104",
-        "SKB-SDMA-139",
-        "SKB-SDMA-162",
-        "SKB-SDMA-180"
+        "DRL-SKB-41",
+        "DRL-SKB-42",
+        "DRL-SKB-43",
+        "DRL-SKB-44",
+        "DRL-SKB-45",
+        "DRL-SKB-46",
+        "DRL-SKB-47",
+        "DRL-SKB-48",
+        "DRL-SKB-49",
+        "DRL-SKB-50"
       ]
     },
     {
@@ -228,19 +214,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       ],
       "catatanFr": "Jebakan FR: Porsi 70% CorpU adalah experiential learning (praktik di tempat kerja), bukan klasikal/webinar; 2 sumbu 9-Box Grid adalah Kinerja × Potensi/Kompetensi (bukan pangkat/senioritas).",
       "sampleQuestionIds": [
-        "SKB-SDMA-06",
-        "SKB-SDMA-24",
-        "SKB-SDMA-25",
-        "SKB-SDMA-27",
-        "SKB-SDMA-66",
-        "SKB-SDMA-102",
-        "SKB-SDMA-103",
-        "SKB-SDMA-134",
-        "SKB-SDMA-135",
-        "SKB-SDMA-140",
-        "SKB-SDMA-141",
-        "SKB-SDMA-144",
-        "SKB-SDMA-145"
+        "DRL-SKB-51",
+        "DRL-SKB-52",
+        "DRL-SKB-53",
+        "DRL-SKB-54",
+        "DRL-SKB-55",
+        "DRL-SKB-56",
+        "DRL-SKB-57",
+        "DRL-SKB-58",
+        "DRL-SKB-59",
+        "DRL-SKB-60"
       ]
     },
     {
@@ -263,15 +246,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       "tableType": "kuadran",
       "catatanFr": "Jebakan FR: Kasus klasik pegawai berprestasi target tinggi (Di Atas Ekspektasi) tetapi melanggar etika/perilaku (Di Bawah Ekspektasi) → hasilnya bukan Baik, melainkan Kurang / Misconduct.",
       "sampleQuestionIds": [
-        "SKB-SDMA-31",
-        "SKB-SDMA-32",
-        "SKB-SDMA-38",
-        "SKB-SDMA-71",
-        "SKB-SDMA-72",
-        "SKB-SDMA-151",
-        "SKB-SDMA-152",
-        "SKB-SDMA-153",
-        "SKB-SDMA-160"
+        "DRL-SKB-61",
+        "DRL-SKB-62",
+        "DRL-SKB-63",
+        "DRL-SKB-64",
+        "DRL-SKB-65",
+        "DRL-SKB-66",
+        "DRL-SKB-67",
+        "DRL-SKB-68",
+        "DRL-SKB-69",
+        "DRL-SKB-70"
       ]
     },
     {
@@ -297,22 +281,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       "tableType": "disiplin",
       "catatanFr": "Jebakan FR: Bedakan 7–10 hari KUMULATIF (Ringan: pernyataan tdk puas) vs 10 hari TERUS-MENERUS (Berat: PDHTAPS & stop gaji). Ingat juga bahwa jika terperiksa mangkir panggilan ke-2, pemeriksaan tidak dibatalkan melainkan tetap diputus berdasar bukti.",
       "sampleQuestionIds": [
-        "SKB-SDMA-41",
-        "SKB-SDMA-42",
-        "SKB-SDMA-43",
-        "SKB-SDMA-44",
-        "SKB-SDMA-45",
-        "SKB-SDMA-46",
-        "SKB-SDMA-50",
-        "SKB-SDMA-76",
-        "SKB-SDMA-77",
-        "SKB-SDMA-80",
-        "SKB-SDMA-81",
-        "SKB-SDMA-84",
-        "SKB-SDMA-169",
-        "SKB-SDMA-170",
-        "SKB-SDMA-172",
-        "SKB-SDMA-175"
+        "DRL-SKB-71",
+        "DRL-SKB-72",
+        "DRL-SKB-73",
+        "DRL-SKB-74",
+        "DRL-SKB-75",
+        "DRL-SKB-76",
+        "DRL-SKB-77",
+        "DRL-SKB-78",
+        "DRL-SKB-79",
+        "DRL-SKB-80"
       ]
     },
     {
@@ -332,12 +310,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       ],
       "catatanFr": "Jebakan FR: Sering ditukar antara kewajiban Penggugat (Izin Tertulis) vs Tergugat (Surat Keterangan), serta batas lapor nikah 1 tahun (bukan sebelum akad atau 3 bulan).",
       "sampleQuestionIds": [
-        "SKB-SDMA-47",
-        "SKB-SDMA-48",
-        "SKB-SDMA-83",
-        "SKB-SDMA-85",
-        "SKB-SDMA-177",
-        "SKB-SDMA-178"
+        "DRL-SKB-81",
+        "DRL-SKB-82",
+        "DRL-SKB-83",
+        "DRL-SKB-84",
+        "DRL-SKB-85",
+        "DRL-SKB-86",
+        "DRL-SKB-87",
+        "DRL-SKB-88",
+        "DRL-SKB-89",
+        "DRL-SKB-90"
       ]
     },
     {
@@ -359,14 +341,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       ],
       "catatanFr": "Jebakan FR: Pengelolaan SDM/kepegawaian & keuangan di Peta Proses Bisnis termasuk Proses Pendukung (Supporting Process), bukan Proses Utama. Jangan tertukar level makro (Proses Bisnis) vs mikro (SOP AP).",
       "sampleQuestionIds": [
-        "SKB-SDMA-86",
-        "SKB-SDMA-87",
-        "SKB-SDMA-88",
-        "SKB-SDMA-95",
-        "SKB-SDMA-99",
-        "SKB-SDMA-187",
-        "SKB-SDMA-188",
-        "SKB-SDMA-197"
+        "DRL-SKB-91",
+        "DRL-SKB-92",
+        "DRL-SKB-93",
+        "DRL-SKB-94",
+        "DRL-SKB-95",
+        "DRL-SKB-96",
+        "DRL-SKB-97",
+        "DRL-SKB-98",
+        "DRL-SKB-99",
+        "DRL-SKB-100"
       ]
     },
     {
@@ -390,18 +374,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       ],
       "catatanFr": "Jebakan FR: Urutan warna medali Satyalancana Karya Satya (10 thn = Perunggu, 20 thn = Perak, 30 thn = Emas) beserta syarat bebas hukuman disiplin sedang/berat; serta pembedaan 6 Area Perubahan ZI.",
       "sampleQuestionIds": [
-        "SKB-SDMA-89",
-        "SKB-SDMA-90",
-        "SKB-SDMA-91",
-        "SKB-SDMA-92",
-        "SKB-SDMA-93",
-        "SKB-SDMA-94",
-        "SKB-SDMA-186",
-        "SKB-SDMA-189",
-        "SKB-SDMA-190",
-        "SKB-SDMA-191",
-        "SKB-SDMA-192",
-        "SKB-SDMA-196"
+        "DRL-SKB-101",
+        "DRL-SKB-102",
+        "DRL-SKB-103",
+        "DRL-SKB-104",
+        "DRL-SKB-105",
+        "DRL-SKB-106",
+        "DRL-SKB-107",
+        "DRL-SKB-108",
+        "DRL-SKB-109",
+        "DRL-SKB-110"
       ]
     },
     {
@@ -423,14 +405,16 @@ window.SKDApp.SKB_SDMA_STUDY = {
       ],
       "catatanFr": "Jebakan FR: Jangan tertukar urutan hierarki UU 12/2011 (Peraturan Pemerintah berada di atas Peraturan Presiden; PermenPANRB/PerBKN tidak berada di daftar Pasal 7 melainkan Pasal 8).",
       "sampleQuestionIds": [
-        "SKB-SDMA-96",
-        "SKB-SDMA-97",
-        "SKB-SDMA-98",
-        "SKB-SDMA-100",
-        "SKB-SDMA-193",
-        "SKB-SDMA-194",
-        "SKB-SDMA-195",
-        "SKB-SDMA-200"
+        "DRL-SKB-111",
+        "DRL-SKB-112",
+        "DRL-SKB-113",
+        "DRL-SKB-114",
+        "DRL-SKB-115",
+        "DRL-SKB-116",
+        "DRL-SKB-117",
+        "DRL-SKB-118",
+        "DRL-SKB-119",
+        "DRL-SKB-120"
       ]
     }
   ],

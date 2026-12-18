@@ -1125,5 +1125,155 @@ window.SKDApp.DATA_DRILLING_TWK = [
     ],
     "kunci": 4,
     "pembahasan": "Gagasan pokok merangkum masalah awal (kemacetan/polusi kendaraan pribadi karena kurangnya integrasi) dan solusi inti paragraf (integrasi angkutan massal, trotoar, dan feeder untuk mendorong peralihan ke transportasi publik serta memulihkan kualitas udara) (E)."
+  },
+  {
+    "id": "DRL-TWK-76",
+    "kategori": "TWK",
+    "subtopik": "Nasionalisme",
+    "soal": "Setelah menuntaskan studi magister teknologi baterai di Jerman melalui beasiswa negara, Ardi mendapat tawaran gaji tinggi di perusahaan otomotif Eropa. Namun, ia memilih pulang untuk memimpin laboratorium riset komponen kendaraan listrik di dalam negeri dan membina puluhan insinyur muda lokal. Sikap Ardi paling tepat menggambarkan wujud nasionalisme modern berupa...",
+    "opsi": [
+      "Menunjukkan kebanggaan atas simbol identitas nasional dalam forum ilmiah internasional.",
+      "Mengonversi keahlian global menjadi transfer pengetahuan guna memperkuat kemandirian bangsa.",
+      "Membatasi interaksi budaya asing selama tinggal di perantauan agar jati diri daerah tetap utuh.",
+      "Mengejar penghargaan pribadi dari lembaga riset nasional atas prestasi akademik luar negeri.",
+      "Mendorong penolakan seluruh komponen impor meski teknologi domestik belum siap diproduksi."
+    ],
+    "kunci": 1,
+    "pembahasan": "Nasionalisme konstruktif warga/diaspora di era globalisasi diwujudkan secara nyata dengan mentransfer penguasaan iptek yang diperoleh di luar negeri untuk membangun kapasitas serta kemandirian industri dalam negeri (B), bukan chauvinisme/anti-asing (E) atau sekadar kebanggaan simbolis (A)."
+  },
+  {
+    "id": "DRL-TWK-77",
+    "kategori": "TWK",
+    "subtopik": "Nasionalisme",
+    "soal": "Semangat persatuan dalam Sumpah Pemuda 1928 menggeser orientasi pergerakan dari kepentingan kedaerahan menuju cita-cita kebangsaan bersama. Dalam konteks pengelolaan proyek infrastruktur strategis antarkabupaten saat ini, aktualisasi paling relevan dari semangat sejarah tersebut adalah...",
+    "opsi": [
+      "Mengutamakan tenaga kerja dan kontraktor ber-KTP wilayah proyek meskipun kualitas teknisnya kurang memadai.",
+      "Menyelaraskan kepentingan lintas pemerintah daerah agar konektivitas kawasan memberi manfaat merata bagi masyarakat luas.",
+      "Menyeragamkan nama seluruh gedung layanan publik lintas daerah menggunakan satu bahasa daerah dominan.",
+      "Mengadakan lomba pidato sejarah kepemudaan tiap bulan Oktober di seluruh kantor camat setempat.",
+      "Menahan izin pembangunan jalur lintas daerah bila tidak memberikan kompensasi langsung kepada pejabat daerah asal."
+    ],
+    "kunci": 1,
+    "pembahasan": "Pesan utama pergeseran menuju kesadaran kebangsaan Sumpah Pemuda 1928 adalah menundukkan ego kedaerahan/primordialisme demi kepentingan kolektif lintas wilayah dan kemajuan nasional bersama (B). Opsi A mengandung primordialisme dan opsi D bersifat seremonial."
+  },
+  {
+    "id": "DRL-TWK-78",
+    "kategori": "TWK",
+    "subtopik": "Integritas",
+    "soal": "Di ruang tunggu mesin ATM kantor pada malam hari tanpa satu pun petugas keamanan atau kamera pengawas yang mengarah ke bilik transaksi, Nadia menemukan amplop berisi uang tunai cukup besar dan sebuah kartu identitas pegawai dinas lain. Ia segera menitipkan temuan itu ke pos resepsionis resmi gedung beserta berita acara serah terima untuk dikembalikan kepada pemiliknya. Nilai antikorupsi paling menonjol dari perilaku Nadia adalah...",
+    "opsi": [
+      "Kepatuhan pada aturan ketertiban gedung di luar jam operasional kerja.",
+      "Kesederhanaan gaya hidup karena tidak tergiur memiliki uang dalam jumlah besar.",
+      "Kejujuran intrinsik yang tetap tegak meskipun tidak ada pihak yang mengawasi.",
+      "Kepedulian sosial atas kesulitan keuangan pegawai dari instansi tetangga.",
+      "Kerja keras dalam membantu tugas pengamanan fasilitas gedung negara."
+    ],
+    "kunci": 2,
+    "pembahasan": "Kejujuran sejati (intrinsic honesty) diuji justru saat seseorang berpeluang mengambil keuntungan tanpa saksi atau pengawasan eksternal (C), membedakannya dari sekadar kesederhanaan, kepatuhan administratif, atau rasa iba sosial."
+  },
+  {
+    "id": "DRL-TWK-79",
+    "kategori": "TWK",
+    "subtopik": "Integritas",
+    "soal": "Ketua tim evaluasi kinerja meminta Raka menaikkan angka serapan layanan lapangan pada draf laporan resmi sebesar 12% agar unit kerja lolos penilaian predikat terbaik tahun ini, seraya mengingatkan bahwa penilaian SKP Raka berada di tangannya. Raka menolak permintaan tersebut dan tetap melampirkan data riil disertai analisis kendala teknis lapangan. Tindakan Raka secara khusus mencerminkan nilai integritas berupa...",
+    "opsi": [
+      "Keberanian moral mempertahankan kebenaran meskipun berhadapan dengan tekanan otoritas atasan.",
+      "Ketelitian teknis dalam menyusun tabel rekapitulasi laporan kinerja tahunan.",
+      "Kemandirian pribadi untuk menyelesaikan laporan tepat waktu tanpa bantuan rekan kerja.",
+      "Kesederhanaan sikap karena tidak mengharapkan bonus predikat terbaik tahunan.",
+      "Keadilan dalam membagi beban kerja evaluasi di antara anggota tim lapangan."
+    ],
+    "kunci": 0,
+    "pembahasan": "Inti skenario adalah tekanan atasan langsung yang mengancam penilaian karier (SKP) bawahan. Menolak manipulasi di bawah tekanan hierarki secara spesifik meneladankan nilai Keberanian (berani membela kebenaran meski berisiko secara struktural) (A)."
+  },
+  {
+    "id": "DRL-TWK-80",
+    "kategori": "TWK",
+    "subtopik": "Bela Negara",
+    "soal": "Menjelang hari raya saat harga pangan nasional bergejolak akibat gangguan cuaca, pemilik usaha penggilingan beras mendapat tawaran ekspor dari pedagang luar negeri dengan keuntungan dua kali lipat harga pasar domestik. Namun, ia membatalkan tawaran tersebut dan tetap mendistribusikan stok berasnya ke pasar dalam negeri dengan harga wajar agar warga tidak kesulitan pangan. Sikap pengusaha tersebut paling tepat mencerminkan nilai...",
+    "opsi": [
+      "Cinta tanah air melalui pelestarian teknik pertanian tradisional daerah.",
+      "Patriotisme berupa kerelaan berkorban kepentingan pribadi demi ketahanan bangsa.",
+      "Kesadaran awal bela negara melalui penguasaan manajemen ekspor pangan.",
+      "Nasionalisme etnik yang mengutamakan konsumen dari wilayah asal produsen saja.",
+      "Kewajiban konstitusional warga sipil membantu tugas pengamanan aparat perbatasan."
+    ],
+    "kunci": 1,
+    "pembahasan": "Ciri khas utama nilai Patriotisme (bagian inti Rela Berkorban dalam Bela Negara) adalah kesediaan menanggung pengorbanan nyata—dalam hal ini melepas peluang keuntungan berlipat (opportunity cost)—demi keselamatan dan stabilitas kepentingan nasional (B)."
+  },
+  {
+    "id": "DRL-TWK-81",
+    "kategori": "TWK",
+    "subtopik": "Bela Negara",
+    "soal": "Pasal 27 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara sesuai kapasitas perannya masing-masing. Pasangan aktualisasi peran bela negara nonmiliter yang paling tepat lintas profesi (pelajar, pekerja sektor vital, dan masyarakat umum) adalah...",
+    "opsi": [
+      "Pelajar mengikuti latihan baris-berbaris bersenjata; pekerja mogok menuntut kenaikan upah; warga berpatroli malam menggantikan kepolisian.",
+      "Pelajar serius belajar serta menyaring informasi hoaks; pekerja menjaga mutu dan kelancaran produksi strategis; masyarakat umum menaati hukum serta mencegah panic buying.",
+      "Pelajar memboikot seluruh aplikasi digital asing; pekerja menimbun komoditas lokal; warga mengawasi perbatasan laut secara mandiri.",
+      "Pelajar wajib mendaftar komponen cadangan sebelum lulus SMA; pekerja bekerja tanpa cuti; warga hanya berpartisipasi saat kondisi darurat perang.",
+      "Pelajar mengkritik kebijakan pemerintah setiap hari; pekerja mengutamakan ekspor berharga tinggi; warga menolak seluruh produk luar negeri."
+    ],
+    "kunci": 1,
+    "pembahasan": "Aktualisasi Bela Negara nonmiliter disesuaikan dengan posisi/peran sosial tiap warga: pelajar lewat prestasi belajar & literasi anti-hoaks, pekerja lewat profesionalisme menjaga sektor strategis/ekonomi, dan masyarakat umum lewat kepatuhan hukum serta menjaga stabilitas distribusi sosial (B)."
+  },
+  {
+    "id": "DRL-TWK-82",
+    "kategori": "TWK",
+    "subtopik": "Empat Konsensus Kebangsaan",
+    "soal": "Dalam sebuah perkara politik yang sensitif dan masih berada pada tahap penyidikan di kejaksaan (belum ada putusan pengadilan berkekuatan hukum tetap), Presiden memutuskan menghentikan seluruh proses penyidikan serta penuntutan pidana demi rekonsiliasi nasional. Berdasarkan Pasal 14 ayat (2) UUD NRI Tahun 1945, kewenangan yang dijalankan Presiden dan lembaga negara yang wajib dimintai pertimbangannya berturut-turut adalah...",
+    "opsi": [
+      "Grasi dengan memperhatikan pertimbangan Mahkamah Agung.",
+      "Rehabilitasi dengan terlebih dahulu meminta persetujuan Mahkamah Konstitusi.",
+      "Abolisi dengan memperhatikan pertimbangan Dewan Perwakilan Rakyat (DPR).",
+      "Amnesti dengan wajib memperoleh persetujuan Majelis Permusyawaratan Rakyat.",
+      "Abolisi dengan memperhatikan pertimbangan Mahkamah Agung."
+    ],
+    "kunci": 2,
+    "pembahasan": "Pasal 14 UUD NRI 1945 membagi dua kelompok hak prerogatif Presiden: ayat (1) Grasi (pengurangan/pengampunan hukuman setelah putusan inkrah) & Rehabilitasi (pemulihan nama baik) dengan pertimbangan Mahkamah Agung; ayat (2) Amnesti & Abolisi (menghentikan penyidikan/penuntutan sebelum putusan pengadilan) dengan memperhatikan PERTIMBANGAN DPR (C)."
+  },
+  {
+    "id": "DRL-TWK-83",
+    "kategori": "TWK",
+    "subtopik": "Empat Konsensus Kebangsaan",
+    "soal": "Menjelang pelaksanaan proyek pembangunan jembatan penghubung dua kecamatan, sempat muncul gesekan antarkelompok warga akibat isu pembagian lokasi pasar baru. Tokoh masyarakat setempat kemudian mengajak seluruh pihak duduk bersama untuk menurunkan ego golongan masing-masing agar proyek demi kepentingan bersama masyarakat luas tetap berjalan harmonis. Sikap para tokoh yang selaras dengan simbol lambang Pohon Beringin pada perisai Garuda Pancasila adalah...",
+    "opsi": [
+      "Membuka ruang diskusi terbuka guna menentukan suara terbanyak dalam memilih lokasi pasar.",
+      "Menempatkan persatuan dan kepentingan bersama lintas kelompok di atas ego golongan tertentu.",
+      "Membagikan bantuan sembako kepada warga kurang mampu yang tinggal di sekitar proyek jembatan.",
+      "Memastikan setiap warga berhak beribadah dengan tenang selama pengerjaan proyek berlangsung.",
+      "Menetapkan aturan jam kerja bergilir secara adil dan proporsional bagi seluruh pekerja proyek."
+    ],
+    "kunci": 1,
+    "pembahasan": "Lambang Pohon Beringin mewakili Sila ke-3 Pancasila (Persatuan Indonesia). Kata kuncinya adalah mengutamakan persatuan, kesatuan, dan kepentingan bersama di atas kepentingan pribadi atau golongan (B), membedakannya dari Sila 4 (voting/musyawarah, opsi A) dan Sila 5 (keadilan proporsional, opsi E)."
+  },
+  {
+    "id": "DRL-TWK-84",
+    "kategori": "TWK",
+    "subtopik": "Bahasa Indonesia",
+    "soal": "Lengkapilah kalimat rumpang berikut dengan pasangan kata berlaras baku dan padu secara makna!\n\"Untuk mempercepat penerbitan perizinan berusaha tanpa mengabaikan aspek keselamatan lingkungan, tim penilai wajib bekerja secara ________ dalam ________ setiap dokumen analisis dampak sebelum izin ditandatangani.\"",
+    "opsi": [
+      "sembrono — menyetujui",
+      "cermat — menelaah",
+      "tergesa — merangkum",
+      "subjektif — menolak",
+      "seremonial — mengarsipkan"
+    ],
+    "kunci": 1,
+    "pembahasan": "Dalam laras bahasa birokrasi/formal yang logis, syarat mempercepat layanan tanpa mengorbankan mutu keselamatan menuntut cara kerja yang \"cermat\" (teliti, hati-hati) dan aktivitas verifikasi substantif yakni \"menelaah\" (memeriksa secara mendalam) dokumen teknis sebelum disetujui (B)."
+  },
+  {
+    "id": "DRL-TWK-85",
+    "kategori": "TWK",
+    "subtopik": "Bahasa Indonesia",
+    "soal": "Cermati kalimat-kalimat berikut dari sebuah laporan evaluasi layanan publik:\n(1) Sepanjang semester pertama 2026, mal pelayanan publik daerah melayani 18.420 pemohon lintas instansi.\n(2) Waktu rata-rata penyelesaian penerbitan kartu pencari kerja tercatat 22 menit per berkas.\n(3) Sebanyak 4 loket tambahan dibuka di lantai dasar guna mengurai antrean pada jam pagi.\n(4) Penataan ruang tunggu yang jauh lebih sejuk tersebut tampak sangat memuaskan dan layak ditiru daerah lain.\n(5) Integrasi aplikasi antrean daring dengan dinas kependudukan mulai dioperasikan per 1 Juli.\n\nKalimat yang tergolong sebagai OPINI dalam kutipan tersebut ditunjukkan oleh nomor...",
+    "opsi": [
+      "(1)",
+      "(2)",
+      "(3)",
+      "(4)",
+      "(5)"
+    ],
+    "kunci": 3,
+    "pembahasan": "Kalimat (1), (2), (3), dan (5) menyajikan fakta terverifikasi (jumlah pemohon, rata-rata menit, jumlah loket fisik, tanggal operasional). Kalimat (4) merupakan OPINI karena mengandung penilaian subjektif dan kata sifat evaluatif (\"jauh lebih sejuk\", \"tampak sangat memuaskan\", \"layak ditiru\") (D)."
   }
 ];

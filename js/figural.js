@@ -155,8 +155,9 @@ window.SKDApp = window.SKDApp || {};
     if (!visual) return '';
 
     if (visual.kind === 'serial') {
-      const cells = visual.panels.map((p) => `<div class="fig-panel">${renderCellSvg(p, 88)}</div>`).join('<span class="fig-arrow">→</span>');
-      return `<div class="fig-board fig-serial">${cells}<span class="fig-arrow">→</span><div class="fig-panel">${renderCellSvg({ questionMark: true }, 88)}</div></div>`;
+      const panels = visual.hasInlineQuestion ? visual.panels : [...visual.panels, { questionMark: true }];
+      const cells = panels.map((p) => `<div class="fig-panel">${renderCellSvg(p, 88)}</div>`).join('<span class="fig-arrow">→</span>');
+      return `<div class="fig-board fig-serial">${cells}</div>`;
     }
 
     if (visual.kind === 'analogy') {

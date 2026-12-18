@@ -10,20 +10,13 @@
     ...(appNs.DATA_DRILLING_TWK || []),
     ...(appNs.DATA_DRILLING_TIU_VERBAL || []),
     ...(appNs.DATA_DRILLING_TIU_NUMERIK || []),
-    ...(appNs.DATA_DRILLING_TIU_FIGURAL || [])
+    ...(appNs.DATA_DRILLING_TIU_FIGURAL || []),
+    ...(appNs.DATA_DRILLING_TKP || []),
+    ...(appNs.DATA_DRILLING_SKB || [])
   ];
 
-  const ALL_QUESTIONS = [
-    ...(appNs.DATA_TWK || []),
-    ...(appNs.DATA_TWK_P2 || []),
-    ...(appNs.DATA_TIU || []),
-    ...(appNs.DATA_TIU_P2 || []),
-    ...(appNs.DATA_TKP || []),
-    ...(appNs.DATA_TKP_P2 || []),
-    ...DRILL_BANK,
-    ...(appNs.DATA_SKB_SDMA || [])
-  ];
-  const Q_BY_ID = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));
+  // Materi & Drill memakai bank soal drill mandiri (terpisah dari paket Tryout SKD/SKB agar tidak plek ketiplek sama)
+  const Q_BY_ID = new Map(DRILL_BANK.map((q) => [q.id, q]));
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
   const SKD_SUBTOPIC_MAP = {
@@ -71,13 +64,19 @@
 
   function getSkdDrillIds(mod) {
     if (mod.klaster === 'TWK' && mod.subtopikKey) {
-      return ALL_QUESTIONS.filter((q) => q.kategori === 'TWK' && q.subtopik === mod.subtopikKey).map((q) => q.id);
+      return DRILL_BANK.filter((q) => q.kategori === 'TWK' && q.subtopik === mod.subtopikKey).map((q) => q.id);
     }
     const base = Array.isArray(mod.drillIds) ? mod.drillIds : [];
     const subs = SKD_SUBTOPIC_MAP[mod.id] || [];
     if (!subs.length) return base;
     const extra = DRILL_BANK.filter((q) => subs.includes(q.subtopik)).map((q) => q.id);
     return [...new Set([...base, ...extra])];
+  }
+
+  function getSkbDrillIds(mod) {
+    const byMod = (appNs.DATA_DRILLING_SKB || []).filter((q) => q.modulId === mod.id).map((q) => q.id);
+    if (byMod.length) return byMod;
+    return Array.isArray(mod.sampleQuestionIds) ? mod.sampleQuestionIds : [];
   }
 
   function escHtml(str) {
@@ -363,7 +362,7 @@
     if (state.group === 'all' || state.group === 'skb') {
       const skbCards = skbMods
         .map((m) => {
-          const cnt = (m.sampleQuestionIds || []).length;
+          const cnt = getSkbDrillIds(m).length;
           return `
           <button type="button" class="skb-reg-menu-btn" data-mat-id="${escHtml(m.id)}" role="listitem">
             <div class="skb-reg-menu-top">
@@ -747,7 +746,7 @@
     }
 
     const m = found.mod;
-    const drillIds = found.kind === 'skd' ? getSkdDrillIds(m) : m.sampleQuestionIds;
+    const drillIds = found.kind === 'skd' ? getSkdDrillIds(m) : getSkbDrillIds(m);
     const ctaHref = found.kind === 'skd' ? 'index.html' : 'skb.html';
     const ctaText = found.kind === 'skd' ? 'Simulasi CAT SKD →' : 'Simulasi CAT SKB →';
     const isDrillTab = state.detailTab === 'drill';
@@ -874,7 +873,7 @@
         const found = findActiveModule(state.activeId);
         if (found) {
           state.drillIndex[found.mod.id] = Number(jumpBtn.dataset.drillJump);
-          renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds);
+          renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : getSkbDrillIds(found.mod));
         }
         return;
       }
@@ -884,7 +883,7 @@
         if (found) {
           const cur = Number(state.drillIndex[found.mod.id] || 0);
           state.drillIndex[found.mod.id] = e.target.id === 'btn-drill-next' ? cur + 1 : Math.max(0, cur - 1);
-          renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds);
+          renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : getSkbDrillIds(found.mod));
         }
         return;
       }
@@ -892,7 +891,7 @@
       if (e.target.id === 'btn-reset-drill') {
         const found = findActiveModule(state.activeId);
         if (found) {
-          const ids = found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds;
+          const ids = found.kind === 'skd' ? getSkdDrillIds(found.mod) : getSkbDrillIds(found.mod);
           (ids || []).forEach((id) => delete state.drillAnswers[id]);
           state.drillIndex[found.mod.id] = 0;
           renderDrillStepper(found.mod, ids);
@@ -905,7 +904,7 @@
         state.drillAnswers[optBtn.dataset.drillQid] = Number(optBtn.dataset.drillOpt);
         const found = findActiveModule(state.activeId);
         if (found) {
-          renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : found.mod.sampleQuestionIds);
+          renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : getSkbDrillIds(found.mod));
         }
         return;
       }

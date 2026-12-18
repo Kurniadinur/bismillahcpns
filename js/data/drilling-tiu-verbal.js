@@ -891,5 +891,80 @@ window.SKDApp.DATA_DRILLING_TIU_VERBAL = [
     ],
     "kunci": 2,
     "pembahasan": "Diketahui Y = 2 (3). Slot tersisa: 1, 3, 4, 5. Dari (1), V < X dengan selisih posisi 2. Pasangan yang mungkin di {1, 3, 4, 5} adalah (1, 3) atau (3, 5). Karena X ≠ 5 (4), maka V = 1 dan X = 3. Slot tersisa 4 dan 5 ditempati berurutan oleh Z = 4 dan W = 5 (2). Urutan lengkap: V – Y – X – Z – W. Jadi urutan ke-1 = V dan ke-4 = Z (C)."
+  },
+  {
+    "id": "DRL-TIU-181",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "soal": "Kepala Dinas Perhubungan menyatakan: \"Subsidi tarif bus kota malam hari sebesar 40% sejak Januari terbukti meningkatkan jumlah penumpang bus malam hingga 55%, yang membuktikan potongan harga merupakan faktor utama pendorong minat warga beralih ke bus.\"\n\nPernyataan manakah berikut ini yang PALING MELEMAHKAN argumen tersebut?",
+    "opsi": [
+      "Sebagian besar penumpang bus kota malam hari menyatakan kursi armada baru jauh lebih nyaman dibanding tahun lalu.",
+      "Pada awal Januari, layanan kereta komuter lintas koridor yang sama menghentikan operasional di atas pukul 21.00 WIB sehingga penumpang tidak punya pilihan transportasi umum lain.",
+      "Subsidi tarif 40% juga dibarengi pengecatan ulang halte dengan warna lebih cerah agar terlihat menarik dari kejauhan.",
+      "Biaya operasional pemeliharaan bus kota mengalami kenaikan 8% akibat inflasi harga suku cadang kendaraan.",
+      "Pemerintah kota berencana mengevaluasi besaran subsidi bus malam pada akhir tahun anggaran berjalan."
+    ],
+    "kunci": 1,
+    "pembahasan": "Untuk melemahkan klaim kausal \"subsidi tarif (X) adalah faktor utama kenaikan penumpang bus (Y)\", cari faktor tandingan yang memutus hubungan tersebut. Opsi B menunjukkan adanya penghentian kereta komuter malam di koridor yang sama sejak Januari sehingga penumpang terpaksa naik bus bukan karena tarif disubsidi (B)."
+  },
+  {
+    "id": "DRL-TIU-182",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "soal": "Perhatikan dua pendapat mengenai penerapan jadwal kerja fleksibel (FWA) bagi aparatur layanan administrasi berikut:\n• Analis A: Penerapan jadwal kerja fleksibel justru memperlambat penyelesaian layanan daring karena pegawai tidak lagi diawasi langsung di ruang kerja pada jam yang sama.\n• Analis B: Jadwal kerja fleksibel menurunkan waktu tunggu warga di loket tatap muka apabila unit kerja menyusun jadwal piket loket secara bergilir.\n\nHasil audit layanan selama tiga bulan setelah FWA berjalan menunjukkan bahwa rata-rata durasi pemrosesan berkas daring justru lebih cepat 28%, sedangkan waktu tunggu loket tatap muka tetap stabil (tidak turun maupun naik) meski piket bergilir sudah dijalankan.\n\nBerdasarkan fakta audit tersebut, penilaian yang paling tepat terhadap kedua argumen adalah...",
+    "opsi": [
+      "Memperkuat pendapat Analis A dan memperlemah pendapat Analis B.",
+      "Memperlemah pendapat Analis A dan memperlemah pendapat Analis B.",
+      "Memperkuat pendapat Analis A dan memperkuat pendapat Analis B.",
+      "Memperlemah pendapat Analis A dan memperkuat pendapat Analis B.",
+      "Tidak relevan bagi pendapat Analis A maupun pendapat Analis B."
+    ],
+    "kunci": 1,
+    "pembahasan": "Fakta 1: proses berkas daring lebih cepat 28% (berlawanan dengan klaim Analis A yang memprediksi melambat → memperlemah A). Fakta 2: waktu tunggu loket tatap muka tidak turun meski piket bergilir dijalankan (berlawanan dengan klaim Analis B → memperlemah B). Jadi fakta tersebut memperlemah kedua argumen (B)."
+  },
+  {
+    "id": "DRL-TIU-183",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "soal": "Puskesmas Mawar dan Puskesmas Melati memiliki jumlah loket pendaftaran yang sama serta menggunakan aplikasi antrean QR yang persis sama sejak bulan lalu. Data evaluasi menunjukkan 94% pasien di Puskesmas Mawar berhasil mendaftar mandiri tanpa bantuan petugas, sedangkan di Puskesmas Melati hanya 58% yang berhasil sehingga antrean fisik kembali padat. Hasil survei cepat mencatat bahwa 70% pengunjung Puskesmas Melati adalah warga lanjut usia tanpa ponsel pintar.\n\nSimpulan induktif yang paling beralasan berdasarkan pengamatan tersebut adalah...",
+    "opsi": [
+      "Aplikasi antrean QR dipastikan gagal diterapkan di seluruh puskesmas yang berada di kawasan permukiman padat.",
+      "Karakteristik demografis pengguna layanan cenderung memengaruhi tingkat keberhasilan penerapan antrean digital.",
+      "Petugas loket Puskesmas Melati lebih lambat bekerja dibandingkan petugas di Puskesmas Mawar.",
+      "Semua warga lanjut usia tidak akan pernah mampu menggunakan perangkat layanan kesehatan berbasis internet.",
+      "Menambah jumlah loket fisik merupakan satu-satunya cara memperbaiki tingkat kepuasan pasien di kedua puskesmas."
+    ],
+    "kunci": 1,
+    "pembahasan": "Dengan aplikasi & jumlah loket terkontrol sama, pembeda konsisten antara kedua kasus adalah profil demografis mayoritas pengunjung (banyak lansia tanpa ponsel pintar). Penalaran induktif yang sah menggunakan bahasa terukur (\"cenderung memengaruhi\") dan menghindari klaim ekstrem \"dipastikan\", \"semua\", atau \"satu-satunya\" (B)."
+  },
+  {
+    "id": "DRL-TIU-184",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Silogisme",
+    "soal": "Perhatikan kedua premis dan dua calon kesimpulan berikut!\nPremis 1: Semua peserta yang lulus verifikasi administrasi berhak mengunduh kartu ujian CAT.\nPremis 2: Semua peraih beasiswa ikatan dinas di wilayah Barat adalah peserta yang lulus verifikasi administrasi.\n\nCalon kesimpulan:\n(1) Semua peraih beasiswa ikatan dinas di wilayah Barat berhak mengunduh kartu ujian CAT.\n(2) Semua peserta yang berhak mengunduh kartu ujian CAT adalah peraih beasiswa ikatan dinas di wilayah Barat.\n\nPenilaian kesahihan kesimpulan yang paling tepat adalah...",
+    "opsi": [
+      "Hanya kesimpulan (1) yang sah.",
+      "Hanya kesimpulan (2) yang sah.",
+      "Kesimpulan (1) dan (2) keduanya sah.",
+      "Kesimpulan (1) salah, sedangkan kesimpulan (2) mungkin benar.",
+      "Baik kesimpulan (1) maupun (2) keduanya tidak sah."
+    ],
+    "kunci": 0,
+    "pembahasan": "Misal B = peraih beasiswa ikatan dinas wilayah Barat, V = lulus verifikasi, K = berhak unduh kartu. Premis 2: B → V; Premis 1: V → K. Rantai silogisme menghasilkan B → K (Kesimpulan 1 SAH). Kesimpulan (2) menyatakan K → B yang merupakan kesesatan konversi implikasi sepihak (tidak sah). Jadi hanya (1) yang sah (A)."
+  },
+  {
+    "id": "DRL-TIU-185",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Analitis",
+    "soal": "Kendaraan antar-jemput dinas mengambil lima pegawai (J, K, L, M, dan N) dari rumah yang letaknya PALING JAUH hingga ke rumah yang PALING DEKAT dengan kantor berdasar syarat berikut:\n• Rumah L adalah titik jemput pertama.\n• Rumah N dijemput tepat sebelum rumah M.\n• Rumah J dijemput di antara rumah L dan rumah N, tetapi tidak tepat setelah rumah L.\n• Rumah K bukan merupakan rumah yang paling dekat dengan kantor.\n\nUrutan rumah kelima pegawai tersebut mulai dari yang PALING DEKAT ke kantor hingga PALING JAUH adalah...",
+    "opsi": [
+      "L – K – J – N – M",
+      "M – N – K – J – L",
+      "M – N – J – K – L",
+      "K – M – N – J – L",
+      "M – J – N – K – L"
+    ],
+    "kunci": 2,
+    "pembahasan": "Urutan penjemputan berjalan dari TERJAUH (slot 1) ke TERDEKAT (slot 5): L = 1. Pasangan berurutan (N, M) dan J di antara L(1) serta N dengan J ≠ 2 memaksa: jika (N, M) = (4, 5), maka J = 3 (berada di antara 1 dan 4, bukan slot 2), sehingga slot 2 = K (memenuhi K ≠ 5). Jadi urutan Terjauh → Terdekat adalah L – K – J – N – M. Karena soal meminta dari PALING DEKAT ke PALING JAUH, urutannya dibalik menjadi M – N – J – K – L (C)."
   }
 ];

@@ -63,7 +63,8 @@ window.SKDApp.MATERI_TWK = {
           poin: [
             'Nilai Inti: Jujur (tidak memalsukan SPJ/absen/data), Disiplin (taat jam kerja & SOP), Tanggung Jawab (berani mengakui dan memperbaiki kesalahan input melalui prosedur resmi).',
             'Nilai Etos Kerja: Mandiri, Kerja Keras, Sederhana (tidak pamer/memakai aset dinas pelat merah untuk liburan pribadi).',
-            'Nilai Sikap: Berani (menolak tekanan kelompok/atasan yang menyimpang dan berani melapor lewat jalur resmi), Peduli, dan Adil (imparsial, tidak tebang pilih).'
+            'Nilai Sikap: Berani (menolak tekanan kelompok/atasan yang menyimpang dan berani melapor lewat jalur resmi), Peduli, dan Adil (imparsial, tidak tebang pilih).',
+            'Jebakan Pemetaan 9 Nilai (Kisah Tokoh/Harian): Waspadai opsi yang sama-sama baik secara umum; ikat kata kunci skenario — mis. menolong tanpa pengawas/saksi = Kejujuran intrinsik; menolak memalsukan laporan atasan = Keberanian moral; hidup bersahaja menolak fasilitas berlebih = Kesederhanaan; tekun menembus keterbatasan sosial = Kerja Keras.'
           ]
         },
         {
@@ -112,6 +113,8 @@ window.SKDApp.MATERI_TWK = {
             'Sadar Berbangsa & Bernegara: menjaga kerukunan di tengah ketegangan SARA, memverifikasi fakta, kolaborasi tokoh masyarakat & aparat.',
             'Setia pada Pancasila sebagai Ideologi Negara: menyaring provokasi, menolak radikalisme/ekstremisme kekerasan dan upaya mengganti dasar negara.',
             'Rela Berkorban untuk Bangsa dan Negara: mendahulukan keselamatan warga/layanan darurat bencana di atas kenyamanan pribadi.',
+            'Pembeda Patriotisme vs Nasionalisme (Kasus Ekonomi/Sosial): Patriotisme menekankan kerelaan berkorban (opportunity cost — mis. merelakan margin keuntungan pribadi lebih kecil demi ketahanan pasokan nasional atau mencegah panic buying); sedangkan Nasionalisme menekankan identitas, persatuan lintas suku, dan kebanggaan produk bangsa.',
+            'Aktualisasi Bela Negara Lintas Strata: Pelajar/mahasiswa berprestasi melalui riset & literasi digital; pekerja menjaga etos dan mutu produksi strategis; masyarakat umum menaati hukum serta menjaga kerukunan distribusi barang kebutuhan tanpa menimbun.',
             'Kemampuan Awal Bela Negara: kesiapsiagaan fisik & psikis/intelektual (kebugaran, literasi kritis anti-hoaks, disiplin, analisis isu kontemporer).'
           ]
         },
@@ -141,7 +144,8 @@ window.SKDApp.MATERI_TWK = {
             '3 Dimensi Ideologi Terbuka (Alfian): Idealitas (cita-cita luhur), Normatif (dijabarkan ke aturan/UU/kebijakan negara), Realitas (hidup nyata dalam perilaku masyarakat).',
             'Konsensus Piagam Jakarta → 18 Agustus 1945: perubahan tujuh kata menjadi "Ketuhanan Yang Maha Esa" meneladankan musyawarah kenegarawanan demi keutuhan bangsa.',
             'Pembeda Kasus Sila 2 vs Sila 5: Sila 2 fokus pada martabat manusia, kesetaraan hak, empati kemanusiaan, anti-perundungan; Sila 5 fokus pada keadilan distributif, akses fasilitas publik/ekonomi berkeadilan, ganti rugi layak, keseimbangan hak & kewajiban sosial.',
-            'Pembeda Sila 3 vs Sila 4: Sila 3 = persatuan lintas identitas & mendahulukan kepentingan bangsa; Sila 4 = musyawarah mufakat, menghormati perbedaan pendapat, serta melaksanakan hasil keputusan forum secara bertanggung jawab.'
+            'Pembeda Sila 3 vs Sila 4: Sila 3 = persatuan lintas identitas & mendahulukan kepentingan bangsa; Sila 4 = musyawarah mufakat, menghormati perbedaan pendapat, serta melaksanakan hasil keputusan forum secara bertanggung jawab.',
+            'Trik Lambang Sila Tersembunyi: Soal kerap menyebut lambangnya saja tanpa nama sila — Bintang (Sila 1), Rantai Emas (Sila 2), Pohon Beringin (Sila 3), Kepala Banteng (Sila 4), dan Padi & Kapas (Sila 5).'
           ]
         },
         {
@@ -152,6 +156,8 @@ window.SKDApp.MATERI_TWK = {
             'Perppu (Pasal 22): ditetapkan Presiden dalam kegentingan memaksa → wajib persetujuan DPR pada persidangan berikut (bila ditolak, harus dicabut).',
             'BPK (Pasal 23E ayat 2): hasil pemeriksaan keuangan negara diserahkan ke DPR, DPD, dan DPRD sesuai kewenangannya.',
             'MA vs MK vs KY (Pasal 24A–24C): MA menguji peraturan di bawah UU terhadap UU (misal Perda vs UU) & kasasi; MK memiliki 4 wewenang (uji UU terhadap UUD, sengketa kewenangan lembaga negara berdasar UUD, pembubaran parpol, sengketa hasil pemilu) + 1 kewajiban (memutus pendapat DPR soal Presiden/Wapres); KY menjaga kehormatan hakim & mengusulkan calon hakim agung.',
+            'Pasal 14 ayat (1) & (2) UUD 1945 (Hak Prerogatif Yudisial Presiden): Grasi & Rehabilitasi diberikan dengan memperhatikan pertimbangan Mahkamah Agung (MA); sedangkan Amnesti & Abolisi diberikan dengan memperhatikan pertimbangan DPR. Catatan FR: kata UUD-nya "pertimbangan" (bukan persetujuan), dan Abolisi menghentikan proses penyidikan/penuntutan sebelum putusan hakim inkrah.',
+            'Pasal 29 ayat (2), Pasal 31 ayat (1) & Pembukaan Alinea 4: Pasal 29(2) menjamin kemerdekaan tiap penduduk memeluk agama & beribadah; Pasal 31(1) menjamin hak universal setiap warga negara mendapat pendidikan; Pembukaan Alinea 4 mengamanatkan peran aktif RI dalam ketertiban dunia dan perdamaian abadi.',
             'Pasal Sosial & Negara: Pasal 28J ayat (2) (HAM dibatasi UU demi hak orang lain, moral, agama, ketertiban umum), Pasal 31 ayat (4) (anggaran pendidikan min. 20% APBN/APBD), Pasal 33 (SDA dikuasai negara untuk kemakmuran rakyat), Pasal 37 ayat (5) (bentuk NKRI tidak dapat diubah).'
           ]
         },
@@ -166,6 +172,7 @@ window.SKDApp.MATERI_TWK = {
       ],
       jebakanBKN: [
         'Tertukar uji Perda terhadap UU (wewenang MA, bukan MK!) dengan uji UU terhadap UUD (wewenang MK).',
+        'Tertukar Pasal 14 ayat (1) Grasi/Rehabilitasi (pertimbangan MA) vs ayat (2) Amnesti/Abolisi (pertimbangan DPR), serta kata "pertimbangan" yang kerap dipelintir opsi menjadi "persetujuan".',
         'Mengira hak asasi (Pasal 28) bersifat mutlak tanpa pembatasan—padahal Pasal 28J ayat (2) memberi batas undang-undang demi menghormati hak orang lain & ketertiban umum.'
       ]
     },
@@ -199,7 +206,9 @@ window.SKDApp.MATERI_TWK = {
             'Syarat Subjek-Predikat: hindari preposisi ("Dalam", "Bagi", "Kepada", "Untuk") di awal kalimat aktif yang membuat kalimat kehilangan subjek ("Dalam rapat kemarin membahas..." → hilangkan "Dalam").',
             'Hemat & Logis: buang pleonasme ("para hadirin", "sangat pesat sekali", "saling tolong-menolong") dan hindari ketidaklogisan ("waktu dan tempat kami persilakan" → "Hadirin kami persilakan...").',
             'Kesejajaran (Paralelisme) & Konjungsi: perincian harus setara kelas katanya ("percepatan..., peningkatan..., dan pengawasan..." bukan "peningkatkan"). Konjungsi intrakalimat ("sehingga", "sedangkan") tidak didahului koma kecuali "sedangkan/melainkan" sesuai konteks kontras; konjungsi antarkalimat ("Oleh karena itu,", "Dengan demikian,") wajib diikuti koma.',
-            'Surat Dinas Baku: gunakan sapaan jelas ("Atas perhatian dan kerja sama Bapak/Ibu, kami ucapkan terima kasih"), bukan "-nya" ("Atas perhatiannya...").'
+            'Surat Dinas Baku: gunakan sapaan jelas ("Atas perhatian dan kerja sama Bapak/Ibu, kami ucapkan terima kasih"), bukan "-nya" ("Atas perhatiannya...").',
+            'Pembeda Kalimat Fakta vs Opini: Fakta memuat data/peristiwa terverifikasi secara objektif; Opini memuat kata sifat evaluatif subjektif ("sangat mendesak", "kurang memadai", "lebih baik"), saran ("seharusnya"), atau perkiraan yang belum pasti.',
+            'Kalimat Rumpang Berpasangan (Kolokasi Formal): Uji kecocokan ragam baku birokrasi DAN hubungan sebab-akibat semantik antara kata keterangan/sifat pertama dengan kata kerja (verba) target.'
           ]
         }
       ],
@@ -233,12 +242,14 @@ window.SKDApp.MATERI_TWK = {
     pasalUUD: [
       { pasal: 'Pasal 1 ayat (1) & 37 ayat (5)', isi: 'Indonesia negara kesatuan berbentuk republik; bentuk NKRI tidak dapat diubah.' },
       { pasal: 'Pasal 7A & 7B', isi: 'Pemakzulan Presiden/Wapres: usul DPR → putusan MK → keputusan MPR.' },
+      { pasal: 'Pasal 14 ayat (1)–(2)', isi: 'Grasi & Rehabilitasi (pertimbangan MA); Amnesti & Abolisi (pertimbangan DPR).' },
       { pasal: 'Pasal 18', isi: 'Otonomi daerah luas, nyata, dan bertanggung jawab dalam bingkai NKRI.' },
       { pasal: 'Pasal 22', isi: 'Presiden menetapkan Perppu dalam kegentingan memaksa; wajib disetujui DPR di sidang berikut.' },
       { pasal: 'Pasal 23E ayat (2)', isi: 'Hasil pemeriksaan keuangan negara oleh BPK diserahkan ke DPR, DPD, dan DPRD.' },
       { pasal: 'Pasal 24A, 24B, 24C', isi: 'MA (uji aturan di bawah UU vs UU), KY (etik hakim), MK (uji UU vs UUD, sengketa lembaga/pemilu/parpol, pendapat DPR).' },
       { pasal: 'Pasal 27 ayat (3) & 30', isi: 'Hak & kewajiban bela negara seluruh warga; Sishankamrata (TNI/Polri utama, rakyat pendukung).' },
       { pasal: 'Pasal 28J ayat (2)', isi: 'Pelaksanaan HAM tunduk pada pembatasan UU demi hak orang lain, moral, agama, & ketertiban umum.' },
+      { pasal: 'Pasal 29 ayat (2) & 31 (1)', isi: 'Jaminan kemerdekaan memeluk agama & beribadah; hak universal setiap warga negara atas pendidikan.' },
       { pasal: 'Pasal 31 ayat (4)', isi: 'Negara memprioritaskan anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD.' },
       { pasal: 'Pasal 32 & 36', isi: 'Negara memajukan kebudayaan & menghormati bahasa daerah; Bahasa Negara ialah Bahasa Indonesia.' },
       { pasal: 'Pasal 33 & 34', isi: 'Perekonomian kekeluargaan/koperasi, SDA dikuasai negara; fakir miskin & anak telantar dipelihara negara.' }
