@@ -17,6 +17,9 @@
   const DATA_TWK_P5 = appNs.DATA_TWK_P5 || [];
   const DATA_TIU_P5 = appNs.DATA_TIU_P5 || [];
   const DATA_TKP_P5 = appNs.DATA_TKP_P5 || [];
+  const DATA_TWK_P6 = appNs.DATA_TWK_P6 || [];
+  const DATA_TIU_P6 = appNs.DATA_TIU_P6 || [];
+  const DATA_TKP_P6 = appNs.DATA_TKP_P6 || [];
   const DATA_DRILLING_TWK = appNs.DATA_DRILLING_TWK || [];
   const DATA_DRILLING_TIU_VERBAL = appNs.DATA_DRILLING_TIU_VERBAL || [];
   const DATA_DRILLING_TIU_NUMERIK = appNs.DATA_DRILLING_TIU_NUMERIK || [];
@@ -115,6 +118,20 @@
         'P5-TIU-01', 'P5-TIU-06', 'P5-TIU-12', 'P5-TIU-17', 'P5-TIU-19', 'P5-TIU-24', 'P5-TIU-32',
         'P5-TKP-02', 'P5-TKP-23', 'P5-TKP-24', 'P5-TKP-39'
       ]
+    },
+    paket6: {
+      id: 'paket6',
+      shortLabel: 'Paket 6 • Model Baru 2026',
+      label: 'Paket 6 (Model Terbaru 2026 — HOTS & Kisi Pembaruan)',
+      deskripsi: 'Bank soal model terbaru 110 soal orisinal: Pasal 14 & Uji Materiil, 9 Nilai KPK, evaluasi dua argumen, aproksimasi selektif, kecukupan data 5 variasi, tabel indeks lompat, figural serial posisi tengah, dan 45 dilema TKP 2026.',
+      twk: DATA_TWK_P6,
+      tiu: DATA_TIU_P6,
+      tkp: DATA_TKP_P6,
+      quickIds: [
+        'P6-TWK-09', 'P6-TWK-13', 'P6-TWK-14', 'P6-TWK-25',
+        'P6-TIU-01', 'P6-TIU-02', 'P6-TIU-13', 'P6-TIU-18', 'P6-TIU-25', 'P6-TIU-30', 'P6-TIU-33',
+        'P6-TKP-02', 'P6-TKP-24', 'P6-TKP-31', 'P6-TKP-38'
+      ]
     }
   };
 
@@ -134,6 +151,9 @@
     ...DATA_TWK_P5,
     ...DATA_TIU_P5,
     ...DATA_TKP_P5,
+    ...DATA_TWK_P6,
+    ...DATA_TIU_P6,
+    ...DATA_TKP_P6,
     ...DATA_DRILLING_TWK,
     ...DATA_DRILLING_TIU
   ];
@@ -437,7 +457,9 @@
             ? 'badge badge-indigo'
             : state.paket === 'paket5'
               ? 'badge badge-rose'
-              : 'badge badge-blue';
+              : state.paket === 'paket6'
+                ? 'badge badge-indigo'
+                : 'badge badge-blue';
     const pillText = `Paket Aktif: ${pkg.shortLabel}`;
     const pill = document.getElementById('active-package-pill');
     if (pill) {
@@ -633,6 +655,8 @@
             ? 'Paket 4 Prediksi 2026'
             : state.paket === 'paket5'
               ? 'Paket 5 Prediksi Tinggi 2026'
+              : state.paket === 'paket6'
+                ? 'Paket 6 Model Baru 2026'
               : 'Paket 1';
     const mult = state.disabilitasNetra ? 1.3 : 1;
     const map = {
