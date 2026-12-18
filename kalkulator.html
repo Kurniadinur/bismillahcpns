@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow" />
   <meta name="description" content="Simulasi kalkulator perhitungan skor akhir SKD (40%) dan SKB (60%) CPNS 2026 lengkap dengan cek passing grade, target nilai SKB, dan simulasi peringkat." />
   <title>Hitung Skor SKD &amp; SKB CPNS 2026</title>
-  <link rel="stylesheet" href="css/styles.css?v=20261212" />
+  <link rel="stylesheet" href="css/styles.css?v=20261218" />
 </head>
 <body>
   <header class="topbar" id="main-topbar">
@@ -33,8 +33,13 @@
     <div class="container">
       <div class="portal-header-strip portal-header-compact">
         <div>
-          <h1>Hitung Skor SKD &amp; SKB</h1>
-          <p>Integrasi resmi 40% SKD + 60% SKB beserta target saingan dan data pembanding 2024.</p>
+          <div class="info-title-row">
+            <h1>Hitung Skor SKD &amp; SKB</h1>
+            <button type="button" class="info-help-btn" data-help-target="help-calc-hero" aria-expanded="false" aria-label="Info perhitungan integrasi skor">?</button>
+          </div>
+          <div id="help-calc-hero" class="info-help-box hidden" role="region">
+            Menghitung nilai integrasi resmi <strong>40% SKD</strong> (dibagi 550 lalu × 40) + <strong>60% SKB</strong> (skala 100), lengkap dengan simulasi target &amp; pembanding skor saingan Aceh 2024.
+          </div>
         </div>
         <div class="portal-mini-stats">
           <div class="stat-chip"><strong id="hero-skd-total">0</strong><span>SKD /550</span></div>
@@ -481,5 +486,6 @@
   <script src="js/data/skd2024-38jurusan.js?v=20261216"></script>
   <script src="js/data/statistisi2024-aceh.js?v=20261216"></script>
   <script src="js/kalkulator.js?v=20261212-2"></script>
+  <script src="js/ui-help.js?v=20261218"></script>
 </body>
 </html>

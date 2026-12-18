@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow" />
   <meta name="description" content="Dasbor Progres Harian & Riwayat Nilai Tryout SKD serta SKB Analis SDM Aparatur Ahli Pertama CPNS 2026." />
   <title>Progres Harian &amp; Riwayat Nilai CPNS 2026 — Portal CAT</title>
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=20261218" />
 </head>
 <body>
   <header class="topbar" id="main-topbar">
@@ -31,10 +31,15 @@
 
   <main class="main-wrap">
     <div class="container">
-      <div class="portal-header-strip">
+      <div class="portal-header-strip portal-header-compact">
         <div>
-          <h1>Progres Harian &amp; Riwayat Nilai Tryout</h1>
-          <p>Pantau perkembangan nilai harian Tryout SKB (4 Paket × 50 soal), riwayat skor Tryout SKD, serta klaster materi yang masih perlu diulang.</p>
+          <div class="info-title-row">
+            <h1>Progres Harian &amp; Riwayat Nilai</h1>
+            <button type="button" class="info-help-btn" data-help-target="help-prog-hero" aria-expanded="false" aria-label="Info halaman progres dan riwayat nilai">?</button>
+          </div>
+          <div id="help-prog-hero" class="info-help-box hidden" role="region">
+            Rekaman perkembangan nilai harian Tryout SKB (4 Paket × 50 soal), riwayat skor Tryout SKD, serta klaster materi yang masih perlu diulang tersimpan otomatis di browser perangkat ini.
+          </div>
         </div>
         <div class="portal-mini-stats">
           <div class="stat-chip"><strong id="prog-hero-skd-best">-</strong><span>SKD Terbaik</span></div>
@@ -62,6 +67,7 @@
     </div>
   </footer>
 
-  <script src="js/progres.js"></script>
+  <script src="js/progres.js?v=20261218"></script>
+  <script src="js/ui-help.js?v=20261218"></script>
 </body>
 </html>

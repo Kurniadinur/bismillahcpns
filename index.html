@@ -36,10 +36,15 @@
         <div id="inapp-warning" class="inapp-warning hidden"></div>
         <div id="resume-banner" class="resume-banner hidden"></div>
 
-        <div class="portal-header-strip">
+        <div class="portal-header-strip portal-header-compact">
           <div>
-            <h1>Simulasi CAT SKD CPNS 2026</h1>
-            <p>6 paket lengkap × 110 soal mengacu KepmenPANRB Nomor 674 Tahun 2026.</p>
+            <div class="info-title-row">
+              <h1>Simulasi CAT SKD CPNS 2026</h1>
+              <button type="button" class="info-help-btn" data-help-target="help-skd-hero" aria-expanded="false" aria-label="Informasi simulasi CAT SKD">?</button>
+            </div>
+            <div id="help-skd-hero" class="info-help-box hidden" role="region">
+              <strong>Info Simulasi SKD 2026:</strong> 6 paket lengkap × 110 soal (30 TWK + 35 TIU + 45 TKP) mengacu KepmenPANRB No. 674/2026, durasi resmi 100 menit (130 menit disabilitas netra), skor maksimal 550.
+            </div>
           </div>
           <div class="portal-mini-stats">
             <div class="stat-chip"><strong>660</strong><span>Total Soal</span></div>
@@ -52,10 +57,16 @@
           <!-- Kontainer 1: Data Peserta & Pengaturan (Opsional) -->
           <div class="panel-box">
             <div class="panel-title-bar panel-title-bar-light">
-              <span class="step-heading">Data Peserta &amp; Pengaturan</span>
-              <span class="step-note">Opsional • Tersimpan otomatis</span>
+              <div class="info-title-row">
+                <span class="step-heading">Data Peserta &amp; Pengaturan</span>
+                <button type="button" class="info-help-btn" data-help-target="help-skd-peserta" aria-expanded="false" aria-label="Info penyimpanan pengaturan">?</button>
+              </div>
+              <span class="step-note">Opsional</span>
             </div>
             <div class="panel-body">
+              <div id="help-skd-peserta" class="info-help-box hidden" style="margin-top:0;margin-bottom:12px;" role="region">
+                Nama peserta, pilihan jalur formasi, dan riwayat nilai tersimpan otomatis di browser perangkat Anda. Gunakan tombol <strong>Pindah Perangkat</strong> untuk ekspor/impor lewat kode atau file JSON.
+              </div>
               <div class="config-two-col">
                 <div>
                   <label class="field-label" for="input-participant-name">Nama Peserta (Opsional)</label>
@@ -91,10 +102,24 @@
           <!-- Kontainer 2: Pilih Paket Bank Soal & Mulai Simulasi Ujian CAT (Satu Kontainer Utama) -->
           <div class="panel-box panel-box-main">
             <div class="panel-title-bar">
-              <span class="step-heading">Tryout CAT SKD 2026 — Pilih Paket &amp; Mulai</span>
+              <div class="info-title-row">
+                <span class="step-heading">Tryout CAT SKD 2026 — Pilih Paket &amp; Mulai</span>
+                <button type="button" class="info-help-btn" data-help-target="help-skd-paket" aria-expanded="false" aria-label="Penjelasan perbedaan paket 1 sampai 6" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.45);">?</button>
+              </div>
               <span id="active-package-pill" class="badge badge-blue">Paket Aktif: Paket 1</span>
             </div>
             <div class="panel-body">
+              <div id="help-skd-paket" class="info-help-box hidden" style="margin-top:0;margin-bottom:12px;" role="region">
+                <strong>Perbedaan Paket Tryout (masing-masing 110 soal unik):</strong>
+                <ul>
+                  <li><strong>Paket 1:</strong> Standar resmi kisi-kisi CAT BKN 2026.</li>
+                  <li><strong>Paket 2:</strong> Soal HOTS intensif, logika analitis, &amp; dilema TKP skor 4 vs 5.</li>
+                  <li><strong>Paket 3:</strong> Adaptasi FR tahun lalu × pembaruan 2026.</li>
+                  <li><strong>Paket 4:</strong> Bank prediksi tren soal riset bimbel.</li>
+                  <li><strong>Paket 5:</strong> Sintesis FR wajib &amp; jebakan opsi mirip BKN.</li>
+                  <li><strong>Paket 6:</strong> Model baru 2026 (Pasal 14, evaluasi 2 klaim, kecukupan data tabel, serial `?` posisi tengah, &amp; TKP 2026).</li>
+                </ul>
+              </div>
               <select id="select-paket" class="hidden" aria-hidden="true">
                 <option value="paket1">Paket 1 — Standar CAT SKD 2026 (110 Soal)</option>
                 <option value="paket2">Paket 2 — HOTS Intensif Ala Bimbel (110 Soal)</option>
@@ -111,7 +136,7 @@
                     <span class="paket-pick-state">Dipilih</span>
                   </div>
                   <h3>Paket 1 — Standar CAT</h3>
-                  <p>Mengacu langsung pada kisi-kisi resmi 2026.</p>
+                  <p>110 Soal • Kisi-kisi resmi 2026</p>
                 </button>
 
                 <button type="button" class="paket-card" data-select-paket="paket2" aria-pressed="false">
@@ -120,7 +145,7 @@
                     <span class="paket-pick-state">Pilih</span>
                   </div>
                   <h3>Paket 2 — HOTS Intensif</h3>
-                  <p>Penalaran analitis mendalam &amp; TKP tingkat lanjut.</p>
+                  <p>110 Soal • Analitis &amp; TKP lanjutan</p>
                 </button>
 
                 <button type="button" class="paket-card" data-select-paket="paket3" aria-pressed="false">
@@ -129,7 +154,7 @@
                     <span class="paket-pick-state">Pilih</span>
                   </div>
                   <h3>Paket 3 — FR × 2026</h3>
-                  <p>Adaptasi pola FR tahun lalu dengan kisi 2026.</p>
+                  <p>110 Soal • Pola FR × kisi terbaru</p>
                 </button>
 
                 <button type="button" class="paket-card" data-select-paket="paket4" aria-pressed="false">
@@ -138,7 +163,7 @@
                     <span class="paket-pick-state">Pilih</span>
                   </div>
                   <h3>Paket 4 — Riset Bimbel</h3>
-                  <p>Prediksi soal terbaru hasil riset bimbel &amp; tren FR.</p>
+                  <p>110 Soal • Riset tren &amp; prediksi</p>
                 </button>
                 <button type="button" class="paket-card" data-select-paket="paket5" aria-pressed="false">
                   <div class="paket-card-top">
@@ -146,7 +171,7 @@
                     <span class="paket-pick-state">Pilih</span>
                   </div>
                   <h3>Paket 5 — SKD 2026</h3>
-                  <p>Sintesis FR wajib &amp; jebakan opsi mirip BKN.</p>
+                  <p>110 Soal • Sintesis FR &amp; jebakan</p>
                 </button>
                 <button type="button" class="paket-card" data-select-paket="paket6" aria-pressed="false">
                   <div class="paket-card-top">
@@ -154,7 +179,7 @@
                     <span class="paket-pick-state">Pilih</span>
                   </div>
                   <h3>Paket 6 — SKD 2026 Plus</h3>
-                  <p>Evaluasi dua klaim, kecukupan data, &amp; dilema TKP 2026.</p>
+                  <p>110 Soal • Model 2026 terlengkap</p>
                 </button>
               </div>
               <p id="paket-desc" class="field-hint hidden"></p>
@@ -178,12 +203,9 @@
           </div>
 
           <!-- Banner Pendamping ke Pusat Materi & Drill (Ujian Bersih Tanpa Drill) -->
-          <div class="portal-study-strip">
-            <div>
-              <strong>Ingin belajar teori TWK, TIU, TKP atau mengerjakan drill soal per subtopik?</strong>
-              <span>Seluruh rangkuman materi, rumus cepat, kisi-kisi 2026, dan drill soal langsung tersedia terpisah agar area ujian tetap fokus.</span>
-            </div>
-            <a href="materi.html?group=skd" class="btn btn-outline">Buka Materi &amp; Drill SKD →</a>
+          <div class="portal-study-strip portal-study-strip-compact">
+            <span>Butuh belajar teori atau latihan drill per subtopik sebelum simulasi?</span>
+            <a href="materi.html?group=skd" class="btn btn-outline btn-sm-action">Buka Materi &amp; Drill SKD →</a>
           </div>
         </div>
       </div>
@@ -433,5 +455,6 @@
   <script src="js/data/drilling-tiu-figural.js?v=20261218"></script>
   <script src="js/data/materi-twk.js?v=20261218"></script>
   <script src="js/app.js?v=20261218"></script>
+  <script src="js/ui-help.js?v=20261218"></script>
 </body>
 </html>

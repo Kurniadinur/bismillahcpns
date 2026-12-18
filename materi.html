@@ -33,8 +33,13 @@
     <div class="container">
       <div class="portal-header-strip portal-header-compact">
         <div>
-          <h1>Pusat Materi &amp; Drill Soal</h1>
-          <p>Ringkasan materi terstruktur SKD (TWK, TIU, TKP) &amp; SKB Analis SDMA, dilengkapi drill soal per modul.</p>
+          <div class="info-title-row">
+            <h1>Pusat Materi &amp; Drill Soal</h1>
+            <button type="button" class="info-help-btn" data-help-target="help-materi-hero" aria-expanded="false" aria-label="Informasi pusat materi dan drill">?</button>
+          </div>
+          <div id="help-materi-hero" class="info-help-box hidden" role="region">
+            Berisi <strong>13 Modul SKD</strong> (TWK, TIU, TKP), <strong>12 Modul SKB Analis SDMA</strong>, serta <strong>445 soal drill mandiri</strong> yang terpisah dari soal Tryout agar latihan tidak membocorkan paket ujian.
+          </div>
         </div>
         <div class="portal-mini-stats">
           <div class="stat-chip"><strong>13</strong><span>Modul SKD</span></div>
@@ -97,5 +102,6 @@
   <script src="js/data/skd-materi.js?v=20261218"></script>
   <script src="js/data/skb-sdma.js?v=20261218"></script>
   <script src="js/materi.js?v=20261218"></script>
+  <script src="js/ui-help.js?v=20261218"></script>
 </body>
 </html>

@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow" />
   <meta name="description" content="Simulasi Ujian CAT SKB CPNS Analis SDM Aparatur Ahli Pertama (4 Paket Try Out Harian × 50 soal & Simulasi Full CAT 100 soal ber-timer resmi)." />
   <title>Tryout Ujian CAT SKB Analis SDM Aparatur — Portal CAT</title>
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=20261218" />
 </head>
 <body>
   <header class="topbar" id="main-topbar">
@@ -31,10 +31,15 @@
 
   <main class="main-wrap">
     <div class="container">
-      <div class="portal-header-strip">
+      <div class="portal-header-strip portal-header-compact">
         <div>
-          <h1>Tryout Ujian CAT SKB — Analis SDMA Ahli Pertama</h1>
-          <p>Simulasi CAT SKB standar BKN dalam 4 Paket Try Out Harian (4 × 50 soal / 45 mnt) dan Simulasi Full CAT (100 soal / 90 mnt).</p>
+          <div class="info-title-row">
+            <h1>Tryout Ujian CAT SKB — Analis SDMA</h1>
+            <button type="button" class="info-help-btn" data-help-target="help-skb-hero" aria-expanded="false" aria-label="Informasi simulasi CAT SKB">?</button>
+          </div>
+          <div id="help-skb-hero" class="info-help-box hidden" role="region">
+            Simulasi CAT SKB standar BKN dalam <strong>4 Paket Try Out Harian</strong> (4 × 50 soal / 45 menit) dan <strong>Simulasi Full CAT</strong> (100 soal / 90 menit) berbasis 12 regulasi Analis SDMA Ahli Pertama.
+          </div>
         </div>
         <div class="portal-mini-stats">
           <div class="stat-chip"><strong>4 × 50</strong><span>Paket Try Out</span></div>
@@ -66,7 +71,13 @@
               </select>
             </div>
             <div>
-              <label class="field-label" for="select-skb-topic">Filter Klaster Materi (Opsional)</label>
+              <div class="info-title-row" style="margin-bottom:4px;">
+                <label class="field-label" for="select-skb-topic" style="margin-bottom:0;">Filter Klaster Materi</label>
+                <button type="button" class="info-help-btn" data-help-target="help-skb-filter" aria-expanded="false" aria-label="Info filter klaster materi">?</button>
+              </div>
+              <div id="help-skb-filter" class="info-help-box hidden" style="margin-top:0;margin-bottom:6px;" role="region">
+                Opsional: batasi soal hanya pada salah satu klaster regulasi tertentu untuk latihan terfokus dari paket terpilih.
+              </div>
               <select id="select-skb-topic" class="select-input">
                 <option value="ALL">Semua Klaster Materi (Proporsional)</option>
                 <option value="UU 20/2023 & Sistem Merit">1. UU 20/2023 &amp; Sistem Merit</option>
@@ -168,7 +179,8 @@
     </div>
   </footer>
 
-  <script src="js/data/skb-sdma.js"></script>
-  <script src="js/skb.js"></script>
+  <script src="js/data/skb-sdma.js?v=20261218"></script>
+  <script src="js/skb.js?v=20261218"></script>
+  <script src="js/ui-help.js?v=20261218"></script>
 </body>
 </html>

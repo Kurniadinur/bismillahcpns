@@ -768,8 +768,8 @@
 
     const trapHtml =
       Array.isArray(m.jebakanBKN) && m.jebakanBKN.length
-        ? `<div class="materi-trap-box"><h4>Waspada Jebakan BKN</h4><ul>${m.jebakanBKN.map((j) => `<li>${escHtml(j)}</li>`).join('')}</ul></div>`
-        : `<div class="skb-fr-callout"><strong>Fokus &amp; Jebakan BKN:</strong> ${escHtml(m.catatanFr)}</div>`;
+        ? `<details class="mat-trap-collapse"><summary>Waspada Jebakan BKN</summary><div class="mat-trap-collapse-body"><ul>${m.jebakanBKN.map((j) => `<li>${escHtml(j)}</li>`).join('')}</ul></div></details>`
+        : `<details class="mat-trap-collapse"><summary>Fokus &amp; Jebakan BKN</summary><div class="mat-trap-collapse-body">${escHtml(m.catatanFr)}</div></details>`;
 
     panel.innerHTML = `
       <div class="panel-title-bar">
