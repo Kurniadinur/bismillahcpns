@@ -32,7 +32,9 @@ window.SKDApp.MATERI_TWK = {
             'Kebangkitan Nasional (20 Mei 1908 — Budi Utomo): pergeseran perjuangan fisik kedaerahan menjadi pergerakan modern berbasis organisasi dan pendidikan.',
             'Sumpah Pemuda (28 Oktober 1928): menggeser ego kedaerahan menjadi persatuan satu nusa, satu bangsa, satu bahasa—tanpa menghapus keragaman budaya lokal.',
             'P3DN & TKDN (Pengadaan Barang/Jasa): ASN wajib memprioritaskan produk dalam negeri yang memenuhi spesifikasi teknis, TKDN, dan prosedur e-katalog yang transparan (bukan melonggarkan mutu keselamatan).',
-            'Kedaulatan Rupiah & Bahasa Negara (UU No. 24/2009): Bahasa Indonesia wajib utama di ruang publik/dokumen resmi negara; bahasa daerah/asing sebagai pelengkap.'
+            'Kedaulatan Rupiah & Bahasa Negara (UU No. 24/2009): Bahasa Indonesia wajib utama di ruang publik/dokumen resmi negara; bahasa daerah/asing sebagai pelengkap.',
+            'Diplomasi Positif & Kedaulatan Sumber Daya: Indonesia aktif berkolaborasi di forum regional/internasional (seperti ASEAN atau agenda hijau) tanpa mengorbankan kedaulatan pengelolaan sumber daya rakyat sendiri.',
+            'Nasionalisme Sipil vs Kuota Primordial (UU ASN): Pengisian jabatan ASN wajib meritokratis dan terbuka bagi seluruh WNI tanpa kuota suku/daerah asal (kecuali afirmasi resmi berbasis regulasi nasional).'
           ]
         },
         {
@@ -166,7 +168,8 @@ window.SKDApp.MATERI_TWK = {
           poin: [
             '6 Urusan Pemerintahan Absolut Pusat (UU No. 23/2014): Politik Luar Negeri, Pertahanan, Keamanan, Yustisi, Moneter & Fiskal Nasional, serta Agama. Selain itu (pendidikan, kesehatan, tata ruang, dll.) adalah urusan konkuren.',
             'Tonggak NKRI: Mosi Integral Mohammad Natsir (3 April 1950 → kembali ke NKRI 17 Agustus 1950 dari RIS secara konstitusional) & Deklarasi Djuanda (13 Desember 1957 → laut antarpulau menyatu dalam negara kepulauan, diakui UNCLOS 1982).',
-            'Bhinneka Tunggal Ika (Kitab Sutasoma, Mpu Tantular): "Tan Hana Dharma Mangrwa" — tidak mendua dalam pengabdian pada kebenaran, keadilan, dan persatuan di tengah keragaman.'
+            'Bhinneka Tunggal Ika (Kitab Sutasoma, Mpu Tantular): "Tan Hana Dharma Mangrwa" — tidak mendua dalam pengabdian pada kebenaran, keadilan, dan persatuan di tengah keragaman.',
+            'Tantangan Ruang Gema Digital (Echo Chamber): Algoritma media sosial kerap mengurung pengguna pada kelompok sepaham sehingga memicu polarisasi dan meremehkan identitas daerah/budaya lain—Bhinneka Tunggal Ika menuntut literasi dialog lintas kelompok.'
           ]
         }
       ],
@@ -197,14 +200,14 @@ window.SKDApp.MATERI_TWK = {
         {
           judul: '2. Daftar Kata Baku KBBI Langganan FR',
           poin: [
-            'Baku vs Tidak Baku: antre (bukan antri), mengubah (bukan merubah), sistem (bukan sistim), praktik (bukan praktek), analisis/menganalisis (bukan analisa/menganalisa), risiko (bukan resiko), ijazah (bukan ijasah), kuesioner (bukan kuisioner), objektif (bukan obyektif), teknik/teknis (bukan tehnik/tehnis), fotokopi (bukan fotocopy), pasfoto (bukan pas foto), hierarki (bukan hirarki), ekstrem (bukan ekstrim), karier (bukan karir), sekadar (bukan sekedar), cenderamata (bukan cinderamata).'
+            'Baku vs Tidak Baku: antre (bukan antri), mengubah (bukan merubah), sistem (bukan sistim), praktik (bukan praktek), analisis/menganalisis (bukan analisa/menganalisa), risiko (bukan resiko), ijazah (bukan ijasah), kuesioner (bukan kuisioner), objektif (bukan obyektif), teknik/teknis (bukan tehnik/tehnis), fotokopi (bukan fotocopy), pasfoto (bukan pas foto), hierarki (bukan hirarki), ekstrem (bukan ekstrim), karier (bukan karir), sekadar (bukan sekedar), cenderamata (bukan cinderamata), jadwal (bukan jadual), kuitansi (bukan kwitansi), apotek (bukan apotik), nasihat (bukan nasehat), mengonsumsi (bukan mengkonsumsi), memengaruhi (bukan mempengaruhi).'
           ]
         },
         {
           judul: '3. Kalimat Efektif, Paragraf & Surat Dinas',
           poin: [
             'Syarat Subjek-Predikat: hindari preposisi ("Dalam", "Bagi", "Kepada", "Untuk") di awal kalimat aktif yang membuat kalimat kehilangan subjek ("Dalam rapat kemarin membahas..." → hilangkan "Dalam").',
-            'Hemat & Logis: buang pleonasme ("para hadirin", "sangat pesat sekali", "saling tolong-menolong") dan hindari ketidaklogisan ("waktu dan tempat kami persilakan" → "Hadirin kami persilakan...").',
+            'Hemat & Logis: buang pleonasme ("para hadirin sekalian", "agar supaya", "saling tukar-menukar", "sangat pesat sekali") dan hindari ketidaklogisan ("waktu dan tempat kami persilakan" → "Hadirin kami persilakan...").',
             'Kesejajaran (Paralelisme) & Konjungsi: perincian harus setara kelas katanya ("percepatan..., peningkatan..., dan pengawasan..." bukan "peningkatkan"). Konjungsi intrakalimat ("sehingga", "sedangkan") tidak didahului koma kecuali "sedangkan/melainkan" sesuai konteks kontras; konjungsi antarkalimat ("Oleh karena itu,", "Dengan demikian,") wajib diikuti koma.',
             'Surat Dinas Baku: gunakan sapaan jelas ("Atas perhatian dan kerja sama Bapak/Ibu, kami ucapkan terima kasih"), bukan "-nya" ("Atas perhatiannya...").',
             'Pembeda Kalimat Fakta vs Opini: Fakta memuat data/peristiwa terverifikasi secara objektif; Opini memuat kata sifat evaluatif subjektif ("sangat mendesak", "kurang memadai", "lebih baik"), saran ("seharusnya"), atau perkiraan yang belum pasti.',

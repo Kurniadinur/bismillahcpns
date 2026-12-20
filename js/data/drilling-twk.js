@@ -1133,13 +1133,13 @@ window.SKDApp.DATA_DRILLING_TWK = [
     "soal": "Setelah menuntaskan studi magister teknologi baterai di Jerman melalui beasiswa negara, Ardi mendapat tawaran gaji tinggi di perusahaan otomotif Eropa. Namun, ia memilih pulang untuk memimpin laboratorium riset komponen kendaraan listrik di dalam negeri dan membina puluhan insinyur muda lokal. Sikap Ardi paling tepat menggambarkan wujud nasionalisme modern berupa...",
     "opsi": [
       "Menunjukkan kebanggaan atas simbol identitas nasional dalam forum ilmiah internasional.",
-      "Mengonversi keahlian global menjadi transfer pengetahuan guna memperkuat kemandirian bangsa.",
+      "Mendorong penolakan seluruh komponen impor meski teknologi domestik belum siap diproduksi.",
       "Membatasi interaksi budaya asing selama tinggal di perantauan agar jati diri daerah tetap utuh.",
       "Mengejar penghargaan pribadi dari lembaga riset nasional atas prestasi akademik luar negeri.",
-      "Mendorong penolakan seluruh komponen impor meski teknologi domestik belum siap diproduksi."
+      "Mengonversi keahlian global menjadi transfer pengetahuan guna memperkuat kemandirian bangsa."
     ],
-    "kunci": 1,
-    "pembahasan": "Nasionalisme konstruktif warga/diaspora di era globalisasi diwujudkan secara nyata dengan mentransfer penguasaan iptek yang diperoleh di luar negeri untuk membangun kapasitas serta kemandirian industri dalam negeri (B), bukan chauvinisme/anti-asing (E) atau sekadar kebanggaan simbolis (A)."
+    "kunci": 4,
+    "pembahasan": "Nasionalisme konstruktif warga/diaspora di era globalisasi diwujudkan secara nyata dengan mentransfer penguasaan iptek yang diperoleh di luar negeri untuk membangun kapasitas serta kemandirian industri dalam negeri, bukan sekadar kebanggaan simbolis (A) maupun chauvinisme anti-asing (B) (E)."
   },
   {
     "id": "DRL-TWK-77",
@@ -1148,13 +1148,13 @@ window.SKDApp.DATA_DRILLING_TWK = [
     "soal": "Semangat persatuan dalam Sumpah Pemuda 1928 menggeser orientasi pergerakan dari kepentingan kedaerahan menuju cita-cita kebangsaan bersama. Dalam konteks pengelolaan proyek infrastruktur strategis antarkabupaten saat ini, aktualisasi paling relevan dari semangat sejarah tersebut adalah...",
     "opsi": [
       "Mengutamakan tenaga kerja dan kontraktor ber-KTP wilayah proyek meskipun kualitas teknisnya kurang memadai.",
-      "Menyelaraskan kepentingan lintas pemerintah daerah agar konektivitas kawasan memberi manfaat merata bagi masyarakat luas.",
-      "Menyeragamkan nama seluruh gedung layanan publik lintas daerah menggunakan satu bahasa daerah dominan.",
       "Mengadakan lomba pidato sejarah kepemudaan tiap bulan Oktober di seluruh kantor camat setempat.",
+      "Menyeragamkan nama seluruh gedung layanan publik lintas daerah menggunakan satu bahasa daerah dominan.",
+      "Menyelaraskan kepentingan lintas pemda agar konektivitas kawasan bermanfaat merata bagi warga.",
       "Menahan izin pembangunan jalur lintas daerah bila tidak memberikan kompensasi langsung kepada pejabat daerah asal."
     ],
-    "kunci": 1,
-    "pembahasan": "Pesan utama pergeseran menuju kesadaran kebangsaan Sumpah Pemuda 1928 adalah menundukkan ego kedaerahan/primordialisme demi kepentingan kolektif lintas wilayah dan kemajuan nasional bersama (B). Opsi A mengandung primordialisme dan opsi D bersifat seremonial."
+    "kunci": 3,
+    "pembahasan": "Pesan utama pergeseran menuju kesadaran kebangsaan Sumpah Pemuda 1928 adalah menundukkan ego kedaerahan/primordialisme demi kepentingan kolektif lintas wilayah dan kemajuan nasional bersama (D). Opsi A mengandung primordialisme dan opsi B bersifat seremonial."
   },
   {
     "id": "DRL-TWK-78",
@@ -1177,14 +1177,14 @@ window.SKDApp.DATA_DRILLING_TWK = [
     "subtopik": "Integritas",
     "soal": "Ketua tim evaluasi kinerja meminta Raka menaikkan angka serapan layanan lapangan pada draf laporan resmi sebesar 12% agar unit kerja lolos penilaian predikat terbaik tahun ini, seraya mengingatkan bahwa penilaian SKP Raka berada di tangannya. Raka menolak permintaan tersebut dan tetap melampirkan data riil disertai analisis kendala teknis lapangan. Tindakan Raka secara khusus mencerminkan nilai integritas berupa...",
     "opsi": [
-      "Keberanian moral mempertahankan kebenaran meskipun berhadapan dengan tekanan otoritas atasan.",
+      "Kesederhanaan sikap karena tidak mengharapkan bonus predikat terbaik tahunan.",
       "Ketelitian teknis dalam menyusun tabel rekapitulasi laporan kinerja tahunan.",
       "Kemandirian pribadi untuk menyelesaikan laporan tepat waktu tanpa bantuan rekan kerja.",
-      "Kesederhanaan sikap karena tidak mengharapkan bonus predikat terbaik tahunan.",
+      "Keberanian moral menjaga kebenaran meski ditekan otoritas atasan.",
       "Keadilan dalam membagi beban kerja evaluasi di antara anggota tim lapangan."
     ],
-    "kunci": 0,
-    "pembahasan": "Inti skenario adalah tekanan atasan langsung yang mengancam penilaian karier (SKP) bawahan. Menolak manipulasi di bawah tekanan hierarki secara spesifik meneladankan nilai Keberanian (berani membela kebenaran meski berisiko secara struktural) (A)."
+    "kunci": 3,
+    "pembahasan": "Inti skenario adalah tekanan atasan langsung yang mengancam penilaian karier (SKP) bawahan. Menolak manipulasi di bawah tekanan hierarki secara spesifik meneladankan nilai Keberanian (berani membela kebenaran meski berisiko secara struktural) (D)."
   },
   {
     "id": "DRL-TWK-80",
@@ -1193,13 +1193,13 @@ window.SKDApp.DATA_DRILLING_TWK = [
     "soal": "Menjelang hari raya saat harga pangan nasional bergejolak akibat gangguan cuaca, pemilik usaha penggilingan beras mendapat tawaran ekspor dari pedagang luar negeri dengan keuntungan dua kali lipat harga pasar domestik. Namun, ia membatalkan tawaran tersebut dan tetap mendistribusikan stok berasnya ke pasar dalam negeri dengan harga wajar agar warga tidak kesulitan pangan. Sikap pengusaha tersebut paling tepat mencerminkan nilai...",
     "opsi": [
       "Cinta tanah air melalui pelestarian teknik pertanian tradisional daerah.",
-      "Patriotisme berupa kerelaan berkorban kepentingan pribadi demi ketahanan bangsa.",
+      "Kewajiban konstitusional warga sipil membantu tugas pengamanan aparat perbatasan.",
       "Kesadaran awal bela negara melalui penguasaan manajemen ekspor pangan.",
       "Nasionalisme etnik yang mengutamakan konsumen dari wilayah asal produsen saja.",
-      "Kewajiban konstitusional warga sipil membantu tugas pengamanan aparat perbatasan."
+      "Patriotisme berupa kerelaan berkorban kepentingan pribadi demi ketahanan bangsa."
     ],
-    "kunci": 1,
-    "pembahasan": "Ciri khas utama nilai Patriotisme (bagian inti Rela Berkorban dalam Bela Negara) adalah kesediaan menanggung pengorbanan nyata—dalam hal ini melepas peluang keuntungan berlipat (opportunity cost)—demi keselamatan dan stabilitas kepentingan nasional (B)."
+    "kunci": 4,
+    "pembahasan": "Ciri khas utama nilai Patriotisme (bagian inti Rela Berkorban dalam Bela Negara) adalah kesediaan menanggung pengorbanan nyata—dalam hal ini melepas peluang keuntungan berlipat (opportunity cost)—demi keselamatan dan stabilitas kepentingan nasional (E)."
   },
   {
     "id": "DRL-TWK-81",
@@ -1207,14 +1207,14 @@ window.SKDApp.DATA_DRILLING_TWK = [
     "subtopik": "Bela Negara",
     "soal": "Pasal 27 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara sesuai kapasitas perannya masing-masing. Pasangan aktualisasi peran bela negara nonmiliter yang paling tepat lintas profesi (pelajar, pekerja sektor vital, dan masyarakat umum) adalah...",
     "opsi": [
+      "Pelajar belajar dan menyaring hoaks; pekerja menjaga mutu produksi vital; warga menaati hukum dan mencegah panic buying.",
       "Pelajar mengikuti latihan baris-berbaris bersenjata; pekerja mogok menuntut kenaikan upah; warga berpatroli malam menggantikan kepolisian.",
-      "Pelajar serius belajar serta menyaring informasi hoaks; pekerja menjaga mutu dan kelancaran produksi strategis; masyarakat umum menaati hukum serta mencegah panic buying.",
       "Pelajar memboikot seluruh aplikasi digital asing; pekerja menimbun komoditas lokal; warga mengawasi perbatasan laut secara mandiri.",
       "Pelajar wajib mendaftar komponen cadangan sebelum lulus SMA; pekerja bekerja tanpa cuti; warga hanya berpartisipasi saat kondisi darurat perang.",
       "Pelajar mengkritik kebijakan pemerintah setiap hari; pekerja mengutamakan ekspor berharga tinggi; warga menolak seluruh produk luar negeri."
     ],
-    "kunci": 1,
-    "pembahasan": "Aktualisasi Bela Negara nonmiliter disesuaikan dengan posisi/peran sosial tiap warga: pelajar lewat prestasi belajar & literasi anti-hoaks, pekerja lewat profesionalisme menjaga sektor strategis/ekonomi, dan masyarakat umum lewat kepatuhan hukum serta menjaga stabilitas distribusi sosial (B)."
+    "kunci": 0,
+    "pembahasan": "Aktualisasi Bela Negara nonmiliter disesuaikan dengan posisi/peran sosial tiap warga: pelajar lewat prestasi belajar & literasi anti-hoaks, pekerja lewat profesionalisme menjaga sektor strategis/ekonomi, dan masyarakat umum lewat kepatuhan hukum serta menjaga stabilitas distribusi sosial (A)."
   },
   {
     "id": "DRL-TWK-82",
@@ -1237,14 +1237,14 @@ window.SKDApp.DATA_DRILLING_TWK = [
     "subtopik": "Empat Konsensus Kebangsaan",
     "soal": "Menjelang pelaksanaan proyek pembangunan jembatan penghubung dua kecamatan, sempat muncul gesekan antarkelompok warga akibat isu pembagian lokasi pasar baru. Tokoh masyarakat setempat kemudian mengajak seluruh pihak duduk bersama untuk menurunkan ego golongan masing-masing agar proyek demi kepentingan bersama masyarakat luas tetap berjalan harmonis. Sikap para tokoh yang selaras dengan simbol lambang Pohon Beringin pada perisai Garuda Pancasila adalah...",
     "opsi": [
-      "Membuka ruang diskusi terbuka guna menentukan suara terbanyak dalam memilih lokasi pasar.",
       "Menempatkan persatuan dan kepentingan bersama lintas kelompok di atas ego golongan tertentu.",
+      "Membuka ruang diskusi terbuka guna menentukan suara terbanyak dalam memilih lokasi pasar.",
       "Membagikan bantuan sembako kepada warga kurang mampu yang tinggal di sekitar proyek jembatan.",
       "Memastikan setiap warga berhak beribadah dengan tenang selama pengerjaan proyek berlangsung.",
       "Menetapkan aturan jam kerja bergilir secara adil dan proporsional bagi seluruh pekerja proyek."
     ],
-    "kunci": 1,
-    "pembahasan": "Lambang Pohon Beringin mewakili Sila ke-3 Pancasila (Persatuan Indonesia). Kata kuncinya adalah mengutamakan persatuan, kesatuan, dan kepentingan bersama di atas kepentingan pribadi atau golongan (B), membedakannya dari Sila 4 (voting/musyawarah, opsi A) dan Sila 5 (keadilan proporsional, opsi E)."
+    "kunci": 0,
+    "pembahasan": "Lambang Pohon Beringin mewakili Sila ke-3 Pancasila (Persatuan Indonesia). Kata kuncinya adalah mengutamakan persatuan, kesatuan, dan kepentingan bersama di atas kepentingan pribadi atau golongan, bukan sekadar mekanisme voting/musyawarah (B) maupun keadilan proporsional (E) (A)."
   },
   {
     "id": "DRL-TWK-84",
@@ -1275,5 +1275,35 @@ window.SKDApp.DATA_DRILLING_TWK = [
     ],
     "kunci": 3,
     "pembahasan": "Kalimat (1), (2), (3), dan (5) menyajikan fakta terverifikasi (jumlah pemohon, rata-rata menit, jumlah loket fisik, tanggal operasional). Kalimat (4) merupakan OPINI karena mengandung penilaian subjektif dan kata sifat evaluatif (\"jauh lebih sejuk\", \"tampak sangat memuaskan\", \"layak ditiru\") (D)."
+  },
+  {
+    "id": "DRL-TWK-86",
+    "kategori": "TWK",
+    "subtopik": "Bahasa Indonesia",
+    "soal": "Manakah kelompok kosakata kedinasan berikut yang seluruh penulisannya sudah BAKU menurut Kamus Besar Bahasa Indonesia (KBBI) dan EYD V?",
+    "opsi": [
+      "jadual, kuitansi, apotik, nasihat, mengonsumsi",
+      "jadwal, kuitansi, apotek, nasihat, mengonsumsi",
+      "jadwal, kwitansi, apotek, nasehat, mengonsumsi",
+      "jadwal, kuitansi, apotek, nasihat, mengkonsumsi",
+      "jadual, kuitansi, apotek, nasehat, memengaruhi"
+    ],
+    "kunci": 1,
+    "pembahasan": "Seluruh kata pada opsi B baku dalam KBBI: jadwal (bukan jadual), kuitansi (bukan kwitansi), apotek (bukan apotik), nasihat (bukan nasehat), serta mengonsumsi karena huruf awal kata dasar \"konsumsi\" luluh setelah awalan meN- (bukan mengkonsumsi) (B)."
+  },
+  {
+    "id": "DRL-TWK-87",
+    "kategori": "TWK",
+    "subtopik": "Empat Konsensus Kebangsaan",
+    "soal": "Algoritma media sosial kerap membentuk ruang gema (echo chamber) sehingga pengguna hanya terpapar pandangan kelompok sepaham dan mudah meremehkan budaya daerah lain. Sikap paling tepat menjaga semboyan Bhinneka Tunggal Ika di era digital adalah...",
+    "opsi": [
+      "Membatasi ruang interaksi digital warga agar setiap komentar publik harus disetujui lebih dulu oleh administrator.",
+      "Menyeragamkan konten budaya lokal pada kanal media pemerintah memakai satu ragam bahasa populer perkotaan.",
+      "Membangun literasi digital lintas budaya serta dialog terbuka yang menghormati perbedaan tanpa polarisasi identitas.",
+      "Mengelompokkan forum diskusi komunitas daring berdasarkan provinsi asal supaya perbedaan adat tidak memicu debat.",
+      "Menghapus seluruh unggahan bertema keragaman tradisi dari media sosial instansi demi meredam perselisihan."
+    ],
+    "kunci": 2,
+    "pembahasan": "Bhinneka Tunggal Ika menuntut penghormatan atas keragaman sebagai kekuatan pemersatu. Menghadapi polarisasi ruang gema digital memerlukan penguatan literasi lintas budaya dan dialog konstruktif yang terbuka, bukan sensor kaku, penyeragaman, atau segregasi asal daerah (C)."
   }
 ];

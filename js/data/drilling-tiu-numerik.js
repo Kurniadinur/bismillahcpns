@@ -2039,5 +2039,75 @@ window.SKDApp.DATA_DRILLING_TIU_NUMERIK = [
     ],
     "kunci": 2,
     "pembahasan": "Misal banyak anak = m dan dewasa = n, maka total pendapatan = 15.000m + 25.000n. Dari (1) saja: m + n = 80 tidak cukup karena harga tiket berbeda. Dari (2) saja: n − m = 16 tidak cukup menentukan jumlah pasti. Jika (1) dan (2) digabung: 2n = 96 → n = 48 dan m = 32, sehingga pendapatan = Rp1.680.000 dapat ditentukan unik. Jadi DUA pernyataan BERSAMA-SAMA cukup (C)."
+  },
+  {
+    "id": "DRL-TIU-198",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Perbandingan Kuantitatif",
+    "soal": "Apabila t merupakan sembarang bilangan real tak nol dengan P = t² − t dan Q = t³ − t, manakah pernyataan hubungan antara P dan Q yang tepat?",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Perbandingan Kuantitatif P dan Q",
+      "headers": [
+        "P",
+        "Q"
+      ],
+      "rows": [
+        [
+          "t² − t",
+          "t³ − t"
+        ]
+      ]
+    },
+    "opsi": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Hubungan antara P dan Q tidak dapat ditentukan"
+    ],
+    "kunci": 4,
+    "pembahasan": "Uji nilai t berbeda: jika t = 2, maka P = 4 − 2 = 2 dan Q = 8 − 2 = 6 (sehingga P < Q). Namun jika t = −2, maka P = 4 − (−2) = 6 dan Q = −8 − (−2) = −6 (sehingga P > Q); bahkan untuk t = 1/2 diperoleh P = −1/4 > Q = −3/8. Karena dapat menghasilkan hubungan bertolak belakang, hubungan P dan Q tidak dapat ditentukan (E)."
+  },
+  {
+    "id": "DRL-TIU-199",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Soal Cerita",
+    "soal": "Tabel berikut mencatat jumlah berkas perizinan yang diselesaikan tiga cabang layanan pada tahun 2024 dan 2025.\n\nBerdasarkan data tersebut, cabang dengan PERSENTASE pertumbuhan tertinggi beserta besar kenaikannya berturut-turut adalah...",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Realisasi Penyelesaian Berkas per Cabang",
+      "headers": [
+        "Cabang",
+        "Tahun 2024",
+        "Tahun 2025"
+      ],
+      "rows": [
+        [
+          "Cabang Utara",
+          "200 berkas",
+          "270 berkas"
+        ],
+        [
+          "Cabang Selatan",
+          "500 berkas",
+          "625 berkas"
+        ],
+        [
+          "Cabang Barat",
+          "400 berkas",
+          "520 berkas"
+        ]
+      ]
+    },
+    "opsi": [
+      "Cabang Utara dengan pertumbuhan 35%",
+      "Cabang Barat dengan pertumbuhan 30%",
+      "Cabang Selatan dengan pertumbuhan 25%",
+      "Cabang Utara dengan pertumbuhan 70%",
+      "Cabang Selatan dengan pertumbuhan 125%"
+    ],
+    "kunci": 0,
+    "pembahasan": "Hitung persentase pertumbuhan masing-masing cabang: Utara = (270 − 200)/200 × 100% = 70/200 = 35%; Selatan = (625 − 500)/500 × 100% = 125/500 = 25%; Barat = (520 − 400)/400 × 100% = 120/400 = 30%. Meskipun kenaikan absolut Utara paling kecil (70 berkas), persentase pertumbuhannya paling tinggi sebesar 35% (A)."
   }
 ];
