@@ -1042,11 +1042,11 @@ window.SKDApp.DATA_DRILLING_TWK = [
     "subtopik": "Bahasa Indonesia",
     "soal": "Penulisan daftar pustaka dari buku karya satu penulis menurut kaidah umum penulisan ilmiah Bahasa Indonesia (EYD V) yang benar adalah...",
     "opsi": [
-      "Mahfud MD, 2017, Politik Hukum di Indonesia, Jakarta: Rajawali Pers.",
+      "Mahfud MD, 2017, <i>Politik Hukum di Indonesia</i>, Jakarta: Rajawali Pers.",
       "MD, Mahfud. 2017. \"Politik Hukum di Indonesia\". Jakarta: Rajawali Pers.",
-      "Mahfud, Moh. 2017. Politik Hukum di Indonesia. Jakarta: Rajawali Pers.",
-      "Moh. Mahfud. (2017). Politik Hukum di Indonesia. Jakarta: Rajawali Pers.",
-      "Mahfud MD. 2017. Politik Hukum di Indonesia. Jakarta, Rajawali Pers."
+      "Mahfud, Moh. 2017. <i>Politik Hukum di Indonesia</i>. Jakarta: Rajawali Pers.",
+      "Moh. Mahfud. (2017). <i>Politik Hukum di Indonesia</i>. Jakarta: Rajawali Pers.",
+      "Mahfud MD. 2017. <i>Politik Hukum di Indonesia</i>. Jakarta, Rajawali Pers."
     ],
     "kunci": 2,
     "pembahasan": "Dalam kaidah daftar pustaka baku bahasa Indonesia: Nama belakang penulis diletakkan di depan diikuti koma dan nama depan, titik, tahun terbit, titik, judul buku dicetak miring (tanpa tanda kutip), titik, kota terbit, titik dua, nama penerbit, titik (C)."

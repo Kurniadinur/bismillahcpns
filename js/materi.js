@@ -206,8 +206,14 @@
       .replace(/'/g, '&#39;');
   }
 
+  function formatRichInline(str) {
+    return escHtml(str)
+      .replace(/&lt;i&gt;([\s\S]*?)&lt;\/i&gt;/g, '<em>$1</em>')
+      .replace(/&lt;em&gt;([\s\S]*?)&lt;\/em&gt;/g, '<em>$1</em>');
+  }
+
   function formatSoalHtml(text) {
-    return escHtml(text).replace(/\n/g, '<br>');
+    return formatRichInline(text).replace(/\n/g, '<br>');
   }
 
   function klasterBadgeClass(klaster) {
@@ -660,7 +666,7 @@
         <button type="button" class="${cls}" data-drill-qid="${escHtml(q.id)}" data-drill-opt="${oIdx}">
           <span class="opt-radio"></span>
           <span class="opt-letter">${LETTERS[oIdx]}.</span>
-          <span class="opt-text">${escHtml(optText)}</span>
+          <span class="opt-text">${formatRichInline(optText)}</span>
           ${weightTag}
         </button>`;
       })
@@ -689,7 +695,7 @@
           <span class="badge ${statusCls}">${statusTxt}</span>
           <strong>${isTkp ? `Poin 5: ${LETTERS[bestIdx]}` : `Kunci: ${LETTERS[bestIdx]}`}</strong>
         </div>
-        <p class="explain-body">${escHtml(q.pembahasan)}</p>
+        <p class="explain-body">${formatRichInline(q.pembahasan)}</p>
       </div>`;
     }
 
@@ -882,17 +888,17 @@
             <details class="mat-sec-collapse" ${idx === 0 ? 'open' : ''}>
               <summary>${escHtml(sec.judul)} <span class="badge badge-blue">${(sec.poin || []).length} poin</span></summary>
               <div class="mat-sec-collapse-body">
-                <ul>${(sec.poin || []).map((pt) => `<li>${escHtml(pt)}</li>`).join('')}</ul>
+                <ul>${(sec.poin || []).map((pt) => `<li>${formatRichInline(pt)}</li>`).join('')}</ul>
               </div>
             </details>`
             )
             .join('')
-        : `<ul class="skb-mod-list mat-clean-list">${(m.poinKunci || []).map((p) => `<li>${escHtml(p)}</li>`).join('')}</ul>`;
+        : `<ul class="skb-mod-list mat-clean-list">${(m.poinKunci || []).map((p) => `<li>${formatRichInline(p)}</li>`).join('')}</ul>`;
 
     const trapHtml =
       Array.isArray(m.jebakanBKN) && m.jebakanBKN.length
-        ? `<details class="mat-trap-collapse"><summary>Waspada Jebakan BKN</summary><div class="mat-trap-collapse-body"><ul>${m.jebakanBKN.map((j) => `<li>${escHtml(j)}</li>`).join('')}</ul></div></details>`
-        : `<details class="mat-trap-collapse"><summary>Fokus &amp; Jebakan BKN</summary><div class="mat-trap-collapse-body">${escHtml(m.catatanFr)}</div></details>`;
+        ? `<details class="mat-trap-collapse"><summary>Waspada Jebakan BKN</summary><div class="mat-trap-collapse-body"><ul>${m.jebakanBKN.map((j) => `<li>${formatRichInline(j)}</li>`).join('')}</ul></div></details>`
+        : `<details class="mat-trap-collapse"><summary>Fokus &amp; Jebakan BKN</summary><div class="mat-trap-collapse-body">${formatRichInline(m.catatanFr)}</div></details>`;
 
     panel.innerHTML = `
       <div class="panel-title-bar">
