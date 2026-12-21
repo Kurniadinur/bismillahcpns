@@ -23,7 +23,8 @@ window.SKDApp.MATERI_TWK = {
           judul: '1. Hakikat Nasionalisme Indonesia (Civic Nationalism)',
           poin: [
             'Indonesia menganut nasionalisme sipil yang inklusif: persatuan dibangun di atas kesatuan nasib, cita-cita bersama, Pancasila, dan UUD NRI 1945—bukan kesamaan suku, agama, atau ras.',
-            'Lawan kata yang sering diujikan: Etnosentrisme/Primordialisme (mengutamakan daerah/suku sendiri dalam jabatan publik) dan Chauvinisme (mencintai bangsa sendiri secara berlebihan sambil merendahkan bangsa lain; bertentangan dengan Sila ke-2 & ke-3).'
+            'Lawan kata yang sering diujikan: Etnosentrisme/Primordialisme (mengutamakan daerah/suku sendiri dalam jabatan publik) dan Chauvinisme (mencintai bangsa sendiri secara berlebihan sambil merendahkan bangsa lain; bertentangan dengan Sila ke-2 & ke-3).',
+            'Posisi Cinta Tanah Air & Patriotisme: Cinta Tanah Air masuk ke Nasionalisme jika soal menekankan rasa bangga, persatuan lintas daerah, serta memajukan identitas dan produk bangsa. Namun, jika fokusnya aksi menjaga wilayah/SDA atau ada pengorbanan nyata demi bangsa (Patriotisme), keduanya masuk ke rumpun Bela Negara.'
           ]
         },
         {
@@ -111,11 +112,11 @@ window.SKDApp.MATERI_TWK = {
         {
           judul: '2. Lima Nilai Dasar Bela Negara & Peran Nyata ASN',
           poin: [
-            'Cinta Tanah Air: melestarikan lingkungan/hutan/sungai, menjaga kedaulatan wilayah & kekayaan alam.',
+            'Cinta Tanah Air (dalam Bela Negara): bukan sekadar rasa bangga, melainkan tindakan menjaga kelestarian lingkungan/hutan/sungai, kekayaan alam, dan kedaulatan wilayah (berbeda dengan Nasionalisme yang lebih menonjolkan rasa bangga, identitas, dan produk bangsa).',
             'Sadar Berbangsa & Bernegara: menjaga kerukunan di tengah ketegangan SARA, memverifikasi fakta, kolaborasi tokoh masyarakat & aparat.',
             'Setia pada Pancasila sebagai Ideologi Negara: menyaring provokasi, menolak radikalisme/ekstremisme kekerasan dan upaya mengganti dasar negara.',
             'Rela Berkorban untuk Bangsa dan Negara: mendahulukan keselamatan warga/layanan darurat bencana di atas kenyamanan pribadi.',
-            'Pembeda Patriotisme vs Nasionalisme (Kasus Ekonomi/Sosial): Patriotisme menekankan kerelaan berkorban (opportunity cost — mis. merelakan margin keuntungan pribadi lebih kecil demi ketahanan pasokan nasional atau mencegah panic buying); sedangkan Nasionalisme menekankan identitas, persatuan lintas suku, dan kebanggaan produk bangsa.',
+            'Patriotisme Masuk Bela Negara: Patriotisme adalah wujud nilai "Rela Berkorban"—ciri utamanya ada pengorbanan nyata (melepas keuntungan finansial, waktu, atau kenyamanan pribadi demi warga/negara, mis. merelakan margin laba demi ketahanan pasokan nasional atau menolak kontrak besar saat bencana).',
             'Aktualisasi Bela Negara Lintas Strata: Pelajar/mahasiswa berprestasi melalui riset & literasi digital; pekerja menjaga etos dan mutu produksi strategis; masyarakat umum menaati hukum serta menjaga kerukunan distribusi barang kebutuhan tanpa menimbun.',
             'Kemampuan Awal Bela Negara: kesiapsiagaan fisik & psikis/intelektual (kebugaran, literasi kritis anti-hoaks, disiplin, analisis isu kontemporer).'
           ]
@@ -240,6 +241,12 @@ window.SKDApp.MATERI_TWK = {
         nasionalisme: 'Memprioritaskan produk ber-TKDN & melayani tanpa diskriminasi suku/daerah',
         integritas: 'Menolak amplop/parsel & melapor UPG/KPK; mundur saat menilai keluarga',
         belaNegara: 'Mengamankan sistem data publik, edukasi anti-hoaks warga, tanggap darurat'
+      },
+      {
+        aspek: 'Patriotisme & Cinta Tanah Air',
+        nasionalisme: 'Cinta tanah air = rasa bangga, persatuan, dan memajukan identitas/produk bangsa',
+        integritas: 'Pengabdian jujur, amanah, dan bersih tanpa pamrih di tengah tekanan',
+        belaNegara: 'Patriotisme (rela berkorban nyata) & Cinta tanah air (menjaga wilayah, hutan/sungai, & SDA)'
       }
     ],
     pasalUUD: [
