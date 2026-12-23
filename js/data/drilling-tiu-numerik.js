@@ -2109,5 +2109,367 @@ window.SKDApp.DATA_DRILLING_TIU_NUMERIK = [
     ],
     "kunci": 0,
     "pembahasan": "Hitung persentase pertumbuhan masing-masing cabang: Utara = (270 − 200)/200 × 100% = 70/200 = 35%; Selatan = (625 − 500)/500 × 100% = 125/500 = 25%; Barat = (520 − 400)/400 × 100% = 120/400 = 30%. Meskipun kenaikan absolut Utara paling kecil (70 berkas), persentase pertumbuhannya paling tinggi sebesar 35% (A)."
+  },
+  {
+    "id": "DRL-TIU-211",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Berhitung",
+    "soal": "Nilai tepat dari operasi hitung ((509 × 255) ÷ 17) adalah...",
+    "opsi": [
+      "7.620",
+      "7.635",
+      "7.650",
+      "7.665",
+      "7.680"
+    ],
+    "kunci": 1,
+    "pembahasan": "Sederhanakan pembagi lebih dulu: 255 ÷ 17 = 15 (tepat habis terbagi). Lalu gunakan struktur selisih satu dari kelipatan bulat: 509 × 15 = (510 − 1) × 15 = 7.650 − 15 = 7.635 (B). Pengecoh 7.650 muncul jika faktor 509 keliru dibulatkan menjadi 510 tanpa mengurangi 15."
+  },
+  {
+    "id": "DRL-TIU-212",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Berhitung",
+    "soal": "Hasil perhitungan tepat dari ((719 ÷ 18) × 144) adalah...",
+    "opsi": [
+      "5.616",
+      "5.744",
+      "5.752",
+      "5.760",
+      "5.768"
+    ],
+    "kunci": 2,
+    "pembahasan": "Hindari membulatkan 719 ÷ 18 di awal. Susun ulang urutan perkalian dan pembagian: (719 × 144) ÷ 18 = 719 × (144 ÷ 18) = 719 × 8. Dengan trik (720 − 1) × 8 = 5.760 − 8 = 5.752 (C). Pengecoh 5.760 mengabaikan pengurangan −1 × 8, sedangkan 5.616 berasal dari pemotongan 719 ÷ 18 menjadi 39."
+  },
+  {
+    "id": "DRL-TIU-213",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Berhitung",
+    "soal": "Pasangan operasi pembagian manakah yang menghasilkan nilai HASIL BAGI yang SAMA PERSIS dengan 513 ÷ 19?",
+    "opsi": [
+      "546 ÷ 21",
+      "644 ÷ 23",
+      "676 ÷ 26",
+      "621 ÷ 23",
+      "588 ÷ 21"
+    ],
+    "kunci": 3,
+    "pembahasan": "Hitung nilai target: 513 ÷ 19 = 27 (cek: 19 × 27 = 20 × 27 − 27 = 540 − 27 = 513). Uji setiap opsi: A = 546 ÷ 21 = 26; B = 644 ÷ 23 = 28; C = 676 ÷ 26 = 26; D = 621 ÷ 23 = 27 (cek: 23 × 27 = 23 × 30 − 69 = 690 − 69 = 621); E = 588 ÷ 21 = 28. Hanya D yang bernilai tepat 27, sedangkan pengecoh lain meleset tepat ±1 (D)."
+  },
+  {
+    "id": "DRL-TIU-214",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Kecukupan Data",
+    "soal": "Tabel berikut mencatat realisasi produksi harian awal beserta tarif insentif per unit pada sebuah lini perakitan. Berapakah total insentif produksi yang harus dibayarkan selama 10 hari kerja?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Jumlah pekerja yang bertugas pada hari ke-3 hingga ke-10 selalu sama dengan jumlah pekerja pada hari ke-1 dan ke-2.\n(2) Produktivitas harian per pekerja pada hari ke-3 hingga ke-10 selalu konstan sama seperti pada hari ke-1 dan ke-2, tanpa adanya perubahan durasi shift.",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Catatan Awal Lini Perakitan & Tarif Insentif",
+      "headers": [
+        "Keterangan",
+        "Nilai Tercatat"
+      ],
+      "rows": [
+        [
+          "Produksi Hari ke-1",
+          "120 unit"
+        ],
+        [
+          "Produksi Hari ke-2",
+          "120 unit"
+        ],
+        [
+          "Tarif Insentif per Unit",
+          "Rp10.000"
+        ]
+      ]
+    },
+    "opsi": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "kunci": 2,
+    "pembahasan": "Total produksi 10 hari hanya dapat dimodelkan sebagai 10 × 120 = 1.200 unit jika laju produksi harian konstan. Pernyataan (1) saja tidak cukup karena walau jumlah pekerja tetap, produktivitas per pekerja bisa berubah. Pernyataan (2) saja tidak cukup karena walau laju per pekerja konstan, jumlah pekerjanya bisa bertambah atau berkurang. Menggabungkan (1) dan (2) memastikan produksi konstan 120 unit/hari sehingga total insentif pasti Rp12.000.000 (C)."
+  },
+  {
+    "id": "DRL-TIU-215",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Kecukupan Data",
+    "soal": "Sebuah tangki penampungan air tertutup dilengkapi satu pipa pengisi dan satu pipa pembuangan. Berapakah perubahan bersih (selisih antara volume akhir dan volume awal) air di dalam tangki setelah kedua pipa dibuka bersamaan selama tepat 2 jam?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Volume awal air di dalam tangki tepat sebelum kedua pipa dibuka adalah 4.500 liter.\n(2) Pipa pengisi mengalirkan air dengan debit tetap 35 liter/menit, sedangkan pipa pembuangan mengeluarkan air dengan debit tetap 20 liter/menit.",
+    "opsi": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "kunci": 1,
+    "pembahasan": "Yang ditanyakan adalah perubahan bersih volume (arus masuk − arus keluar), bukan volume akhir absolut. Pernyataan (1) hanya memberi saldo statis awal (4.500 liter) tanpa informasi debit sehingga tidak cukup. Pernyataan (2) memberi laju masuk dan keluar tetap selama 2 jam (120 menit): perubahan bersih = (35 − 20) × 120 = +1.800 liter. Jadi (2) SAJA sudah cukup (B)."
+  },
+  {
+    "id": "DRL-TIU-216",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Kecukupan Data",
+    "soal": "Tabel berikut memuat target sasaran awal dan jumlah anak yang telah terlayani pada sebuah program imunisasi daerah. Berapakah persentase cakupan imunisasi terbaru setelah pemerintah melakukan pemutakhiran data sasaran?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Berdasarkan pemutakhiran data kependudukan, jumlah sasaran baru turun 10% dibandingkan target sasaran awal.\n(2) Jumlah anak yang telah terlayani tahun ini meningkat 20% dibandingkan realisasi tahun lalu.",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Data Awal Program Imunisasi Daerah",
+      "headers": [
+        "Komponen",
+        "Jumlah"
+      ],
+      "rows": [
+        [
+          "Target Sasaran Awal",
+          "2.500 anak"
+        ],
+        [
+          "Anak Sudah Terlayani",
+          "1.800 anak"
+        ]
+      ]
+    },
+    "opsi": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "kunci": 0,
+    "pembahasan": "Cakupan terbaru = (anak sudah terlayani ÷ target sasaran baru) × 100%. Dari pernyataan (1) saja: target sasaran baru = 90% × 2.500 = 2.250 anak, sehingga cakupan baru = 1.800 ÷ 2.250 × 100% = 80% (unik dan cukup). Pernyataan (2) hanya membandingkan realisasi terhadap tahun lalu sehingga tidak memberi informasi tentang basis sasaran baru (tidak cukup). Jadi (1) SAJA cukup (A)."
+  },
+  {
+    "id": "DRL-TIU-217",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Kecukupan Data",
+    "soal": "Tabel berikut memuat tiga tahapan pekerjaan yang wajib diselesaikan secara berurutan oleh satu tim renovasi tanpa tumpang tindih waktu. Berapa hari kerja total yang dibutuhkan untuk menuntaskan SELURUH paket pekerjaan tersebut?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Tim menyelesaikan pekerjaan Desain dengan kecepatan tetap 2 berkas/hari dan Konstruksi 8 ruang/hari.\n(2) Waktu penyelesaian Konstruksi sama persis dengan waktu penyelesaian Desain.",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Rincian Beban Paket Renovasi Gedung",
+      "headers": [
+        "Tahap Pekerjaan",
+        "Volume Target"
+      ],
+      "rows": [
+        [
+          "Desain Teknis",
+          "10 berkas"
+        ],
+        [
+          "Konstruksi Fisik",
+          "40 ruang"
+        ],
+        [
+          "Pengujian Akhir",
+          "20 titik"
+        ]
+      ]
+    },
+    "opsi": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "kunci": 4,
+    "pembahasan": "Dari pernyataan (1): Desain membutuhkan 10 ÷ 2 = 5 hari dan Konstruksi 40 ÷ 8 = 5 hari. Pernyataan (2) hanya menegaskan kembali kesamaan durasi Desain dan Konstruksi. Namun, baik (1) maupun (2) — bahkan ketika digabungkan — sama sekali tidak memberikan kecepatan kerja ataupun durasi tahap ketiga (Pengujian Akhir: 20 titik). Total waktu seluruh paket tidak dapat ditentukan (E)."
+  },
+  {
+    "id": "DRL-TIU-218",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka Bentuk Tabel",
+    "soal": "Setiap baris pada susunan tiga kolom di bawah ini menerapkan satu aturan hitung yang sama. Tentukan angka pengganti tanda (?) pada ujung kanan baris terbawah!",
+    "visual": {
+      "kind": "number-table",
+      "rows": [
+        [
+          4,
+          5,
+          31
+        ],
+        [
+          6,
+          7,
+          57
+        ],
+        [
+          7,
+          8,
+          "?"
+        ]
+      ]
+    },
+    "opsi": [
+      "73",
+      "69",
+      "71",
+      "75",
+      "77"
+    ],
+    "kunci": 0,
+    "pembahasan": "Uji pola Kolom 3 = (Kolom 1)² + 3 × (Kolom 2). Baris 1: 4² + 3(5) = 16 + 15 = 31 (cocok). Baris 2: 6² + 3(7) = 36 + 21 = 57 (cocok). Terapkan pada Baris 3: 7² + 3(8) = 49 + 24 = 73 (A)."
+  },
+  {
+    "id": "DRL-TIU-219",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka Bentuk Tabel",
+    "soal": "Tabel berikut mencatat beberapa suku yang tersebar dari sebuah barisan aritmetika. Nilai suku U₂₀ yang menggantikan tanda (?) pada baris terakhir adalah...",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Suku Terpilih pada Barisan Aritmetika",
+      "headers": [
+        "Indeks Suku (n)",
+        "Nilai Suku (Uₙ)"
+      ],
+      "rows": [
+        [
+          "3",
+          "19"
+        ],
+        [
+          "7",
+          "43"
+        ],
+        [
+          "12",
+          "73"
+        ],
+        [
+          "20",
+          "?"
+        ]
+      ]
+    },
+    "opsi": [
+      "115",
+      "119",
+      "125",
+      "127",
+      "121"
+    ],
+    "kunci": 4,
+    "pembahasan": "Hitung beda sejati (b) dari selisih indeks dan nilai suku: b = (U₇ − U₃) ÷ (7 − 3) = (43 − 19) ÷ 4 = 24 ÷ 4 = 6. Verifikasi ke suku ke-12: 43 + (12 − 7) × 6 = 43 + 30 = 73 (konsisten). Maka U₂₀ = U₁₂ + (20 − 12) × 6 = 73 + 48 = 121 (E)."
+  },
+  {
+    "id": "DRL-TIU-220",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka Bentuk Tabel",
+    "soal": "Tabel berikut memuat pasangan indeks suku (n) dan nilai (Uₙ) pada suatu barisan aritmetika. Indeks n (?) yang menghasilkan nilai suku Uₙ = 93 adalah...",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Pencarian Indeks pada Barisan Aritmetika",
+      "headers": [
+        "Indeks Suku (n)",
+        "Nilai Suku (Uₙ)"
+      ],
+      "rows": [
+        [
+          "4",
+          "21"
+        ],
+        [
+          "8",
+          "37"
+        ],
+        [
+          "13",
+          "57"
+        ],
+        [
+          "?",
+          "93"
+        ]
+      ]
+    },
+    "opsi": [
+      "20",
+      "22",
+      "21",
+      "23",
+      "24"
+    ],
+    "kunci": 1,
+    "pembahasan": "Tentukan beda barisan: b = (U₈ − U₄) ÷ (8 − 4) = (37 − 21) ÷ 4 = 4. Cek ke U₁₃: 37 + (13 − 8) × 4 = 57 (sesuai). Dari U₁₃ = 57 menuju Uₙ = 93 dibutuhkan tambahan 93 − 57 = 36 = 9 × 4, sehingga n = 13 + 9 = 22 (B)."
+  },
+  {
+    "id": "DRL-TIU-221",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Soal Cerita",
+    "soal": "Petugas keuangan memeriksa rekapitulasi penjualan alat tulis kantor pada tabel berikut. Di antara lima baris data tersebut, terdapat SATU baris dengan kesalahan pencatatan nilai bersih setelah diskon. Baris barang manakah yang keliru beserta besar selisih pencatatannya?",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Rekapitulasi Penjualan Alat Tulis Kantor",
+      "headers": [
+        "Produk",
+        "Harga Satuan",
+        "Terjual",
+        "Diskon",
+        "Nilai Tercatat"
+      ],
+      "rows": [
+        [
+          "Kertas A4",
+          "Rp50.000",
+          "12 rim",
+          "10%",
+          "Rp540.000"
+        ],
+        [
+          "Tinta Hitam",
+          "Rp80.000",
+          "5 botol",
+          "5%",
+          "Rp380.000"
+        ],
+        [
+          "Map Arsip",
+          "Rp25.000",
+          "20 pak",
+          "10%",
+          "Rp450.000"
+        ],
+        [
+          "Pulpen Gel",
+          "Rp15.000",
+          "40 lusin",
+          "15%",
+          "Rp540.000"
+        ],
+        [
+          "Binder Clip",
+          "Rp10.000",
+          "30 kotak",
+          "0%",
+          "Rp300.000"
+        ]
+      ]
+    },
+    "opsi": [
+      "Kertas A4, tercatat lebih rendah Rp60.000",
+      "Tinta Hitam, tercatat lebih tinggi Rp20.000",
+      "Map Arsip, tercatat lebih rendah Rp25.000",
+      "Pulpen Gel, tercatat lebih tinggi Rp30.000",
+      "Binder Clip, tercatat lebih tinggi Rp15.000"
+    ],
+    "kunci": 3,
+    "pembahasan": "Verifikasi kelima baris: (1) Kertas A4 = 12 × 50.000 × 0,90 = Rp540.000 (tepat); (2) Tinta Hitam = 5 × 80.000 × 0,95 = Rp380.000 (tepat); (3) Map Arsip = 20 × 25.000 × 0,90 = Rp450.000 (tepat); (4) Pulpen Gel = 40 × 15.000 × 0,85 = 600.000 × 0,85 = Rp510.000, sedangkan tercatat Rp540.000 — selisih lebih tinggi Rp30.000 (KELIRU); (5) Binder Clip = 30 × 10.000 = Rp300.000 (tepat) (D)."
+  },
+  {
+    "id": "DRL-TIU-222",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Soal Cerita",
+    "soal": "Harga dasar sebuah paket pengadaan bernilai P rupiah mengalami kenaikan penyesuaian sebesar 25%, kemudian diberi potongan negosiasi 20%, lalu dikenakan pajak layanan 10% dihitung dari harga setelah potongan. Bentuk perkalian manakah yang SELALU setara dengan harga akhir paket tersebut?",
+    "opsi": [
+      "P × (1 + 0,25 − 0,20 + 0,10)",
+      "P × 0,80 × 1,30",
+      "P × 1,20 × 0,90",
+      "P × 1,25 × 0,90",
+      "P × (5/4) × (4/5) × (11/10)"
+    ],
+    "kunci": 4,
+    "pembahasan": "Perubahan beruntun bersifat multiplikatif, bukan aditif. Kenaikan 25% = faktor 1,25 = 5/4; potongan 20% = faktor 0,80 = 4/5; pajak layanan 10% = faktor 1,10 = 11/10. Maka harga akhir = P × (5/4) × (4/5) × (11/10) = 1,10P (E). Cek pengecoh: A = 1,15P; B = 1,04P; C = 1,08P; D = 1,125P."
   }
 ];

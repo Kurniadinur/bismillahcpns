@@ -731,5 +731,199 @@ window.SKDApp.DATA_DRILLING_TKP = [
     ],
     bobot: [2, 3, 1, 5, 4],
     pembahasan: 'Skor 5 (D): meluruskan propaganda cherry-picked lewat literasi kritis berbasis bukti dan sumber sejarah kredibel yang merangkul nalar, bukan melabeli defensif atau membiarkan hoaks.'
+  },
+
+  // ==================== TAMBAHAN MODEL VIRACUN 2: DUAL-BALANCE & DUE-PROCESS (12 SOAL) ====================
+  {
+    id: 'DRL-TKP-46',
+    kategori: 'TKP',
+    subtopik: 'Pelayanan Publik',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Saat jam layanan loket bantuan sosial tinggal menyisakan empat puluh menit dan antrean masih cukup panjang, seorang pendamping warga lansia datang membawa surat kuasa yang belum dilegalisasi karena penerima manfaat sedang dirawat mendadak. Sikap paling tepat yang menyeimbangkan empati pelayanan dan kepatuhan prosedur adalah...',
+    opsi: [
+      'Memeriksa keabsahan dokumen pendukung sementara secara teliti, menjelaskan alur verifikasi darurat resmi tanpa melanggar syarat pencairan, serta menjaga kelancaran antrean di belakangnya.',
+      'Membantu menghubungi petugas kelurahan untuk menanyakan cara legalisasi cepat meskipun sedikit menahan laju pelayanan pada loket yang sedang ramai.',
+      'Menyampaikan kekurangan persyaratan secara sopan lalu menjadwalkan kedatangan ulang pemohon pada hari kerja berikutnya setelah dokumen lengkap.',
+      'Menolak langsung berkas tersebut dan mengarahkan pemohon membaca daftar persyaratan di papan pengumuman ruang tunggu.',
+      'Tetap mencairkan bantuan tersebut saat itu juga tanpa surat kuasa sah atas dasar rasa iba terhadap kondisi kesehatan lansia.'
+    ],
+    bobot: [5, 4, 3, 2, 1],
+    pembahasan: 'Skor 5 (A): menyeimbangkan empati dan kepatuhan SOP—memberi jalur verifikasi darurat resmi tanpa menerabas syarat pencairan maupun mengorbankan antrean warga lain.'
+  },
+  {
+    id: 'DRL-TKP-47',
+    kategori: 'TKP',
+    subtopik: 'Pelayanan Publik',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Gangguan server pusat menyebabkan penerbitan surat izin usaha daring tertahan selama kurang lebih empat jam. Sementara itu, puluhan pelaku usaha kecil mulai memadati lobi menanyakan kepastian jadwal karena terikat tenggat pengiriman barang. Langkah paling profesional Anda adalah...',
+    opsi: [
+      'Menutup sementara meja informasi layanan dan mematikan telepon loket agar tim internal fokus berkoordinasi tanpa terganggu keluhan.',
+      'Menjanjikan kepada seluruh pemohon bahwa dokumen pasti terbit dalam satu jam ke depan agar suasana lobi segera tenang.',
+      'Membiarkan petugas loket menjawab pertanyaan warga satu per satu seadanya sembari menunggu pengumuman resmi dari pusat.',
+      'Menyampaikan pengumuman gangguan secara terbuka dan membagikan nomor layanan pengaduan agar pemohon memantau status dari rumah.',
+      'Menginformasikan kondisi serta estimasi gangguan secara jujur dan berkala, sambil membuka pencatatan verifikasi berkas manual sementara agar dokumen prioritas segera diproses begitu sistem pulih.'
+    ],
+    bobot: [1, 2, 3, 4, 5],
+    pembahasan: 'Skor 5 (E): menggabungkan transparansi jujur tanpa janji palsu dan mitigasi aktif (verifikasi manual sementara) demi melindungi kepastian layanan warga.'
+  },
+  {
+    id: 'DRL-TKP-48',
+    kategori: 'TKP',
+    subtopik: 'Jejaring Kerja',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Proyek pemetaan digital yang dikerjakan bersama bidang mitra kekurangan personel pada tahap akhir penyelesaian, padahal tim Anda sendiri wajib menyerahkan laporan kinerja triwulan dalam sepuluh hari ke depan. Cara paling konstruktif menyikapi permintaan bantuan tersebut adalah...',
+    opsi: [
+      'Mengalihkan seluruh anggota tim untuk membantu bidang mitra dan menunda penyusunan laporan kinerja triwulan tanpa koordinasi awal.',
+      'Menolak permintaan bantuan tersebut dengan tegas agar tim Anda bisa memusatkan energi penuh pada target internal sendiri.',
+      'Mengajak pimpinan bidang mitra menyepakati pembagian beban berbasis prioritas tenggat dan kompetensi staf sehingga proyek lintas bidang tuntas sekaligus laporan triwulan Anda tetap terjaga.',
+      'Menugaskan beberapa staf membantu bidang mitra di waktu luang tanpa merumuskan ulang target serta jadwal laporan utama.',
+      'Mengirimkan panduan teknis tertulis saja kepada bidang mitra agar mereka menuntaskan sendiri sisa pekerjaan dengan lebih cepat.'
+    ],
+    bobot: [1, 2, 5, 4, 3],
+    pembahasan: 'Skor 5 (C): menjaga kolaborasi lintas unit secara terukur melalui negosiasi prioritas tenggat dan kapasitas nyata, sehingga kedua target tercapai tanpa mengorbankan akuntabilitas.'
+  },
+  {
+    id: 'DRL-TKP-49',
+    kategori: 'TKP',
+    subtopik: 'Jejaring Kerja',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Mitra perguruan tinggi menyerahkan draf kajian kebijakan daerah dengan metodologi yang sangat rapi, tetapi sebagian data pendukung lapangannya ternyata masih memakai data lama sehingga berisiko menggeser ketepatan rekomendasi. Langkah terbaik Anda untuk menjaga kualitas sekaligus kemitraan adalah...',
+    opsi: [
+      'Menerima draf tersebut apa adanya agar hubungan baik dengan pihak kampus tetap harmonis dan laporan segera rampung.',
+      'Mengapresiasi kekuatan metodologi kajian sambil menyampaikan celah pemutakhiran data secara objektif disertai tawaran mekanisme verifikasi lapangan bersama.',
+      'Mengoreksi sendiri sebagian angka yang paling mencolok di internal dinas lalu mengirimkannya kembali sebagai naskah final.',
+      'Mengirimkan daftar kekurangan data secara tertulis dan meminta mitra memperbaikinya seluruhnya sebelum rapat evaluasi digelar.',
+      'Menyampaikan kritik keras di forum rapat terbuka sambil memperingatkan kemungkinan penghentian kerja sama tahun depan.'
+    ],
+    bobot: [1, 5, 3, 4, 2],
+    pembahasan: 'Skor 5 (B): memberikan umpan balik jujur berbasis fakta secara konstruktif sekaligus menawarkan solusi kolaboratif agar mutu kajian dan relasi kemitraan sama-sama kuat.'
+  },
+  {
+    id: 'DRL-TKP-50',
+    kategori: 'TKP',
+    subtopik: 'Profesionalisme',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Dua hari sebelum tenggat penyerahan dokumen anggaran revisi, Anda menyadari terdapat kekeliruan asumsi biaya distribusi pada lembar kerja yang sebelumnya sudah sempat dipaparkan sekilas kepada atasan. Tindakan paling bertanggung jawab adalah...',
+    opsi: [
+      'Menggeser diam-diam nominal pada pos belanja lain agar total akhir anggaran tetap tampak persis sama seperti paparan awal.',
+      'Membiarkan angka tersebut tetap tercantum dan baru akan memperbaikinya apabila tim verifikator menanyakan selisihnya.',
+      'Meminta rekan satu tim memeriksa ulang seluruh dokumen dari awal tanpa menyebutkan titik kesalahan yang telah Anda temukan.',
+      'Segera melaporkan selisih tersebut secara jujur kepada atasan beserta hitungan opsi koreksi yang matang dan rencana jadwal perbaikan singkat agar dokumen tetap tepat waktu dan akurat.',
+      'Memperbaiki sendiri kekeliruan tersebut lalu menyampaikan ringkasan revisinya bersamaan dengan penyerahan draf final.'
+    ],
+    bobot: [1, 2, 3, 5, 4],
+    pembahasan: 'Skor 5 (D): proaktif mengakui kesalahan lebih awal disertai rencana pemulihan realistis—menjaga integritas data sekaligus menghormati tenggat keputusan pimpinan.'
+  },
+  {
+    id: 'DRL-TKP-51',
+    kategori: 'TKP',
+    subtopik: 'Profesionalisme',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Sebagai anggota tim penilai pengadaan jasa sederhana, Anda menerima pesan pribadi dari seorang senior yang dahulu banyak membimbing Anda. Ia tidak memaksa langsung, tetapi meminta Anda "mempertimbangkan faktor kedekatan historis" saat menetapkan nilai akhir salah satu penyedia. Respons paling tepat Anda adalah...',
+    opsi: [
+      'Menjawab santun dengan menghargai jasa pembimbingannya sekaligus menegaskan bahwa penilaian wajib objektif mengacu pada rubrik resmi, lalu mendokumentasikan interaksi bila diperlukan sesuai prosedur integritas.',
+      'Mengabaikan pesan pribadi tersebut dan tetap menilai penyedia sesuai rubrik teknis agar tidak memicu perdebatan dengan senior.',
+      'Meminta rekan anggota tim lain menilai khusus berkas penyedia dimaksud tanpa menjelaskan alasan ataupun mencatat interaksi tersebut.',
+      'Menambahkan sedikit nilai pada komponen pelayanan tambahan selama tidak mengubah urutan pemenang secara mencolok.',
+      'Mengikuti saran tersirat tersebut sebagai bentuk penghormatan atas jasa senior selama ini.'
+    ],
+    bobot: [5, 4, 3, 2, 1],
+    pembahasan: 'Skor 5 (A): menyeimbangkan tata krama penghormatan kepada senior dengan ketegasan menjaga objektivitas pengadaan dan akuntabilitas prosedur konflik kepentingan.'
+  },
+  {
+    id: 'DRL-TKP-52',
+    kategori: 'TKP',
+    subtopik: 'Sosial Budaya',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Terjadi kesalahpahaman saat rapat lapangan antara pegawai lokal dan pegawai pendatang akibat perbedaan intonasi berbicara yang dianggap terlalu keras. Seusai rapat, beberapa rekan mulai menyebarkan komentar stereotip kedaerahan di grup percakapan kerja. Sikap Anda yang paling tepat adalah...',
+    opsi: [
+      'Menimpali candaan stereotip ringan di grup agar suasana tidak kaku dan tetap akrab dengan mayoritas rekan kerja.',
+      'Menyatakan secara sepihak bahwa gaya bicara pendatang harus diubah total supaya sesuai dengan kebiasaan mayoritas pegawai kantor.',
+      'Mengusulkan pemindahan sementara salah satu pegawai ke tim lain agar ketegangan mereda dengan sendirinya.',
+      'Mengingatkan grup agar berhenti membawa label kedaerahan sembari membiarkan kedua pegawai menyelesaikannya sendiri tanpa fasilitasi.',
+      'Menghentikan generalisasi stereotip secara tenang dan objektif, memfasilitasi klarifikasi langsung berfokus pada perilaku komunikasi kerja (bukan latar belakang asal), serta menegaskan norma saling menghormati di tim.'
+    ],
+    bobot: [1, 2, 3, 4, 5],
+    pembahasan: 'Skor 5 (E): memutus stigma kedaerahan tanpa menyudutkan pihak mana pun, lalu menyelesaikan konflik berbasis substansi komunikasi melalui dialog yang adil dan inklusif.'
+  },
+  {
+    id: 'DRL-TKP-53',
+    kategori: 'TKP',
+    subtopik: 'Sosial Budaya',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Saat menggelar sosialisasi kebijakan layanan kependudukan di wilayah dengan keragaman bahasa ibu dan tingkat literasi digital yang bervariasi, sebagian warga kesulitan mencerna materi resmi yang sarat istilah birokrasi baku. Penyesuaian terbaik yang Anda lakukan adalah...',
+    opsi: [
+      'Mempercepat paparan dan mengarahkan diskusi hanya kepada kelompok warga yang sudah fasih berbahasa baku serta memakai aplikasi digital.',
+      'Tetap menyampaikan naskah baku apa adanya karena istilah resmi dokumen pusat tidak boleh disederhanakan.',
+      'Menjaga akurasi substansi regulasi sembari menggunakan bahasa sederhana, alat bantu visual ramah awam, dan pendamping lokal yang menguasai bahasa daerah agar seluruh warga mendapat akses setara.',
+      'Membagikan brosur berisi kutipan aturan lengkap lalu meminta warga bertanya bila ada istilah yang belum dipahami.',
+      'Meminta ketua lingkungan setempat saja merangkum ulang materi sosialisasi setelah seluruh acara selesai.'
+    ],
+    bobot: [1, 2, 5, 4, 3],
+    pembahasan: 'Skor 5 (C): menyeimbangkan ketepatan isi regulasi dengan adaptasi komunikasi lintas budaya sehingga inklusivitas akses informasi publik benar-benar tercapai.'
+  },
+  {
+    id: 'DRL-TKP-54',
+    kategori: 'TKP',
+    subtopik: 'Teknologi Informasi dan Komunikasi',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Rekan tim menemukan ekstensi peramban gratis dari pengembang tidak dikenal yang mampu meringkas notulen rapat dan merapikan formulir internal secara instan, tetapi meminta hak akses baca-tulis penuh ke seluruh tab serta dokumen kerja. Sikap Anda yang paling tepat adalah...',
+    opsi: [
+      'Langsung membagikan tautan pemasangan ke seluruh divisi karena belum pernah terdengar laporan kebocoran data dari ekstensi tersebut.',
+      'Menahan penggunaan ekstensi hingga lolos peninjauan keamanan resmi oleh unit TI, sembari menawarkan alternatif alat resmi yang sudah disetujui instansi agar efisiensi kerja tetap berjalan.',
+      'Mencobanya lebih dahulu di komputer pribadi selama beberapa hari untuk memastikan tidak menimbulkan gangguan performa.',
+      'Mengingatkan rekan membaca syarat privasi ekstensi dan membatasi pemakaiannya hanya untuk berkas yang tidak terlalu sensitif.',
+      'Mengizinkan pemasangan pada komputer tim selama perangkat sudah menggunakan antivirus bawaan sistem operasi.'
+    ],
+    bobot: [1, 5, 3, 4, 2],
+    pembahasan: 'Skor 5 (B): menyeimbangkan kebutuhan produktivitas tim dengan tata kelola keamanan siber (least privilege & verifikasi TI resmi) menggunakan alternatif yang aman.'
+  },
+  {
+    id: 'DRL-TKP-55',
+    kategori: 'TKP',
+    subtopik: 'Teknologi Informasi dan Komunikasi',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Sistem pemilahan otomatis yang baru diterapkan untuk mengurutkan pengaduan warga kerap menurunkan prioritas laporan yang ditulis dengan kalimat tidak baku atau istilah daerah, sehingga beberapa keluhan kerusakan fasilitas umum tertunda penanganannya. Langkah paling tepat Anda adalah...',
+    opsi: [
+      'Mengandalkan penuh peringkat otomatis sistem karena keluaran algoritma dianggap selalu lebih objektif ketimbang penilaian manusia.',
+      'Menunda seluruh perbaikan sistem hingga evaluasi tahunan vendor selesai agar tidak mengganggu stabilitas operasional aplikasi.',
+      'Menambahkan imbauan di halaman awal aplikasi agar warga hanya mengetik keluhan menggunakan bahasa Indonesia baku dan ringkas.',
+      'Mengaudit sampel laporan yang tergeser, memberlakukan verifikasi manusia berlapis bagi teks ambigu, dan mengusulkan pemutakhiran kamus istilah kepada pengembang agar kecepatan sistem tetap sejalan dengan keadilan layanan.',
+      'Menugaskan satu petugas membaca manual seluruh laporan masuk setiap sore tanpa menindaklanjuti perbaikan logika sistem.'
+    ],
+    bobot: [1, 2, 3, 5, 4],
+    pembahasan: 'Skor 5 (D): menerapkan prinsip akuntabilitas manusia atas otomasi (human-in-the-loop) lewat audit bias data, pengamanan layanan segera, dan perbaikan teknis berkelanjutan.'
+  },
+  {
+    id: 'DRL-TKP-56',
+    kategori: 'TKP',
+    subtopik: 'Anti-Radikalisme',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Seorang rekan melaporkan secara lisan bahwa pegawai baru yang berpenampilan berbeda tampak pendiam, jarang makan siang bersama, dan menolak ikut arisan, lalu menduga ia "mungkin terpapar paham intoleran" meski tidak pernah ada ucapan atau tindakan yang melanggar aturan. Sikap paling berprinsip Anda adalah...',
+    opsi: [
+      'Menolak melabeli seseorang berdasarkan penampilan maupun kebiasaan pribadi, mengedepankan asas praduga tak bersalah serta verifikasi berbasis bukti objektif, dan tetap membuka komunikasi kerja yang wajar.',
+      'Menasihati pelapor agar tidak berprasangka tanpa bukti konkret, lalu mengamati perilaku kerja rekan baru tersebut secara proporsional.',
+      'Mengajak pegawai baru itu berbincang empat mata untuk menanyakan apakah ia memiliki kendala pribadi dalam beradaptasi di kantor.',
+      'Mengusulkan pemeriksaan seluruh aktivitas media sosial pribadi pegawai baru tersebut semata berdasarkan laporan lisan itu.',
+      'Mengingatkan rekan-rekan lain untuk menjaga jarak dari pegawai baru tersebut demi menghindari potensi pengaruh buruk sejak dini.'
+    ],
+    bobot: [5, 4, 3, 2, 1],
+    pembahasan: 'Skor 5 (A): menjaga kewaspadaan berbasis indikator objektif sekaligus menolak stigma dan praduga tanpa bukti (due process & anti-stigma) demi iklim kerja yang adil dan sehat.'
+  },
+  {
+    id: 'DRL-TKP-57',
+    kategori: 'TKP',
+    subtopik: 'Anti-Radikalisme',
+    sumber: 'Drill Mandiri Viracun 2 TKP 2026',
+    soal: 'Dalam sebuah grup koordinasi proyek yang melibatkan pihak eksternal, seorang peserta sengaja berulang kali mengirim tautan ajakan pembubaran paksa lembaga negara dan ujaran permusuhan antarumat meskipun sudah diingatkan tata tertib grup. Tindakan paling tepat dan prosedural adalah...',
+    opsi: [
+      'Mengabaikan kiriman berulang tersebut karena dianggap tidak berkaitan langsung dengan target teknis proyek yang sedang dikerjakan.',
+      'Menyebarluaskan tangkapan layar berikut identitas pengirim ke grup publik lain agar rekan kerja ramai-ramai mengecam perilakunya.',
+      'Menulis sanggahan singkat bahwa pesan tersebut melanggar hukum lalu menunggu moderator grup memutuskan langkah selanjutnya.',
+      'Menghapus pesan dan menegur pengirim secara terbuka di grup, kemudian menyampaikan laporan lisan ringkas kepada ketua proyek.',
+      'Mengamankan bukti secara objektif, menghentikan penyebaran konten serta membatasi akses pelaku sesuai tata tertib grup tanpa main hakim sendiri, lalu melaporkannya melalui jalur resmi pimpinan dan unit keamanan instansi.'
+    ],
+    bobot: [1, 2, 3, 4, 5],
+    pembahasan: 'Skor 5 (E): bertindak tegas dan proporsional pada pelanggaran nyata yang terverifikasi—mengamankan bukti, menghentikan penyebaran, dan eskalasi melalui mekanisme resmi negara, bukan main hakim sendiri atau doxing.'
   }
 ];

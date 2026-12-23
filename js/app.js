@@ -23,6 +23,9 @@
   const DATA_TWK_P7 = appNs.DATA_TWK_P7 || [];
   const DATA_TIU_P7 = appNs.DATA_TIU_P7 || [];
   const DATA_TKP_P7 = appNs.DATA_TKP_P7 || [];
+  const DATA_TWK_P8 = appNs.DATA_TWK_P8 || [];
+  const DATA_TIU_P8 = appNs.DATA_TIU_P8 || [];
+  const DATA_TKP_P8 = appNs.DATA_TKP_P8 || [];
   const DATA_DRILLING_TWK = appNs.DATA_DRILLING_TWK || [];
   const DATA_DRILLING_TIU_VERBAL = appNs.DATA_DRILLING_TIU_VERBAL || [];
   const DATA_DRILLING_TIU_NUMERIK = appNs.DATA_DRILLING_TIU_NUMERIK || [];
@@ -149,6 +152,20 @@
         'P7-TIU-02', 'P7-TIU-06', 'P7-TIU-15', 'P7-TIU-19', 'P7-TIU-22', 'P7-TIU-30', 'P7-TIU-33',
         'P7-TKP-03', 'P7-TKP-12', 'P7-TKP-25', 'P7-TKP-39'
       ]
+    },
+    paket8: {
+      id: 'paket8',
+      shortLabel: 'Paket 8 • Dual-Poros 2026',
+      label: 'Paket 8 (HOTS Dual-Poros, Kecukupan Data Tabel & Figural Multi-Lapis)',
+      deskripsi: 'Bank soal 110 butir HOTS lanjutan: matriks 3 aktor, jebakan Pasal 14/24A, pembeda Sederhana/Jujur/Berani, inferensi subkelompok, kecukupan data tabel berprasyarat, deret tabel non-linier, figural rotasi berlawanan & Latin square, serta 45 dilema TKP proporsional.',
+      twk: DATA_TWK_P8,
+      tiu: DATA_TIU_P8,
+      tkp: DATA_TKP_P8,
+      quickIds: [
+        'P8-TWK-11', 'P8-TWK-15', 'P8-TWK-19', 'P8-TWK-28',
+        'P8-TIU-04', 'P8-TIU-06', 'P8-TIU-10', 'P8-TIU-14', 'P8-TIU-21', 'P8-TIU-26', 'P8-TIU-35',
+        'P8-TKP-01', 'P8-TKP-12', 'P8-TKP-27', 'P8-TKP-40'
+      ]
     }
   };
 
@@ -174,6 +191,9 @@
     ...DATA_TWK_P7,
     ...DATA_TIU_P7,
     ...DATA_TKP_P7,
+    ...DATA_TWK_P8,
+    ...DATA_TIU_P8,
+    ...DATA_TKP_P8,
     ...DATA_DRILLING_TWK,
     ...DATA_DRILLING_TIU
   ];
@@ -487,7 +507,9 @@
                 ? 'badge badge-indigo'
                 : state.paket === 'paket7'
                   ? 'badge badge-emerald'
-                  : 'badge badge-blue';
+                  : state.paket === 'paket8'
+                    ? 'badge badge-rose'
+                    : 'badge badge-blue';
     const pillText = `Paket Aktif: ${pkg.shortLabel}`;
     const pill = document.getElementById('active-package-pill');
     if (pill) {
@@ -687,7 +709,9 @@
                 ? 'Paket 6 Model Baru 2026'
                 : state.paket === 'paket7'
                   ? 'Paket 7 Pola Campuran'
-              : 'Paket 1';
+                  : state.paket === 'paket8'
+                    ? 'Paket 8 Dual-Poros 2026'
+                    : 'Paket 1';
     const mult = state.disabilitasNetra ? 1.3 : 1;
     const map = {
       full: { title: `Simulasi Full CAT SKD 2026 — ${pkgTag}`, minutes: Math.round(100 * mult), instantExplain: false, noTimer: false },

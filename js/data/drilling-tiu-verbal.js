@@ -996,5 +996,174 @@ window.SKDApp.DATA_DRILLING_TIU_VERBAL = [
     ],
     "kunci": 4,
     "pembahasan": "Agar kenaikan tarif parkir (alat dorong) menghasilkan perpindahan ke bus kota, kebijakan itu mutlak mengasumsikan dua syarat jembatan: pengendara sensitif terhadap kenaikan tarif parkir DAN moda pengganti (bus kota) tersedia serta dapat diakses memadai menuju kawasan niaga (E)."
+  },
+  {
+    "id": "DRL-TIU-202",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "soal": "Tabel berikut menyajikan tingkat kelulusan uji sertifikasi pegawai di sebuah balai diklat pada tahun 2024 dan 2025 berdasarkan tingkat kesulitan materi.\n\nKepala balai menyimpulkan: \"Kenaikan persentase kelulusan total dari 50% menjadi 69% membuktikan kualitas pengajaran meningkat pada semua jenjang materi.\" Evaluasi paling tepat terhadap simpulan tersebut adalah...",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Tingkat Kelulusan Uji Sertifikasi (2024 vs 2025)",
+      "headers": [
+        "Kategori Materi",
+        "Lulus / Peserta (2024)",
+        "Persentase (2024)",
+        "Lulus / Peserta (2025)",
+        "Persentase (2025)"
+      ],
+      "rows": [
+        [
+          "Dasar",
+          "80 / 100",
+          "80%",
+          "135 / 180",
+          "75%"
+        ],
+        [
+          "Lanjutan",
+          "20 / 100",
+          "20%",
+          "3 / 20",
+          "15%"
+        ],
+        [
+          "Total Gabungan",
+          "100 / 200",
+          "50%",
+          "138 / 200",
+          "69%"
+        ]
+      ]
+    },
+    "opsi": [
+      "Simpulan benar sepenuhnya karena total peserta pada kedua tahun sama persis yaitu 200 orang.",
+      "Simpulan benar karena jumlah absolut peserta lulus kategori Dasar meningkat dari 80 menjadi 135 orang.",
+      "Simpulan keliru karena tingkat kelulusan kedua subkelompok justru turun; kenaikan total semata dipicu pergeseran komposisi peserta ke kategori Dasar yang jauh lebih banyak.",
+      "Simpulan tidak dapat dinilai karena persentase tahun 2024 tidak mencakup peserta kategori Lanjutan.",
+      "Simpulan membuktikan bahwa pengajar kategori Lanjutan telah berhasil menaikkan standar kelulusan sebesar 5%."
+    ],
+    "kunci": 2,
+    "pembahasan": "Fenomena ini merupakan perancu subkelompok (paradoks Simpson): meskipun kelulusan total melonjak dari 50% menjadi 69%, tingkat kelulusan masing-masing subkelompok justru menurun sebesar 5 poin persentase (Dasar: 80% → 75%; Lanjutan: 20% → 15%). Kenaikan angka gabungan dipicu perubahan proporsi peserta yang berpindah drastis ke kategori Dasar (dari 50% menjadi 90% total peserta) (C)."
+  },
+  {
+    "id": "DRL-TIU-203",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "soal": "Sebuah kantor pelayanan paspor memasang sepuluh kios pendaftaran mandiri di lobi depan sehingga durasi input data pemohon turun dari 12 menit menjadi 2 menit. Namun, sebulan kemudian, rata-rata waktu tunggu total pemohon dari datang hingga berkas selesai tetap berada di kisaran 95 menit.\n\nPenjelasan paling logis atas tidak berubahnya waktu total layanan tersebut adalah...",
+    "opsi": [
+      "Tahap lanjutan seperti verifikasi wawancara dan pencetakan dokumen tetap menjadi titik sumbat (bottleneck) sehingga antrean hanya berpindah ke tahap hilir.",
+      "Kios pendaftaran mandiri secara otomatis mengurangi masa berlaku dokumen sehingga pemohon harus datang dua kali lipat lebih sering.",
+      "Pemohon lebih menyukai loket manual sehingga menolak menggunakan kios pendaftaran mandiri sama sekali.",
+      "Penurunan durasi pendaftaran selalu menyebabkan peningkatan jumlah pemohon asing yang tidak memiliki janji temu.",
+      "Rata-rata waktu tunggu total seharusnya dihitung dari durasi keluar gedung saja tanpa memasukkan waktu proses berkas."
+    ],
+    "kunci": 0,
+    "pembahasan": "Dalam sistem pelayanan berantai, mempercepat tahap hulu (pendaftaran mandiri) tidak akan memangkas total waktu proses apabila kapasitas tahap hilir (verifikasi wawancara/pencetakan) tidak ditingkatkan. Sumbatan (bottleneck) hilir tetap menahan laju penyelesaian akhir (A)."
+  },
+  {
+    "id": "DRL-TIU-204",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "soal": "Dalam enam bulan terakhir, jumlah keluhan pelanggan terkait keterlambatan pengiriman paket pada Perusahaan Logistik Nusantara turun sebesar 40%. Manajemen mengajukan dua dugaan penyebab:\n• Hipotesis X: penerapan algoritma penjadwalan rute armada baru memangkas keterlambatan.\n• Hipotesis Y: fitur pelaporan keluhan pada aplikasi sempat dipindahkan ke sub-menu tersembunyi sehingga pelanggan enggan melapor.\n\nData tambahan manakah yang PALING tajam untuk menguji dan membedakan kebenaran kedua hipotesis tersebut?",
+    "opsi": [
+      "Jumlah total anggaran promosi yang dikeluarkan perusahaan pada media sosial sepanjang enam bulan terakhir.",
+      "Perbandingan gaji bulanan pengemudi armada antara cabang kota besar dan cabang kabupaten.",
+      "Jumlah unduhan aplikasi seluler perusahaan pada perangkat pengguna baru selama tahun sebelumnya.",
+      "Survei kepuasan karyawan bagian sumber daya manusia mengenai jadwal kerja lembur akhir pekan.",
+      "Data objektif ketepatan waktu tiba paket dari sistem pelacakan (on-time delivery) dibandingkan tren frekuensi keluhan pelanggan."
+    ],
+    "kunci": 4,
+    "pembahasan": "Untuk membedakan apakah penurunan laporan keluhan berasal dari perbaikan kinerja nyata (Hipotesis X) atau hambatan kanal pelaporan (Hipotesis Y), diperlukan metrik independen dari sistem pelaporan, yaitu tingkat ketepatan waktu pengiriman aktual (on-time delivery). Bila pengiriman aktual tidak membaik sementara keluhan turun, Hipotesis Y lebih kuat; bila membaik seiring turunnya keluhan, Hipotesis X terkonfirmasi (E)."
+  },
+  {
+    "id": "DRL-TIU-205",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Silogisme",
+    "soal": "Perhatikan dua premis dan dua calon kesimpulan berikut!\nPremis 1: Semua pengembang aplikasi yang menangani data medis wajib mengikuti audit keamanan tahunan.\nPremis 2: Sebagian pegawai bidang statistik adalah pengembang aplikasi yang menangani data medis.\n\nCalon kesimpulan:\n(1) Semua pegawai bidang statistik wajib mengikuti audit keamanan tahunan.\n(2) Sebagian pegawai bidang statistik wajib mengikuti audit keamanan tahunan.\n\nPenilaian kesahihan kesimpulan yang paling tepat adalah...",
+    "opsi": [
+      "Hanya kesimpulan (1) yang sah.",
+      "Hanya kesimpulan (2) yang sah.",
+      "Kesimpulan (1) dan (2) keduanya sah.",
+      "Kesimpulan (1) sah, sedangkan kesimpulan (2) tidak dapat ditentukan.",
+      "Baik kesimpulan (1) maupun (2) keduanya tidak sah."
+    ],
+    "kunci": 1,
+    "pembahasan": "Misal S = pegawai bidang statistik, M = pengembang data medis, A = wajib audit keamanan. Premis 1: Semua M adalah A (M → A). Premis 2: Sebagian S adalah M (∃x: S(x) ∧ M(x)). Maka terdapat minimal satu x yang S(x) ∧ A(x), yaitu \"Sebagian pegawai bidang statistik wajib mengikuti audit keamanan tahunan\" — kesimpulan (2) SAH. Kesimpulan (1) menggeneralisasi secara tidak sah dari sebagian ke semua (B)."
+  },
+  {
+    "id": "DRL-TIU-206",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Silogisme",
+    "soal": "Perhatikan premis berikut!\nPremis 1: Tidak ada berkas yang belum terverifikasi yang dapat masuk ke tahap pencairan dana.\nPremis 2: Semua pengajuan bantuan darurat dari Kecamatan Timur masih berupa berkas yang belum terverifikasi.\n\nKesimpulan yang PALING sah secara logika dari kedua premis di atas adalah...",
+    "opsi": [
+      "Sebagian pengajuan bantuan darurat dari Kecamatan Timur sudah dapat masuk ke tahap pencairan dana.",
+      "Semua berkas yang sudah terverifikasi berasal dari pengajuan bantuan darurat Kecamatan Timur.",
+      "Tidak ada berkas dari kecamatan lain yang tertahan sebelum tahap pencairan dana.",
+      "Tidak ada pengajuan bantuan darurat dari Kecamatan Timur yang dapat masuk ke tahap pencairan dana.",
+      "Semua berkas yang belum terverifikasi pasti diajukan oleh warga Kecamatan Timur."
+    ],
+    "kunci": 3,
+    "pembahasan": "Ini merupakan rantai silogisme Celarent (EAE-1). Premis 1: Tidak ada B yang C (B → ¬C). Premis 2: Semua T adalah B (T → B). Menggabungkan keduanya menghasilkan T → ¬C, yaitu \"Tidak ada pengajuan bantuan darurat dari Kecamatan Timur yang dapat masuk ke tahap pencairan dana\" (D)."
+  },
+  {
+    "id": "DRL-TIU-207",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Silogisme",
+    "soal": "Perhatikan dua premis dan dua calon kesimpulan berikut!\nPremis 1: Tidak ada kendaraan dinas berpelat merah yang boleh digunakan untuk kegiatan kampanye politik.\nPremis 2: Seluruh minibus operasional di unit logistik adalah kendaraan dinas berpelat merah.\n\nCalon kesimpulan:\n(1) Sebagian minibus operasional di unit logistik boleh digunakan untuk kegiatan kampanye politik.\n(2) Tidak ada kendaraan yang boleh digunakan untuk kegiatan kampanye politik merupakan minibus operasional di unit logistik.\n\nPenilaian kesahihan kesimpulan yang paling tepat adalah...",
+    "opsi": [
+      "Hanya kesimpulan (1) yang sah.",
+      "Hanya kesimpulan (2) yang sah.",
+      "Kesimpulan (1) dan (2) keduanya sah.",
+      "Kesimpulan (1) tidak sah dan kesimpulan (2) hanya berlaku bagi sebagian minibus.",
+      "Baik kesimpulan (1) maupun (2) keduanya tidak sah."
+    ],
+    "kunci": 1,
+    "pembahasan": "Dari rantai Celarent: M (minibus unit logistik) ⊆ P (pelat merah), dan P ∩ K (boleh kampanye) = ∅. Akibatnya M ∩ K = ∅ (tidak ada M yang K). Karena relasi himpunan lepas (disjoint) bersifat simetris, K ∩ M = ∅ juga sah: \"Tidak ada K yang merupakan M\" — kesimpulan (2) SAH. Kesimpulan (1) bertentangan langsung dengan M ∩ K = ∅ sehingga tidak sah (B)."
+  },
+  {
+    "id": "DRL-TIU-208",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Analitis",
+    "soal": "Enam kurir (G, H, I, J, K, dan L) menyelesaikan pengiriman ke titik akhir pada waktu yang berbeda dengan aturan:\n• I tiba lebih lambat daripada G, tetapi lebih cepat daripada H.\n• K tiba tepat setelah J.\n• L tiba lebih lambat daripada H, tetapi lebih cepat daripada J.\n\nJika urutan dicatat dari kurir yang paling TERAKHIR tiba menuju yang paling PERTAMA tiba (urutan terbalik), kurir yang menempati posisi ke-2 dari urutan terbalik tersebut adalah...",
+    "opsi": [
+      "J",
+      "K",
+      "L",
+      "H",
+      "I"
+    ],
+    "kunci": 0,
+    "pembahasan": "Susun terlebih dahulu dari paling cepat (pertama tiba) ke paling lambat (terakhir tiba): (1) G → I → H; (2) H → L → J; (3) J tepat mendahului K. Rantai tunggal unik: G, I, H, L, J, K. Membalik arah menjadi paling terakhir → paling pertama menghasilkan: K (1), J (2), L (3), H (4), I (5), G (6). Maka posisi ke-2 dari urutan terbalik adalah J (A)."
+  },
+  {
+    "id": "DRL-TIU-209",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Analitis",
+    "soal": "Enam auditor (A, B, C, D, E, dan F) duduk mengelilingi sebuah meja bundar menghadap ke dalam dengan aturan berikut:\n• A duduk berhadapan langsung dengan D.\n• B duduk tepat di antara A dan C, dan B berada di sebelah kanan A.\n• E duduk bersebelahan dengan D, tetapi tidak bersebelahan dengan C.\n\nAuditor yang duduk tepat berhadapan dengan F adalah...",
+    "opsi": [
+      "A",
+      "B",
+      "E",
+      "C",
+      "D"
+    ],
+    "kunci": 3,
+    "pembahasan": "Beri nomor kursi 0–5 searah jarum jam (menghadap ke dalam berarti sebelah kanan kursi i adalah kursi i − 1, sebelah kiri adalah kursi i + 1). Tempatkan A di kursi 0, maka D di kursi 3 (berhadapan). B tepat di kanan A berarti B di kursi 5; karena B di antara A dan C, C di kursi 4. Sisa kursi: 1 dan 2. E bersebelahan dengan D (kursi 2 atau 4) dan tidak bersebelahan dengan C (4), sehingga E wajib di kursi 2 dan F menempati kursi 1. Pasangan berhadapan (selisih 3 kursi): A–D (0–3), B–E (5–2), dan F–C (1–4). Jadi yang berhadapan dengan F adalah C (D)."
+  },
+  {
+    "id": "DRL-TIU-210",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Analitis",
+    "soal": "Enam peserta rapat (P, Q, R, S, T, dan U) duduk mengelilingi meja bundar menghadap ke dalam dengan ketentuan:\n• P duduk berhadapan langsung dengan S.\n• Q duduk tepat di sebelah kiri P.\n• T tidak bersebelahan dengan P maupun Q.\n• R duduk berhadapan langsung dengan U, dan R berada tepat di sebelah kiri Q.\n\nBerdasarkan ketentuan tersebut, dua peserta yang mengapit tepat di sebelah kanan dan kiri T adalah...",
+    "opsi": [
+      "P dan R",
+      "Q dan U",
+      "S dan U",
+      "S dan R",
+      "Q dan S"
+    ],
+    "kunci": 2,
+    "pembahasan": "Beri nomor kursi 0–5 searah jarum jam (menghadap ke dalam: sebelah kiri kursi i adalah i + 1, sebelah kanan adalah i − 1). Tempatkan P di kursi 0 → S di kursi 3 (berhadapan). Q tepat di kiri P → Q di kursi 1. Tersisa kursi 2, 4, dan 5. Karena T tidak bersebelahan dengan P (0) maupun Q (1), T tidak boleh di kursi 5 ataupun 2, sehingga T wajib di kursi 4. R tepat di kiri Q → R di kursi 2, sehingga U (berhadapan dengan R) wajib di kursi 5. Posisi T (kursi 4) diapit tepat oleh S (kursi 3, sebelah kanan T) dan U (kursi 5, sebelah kiri T) (C)."
   }
 ];

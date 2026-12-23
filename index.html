@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <meta name="description" content="Simulasi CAT BKN SKD CPNS 2026 berbasis KepmenPANRB Nomor 674 Tahun 2026 lengkap dengan 7 paket 770 soal HOTS dan pembahasan." />
+  <meta name="description" content="Simulasi CAT BKN SKD CPNS 2026 berbasis KepmenPANRB Nomor 674 Tahun 2026 lengkap dengan 8 paket 880 soal HOTS dan pembahasan." />
   <title>Tryout Ujian CAT SKD CPNS 2026 — Portal CAT</title>
   <link rel="stylesheet" href="css/styles.css?v=20261218" />
 </head>
@@ -43,11 +43,11 @@
               <button type="button" class="info-help-btn" data-help-target="help-skd-hero" aria-expanded="false" aria-label="Informasi simulasi CAT SKD">?</button>
             </div>
             <div id="help-skd-hero" class="info-help-box hidden" role="region">
-              <strong>Info Simulasi SKD 2026:</strong> 7 paket lengkap × 110 soal (30 TWK + 35 TIU + 45 TKP) mengacu KepmenPANRB No. 674/2026, durasi resmi 100 menit (130 menit disabilitas netra), skor maksimal 550.
+              <strong>Info Simulasi SKD 2026:</strong> 8 paket lengkap × 110 soal (30 TWK + 35 TIU + 45 TKP) mengacu KepmenPANRB No. 674/2026, durasi resmi 100 menit (130 menit disabilitas netra), skor maksimal 550.
             </div>
           </div>
           <div class="portal-mini-stats">
-            <div class="stat-chip"><strong>770</strong><span>Total Soal</span></div>
+            <div class="stat-chip"><strong>880</strong><span>Total Soal</span></div>
             <div class="stat-chip"><strong>100 mnt</strong><span>Durasi CAT</span></div>
             <div class="stat-chip"><strong>550</strong><span>Skor Maks</span></div>
           </div>
@@ -119,6 +119,7 @@
                   <li><strong>Paket 5:</strong> Sintesis FR wajib &amp; jebakan opsi mirip BKN.</li>
                   <li><strong>Paket 6:</strong> Model baru 2026 (Pasal 14, evaluasi 2 klaim, kecukupan data tabel, serial `?` posisi tengah, &amp; TKP 2026).</li>
                   <li><strong>Paket 7:</strong> Variasi baru pola acak/campuran (Perppu &amp; BPK, asumsi kritis &amp; kesesatan kausal, P vs Q, matriks XOR, &amp; skenario TKP baru).</li>
+                  <li><strong>Paket 8:</strong> HOTS lanjutan dual-poros (matriks 3 aktor, jebakan Pasal 14/24A, kecukupan data tabel, deret tabel non-linier, figural rotasi berlawanan &amp; Latin square, serta TKP proporsionalitas).</li>
                 </ul>
               </div>
               <select id="select-paket" class="hidden" aria-hidden="true">
@@ -129,6 +130,7 @@
                 <option value="paket5">Paket 5 — Prediksi Tinggi SKD 2026 Sintesis FR Wajib (110 Soal)</option>
                 <option value="paket6">Paket 6 — Model Terbaru 2026 HOTS &amp; Kisi Pembaruan (110 Soal)</option>
                 <option value="paket7">Paket 7 — Variasi Baru 2026 Pola Campuran &amp; HOTS Lanjutan (110 Soal)</option>
+                <option value="paket8">Paket 8 — HOTS Dual-Poros, Kecukupan Data Tabel &amp; Figural Multi-Lapis (110 Soal)</option>
               </select>
 
               <div class="paket-grid" id="paket-card-grid" role="group" aria-label="Pilih Paket Bank Soal">
@@ -190,6 +192,14 @@
                   </div>
                   <h3>Paket 7 — Pola Campuran</h3>
                   <p>110 Soal • P vs Q, XOR &amp; HOTS acak</p>
+                </button>
+                <button type="button" class="paket-card" data-select-paket="paket8" aria-pressed="false">
+                  <div class="paket-card-top">
+                    <span class="badge badge-rose">HOTS Lanjutan</span>
+                    <span class="paket-pick-state">Pilih</span>
+                  </div>
+                  <h3>Paket 8 — Dual-Poros 2026</h3>
+                  <p>110 Soal • Tabel DS, Figural &amp; HOTS</p>
                 </button>
               </div>
               <p id="paket-desc" class="field-hint hidden"></p>
@@ -390,7 +400,7 @@
 
   <footer id="site-footer" class="site-footer">
     <div class="container site-footer-inner">
-      <div><strong>Portal CAT CPNS 2026</strong> • Simulasi Ujian CAT SKD (KepmenPANRB No. 674/2026 — 7 paket × 110 soal) &amp; SKB Analis SDMA.</div>
+      <div><strong>Portal CAT CPNS 2026</strong> • Simulasi Ujian CAT SKD (KepmenPANRB No. 674/2026 — 8 paket × 110 soal) &amp; SKB Analis SDMA.</div>
       <div>Simulasi latihan mandiri (bukan portal resmi BKN/SSCASN). Nilai &amp; progres tersimpan otomatis di menu Progres &amp; Nilai.</div>
     </div>
   </footer>
@@ -462,12 +472,15 @@
   <script src="js/data/twk-p7.js?v=20261218p7"></script>
   <script src="js/data/tiu-p7.js?v=20261218p7"></script>
   <script src="js/data/tkp-p7.js?v=20261218p7"></script>
-  <script src="js/data/drilling-twk.js?v=20261221"></script>
-  <script src="js/data/drilling-tiu-verbal.js?v=20261221"></script>
-  <script src="js/data/drilling-tiu-numerik.js?v=20261221"></script>
-  <script src="js/data/drilling-tiu-figural.js?v=20261221"></script>
+  <script src="js/data/twk-p8.js?v=20261223p8"></script>
+  <script src="js/data/tiu-p8.js?v=20261223p8"></script>
+  <script src="js/data/tkp-p8.js?v=20261223p8"></script>
+  <script src="js/data/drilling-twk.js?v=20261223p8"></script>
+  <script src="js/data/drilling-tiu-verbal.js?v=20261223p8"></script>
+  <script src="js/data/drilling-tiu-numerik.js?v=20261223p8"></script>
+  <script src="js/data/drilling-tiu-figural.js?v=20261223p8"></script>
   <script src="js/data/materi-twk.js?v=20261221"></script>
-  <script src="js/app.js?v=20261218p8"></script>
+  <script src="js/app.js?v=20261223p8"></script>
   <script src="js/ui-help.js?v=20261218"></script>
 </body>
 </html>

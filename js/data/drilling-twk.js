@@ -1305,5 +1305,230 @@ window.SKDApp.DATA_DRILLING_TWK = [
     ],
     "kunci": 2,
     "pembahasan": "Bhinneka Tunggal Ika menuntut penghormatan atas keragaman sebagai kekuatan pemersatu. Menghadapi polarisasi ruang gema digital memerlukan penguatan literasi lintas budaya dan dialog konstruktif yang terbuka, bukan sensor kaku, penyeragaman, atau segregasi asal daerah (C)."
+  },
+  {
+    "id": "DRL-TWK-88",
+    "kategori": "TWK",
+    "subtopik": "Nasionalisme",
+    "soal": "Industri pengolahan rumput laut di sebuah kabupaten pesisir mulai tertekan oleh impor bahan setengah jadi yang lebih murah, sementara eksportir luar negeri menawarkan kerja sama riset pengolahan bernilai tambah tinggi. Kebijakan yang paling mencerminkan nasionalisme konstruktif adalah...",
+    "opsi": [
+      "Memperkuat kapasitas hilirisasi UMKM lokal melalui standar mutu nasional sembari membuka kemitraan riset global yang berpihak pada kemandirian industri dalam negeri.",
+      "Menutup seluruh akses investasi dan kerja sama teknologi asing secara permanen agar kearifan tradisional nelayan tetap murni tanpa penyesuaian pasar.",
+      "Mengalihkan seluruh anggaran pembinaan nelayan kepada impor bahan baku siap pakai karena biaya produksi dalam negeri dinilai belum kompetitif.",
+      "Menyerahkan pengelolaan penuh lahan budidaya pesisir kepada konsorsium asing tanpa syarat alih teknologi demi mengejar target devisa jangka pendek.",
+      "Membebaskan pelaku usaha lokal bersaing tanpa dukungan infrastruktur maupun sertifikasi mutu agar mekanisme pasar global menyaring yang paling kuat."
+    ],
+    "kunci": 0,
+    "pembahasan": "Nasionalisme modern menuntut dua sumbu sekaligus: keberpihakan pada penguatan kemandirian ekonomi domestik (hilirisasi UMKM dan standar mutu) serta keterbukaan adaptif terhadap kolaborasi/teknologi global secara berdaulat (A). Opsi B bersifat chauvinistik/isolasionis, sedangkan C, D, dan E melemahkan kemandirian produksi nasional."
+  },
+  {
+    "id": "DRL-TWK-89",
+    "kategori": "TWK",
+    "subtopik": "Nasionalisme",
+    "soal": "Perhatikan matriks peran tiga pihak dalam penguatan ekosistem produk komponen listrik dalam negeri berikut.\n• Pemerintah: menetapkan regulasi Tingkat Komponen Dalam Negeri (TKDN) dan insentif riset terarah.\n• Pelaku Usaha: mengembangkan inovasi desain, menjamin efisiensi rantai pasok, dan menjaga standar keselamatan produk.\n• Masyarakat: memprioritaskan produk nasional yang bermutu dan memberikan umpan balik konstruktif.\n\nBerdasarkan matriks tersebut, manakah pernyataan yang PALING tepat memetakan pembagian tanggung jawab yang proporsional?",
+    "opsi": [
+      "Masyarakat menetapkan sanksi TKDN bagi produsen, sedangkan pemerintah menggantikan seluruh peran produksi komponen listrik.",
+      "Pelaku usaha memonopoli penentuan standar regulasi publik agar kebijakan negara selalu mengikuti biaya produksi terendah.",
+      "Pemerintah menciptakan iklim regulasi yang adil, pelaku usaha menaikkan daya saing mutu, dan masyarakat menguatkan serapan pasar dalam negeri secara rasional.",
+      "Pemerintah dan pelaku usaha membebaskan seluruh konsumen menentukan sendiri mutu keselamatan barang tanpa pengawasan teknis.",
+      "Masyarakat wajib membeli produk domestik meski melanggar standar keselamatan, karena loyalitas kebangsaan meniadakan hak atas mutu."
+    ],
+    "kunci": 2,
+    "pembahasan": "Penguatan nasionalisme ekonomi bekerja sinergis ketika tiga aktor menjalankan mandat masing-masing: negara mengatur kebijakan afirmatif dan standar (regulasi TKDN), dunia usaha meningkatkan inovasi dan kualitas, serta masyarakat berpartisipasi cerdas memilih produk dalam negeri bermutu (C). Opsi lain mencampuradukkan peran atau meniadakan prinsip mutu."
+  },
+  {
+    "id": "DRL-TWK-90",
+    "kategori": "TWK",
+    "subtopik": "Nasionalisme",
+    "soal": "Seorang kepala dinas perhubungan di wilayah kepulauan mendapat tekanan dari tokoh daerah asalnya agar memprioritaskan perbaikan dermaga di kampung halamannya meskipun data teknis menunjukkan pulau terpencil di kabupaten seberang memiliki risiko isolasi pangan jauh lebih mendesak. Ia tetap memilih memprioritaskan pulau terpencil tersebut berdasarkan peta kebutuhan nasional. Nilai dasar yang PALING dominan mendasari keputusannya adalah...",
+    "opsi": [
+      "Kesederhanaan hidup dengan menekan belanja perjalanan dinas pada kawasan pesisir.",
+      "Kemandirian fiskal melalui upaya menggali retribusi pelabuhan sebesar mungkin dari warga setempat.",
+      "Pelestarian tradisi maritim lokal agar rute kapal rakyat mempertahankan jalur sejarah masa lalu.",
+      "Kepastian hukum administratif dengan menolak seluruh usulan pembangunan yang belum diajukan lewat pengadilan.",
+      "Persatuan dan orientasi kebangsaan yang menempatkan kepentingan utuh bangsa di atas ikatan kedaerahan sempit."
+    ],
+    "kunci": 4,
+    "pembahasan": "Akar konflik dalam kasus ini adalah benturan antara ikatan primordial/kedaerahan (kampung halaman) dan kepentingan masyarakat yang lebih luas dalam kerangka keutuhan wilayah. Keputusan berbasis kebutuhan mendesak lintas daerah menegaskan nilai dominan persatuan/nasionalisme (E). Opsi lain melenceng dari inti dilema."
+  },
+  {
+    "id": "DRL-TWK-91",
+    "kategori": "TWK",
+    "subtopik": "Bela Negara",
+    "soal": "Ketergantungan penuh layanan administrasi kependudukan pada pusat data dan sistem enkripsi milik vendor luar negeri berpotensi menimbulkan kebocoran data warga serta kelumpuhan layanan saat terjadi ketegangan geopolitik. Langkah yang paling tepat sebagai wujud bela negara di bidang kedaulatan teknologi strategis adalah...",
+    "opsi": [
+      "Menghentikan seluruh digitalisasi layanan publik dan kembali memakai pencatatan arsip kertas secara nasional.",
+      "Membangun pusat data nasional berdaulat, mendorong pengembangan perangkat lunak dan enkripsi dalam negeri, serta mewajibkan alih teknologi pada pengadaan strategis.",
+      "Memusatkan seluruh data pribadi penduduk pada satu server milik perusahaan rintisan asing yang menawarkan biaya sewa termurah.",
+      "Melarang warga menggunakan perangkat komunikasi impor tanpa menyiapkan ekosistem industri komponen domestik terlebih dahulu.",
+      "Menyerahkan pengelolaan keamanan siber kependudukan sepenuhnya kepada forum komunitas sukarelawan tanpa standar negara."
+    ],
+    "kunci": 1,
+    "pembahasan": "Ancaman nonmiliter era modern mencakup kerentanan siber dan hilangnya kedaulatan teknologi strategis. Bela negara diwujudkan melalui penguatan kemandirian infrastruktur data nasional, pengembangan teknologi enkripsi domestik, dan transfer teknologi terukur (B)—bukan anti-teknologi (A), pasrah pada biaya murah (C), atau larangan tanpa kesiapan (D)."
+  },
+  {
+    "id": "DRL-TWK-92",
+    "kategori": "TWK",
+    "subtopik": "Bela Negara",
+    "soal": "Dalam menghadapi ancaman gangguan jaringan listrik dan disinformasi serentak pada masa tanggap darurat bencana di wilayah perbatasan, koordinasi tiga aktor mutlak diperlukan. Pasangan aktor dan tugas bela negara yang paling tepat adalah...",
+    "opsi": [
+      "Warga negara mengambil alih komando pengamanan fisik gardu induk; aparat militer menerbitkan berita tandingan di seluruh media swasta; lembaga sipil menonaktifkan listrik nasional.",
+      "Lembaga sipil membentuk pasukan tempur cadangan mandiri; warga negara melakukan patroli bersenjata; TNI/Polri hanya mengelola distribusi logistik dapur umum.",
+      "TNI/Polri memutus seluruh jaringan internet warga perbatasan; lembaga sipil menutup posko informasi; warga negara menyimpan sendiri stok bahan bakar bersubsidi.",
+      "TNI/Polri mengamankan objek vital dan stabilitas keamanan; kementerian/lembaga sipil memulihkan layanan energi serta verifikasi informasi resmi; warga negara menjaga kesiapsiagaan komunitas dan menolak menyebar kabar bohong.",
+      "Semua aktor mengabaikan pembagian mandat agar setiap pihak dapat mengambil keputusan darurat sendiri tanpa koordinasi lintas sektor."
+    ],
+    "kunci": 3,
+    "pembahasan": "Sistem pertahanan dan keamanan rakyat semesta (Sishankamrata) serta ketahanan nasional memadukan peran proporsional: aparat keamanan melindungi objek vital dan ketertiban, instansi sipil memulihkan utilitas dan informasi tepercaya, serta warga negara berperan aktif dalam mitigasi komunitas dan literasi anti-hoaks (D)."
+  },
+  {
+    "id": "DRL-TWK-93",
+    "kategori": "TWK",
+    "subtopik": "Bela Negara",
+    "soal": "Gangguan rantai pasok global menyebabkan harga bahan baku obat esensial melonjak tajam hingga mengancam layanan rumah sakit pemerintah. Strategi bela negara nirmiliter yang paling efektif dan berimbang untuk menjawab kerentanan ini adalah...",
+    "opsi": [
+      "Mempercepat riset serta produksi bahan baku obat dalam negeri sambil melakukan diversifikasi mitra pasok luar negeri secara selektif selama masa transisi.",
+      "Menghentikan sementara impor seluruh jenis obat jadi walaupun fasilitas produksi domestik belum mampu menutup kebutuhan pasien kritis.",
+      "Menghapus syarat uji keamanan farmasi agar pabrik obat lokal bisa memproduksi massal tanpa pengawasan badan pengawas.",
+      "Membekukan anggaran riset farmasi universitas dan seluruhnya dialihkan untuk memperbesar cadangan impor dari satu negara pemasok saja.",
+      "Meminta masyarakat mengganti seluruh terapi medis berbasis resep dengan ramuan tradisional tanpa verifikasi klinis."
+    ],
+    "kunci": 0,
+    "pembahasan": "Ketahanan farmasi sebagai dimensi bela negara nirmiliter menuntut dua sumbu: pembangunan kemandirian jangka menengah-panjang lewat riset/produksi domestik dan manajemen risiko pasokan jangka pendek lewat diversifikasi mitra luar negeri yang terkendali (A). Opsi B–E mengorbankan keselamatan jiwa atau melanggengkan ketergantungan tunggal."
+  },
+  {
+    "id": "DRL-TWK-94",
+    "kategori": "TWK",
+    "subtopik": "Empat Konsensus Kebangsaan",
+    "soal": "Sebuah produsen minuman ringan menerbitkan poster promosi dengan latar perisai berkepala burung bertengger menghadap kanan, lalu menempelkan slogan iklan produk di atas pita putih yang dipegang kedua cakarnya menggantikan semboyan resmi negara. Berdasarkan UU No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara serta Lagu Kebangsaan, tindakan tersebut bermasalah karena...",
+    "opsi": [
+      "Lambang negara hanya boleh ditampilkan dalam format hitam putih tanpa warna keemasan pada seluruh media cetak.",
+      "Pita pada lambang negara hanya boleh memuat nama provinsi setempat sehingga penggantian dengan merek dagang dilarang.",
+      "Burung lambang negara seharusnya menghadap ke kiri untuk melambangkan persatuan wilayah kepulauan Nusantara.",
+      "Penggunaan lambang negara untuk keperluan reklame komersial serta pengubahan tulisan pada pita yang dicengkeram melanggar ketentuan perlindungan martabat lambang negara.",
+      "Pemanfaatan unsur lambang negara pada iklan diperbolehkan penuh selama produsen menyertakan izin tertulis dari asosiasi pengusaha setempat."
+    ],
+    "kunci": 3,
+    "pembahasan": "Kasus ini merujuk pada simbol Garuda Pancasila (tanpa menyebut namanya secara langsung). Berdasarkan UU No. 24 Tahun 2009 Pasal 57 huruf c–d, setiap orang dilarang menggunakan Lambang Negara untuk keperluan selain yang diatur dalam undang-undang (termasuk reklame/iklan komersial) serta dilarang menambah tulisan, angka, atau gambar pada Lambang Negara, termasuk mengubah pita Bhinneka Tunggal Ika (D)."
+  },
+  {
+    "id": "DRL-TWK-95",
+    "kategori": "TWK",
+    "subtopik": "Empat Konsensus Kebangsaan",
+    "soal": "Seorang warga yang divonis pidana penjara mengajukan permohonan pengampunan untuk menghapus pelaksanaan hukuman yang telah berkekuatan hukum tetap. Menurut Pasal 14 ayat (1) UUD NRI Tahun 1945, ketepatan pasangan jenis kewenangan Presiden dan lembaga pemberi pertimbangannya adalah...",
+    "opsi": [
+      "Grasi dan rehabilitasi diberikan Presiden dengan memperhatikan pertimbangan Dewan Perwakilan Rakyat.",
+      "Grasi dan rehabilitasi diberikan Presiden dengan memperhatikan pertimbangan Mahkamah Agung.",
+      "Amnesti dan abolisi diberikan Presiden dengan memperhatikan pertimbangan Mahkamah Agung.",
+      "Grasi dan amnesti diberikan Presiden tanpa kewajiban memperhatikan pertimbangan lembaga mana pun.",
+      "Rehabilitasi dan abolisi diberikan Presiden dengan memperhatikan pertimbangan Mahkamah Konstitusi."
+    ],
+    "kunci": 1,
+    "pembahasan": "Pasal 14 UUD NRI Tahun 1945 membagi dua sumbu kewenangan hak prerogatif Presiden: ayat (1) menyatakan Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung (B); ayat (2) menyatakan Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan DPR. Opsi A, C, D, dan E menukar pasangan kewenangan dan lembaga pertimbangannya."
+  },
+  {
+    "id": "DRL-TWK-96",
+    "kategori": "TWK",
+    "subtopik": "Empat Konsensus Kebangsaan",
+    "soal": "Sebuah kelompok masyarakat ingin menggugat sebuah peraturan menteri karena dinilai bertentangan dengan ketentuan undang-undang yang berlaku di atasnya. Berdasarkan Pasal 24A ayat (1) UUD NRI Tahun 1945, manakah rumusan ruang lingkup kewenangan peradilan dan lembaga yang tepat untuk memutus perkara tersebut?",
+    "opsi": [
+      "Mahkamah Konstitusi, karena berwenang menguji segala jenis peraturan perundang-undangan di bawah undang-undang terhadap undang-undang.",
+      "Dewan Perwakilan Rakyat, karena berfungsi mengawasi seluruh regulasi teknis kementerian melalui rapat dengar pendapat mengikat.",
+      "Komisi Yudisial, karena bertugas membatalkan keputusan menteri yang tidak sejalan dengan asas kepatutan hakim.",
+      "Mahkamah Agung, karena berwenang menguji undang-undang terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+      "Mahkamah Agung, karena berwenang mengadili pada tingkat kasasi dan menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang."
+    ],
+    "kunci": 4,
+    "pembahasan": "Perhatikan dua sumbu objek uji dan lembaga: Pasal 24A ayat (1) memberi Mahkamah Agung wewenang mengadili tingkat kasasi serta menguji peraturan perundang-undangan di bawah undang-undang (seperti peraturan menteri/PP) terhadap undang-undang (E). Sebaliknya, menguji undang-undang terhadap UUD merupakan kewenangan Mahkamah Konstitusi (Pasal 24C ayat (1))."
+  },
+  {
+    "id": "DRL-TWK-97",
+    "kategori": "TWK",
+    "subtopik": "Bahasa Indonesia",
+    "soal": "Cermati kalimat rumpang berikut:\n\"Program percepatan layanan izin usaha itu ... memangkas durasi birokrasi secara nyata, ... mendorong transparansi biaya agar pelaku UMKM terhindar dari pungutan tidak resmi.\"\n\nPasangan konjungsi korelatif dan kolokasi kata kerja baku yang paling padu untuk melengkapi kalimat tersebut adalah...",
+    "opsi": [
+      "bukan hanya ... melainkan juga ...",
+      "antara ... dengan ...",
+      "tidak hanya ... tetapi juga ...",
+      "baik ... atau ...",
+      "entah ... maupun ..."
+    ],
+    "kunci": 2,
+    "pembahasan": "Kalimat tersebut menghubungkan dua klausa verba sejajar yang bersifat penegasan dan penambahan positif. Pasangan konjungsi korelatif baku untuk menautkan kategori verba/klausa adalah \"tidak hanya ..., tetapi juga ...\" (C). Pasangan \"bukan hanya ..., melainkan juga ...\" lazim mempertentangkan dua frasa nomina, sedangkan B, D, dan E bukan pasangan korelatif yang tepat."
+  },
+  {
+    "id": "DRL-TWK-98",
+    "kategori": "TWK",
+    "subtopik": "Bahasa Indonesia",
+    "soal": "Manakah kalimat berikut yang memenuhi kaidah kesejajaran bentuk (paralelisme) berimbuhan aktif me- secara tepat menurut pedoman kalimat efektif?",
+    "opsi": [
+      "Tugas utama satuan pengawas internal adalah memeriksa laporan berkala, menilai kepatuhan anggaran, dan pengarsipan dokumen bukti.",
+      "Melalui lokakarya ini, panitia berupaya memperbarui prosedur kerja, menyusun panduan teknis, dan dilakukan uji coba di tiap unit.",
+      "Program literasi digital bertujuan meningkatkan kecakapan warga, memperkuat keamanan akun, serta penyebaran informasi positif.",
+      "Tim evaluasi telah mengumpulkan data lapangan, menganalisis temuan utama, dan perbaikan rekomendasi harus segera diajukan.",
+      "Pengelola sistem informasi bertugas memetakan risiko siber, memperkuat autentikasi pengguna, dan melaporkan insiden secara berkala."
+    ],
+    "kunci": 4,
+    "pembahasan": "Paralelisme menuntut unsur rincian yang setara memakai bentuk gramatikal sejenis. Pada opsi E, ketiga predikat tugas menggunakan pola aktif berimbuhan me- secara konsisten: memetakan, memperkuat, dan melaporkan (E). Opsi A dan C mencampur verba me- dengan nomina pe-an; B mencampur aktif me- dengan pasif di-; D mencampur verba me- dengan klausa pasif."
+  },
+  {
+    "id": "DRL-TWK-99",
+    "kategori": "TWK",
+    "subtopik": "Bahasa Indonesia",
+    "soal": "Bacalah paragraf laporan berikut dengan cermat:\n(1) Sepanjang triwulan kedua tahun ini, balai pelatihan daerah menyelenggarakan 12 angkatan kelas menjahit dan tata boga.\n(2) Sebanyak 240 peserta dari sembilan kecamatan tercatat menuntaskan ujian praktik akhir.\n(3) Dari jumlah tersebut, 182 lulusan telah memiliki izin usaha mikro aktif per 30 Juni.\n(4) Capaian tersebut membuktikan bahwa metode pelatihan lapangan merupakan strategi paling ampuh untuk menghapus kemiskinan daerah.\n(5) Pemerintah setempat sebaiknya segera melipatgandakan anggaran program ini pada tahun anggaran mendatang.\n\nPasangan kalimat yang berisi FAKTA murni dan kalimat yang berisi OPINI berturut-turut ditunjukkan oleh nomor...",
+    "opsi": [
+      "(2) dan (4)",
+      "(4) dan (1)",
+      "(5) dan (3)",
+      "(1) dan (2)",
+      "(3) dan (2)"
+    ],
+    "kunci": 0,
+    "pembahasan": "Kalimat (1), (2), dan (3) memuat data terukur yang dapat diverifikasi secara objektif (fakta). Kalimat (4) memuat penilaian subjektif (\"paling ampuh\") dan kalimat (5) memuat saran (\"sebaiknya\"). Dengan demikian, pasangan fakta diikuti opini yang tepat adalah (2) dan (4) (A)."
+  },
+  {
+    "id": "DRL-TWK-100",
+    "kategori": "TWK",
+    "subtopik": "Integritas",
+    "soal": "Meskipun menerima tunjangan kinerja cukup besar sejak diangkat menjadi pejabat eselon III, Hendra memilih tidak memamerkan kendaraan mewah atau jam tangan berharga mahal di media sosial pribadinya, mengenakan pakaian kerja yang rapi namun bersahaja, serta tetap bersikap proporsional dalam acara keluarga. Sikap Hendra paling tepat merepresentasikan nilai integritas...",
+    "opsi": [
+      "Hemat, karena ia berupaya meminimalkan biaya operasional dan memangkas anggaran pertemuan resmi kantor.",
+      "Sederhana, karena ia menampilkan gaya hidup wajar, tidak berlebihan, dan jauh dari sikap pamer kekayaan.",
+      "Disiplin, karena ia selalu datang tepat waktu sebelum rapat pimpinan dimulai pada pagi hari.",
+      "Mandiri, karena ia menyelesaikan seluruh pekerjaan administratif tanpa bantuan staf pelaksana.",
+      "Berani, karena ia tegas menolak permintaan rekan kerja untuk menandatangani laporan fiktif."
+    ],
+    "kunci": 1,
+    "pembahasan": "Perhatikan pembeda tegas antara sederhana dan hemat: \"hemat\" menekankan efisiensi pemakaian sumber daya/anggaran untuk mencegah pemborosan, sedangkan \"sederhana\" menekankan gaya hidup bersahaja, tidak berlebihan, dan tidak pamer (flexing) meski secara finansial mampu (B). Perilaku Hendra berfokus pada kesahajaan gaya hidup."
+  },
+  {
+    "id": "DRL-TWK-101",
+    "kategori": "TWK",
+    "subtopik": "Integritas",
+    "soal": "Sinta ditunjuk sebagai anggota panitia seleksi pengadaan jasa konsultansi teknologi di instansinya. Ketika membuka daftar peserta lelang, ia mendapati salah satu direktur perusahaan penawar adalah sepupu kandungnya sendiri. Ia yakin mampu menilai secara objektif sesuai rubrik teknis. Tindakan yang paling tepat berdasarkan prinsip tata kelola integritas dan pencegahan konflik kepentingan adalah...",
+    "opsi": [
+      "Tetap duduk sebagai penilai aktif selama nilai yang ia berikan nanti benar-benar sama dengan skor rata-rata panitia.",
+      "Membocorkan kisaran harga perkiraan sendiri kepada panitia lain agar proses evaluasi tampak lebih transparan.",
+      "Segera melaporkan hubungan kekerabatan tersebut secara tertulis kepada ketua panitia dan menarik diri dari seluruh tahapan penilaian.",
+      "Meminta sepupunya mengganti nama direktur dalam akta sementara agar hubungan keluarga tidak terdeteksi auditor.",
+      "Menurunkan skor perusahaan sepupunya secara sengaja meskipun dokumen teknisnya unggul demi membuktikan kenetralan."
+    ],
+    "kunci": 2,
+    "pembahasan": "Konflik kepentingan (conflict of interest) tetap merusak integritas dan kepercayaan publik walaupun penilai merasa \"jujur\" atau objektif secara pribadi. Standar tata kelola menuntut deklarasi tertulis atas hubungan kekerabatan dan pengunduran diri (recusal) dari proses penilaian (C). Menurunkan skor secara sengaja (E) juga merupakan pelanggaran objektivitas."
+  },
+  {
+    "id": "DRL-TWK-102",
+    "kategori": "TWK",
+    "subtopik": "Integritas",
+    "soal": "Saat memeriksa dokumen pertanggungjawaban perjalanan dinas, Nadia menemukan kwitansi hotel fiktif milik seorang pejabat senior yang sangat berpengaruh dan dikenal mudah tersinggung terhadap staf yang menentangnya. Meski khawatir kariernya terhambat, Nadia tetap menolak memaraf dokumen tersebut dan melaporkannya melalui saluran resmi pengawasan internal. Nilai integritas yang PALING menonjol dari keputusan Nadia adalah...",
+    "opsi": [
+      "Adil, karena ia membagi jatah penugasan perjalanan dinas secara merata kepada seluruh pegawai baru.",
+      "Peduli, karena ia menjaga perasaan pejabat senior agar tidak mendapat sorotan negatif dari media.",
+      "Tanggung jawab, karena ia lembur menyelesaikan rekapitulasi anggaran sebelum libur akhir pekan.",
+      "Berani, karena ia mengambil sikap tegas menegakkan kebenaran meskipun menghadapi risiko tekanan dan ancaman karier.",
+      "Sederhana, karena ia memilih menginap di penginapan terjangkau saat menjalankan tugas pemeriksaan luar kota."
+    ],
+    "kunci": 3,
+    "pembahasan": "Pembeda utama antara adil dan berani terletak pada inti tantangannya: \"adil\" berfokus pada perlakuan setara/proporsional tanpa pilih kasih, sedangkan \"berani\" berfokus pada keteguhan membela kebenaran di tengah risiko nyata, intimidasi, atau ancaman karier dari pihak berkuasa (D). Nadia secara sadar menghadapi risiko demi integritas."
   }
 ];

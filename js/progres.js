@@ -10,7 +10,7 @@
     { id: 'to4', label: 'Try Out 4', sub: 'Paket Harian 4 • 50 Soal • 45 mnt' }
   ];
 
-  const DEFAULT_DRILL_TOTAL_BANK = 445;
+  const DEFAULT_DRILL_TOTAL_BANK = 507;
 
   const state = {
     activeTab: 'skd',
@@ -475,7 +475,7 @@
         <div class="panel-box">
           <div class="panel-body" style="text-align:center;padding:28px 18px;">
             <h3 style="margin:0 0 6px;color:var(--navy);">Belum Ada Riwayat Tryout SKD</h3>
-            <p style="margin:0 0 14px;color:var(--text-muted);font-size:13.5px;">Kerjakan salah satu dari <strong>7 Paket Tryout CAT SKD (110 soal)</strong> di menu <strong>Tryout SKD</strong> untuk merekam progres harian TWK, TIU, TKP, dan status Passing Grade. Latihan drill di halaman Materi dicatat terpisah.</p>
+            <p style="margin:0 0 14px;color:var(--text-muted);font-size:13.5px;">Kerjakan salah satu dari <strong>8 Paket Tryout CAT SKD (110 soal)</strong> di menu <strong>Tryout SKD</strong> untuk merekam progres harian TWK, TIU, TKP, dan status Passing Grade. Latihan drill di halaman Materi dicatat terpisah.</p>
             <a href="index.html" class="btn btn-bkn-save">Buka Tryout SKD Sekarang →</a>
           </div>
         </div>`;
