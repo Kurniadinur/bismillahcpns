@@ -1165,5 +1165,149 @@ window.SKDApp.DATA_DRILLING_TIU_VERBAL = [
     ],
     "kunci": 2,
     "pembahasan": "Beri nomor kursi 0–5 searah jarum jam (menghadap ke dalam: sebelah kiri kursi i adalah i + 1, sebelah kanan adalah i − 1). Tempatkan P di kursi 0 → S di kursi 3 (berhadapan). Q tepat di kiri P → Q di kursi 1. Tersisa kursi 2, 4, dan 5. Karena T tidak bersebelahan dengan P (0) maupun Q (1), T tidak boleh di kursi 5 ataupun 2, sehingga T wajib di kursi 4. R tepat di kiri Q → R di kursi 2, sehingga U (berhadapan dengan R) wajib di kursi 5. Posisi T (kursi 4) diapit tepat oleh S (kursi 3, sebelah kanan T) dan U (kursi 5, sebelah kiri T) (C)."
+  },
+  {
+    "id": "DRL-TIU-229",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "level": "hots",
+    "soal": "Dinas perhubungan mencatat perbandingan lalu lintas di dua koridor jalan kota selama dua tahun:\n• Koridor Timur: jumlah pelanggaran tercatat naik dari 180 kasus menjadi 240 kasus, bersamaan dengan lonjakan volume kendaraan yang melintas dari 6.000 menjadi 15.000 kendaraan per hari.\n• Koridor Barat: jumlah pelanggaran tercatat turun dari 150 kasus menjadi 135 kasus, bersamaan dengan penyusutan arus kendaraan dari 5.000 menjadi 3.000 kendaraan per hari.\n\nSimpulan induktif yang PALING SAH berdasarkan perbandingan tingkat risiko kedua koridor tersebut adalah...",
+    "opsi": [
+      "Penegakan disiplin lalu lintas di Koridor Barat terbukti jauh lebih efektif menekan pelanggaran daripada di Koridor Timur.",
+      "Tingkat kepatuhan relatif per volume kendaraan di Koridor Timur justru membaik tajam sementara risiko pelanggaran di Koridor Barat meningkat.",
+      "Penambahan jumlah kendaraan selalu menurunkan angka pelanggaran absolut di setiap ruas jalan protokol perkotaan.",
+      "Koridor Timur perlu mengurangi volume kendaraan harian hingga separuhnya agar jumlah kasus pelanggarannya menyamai Koridor Barat.",
+      "Persentase penurunan arus lalu lintas di Koridor Barat pasti disebabkan oleh keberhasilan kamera tilang elektronik."
+    ],
+    "kunci": 1,
+    "pembahasan": "Jangan tertipu angka absolut (base-rate fallacy). Hitung laju pelanggaran per 1.000 kendaraan: Koridor Timur membaik dari 180/6 = 30 menjadi 240/15 = 16 kasus per 1.000 kendaraan, sedangkan Koridor Barat memburuk dari 150/5 = 30 menjadi 135/3 = 45 kasus per 1.000 kendaraan (B)."
+  },
+  {
+    "id": "DRL-TIU-230",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "level": "hots",
+    "soal": "Hasil evaluasi triwulan di sebuah kementerian menunjukkan rata-rata indeks kinerja pegawai yang bekerja fleksibel dari mana saja (WFA) lebih tinggi 11 poin dibandingkan pegawai yang wajib bekerja dari kantor penuh (WFO). Pimpinan menyimpulkan bahwa penerapan WFA secara menyeluruh akan otomatis mendongkrak produktivitas di seluruh unit kerja. Fakta tambahan manakah yang PALING MELEMAHKAN simpulan tersebut?",
+    "opsi": [
+      "Pegawai peserta WFA tetap wajib mengisi daftar hadir daring setiap pagi dan sore sesuai jam kerja resmi.",
+      "Skema WFA uji coba ternyata hanya diberikan kepada pegawai berpredikat terbaik di unit berbasis output digital.",
+      "Sebagian besar pegawai WFO mengaku puas dengan fasilitas ruang rapat dan jaringan internet yang tersedia di gedung kantor pusat.",
+      "Biaya pengadaan perangkat lunak rapat daring meningkat sekitar lima belas persen selama tahun anggaran uji coba berlangsung.",
+      "Terdapat dua pegawai WFA dari divisi analisis data yang mengajukan cuti tahunan bersamaan pada akhir semester pertama."
+    ],
+    "kunci": 1,
+    "pembahasan": "Simpulan kausal \"WFA menyebabkan kinerja lebih tinggi untuk semua unit\" rapuh jika kelompok WFA sejak awal diseleksi dari pegawai berkinerja terbaik di divisi digital (selection bias / variabel perancu) (B). Opsi lain bersifat netral terhadap perbandingan efektivitas WFA vs WFO."
+  },
+  {
+    "id": "DRL-TIU-231",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "level": "hots",
+    "soal": "Dalam mengkaji lambatnya penerbitan izin bangunan, Bidang Perizinan mengklaim penyebab utamanya adalah kurangnya petugas survei lapangan (Klaim 1), sedangkan Tim Tata Kelola mengklaim keterlambatan dipicu tumpang-tindih meja persetujuan setelah survei selesai (Klaim 2). Saat jumlah petugas survei di Kantor Cabang X digandakan selama enam bulan tanpa mengubah alur meja persetujuan, durasi survei turun dari 4 hari menjadi 1 hari, tetapi total waktu terbit izin hanya berkurang dari 14 hari menjadi 11 hari karena berkas rata-rata tertahan 9 hari di meja persetujuan berjenjang.\n\nPengaruh fakta empiris tersebut terhadap kedua klaim adalah...",
+    "opsi": [
+      "Memperkuat Klaim 1 sepenuhnya dan membuktikan bahwa perubahan alur meja persetujuan tidak memengaruhi kecepatan izin.",
+      "Memperlemah kedua klaim secara bersamaan karena total waktu penerbitan izin terbukti masih melebihi sepuluh hari kerja.",
+      "Memperlemah posisi utama Klaim 1 sebagai hambatan dominan sekaligus memperkuat Klaim 2 mengenai sumbatan alur persetujuan.",
+      "Tidak relevan bagi kedua klaim karena perbaikan durasi survei terjadi hanya pada satu kantor cabang percontohan saja.",
+      "Membuktikan bahwa penambahan jumlah petugas survei justru memperlambat pemeriksaan berkas pada meja persetujuan."
+    ],
+    "kunci": 2,
+    "pembahasan": "Menggandakan petugas survei memangkas waktu survei sebesar 3 hari, namun 9 dari 11 hari sisa waktu terbit izin tetap tersumbat di meja persetujuan berjenjang. Artinya, kekurangan petugas survei bukan penghambat dominan (memperlemah Klaim 1) dan sumbatan utama memang berada di meja persetujuan (memperkuat Klaim 2) (C)."
+  },
+  {
+    "id": "DRL-TIU-232",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Silogisme",
+    "level": "hots",
+    "soal": "Cermati tiga pernyataan berikut!\n1. Semua penerima tunjangan kinerja penuh wajib memenuhi tingkat kehadiran minimal 95% dan menuntaskan laporan bulanan tepat waktu.\n2. Seorang pegawai dapat memperoleh persetujuan tugas belajar luar negeri HANYA JIKA ia berstatus penerima tunjangan kinerja penuh serta bebas sanksi disiplin.\n3. Rendra belum menuntaskan laporan bulanan tepat waktu pada periode penilaian berjalan.\n\nBerdasarkan ketiga pernyataan di atas, simpulan yang PASTI BENAR adalah...",
+    "opsi": [
+      "Rendra dijatuhi sanksi disiplin karena gagal memenuhi tingkat kehadiran minimal 95% pada periode berjalan.",
+      "Semua pegawai yang bebas sanksi disiplin dan hadir 95% pasti memperoleh persetujuan tugas belajar luar negeri.",
+      "Rendra tetap berpeluang memperoleh persetujuan tugas belajar luar negeri apabila indeks kehadirannya mencapai 100%.",
+      "Rendra tidak dapat memperoleh persetujuan tugas belajar luar negeri pada periode penilaian berjalan.",
+      "Sebagian pegawai yang memperoleh persetujuan tugas belajar luar negeri belum menuntaskan laporan bulanan tepat waktu."
+    ],
+    "kunci": 3,
+    "pembahasan": "Ubah ke logika formal: Premis 1: Penerima Tukin Penuh → (Hadir ≥ 95% ∧ Laporan Tepat). Karena Rendra ¬Laporan Tepat, maka dengan hukum De Morgan & Modus Tollens, Rendra ¬(Penerima Tukin Penuh). Premis 2 memakai \"HANYA JIKA\": Dapat Tugas Belajar → (Penerima Tukin Penuh ∧ Bebas Sanksi). Karena Rendra bukan penerima tukin penuh, maka ia pasti tidak memenuhi syarat perlu, sehingga Rendra pasti tidak memperoleh persetujuan tugas belajar (D)."
+  },
+  {
+    "id": "DRL-TIU-233",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Silogisme",
+    "level": "hots",
+    "soal": "Diketahui tiga premis berikut:\n• Jika tidak terjadi pemadaman listrik atau sistem cadangan daya aktif, maka seluruh transaksi layanan publik berjalan normal.\n• Sebagian transaksi layanan publik pada hari ini tidak berjalan normal.\n• Setiap kali sistem cadangan daya aktif, lampu indikator darurat di ruang server menyala merah.\n\nSimpulan sah yang PASTI dapat ditarik adalah...",
+    "opsi": [
+      "Lampu indikator darurat di ruang server dipastikan tidak menyala merah sama sekali sepanjang hari ini.",
+      "Pada hari ini terjadi pemadaman listrik disertai kondisi sistem cadangan daya tidak aktif.",
+      "Jika lampu indikator darurat menyala merah, maka seluruh transaksi layanan publik hari ini berjalan normal.",
+      "Seluruh transaksi layanan publik hari ini terhenti total akibat kegagalan sistem cadangan daya.",
+      "Sebagian transaksi layanan publik tidak berjalan normal meskipun sistem cadangan daya aktif bekerja."
+    ],
+    "kunci": 1,
+    "pembahasan": "Premis 1: (¬P ∨ C) → N. Kontraposisinya: ¬N → ¬(¬P ∨ C) ≡ ¬N → (P ∧ ¬C). Karena sebagian transaksi tidak berjalan normal (∃ ¬N), maka pasti terjadi pemadaman listrik (P) DAN sistem cadangan daya tidak aktif (¬C) (B). Opsi A salah karena C → Merah tidak berarti ¬C → ¬Merah (sesat invers!)."
+  },
+  {
+    "id": "DRL-TIU-234",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Silogisme",
+    "level": "hots",
+    "soal": "Perhatikan ketentuan berikut:\n1. Tidak ada proposal hibah daerah yang lolos verifikasi tahap akhir kecuali telah diperiksa auditor internal dan diunggah ke portal resmi.\n2. Seluruh proposal milik Yayasan Pelita sudah diunggah ke portal resmi, tetapi sebagian proposalnya belum diperiksa auditor internal.\n3. Hanya proposal yang lolos verifikasi tahap akhir yang berhak diikutsertakan dalam rapat pleno pencairan dana.\n\nKesimpulan yang PASTI BENAR dari ketentuan tersebut adalah...",
+    "opsi": [
+      "Sebagian proposal milik Yayasan Pelita dipastikan lolos verifikasi tahap akhir karena seluruhnya sudah diunggah ke portal.",
+      "Sebagian proposal milik Yayasan Pelita tidak berhak diikutsertakan dalam rapat pleno pencairan dana.",
+      "Seluruh proposal milik Yayasan Pelita gugur pada verifikasi tahap akhir dan gagal masuk rapat pleno.",
+      "Semua proposal yang telah diperiksa auditor internal dan diunggah ke portal pasti masuk rapat pleno pencairan dana.",
+      "Tidak ada satu pun proposal milik Yayasan Pelita yang memenuhi syarat kelengkapan di portal resmi."
+    ],
+    "kunci": 1,
+    "pembahasan": "Premis 1: Lolos → (Audit ∧ Portal). Sebagian proposal Yayasan Pelita belum diperiksa auditor (∃ ¬Audit) → tidak lolos tahap akhir (∃ ¬Lolos). Premis 3 memakai \"Hanya\": Pleno → Lolos, sehingga kontraposisinya ¬Lolos → ¬Pleno. Jadi sebagian proposal Yayasan Pelita pasti tidak berhak ikut rapat pleno (B). Catatan jebakan A: \"sebagian tidak\" dalam logika formal tidak membuktikan \"sebagian iya\"."
+  },
+  {
+    "id": "DRL-TIU-235",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Analitis",
+    "level": "hots",
+    "soal": "Tujuh narasumber (A, B, C, D, E, F, dan G) mengisi sesi webinar bergiliran satu orang per hari dari Senin hingga Minggu dengan aturan:\n• D tampil tepat dua hari sebelum F, sedangkan F tidak tampil pada hari Minggu.\n• B tampil tepat satu hari setelah G.\n• A tampil lebih awal daripada C, serta terdapat tepat satu narasumber yang tampil di antara A dan E.\n• C mengisi sesi pada hari Rabu atau Jumat, sedangkan E tampil pada hari Selasa.\n\nPasangan hari dan narasumber yang PASTI BENAR adalah...",
+    "opsi": [
+      "Senin diisi A dan Rabu diisi C",
+      "Kamis diisi D dan Sabtu diisi F",
+      "Senin diisi D dan Minggu diisi B",
+      "Rabu diisi A dan Minggu diisi G",
+      "Kamis diisi F dan Sabtu diisi B"
+    ],
+    "kunci": 2,
+    "pembahasan": "Urutkan hari 1 (Senin)–7 (Minggu): E = 2 (Selasa). Tepat satu orang antara A dan E → A = 4 (Kamis), sebab tidak mungkin di hari 0. Karena A < C dan C ∈ {3, 5}, maka C = 5 (Jumat). Sisa slot: {1, 3, 6, 7}. Pasangan (D, F) berjarak F = D + 2 dan F ≠ 7 hanya mungkin D = 1 (Senin) dan F = 3 (Rabu). Sisa {6, 7} wajib diisi berurutan G = 6 (Sabtu) dan B = 7 (Minggu). Jadi urutan mutlak: D-E-F-A-C-G-B → Senin diisi D dan Minggu diisi B (C)."
+  },
+  {
+    "id": "DRL-TIU-236",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Analitis",
+    "level": "hots",
+    "soal": "Delapan auditor (A, B, C, D, E, F, G, dan H) duduk mengelilingi meja bundar menghadap ke dalam dengan aturan:\n• A duduk berhadapan langsung dengan E.\n• C duduk berhadapan langsung dengan G, dan C berjarak tepat dua kursi dari A.\n• B duduk di antara dan tepat bersebelahan dengan C serta E.\n• H duduk tepat di sebelah kiri E, dan H berhadapan langsung dengan F.\n\nSiapakah yang duduk tepat di sebelah kiri G, dan siapakah yang duduk berhadapan dengannya berturut-turut?",
+    "opsi": [
+      "D, berhadapan langsung dengan B",
+      "F, berhadapan langsung dengan H",
+      "D, berhadapan langsung dengan C",
+      "B, berhadapan langsung dengan F",
+      "H, berhadapan langsung dengan F"
+    ],
+    "kunci": 0,
+    "pembahasan": "Beri nomor kursi 0–7 searah jarum jam (menghadap ke dalam berarti kiri kursi i = (i + 1) mod 8, kanan = (i − 1) mod 8, berhadapan = (i + 4) mod 8). Tempatkan A = 0 → E = 4. H tepat di kiri E → H = 5, maka F = 1 (berhadapan dengan H). C berjarak 2 dari A bisa di 2 atau 6; karena B diapit C dan E (kursi 4) sementara kursi 5 sudah terisi H, maka B wajib di kursi 3 dan C di kursi 2, sehingga G = 6. Kursi tersisa adalah 7 untuk D. Sebelah kiri G (6) adalah kursi 7 = D, yang berhadapan langsung dengan kursi 3 = B (A)."
+  },
+  {
+    "id": "DRL-TIU-237",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Analitis",
+    "level": "hots",
+    "soal": "Dari delapan kandidat (P, Q, R, S, T, U, V, dan W), harus dipilih tepat 4 orang untuk Tim Audit Khusus dengan syarat:\n1. Jika P dipilih, maka Q tidak dipilih.\n2. R dipilih jika dan hanya jika S dipilih.\n3. Tepat satu di antara T dan U harus dipilih.\n4. Jika V dipilih, maka W dan P harus ikut dipilih.\n5. Apabila W tidak dipilih, maka Q wajib dipilih.\n\nJika dalam formasi tim ternyata R TIDAK dipilih, kelompok tiga kandidat yang PASTI terpilih masuk ke dalam tim adalah...",
+    "opsi": [
+      "P, Q, dan W",
+      "P, T, dan V",
+      "P, V, dan W",
+      "Q, T, dan W",
+      "U, V, dan W"
+    ],
+    "kunci": 2,
+    "pembahasan": "Jika R tidak dipilih, syarat (2) memaksa S juga tidak dipilih. Syarat (3) memastikan tepat 1 orang berasal dari {T, U}. Agar total tim menjadi 4 orang, dari empat kandidat tersisa {P, Q, V, W} harus diambil tepat 3 orang. Karena syarat (1) melarang P dan Q terpilih bersamaan (maksimal 1 orang dari {P, Q}), maka dua kandidat lainnya yakni V dan W WAJIB terpilih! Selanjutnya syarat (4) memaksa P ikut terpilih bersama V dan W, sedangkan syarat (1) otomatis menyingkirkan Q. Jadi tiga kandidat yang pasti masuk adalah P, V, dan W (C)."
   }
 ];

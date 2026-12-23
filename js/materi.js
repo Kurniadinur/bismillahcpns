@@ -24,7 +24,10 @@
     'skd-tiu-silogisme-analitis': ['Verbal: Silogisme', 'Verbal: Penalaran Analitis'],
     'skd-tiu-berhitung-deret': ['Numerik: Berhitung', 'Numerik: Deret Angka', 'Numerik: Deret Angka Bentuk Tabel'],
     'skd-tiu-kuantitatif-kecukupan': ['Numerik: Perbandingan Kuantitatif', 'Numerik: Soal Cerita', 'Numerik: Kecukupan Data'],
-    'skd-tiu-figural': ['Figural: Serial Gambar', 'Figural: Analogi Gambar', 'Figural: Penalaran Matriks']
+    'skd-tiu-figural': ['Figural: Serial Gambar', 'Figural: Analogi Gambar', 'Figural: Penalaran Matriks'],
+    'skd-tkp-pelayanan-profesional': ['Pelayanan Publik', 'Profesionalisme'],
+    'skd-tkp-jejaring-sosbud': ['Jejaring Kerja', 'Sosial Budaya'],
+    'skd-tkp-tik-radikalisme': ['Teknologi Informasi dan Komunikasi', 'Anti-Radikalisme']
   };
 
   const TWK_MODULES = (MATERI_TWK && Array.isArray(MATERI_TWK.modul) ? MATERI_TWK.modul : []).map((m) => ({
@@ -58,6 +61,7 @@
     query: '',
     activeId: null,
     detailTab: 'materi',
+    drillHotsOnly: false,
     drillIndex: {},
     drillAnswers: {},
     drillProgress: { answers: {}, catalog: [] },
@@ -592,11 +596,15 @@
     const host = document.getElementById('materi-inline-drill');
     if (!host) return;
 
-    const items = (drillIds || []).map((id) => Q_BY_ID.get(id)).filter(Boolean);
-    if (!items.length) {
+    const allItems = (drillIds || []).map((id) => Q_BY_ID.get(id)).filter(Boolean);
+    if (!allItems.length) {
       host.innerHTML = '<p style="color:var(--text-muted);">Belum ada soal drill untuk modul ini.</p>';
       return;
     }
+
+    const hotsCount = allItems.filter((q) => q.level === 'hots').length;
+    const useHotsOnly = state.drillHotsOnly && hotsCount > 0;
+    const items = useHotsOnly ? allItems.filter((q) => q.level === 'hots') : allItems;
 
     let curIdx = Number(state.drillIndex[modObj.id] || 0);
     if (curIdx < 0 || curIdx >= items.length) curIdx = 0;
@@ -723,6 +731,7 @@
             <span class="mat-drill-score-txt">${summaryText}</span>
           </div>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            ${hotsCount > 0 ? `<button type="button" class="chip ${!useHotsOnly ? 'active' : ''}" data-drill-level="ALL">Semua (${allItems.length})</button><button type="button" class="chip ${useHotsOnly ? 'active' : ''}" data-drill-level="HOTS">HOTS Sulit (${hotsCount})</button>` : ''}
             <a href="progres.html?tab=drill" class="btn btn-outline btn-sm-action">Progres Drill →</a>
             ${answeredCount > 0 ? '<button type="button" id="btn-reset-drill" class="btn btn-ghost btn-sm-action">Ulangi Drill</button>' : ''}
           </div>
@@ -733,6 +742,7 @@
         <article class="mat-drill-card">
           <div class="skb-inline-qhead">
             <span class="badge badge-blue">Soal ${curIdx + 1}/${items.length}</span>
+            ${q.level === 'hots' ? '<span class="badge badge-amber">HOTS Sulit</span>' : ''}
             <span class="calc-hint" style="display:inline;">${escHtml(q.subtopik || q.kategori)} • ${escHtml(q.id)}</span>
           </div>
           <p class="mat-drill-stem">${formatSoalHtml(q.soal)}</p>
@@ -1188,6 +1198,17 @@
       if (dTabBtn) {
         state.detailTab = dTabBtn.dataset.detailTab;
         renderDetailPanel();
+        return;
+      }
+
+      const lvlBtn = e.target.closest('[data-drill-level]');
+      if (lvlBtn) {
+        state.drillHotsOnly = lvlBtn.dataset.drillLevel === 'HOTS';
+        const found = findActiveModule(state.activeId);
+        if (found) {
+          state.drillIndex[found.mod.id] = 0;
+          renderDrillStepper(found.mod, found.kind === 'skd' ? getSkdDrillIds(found.mod) : getSkbDrillIds(found.mod));
+        }
         return;
       }
 

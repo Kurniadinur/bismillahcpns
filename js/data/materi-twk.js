@@ -33,6 +33,7 @@ window.SKDApp.MATERI_TWK = {
             'Kebangkitan Nasional (20 Mei 1908 — Budi Utomo): pergeseran perjuangan fisik kedaerahan menjadi pergerakan modern berbasis organisasi dan pendidikan.',
             'Sumpah Pemuda (28 Oktober 1928): menggeser ego kedaerahan menjadi persatuan satu nusa, satu bangsa, satu bahasa—tanpa menghapus keragaman budaya lokal.',
             'P3DN & TKDN (Pengadaan Barang/Jasa): ASN wajib memprioritaskan produk dalam negeri yang memenuhi spesifikasi teknis, TKDN, dan prosedur e-katalog yang transparan (bukan melonggarkan mutu keselamatan).',
+            'Bedah Contoh Soal Sulit (TKDN vs Mutu Keselamatan): Jika alat medis lokal A punya TKDN 45% tetapi gagal uji kalibrasi klinis, sedangkan lokal B lulus uji mutu dengan harga 6% di atas pagu awal, jangan pilih impor langsung maupun meloloskan alat gagal kalibrasi—lakukan negosiasi efisiensi harga dengan vendor lokal B yang memenuhi syarat mutu.',,
             'Kedaulatan Rupiah & Bahasa Negara (UU No. 24/2009): Bahasa Indonesia wajib utama di ruang publik/dokumen resmi negara; bahasa daerah/asing sebagai pelengkap.',
             'Diplomasi Positif & Kedaulatan Sumber Daya: Indonesia aktif berkolaborasi di forum regional/internasional (seperti ASEAN atau agenda hijau) tanpa mengorbankan kedaulatan pengelolaan sumber daya rakyat sendiri.',
             'Nasionalisme Sipil vs Kuota Primordial (UU ASN): Pengisian jabatan ASN wajib meritokratis dan terbuka bagi seluruh WNI tanpa kuota suku/daerah asal (kecuali afirmasi resmi berbasis regulasi nasional).'
@@ -170,7 +171,8 @@ window.SKDApp.MATERI_TWK = {
             '6 Urusan Pemerintahan Absolut Pusat (UU No. 23/2014): Politik Luar Negeri, Pertahanan, Keamanan, Yustisi, Moneter & Fiskal Nasional, serta Agama. Selain itu (pendidikan, kesehatan, tata ruang, dll.) adalah urusan konkuren.',
             'Tonggak NKRI: Mosi Integral Mohammad Natsir (3 April 1950 → kembali ke NKRI 17 Agustus 1950 dari RIS secara konstitusional) & Deklarasi Djuanda (13 Desember 1957 → laut antarpulau menyatu dalam negara kepulauan, diakui UNCLOS 1982).',
             'Bhinneka Tunggal Ika (Kitab Sutasoma, Mpu Tantular): "Tan Hana Dharma Mangrwa" — tidak mendua dalam pengabdian pada kebenaran, keadilan, dan persatuan di tengah keragaman.',
-            'Tantangan Ruang Gema Digital (Echo Chamber): Algoritma media sosial kerap mengurung pengguna pada kelompok sepaham sehingga memicu polarisasi dan meremehkan identitas daerah/budaya lain—Bhinneka Tunggal Ika menuntut literasi dialog lintas kelompok.'
+            'Tantangan Ruang Gema Digital (Echo Chamber): Algoritma media sosial kerap mengurung pengguna pada kelompok sepaham sehingga memicu polarisasi dan meremehkan identitas daerah/budaya lain—Bhinneka Tunggal Ika menuntut literasi dialog lintas kelompok.',
+            'Bedah Contoh Soal Sulit (Sila 2 vs Sila 5 & Pasal 23 RAPBN): Bantuan sembako insidentil karena iba = Sila ke-2; sedangkan program jaminan air bersih, vokasi, dan kesehatan berkelanjutan berbasis APBD (Pasal 34) = Sila ke-5 karena membangun keadilan struktural. Jika RAPBN tidak disetujui DPR, Pasal 23 ayat (3) menetapkan pemerintah memakai APBN tahun yang lalu.'
           ]
         }
       ],
@@ -210,6 +212,7 @@ window.SKDApp.MATERI_TWK = {
             'Syarat Subjek-Predikat: hindari preposisi ("Dalam", "Bagi", "Kepada", "Untuk") di awal kalimat aktif yang membuat kalimat kehilangan subjek ("Dalam rapat kemarin membahas..." → hilangkan "Dalam").',
             'Hemat & Logis: buang pleonasme ("para hadirin sekalian", "agar supaya", "saling tukar-menukar", "sangat pesat sekali") dan hindari ketidaklogisan ("waktu dan tempat kami persilakan" → "Hadirin kami persilakan...").',
             'Kesejajaran (Paralelisme) & Konjungsi: perincian harus setara kelas katanya ("percepatan..., peningkatan..., dan pengawasan..." bukan "peningkatkan"). Konjungsi intrakalimat ("sehingga", "sedangkan") tidak didahului koma kecuali "sedangkan/melainkan" sesuai konteks kontras; konjungsi antarkalimat ("Oleh karena itu,", "Dengan demikian,") wajib diikuti koma.',
+            'Bedah Contoh Soal Sulit (Peluluhan KPST & Gugus Konsonan): Kata dasar berawalan k/p/s/t luluh sesudah meN- jika huruf keduanya vokal ("mengonsumsi", "memengaruhi", "menyosialisasikan", "mengoordinasikan", "menargetkan"), tetapi TIDAK luluh pada gugus konsonan ("memprakarsai", "memproses"). Pengecoh klasik: "mensosialisasikan", "memroses", dan "mentargetkan".',,
             'Surat Dinas Baku: gunakan sapaan jelas ("Atas perhatian dan kerja sama Bapak/Ibu, kami ucapkan terima kasih"), bukan "-nya" ("Atas perhatiannya...").',
             'Pembeda Kalimat Fakta vs Opini: Fakta memuat data/peristiwa terverifikasi secara objektif; Opini memuat kata sifat evaluatif subjektif ("sangat mendesak", "kurang memadai", "lebih baik"), saran ("seharusnya"), atau perkiraan yang belum pasti.',
             'Kalimat Rumpang Berpasangan (Kolokasi Formal): Uji kecocokan ragam baku birokrasi DAN hubungan sebab-akibat semantik antara kata keterangan/sifat pertama dengan kata kerja (verba) target.'

@@ -925,5 +925,211 @@ window.SKDApp.DATA_DRILLING_TKP = [
     ],
     bobot: [1, 2, 3, 4, 5],
     pembahasan: 'Skor 5 (E): bertindak tegas dan proporsional pada pelanggaran nyata yang terverifikasi—mengamankan bukti, menghentikan penyebaran, dan eskalasi melalui mekanisme resmi negara, bukan main hakim sendiri atau doxing.'
+  },
+
+  // ==================== TAMBAHAN LEVEL SULIT / HOTS EKSTRA (12 SOAL: JEBAKAN SKOR 5 VS 4) ====================
+  {
+    id: 'DRL-TKP-58',
+    kategori: 'TKP',
+    subtopik: 'Pelayanan Publik',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Menjelang penutupan sistem pelaporan pajak daerah pukul 16.00 WIB, jaringan internet di kelurahan pemohon mengalami gangguan sehingga ia tiba di loket membawa dokumen fisik kurang lengkap satu lampiran fotokopi KTP pasangan yang sebenarnya sudah terekam pada basis data kependudukan terintegrasi. Sikap Anda yang paling tepat adalah...',
+    opsi: [
+      'Menyampaikan permohonan maaf dengan ramah lalu meminta pemohon melengkapi lampiran fotokopi KTP terlebih dahulu sebelum antrean besok dibuka.',
+      'Menerima berkas pemohon sementara waktu dan menjanjikan persetujuan selesai sore ini sambil menunggu salinan KTP dikirim lewat pesan pribadi.',
+      'Memverifikasi kecocokan data kependudukan terintegrasi sesuai SOP darurat, lalu mencatat kekurangan salinan fisik untuk dipenuhi resmi.',
+      'Mengarahkan pemohon mencetak ulang fotokopi KTP di gerai terdekat seberang jalan sementara berkas aslinya Anda titipkan di meja informasi.',
+      'Mengusulkan kepada pimpinan unit untuk meniadakan syarat lampiran fotokopi KTP bagi seluruh pemohon yang datang menjelang jam tutup loket.'
+    ],
+    bobot: [3, 1, 5, 4, 2],
+    pembahasan: 'Skor 5 (C) vs Skor 4 (D): Opsi D cukup membantu namun membebani pemohon berkejaran dengan batas waktu sistem pukul 16.00 dan menitipkan berkas berisiko; Opsi C memaksimalkan basis data terintegrasi resmi yang sah sesuai SOP tanpa menerabas prosedur pencatatan administrasi.'
+  },
+  {
+    id: 'DRL-TKP-59',
+    kategori: 'TKP',
+    subtopik: 'Pelayanan Publik',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Seorang warga penyandang tunarungu datang mengurus perubahan data layanan kesehatan tanpa didampingi penerjemah bahasa isyarat. Rekan di loket sebelah menyarankan agar warga itu diminta kembali besok bersama anggota keluarga yang bisa berbicara lisan. Tindakan Anda sebagai petugas loket adalah...',
+    opsi: [
+      'Mengajak warga tersebut berkomunikasi memakai media tulis tertulis atau papan alur visual yang jelas agar keperluannya langsung terlayani tuntas saat itu juga.',
+      'Menyetujui saran rekan untuk menjadwalkan ulang kedatangan bersama pendamping keluarga supaya tidak terjadi kesalahpahaman data medis.',
+      'Menggunakan aplikasi penerjemah teks sederhana di ponsel pribadi sambil tetap menjelaskan alur layanan secara perlahan menggunakan gerak tangan.',
+      'Meminta atasan langsung mencarikan petugas dari bidang lain yang pernah mengikuti pelatihan dasar bahasa isyarat sebelum antrean berlanjut.',
+      'Menyerahkan formulir cetak beserta petunjuk bergambar untuk diisi di ruang tunggu lalu diproses setelah seluruh pemohon lain selesai.'
+    ],
+    bobot: [5, 2, 4, 3, 1],
+    pembahasan: 'Skor 5 (A) vs Skor 4 (C): Menjadwalkan ulang (B) atau menunda setelah antrean lain (E) bersifat diskriminatif terhadap aksesibilitas disabilitas. Opsi A menggunakan sarana komunikasi tertulis/visual resmi loket secara langsung, cepat, dan inklusif tanpa risiko kebocoran data pada aplikasi ponsel pribadi (C).'
+  },
+  {
+    id: 'DRL-TKP-60',
+    kategori: 'TKP',
+    subtopik: 'Profesionalisme',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Dua jam sebelum presentasi lintas kementerian, Anda menemukan satu angka proyeksi serapan anggaran di salindia bahan paparan pimpinan berbeda 12% dari data final terbaru bagian keuangan, sedangkan pimpinan sudah dalam perjalanan menuju ruang rapat utama. Langkah paling profesional Anda adalah...',
+    opsi: [
+      'Segera menghubungi asisten pimpinan sekaligus menyiapkan halaman ralat terverifikasi dan catatan penjelas singkat agar pimpinan dapat menyampaikan angka akurat.',
+      'Mengubah langsung berkas salindia di folder bersama tanpa memberi tahu pimpinan supaya tampilan paparan di layar otomatis memuat angka terbaru.',
+      'Membiarkan paparan berjalan terlebih dahulu dengan angka lama demi menjaga ketenangan pimpinan lalu mengirimkan surat koreksi tertulis seusai rapat.',
+      'Meminta izin berbicara langsung menyela pimpinan di hadapan peserta kementerian lain begitu bagian proyeksi anggaran mulai ditayangkan di layar.',
+      'Menyarankan pimpinan menunda pembahasan slide proyeksi anggaran ke rapat minggu depan tanpa menjelaskan adanya selisih data dengan bagian keuangan.'
+    ],
+    bobot: [5, 4, 2, 3, 1],
+    pembahasan: 'Skor 5 (A) vs Skor 4 (B): Mengubah file diam-diam tanpa memberi tahu pimpinan (B) berisiko membuat pimpinan bingung saat narasi lisannya tidak cocok dengan layar! Menghubungi asisten/pimpinan dengan cepat disertai data terverifikasi dan catatan penjelas menjaga akurasi sekaligus kesiapan pimpinan.'
+  },
+  {
+    id: 'DRL-TKP-61',
+    kategori: 'TKP',
+    subtopik: 'Profesionalisme',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Anda dipercaya memimpin tim percepatan digitalisasi arsip dengan tenggat tiga minggu. Pada akhir minggu pertama, dua anggota tim utama ditarik mendadak oleh pimpinan untuk membantu penanganan tanggap darurat banjir di kabupaten sebelah. Kebijakan kerja paling tepat agar target mutu dan tenggat tetap terjaga adalah...',
+    opsi: [
+      'Melakukan pemetaan ulang prioritas dokumen kritis, menyusun pembagian tugas ulang bagi anggota tersisa, serta melaporkan penyesuaian realistis kepada pimpinan.',
+      'Meminta seluruh anggota tim yang tersisa bekerja lembur setiap malam hingga larut agar volume target awal tetap tercapai tanpa perubahan rencana.',
+      'Mengusulkan penundaan penuh proyek digitalisasi arsip selama satu bulan sampai kedua anggota tim tanggap darurat kembali bertugas normal.',
+      'Mengalihkan pekerjaan pemindaian arsip sensitif kepada tenaga magang baru tanpa pendampingan teknis agar alur kerja harian tidak berhenti.',
+      'Mengerjakan sendiri seluruh bagian arsip prioritas yang ditinggalkan rekan tim sambil membiarkan anggota lain berjalan sesuai jadwal lama.'
+    ],
+    bobot: [5, 3, 2, 1, 4],
+    pembahasan: 'Skor 5 (A) vs Skor 4 (E): Mengambil alih beban sendirian (E) atau memaksa lembur ekstrem (B) berisiko menurunkan ketelitian dan kelelahan tim. Pemetaan ulang prioritas kritis, realokasi kapasitas tim, dan komunikasi risiko secara akuntabel ke pimpinan menjaga mutu maupun tenggat.'
+  },
+  {
+    id: 'DRL-TKP-62',
+    kategori: 'TKP',
+    subtopik: 'Jejaring Kerja',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Kolaborasi penyusunan satu data bantuan daerah antara dinas Anda dan dinas kependudukan tersendat karena masing-masing tim bersikeras memakai format kode wilayah versi internal yang sudah berjalan lima tahun terakhir. Langkah menjalin jejaring kerja yang paling efektif Anda tempuh adalah...',
+    opsi: [
+      'Mengundang penanggung jawab teknis kedua dinas menyusun tabel pemetaan kode bersama serta menyepakati standar pertukaran data berbasis regulasi nasional.',
+      'Mengalah memakai seluruh format milik dinas kependudukan agar konflik berhenti meskipun sistem pelaporan internal dinas Anda perlu dirombak.',
+      'Meminta sekretaris daerah mengeluarkan surat teguran resmi kepada dinas mitra supaya segera menyesuaikan format dengan sistem dinas Anda.',
+      'Menjalankan pelaporan sementara memakai dua versi tabel terpisah di masing-masing dinas hingga akhir tahun anggaran berjalan selesai.',
+      'Membahas kendala perbedaan format tersebut dalam forum rapat pimpinan bulan depan sambil menunda pengiriman data bantuan tahap awal.'
+    ],
+    bobot: [5, 3, 1, 4, 2],
+    pembahasan: 'Skor 5 (A) vs Skor 4 (D): Pemetaan sementara dua versi (D) menjaga layanan berjalan tetapi menimbulkan duplikasi kerja berulang; menyusun tabel pemetaan (crosswalk) bersama berlandaskan standar nasional menyelesaikan akar masalah kolaborasi lintas instansi secara elegan.'
+  },
+  {
+    id: 'DRL-TKP-63',
+    kategori: 'TKP',
+    subtopik: 'Jejaring Kerja',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Dalam tim gugus tugas lintas generasi, dua pegawai senior menilai metode papan tugas digital yang Anda usulkan terlalu rumit, sementara dua pegawai muda enggan mengisi laporan naratif mingguan berformat cetak yang diminta senior. Sikap paling kolaboratif Anda sebagai koordinator tim adalah...',
+    opsi: [
+      'Memfasilitasi kesepakatan alur kerja terpadu di mana pembaruan harian dipantau lewat papan digital ringkas yang otomatis terekam menjadi laporan mingguan.',
+      'Mengakomodasi permintaan pegawai senior memakai laporan naratif cetak sepenuhnya supaya stabilitas dan pengalaman kerja mereka tetap terjaga baik.',
+      'Mewajibkan seluruh anggota termasuk pegawai senior berpindah ke papan tugas digital sejak minggu ini demi efisiensi transformasi organisasi.',
+      'Membiarkan pegawai muda memakai papan digital dan pegawai senior memakai laporan cetak secara terpisah lalu Anda gabungkan manual tiap Jumat.',
+      'Mengadakan pelatihan penggunaan papan tugas digital selama satu minggu penuh sebelum tim mulai mengeksekusi rencana kerja utama gugus tugas.'
+    ],
+    bobot: [5, 2, 3, 4, 1],
+    pembahasan: 'Skor 5 (A) vs Skor 4 (D): Membiarkan terpisah lalu menggabung manual (D) membebani koordinator tanpa membangun sinergi antargenerasi; merancang jembatan alur tunggal yang ramah senior sekaligus efisien bagi generasi muda menyatukan kekuatan tim.'
+  },
+  {
+    id: 'DRL-TKP-64',
+    kategori: 'TKP',
+    subtopik: 'Sosial Budaya',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Anda ditugaskan mengoordinasikan penyuluhan program sanitasi desa di wilayah adat yang masyarakatnya masih memercayai pantangan membangun fasilitas tertentu di dekat mata air keramat, padahal titik tersebut merupakan jalur aliran utama warga. Pendekatan sosial budaya terbaik adalah...',
+    opsi: [
+      'Menjelaskan hasil uji laboratorium kualitas air secara langsung di balai desa dan mewajibkan pembangunan berjalan sesuai peta teknis dinas.',
+      'Berdialog bersama tokoh adat dan tetua desa untuk memahami makna pantangan lokal sekaligus mencari titik alternatif yang aman secara adat maupun higienis.',
+      'Memindahkan lokasi pembangunan seluruh fasilitas sanitasi ke pinggir jalan raya desa tanpa berkonsultasi lagi demi menghindari gesekan sosial.',
+      'Mengadakan kegiatan pengenalan budaya hidup bersih lewat kader posyandu muda sambil menunda pembangunan fisik hingga generasi tua berganti.',
+      'Meminta aparat kecamatan menyampaikan surat edaran tentang kewajiban pemenuhan target sanitasi nasional di seluruh wilayah desa adat tersebut.'
+    ],
+    bobot: [2, 5, 3, 4, 1],
+    pembahasan: 'Skor 5 (B) vs Skor 4 (D): Pendekatan kader muda (D) terlalu pasif untuk kebutuhan sanitasi mendesak, sedangkan memaksakan peta teknis (A) memicu resistensi kultural. Dialog setara dengan tokoh adat menghasilkan solusi teknis yang sah dan diterima masyarakat.'
+  },
+  {
+    id: 'DRL-TKP-65',
+    kategori: 'TKP',
+    subtopik: 'Sosial Budaya',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Saat rapat penyusunan jadwal pelayanan keliling puskesmas di daerah multietnis, muncul dua usulan yang bertabrakan: kelompok warga A meminta layanan digelar Sabtu pagi, sedangkan kelompok warga B memohon pergeseran ke siang atau hari lain karena Sabtu pagi bertepatan dengan agenda ibadah dan pasar adat mereka. Keputusan Anda adalah...',
+    opsi: [
+      'Menetapkan jadwal tetap Sabtu pagi berdasarkan jumlah populasi kelompok A yang lebih besar supaya cakupan layanan awal maksimal.',
+      'Menyusun jadwal bergiliran atau membuka sesi pagi dan siang secara proporsional setelah bermusyawarah dengan perwakilan kedua kelompok warga.',
+      'Mengalihkan jadwal pelayanan keliling ke hari kerja biasa saja supaya kedua kelompok tidak mempermasalahkan waktu pelaksanaan di akhir pekan.',
+      'Mengundi pemilihan hari layanan secara terbuka di hadapan ketua RT masing-masing kelompok supaya hasil keputusan dinilai netral dan objektif.',
+      'Melaksanakan layanan keliling hanya untuk kelompok A di akhir pekan sambil menjanjikan layanan kelompok B pada bulan berikutnya.'
+    ],
+    bobot: [2, 5, 4, 3, 1],
+    pembahasan: 'Skor 5 (B) vs Skor 4 (C): Menggeser ke hari kerja biasa (C) memang menghindari bentrok akhir pekan tetapi menurunkan akses pekerja harian; mengatur jadwal bergilir/sesi ganda berbasis musyawarah menjamin inklusivitas layanan bagi kedua komunitas secara adil.'
+  },
+  {
+    id: 'DRL-TKP-66',
+    kategori: 'TKP',
+    subtopik: 'Teknologi Informasi dan Komunikasi',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Setelah instansi Anda meluncurkan asisten obrolan berbasis AI untuk menjawab pertanyaan publik soal syarat perizinan, seorang warga mengeluh di media sosial karena asisten AI memberikan syarat lama yang sudah dicabut bulan lalu. Sebagai penanggung jawab konten layanan digital, tindakan paling tepat adalah...',
+    opsi: [
+      'Segera meninjau basis pengetahuan asisten AI, memperbarui rujukan regulasi terbaru beserta mekanisme tinjau berkala, dan mengklarifikasi informasi benar ke warga.',
+      'Menonaktifkan sementara layanan asisten AI sepenuhnya selama satu bulan penuh lalu mengalihkan seluruh pertanyaan publik kembali ke formulir email manual.',
+      'Membalas keluhan warga dengan menjelaskan bahwa jawaban asisten AI bersifat informasi awal dan menganjurkan membaca berkas PDF peraturan langsung.',
+      'Menambahkan catatan penafian di bagian bawah jendela obrolan bahwa instansi tidak bertanggung jawab atas kekeliruan jawaban otomatis AI.',
+      'Memperbaiki satu entri syarat izin yang dikeluhkan warga hari itu saja tanpa memeriksa apakah pasal turunan lain di sistem ikut kedaluwarsa.'
+    ],
+    bobot: [5, 3, 2, 1, 4],
+    pembahasan: 'Skor 5 (A) vs Skor 4 (E): Memperbaiki satu entri saja (E) hanya menambal gejala tanpa mencegah kesalahan berulang pada topik lain; pembaruan basis pengetahuan menyeluruh disertai tata kelola tinjau berkala dan koreksi terbuka ke publik adalah standar akuntabilitas TIK modern.'
+  },
+  {
+    id: 'DRL-TKP-67',
+    kategori: 'TKP',
+    subtopik: 'Teknologi Informasi dan Komunikasi',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Saat bekerja jarak jauh dari lokasi dinas luar, Anda perlu segera menelaah draf anggaran sensitif namun jaringan Wi-Fi penginapan tidak terenkripsi dan ponsel Anda hanya memiliki sinyal seluler lemah. Langkah keamanan informasi paling tepat adalah...',
+    opsi: [
+      'Mengaktifkan jaringan pribadi virtual (VPN) resmi instansi di atas tethering seluler pribadi dan menunda pengunduhan file lokal hingga koneksi aman.',
+      'Menggunakan Wi-Fi penginapan hanya untuk mengunduh cepat satu file draf lalu segera memutus jaringan saat membacanya secara luring di laptop.',
+      'Meminta rekan di kantor membacakan poin utama draf anggaran melalui panggilan suara biasa dan mencatat ringkasannya di buku catatan kerja.',
+      'Menghubungkan laptop ke Wi-Fi penginapan setelah memastikan fitur dinding api sistem operasi aktif serta mengaktifkan peramban mode penyamaran.',
+      'Mengirimkan file draf anggaran tersebut ke akun surel pribadi terlebih dahulu supaya mudah dibuka langsung dari peramban ponsel Anda.'
+    ],
+    bobot: [5, 2, 4, 3, 1],
+    pembahasan: 'Skor 5 (A) vs Skor 4 (C): Mode penyamaran atau firewall tidak mengenkripsi lalu lintas Wi-Fi publik terbuka, dan pengiriman ke email pribadi melanggar tata kelola data. Panggilan suara ringkasan (C) relatif aman namun terbatas detailnya; memakai VPN resmi instansi di jalur seluler pribadi (A) menjaga kerahasiaan sekaligus ketuntasan telaah.'
+  },
+  {
+    id: 'DRL-TKP-68',
+    kategori: 'TKP',
+    subtopik: 'Anti-Radikalisme',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Seorang rekan kerja yang dikenal taat beribadah menolak menandatangani pakta integritas kebangsaan tahunan di unit kerja bukan dengan alasan menolak negara, melainkan karena khawatir isi pasal netralitas organisasi membatasi keikutsertaannya dalam kegiatan sosial keagamaan di lingkungan rumah. Pendekatan paling tepat dari Anda adalah...',
+    opsi: [
+      'Mengajak rekan tersebut berdialog tenang membedah ruang lingkup pasal netralitas yang hanya melarang afiliasi organisasi terlarang dan kekerasan.',
+      'Melaporkan sikap penolakan rekan tersebut secara tertulis pada hari yang sama ke tim pemeriksa disiplin kepegawaian agar segera diproses.',
+      'Meyakinkan seluruh rekan satu ruangan bahwa keberatan tersebut murni kesalahpahaman kecil sehingga tidak perlu dibahas bersama atasan.',
+      'Meminta petugas tata usaha membiarkan berkas pakta integritas rekan itu tetap kosong sambil memberi tanda catatan khusus di arsip unit.',
+      'Menjelaskan secara singkat melalui pesan teks bahwa pakta integritas wajib ditandatangani seluruh ASN tanpa pengecualian jika ingin tunjangan cair.'
+    ],
+    bobot: [5, 3, 2, 1, 4],
+    pembahasan: 'Skor 5 (A) vs Skor 4 (E): Mengancam lewat tunjangan (E) atau langsung melapor tanpa klarifikasi konstruktif (B) tidak membangun pemahaman ideologis yang benar. Dialog jernih membedakan kegiatan sosial keagamaan yang dijamin konstitusi dari organisasi terlarang atau intoleransi membina kesetiaan pada Pancasila secara persuasif.'
+  },
+  {
+    id: 'DRL-TKP-69',
+    kategori: 'TKP',
+    subtopik: 'Anti-Radikalisme',
+    level: 'hots',
+    sumber: 'Drill Sulit HOTS TKP 2026',
+    soal: 'Dalam pelatihan kepemimpinan antarinstansi, salah satu peserta menggunakan istilah populer bernada merendahkan suatu kelompok keyakinan saat bercanda di sela sesi diskusi, dan beberapa peserta lain tampak tertawa canggung tanpa berani menegur. Sikap Anda yang paling menjaga persatuan dan anti-intoleransi adalah...',
+    opsi: [
+      'Menegur dengan tenang namun jelas bahwa candaan bernuansa stereotip keyakinan tidak selaras dengan etika ASN yang menjunjung persatuan.',
+      'Mengajak peserta tersebut berbicara berdua saat jam istirahat makan siang agar ia tidak merasa dipermalukan di hadapan peserta lintas instansi.',
+      'Mengalihkan pembicaraan kelompok kembali ke materi studi kasus pelatihan supaya suasana canggung tidak berkembang menjadi perdebatan panjang.',
+      'Mencatat nama peserta tersebut di lembar evaluasi pelatihan dan menyerahkannya kepada panitia penyelenggara di akhir kegiatan.',
+      'Ikut tersenyum sekadar menjaga kekompakan kelompok diskusi lalu menyampaikan kritik mengenai etika berkomunikasi pada sesi penutup besok.'
+    ],
+    bobot: [5, 4, 2, 3, 1],
+    pembahasan: 'Skor 5 (A) vs Skor 4 (B): Mengoreksi di tempat secara tenang dan non-agresif langsung menetapkan norma inklusif bagi seluruh forum bahwa stereotip kelompok tidak bisa dianggap wajar sebagai lelucon ASN; membicarakannya empat mata saat istirahat (B) baik namun membiarkan persepsi pembenaran di forum tetap menggantung.'
   }
 ];

@@ -2471,5 +2471,331 @@ window.SKDApp.DATA_DRILLING_TIU_NUMERIK = [
     ],
     "kunci": 4,
     "pembahasan": "Perubahan beruntun bersifat multiplikatif, bukan aditif. Kenaikan 25% = faktor 1,25 = 5/4; potongan 20% = faktor 0,80 = 4/5; pajak layanan 10% = faktor 1,10 = 11/10. Maka harga akhir = P × (5/4) × (4/5) × (11/10) = 1,10P (E). Cek pengecoh: A = 1,15P; B = 1,04P; C = 1,08P; D = 1,125P."
+  },
+  {
+    "id": "DRL-TIU-238",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Berhitung",
+    "level": "hots",
+    "soal": "Nilai tepat dari operasi hitung:\n((2027² − 2023²) ÷ (2025 × 8)) + ((37,5% × 19,2 − 16 2/3% × 21,6) ÷ 0,12)\nadalah...",
+    "opsi": [
+      "29",
+      "30",
+      "31",
+      "32",
+      "33"
+    ],
+    "kunci": 2,
+    "pembahasan": "Gunakan identitas selisih kuadrat: (2027² − 2023²) = (2027 + 2023)(2027 − 2023) = 4050 × 4 = (2025 × 2) × 4 = 2025 × 8, sehingga suku pertama = 1. Suku kedua: 37,5% = 3/8 → (3/8) × 19,2 = 7,2; dan 16 2/3% = 1/6 → (1/6) × 21,6 = 3,6. Maka (7,2 − 3,6) ÷ 0,12 = 3,6 ÷ 0,12 = 30. Total = 1 + 30 = 31 (C)."
+  },
+  {
+    "id": "DRL-TIU-239",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Berhitung",
+    "level": "hots",
+    "soal": "Hasil perkalian beruntun (telescoping):\n(1 − 1/4) × (1 − 1/9) × (1 − 1/16) × ... × (1 − 1/144) × (24/13)\nadalah...",
+    "opsi": [
+      "1/2",
+      "1",
+      "13/12",
+      "2",
+      "24/11"
+    ],
+    "kunci": 1,
+    "pembahasan": "Faktorkan tiap suku: (1 − 1/k²) = ((k − 1)/k) × ((k + 1)/k) untuk k = 2 sampai 12. Hasil kali k=2..12 menjadi (1/2 × 3/2) × (2/3 × 4/3) × ... × (11/12 × 13/12). Semua faktor tengah saling mencoret (telescoping), menyisakan faktor paling awal (1/2) dan faktor paling akhir (13/12), yakni 13/24. Jika dikalikan (24/13), hasilnya tepat = 1 (B)."
+  },
+  {
+    "id": "DRL-TIU-240",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Berhitung",
+    "level": "hots",
+    "soal": "Nilai dari (0,272727... × 88 + 5 × √(2,25 × 1,96)) ÷ (62,5% − 1/8) adalah...",
+    "opsi": [
+      "54",
+      "63",
+      "69",
+      "72",
+      "75"
+    ],
+    "kunci": 2,
+    "pembahasan": "Ubah desimal berulang: 0,272727... = 27/99 = 3/11 → (3/11) × 88 = 24. Berikutnya √(2,25 × 1,96) = 1,5 × 1,4 = 2,1 → 5 × 2,1 = 10,5. Pembilang = 24 + 10,5 = 34,5. Penyebut: 62,5% − 1/8 = 5/8 − 1/8 = 4/8 = 0,5. Hasil = 34,5 ÷ 0,5 = 69 (C)."
+  },
+  {
+    "id": "DRL-TIU-241",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka",
+    "level": "hots",
+    "soal": "Tentukan dua bilangan pengganti tanda tanya (?) di awal dan bagian tengah barisan tiga larik berikut:\n?, 100, 3, 9, 81, 9, 19, 64, ?, 39, 49, 81",
+    "opsi": [
+      "3 dan 18",
+      "4 dan 27",
+      "5 dan 27",
+      "4 dan 36",
+      "2 dan 24"
+    ],
+    "kunci": 1,
+    "pembahasan": "Barisan terdiri atas tiga larik berselang dua suku: Larik 1 (suku 1, 4, 7, 10): ?, 9, 19, 39 mengikuti pola ×2 + 1 (atau selisih +5, +10, +20), sehingga awal ? = (9 − 1) ÷ 2 = 4. Larik 2 (suku 2, 5, 8, 11): 100, 81, 64, 49 (kuadrat turun 10², 9², 8², 7²). Larik 3 (suku 3, 6, 9, 12): 3, 9, ?, 81 mengikuti pola pangkat 3 (3¹, 3², 3³, 3⁴), sehingga tengah ? = 27. Pasangannya adalah 4 dan 27 (B)."
+  },
+  {
+    "id": "DRL-TIU-242",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka",
+    "level": "hots",
+    "soal": "Carilah bilangan yang tepat menggantikan tanda tanya (?) di tengah barisan berpola khusus berikut:\n2, 5, 8, 15, 26, ?, 76, 127",
+    "opsi": [
+      "41",
+      "43",
+      "45",
+      "47",
+      "49"
+    ],
+    "kunci": 2,
+    "pembahasan": "Pola suku beruntun menggunakan variasi Fibonacci dengan penambahan indeks bertahap: U₃ = 2 + 5 + 1 = 8; U₄ = 5 + 8 + 2 = 15; U₅ = 8 + 15 + 3 = 26. Maka U₆ = 15 + 26 + 4 = 45. Uji lanjutan ke dua suku akhir: U₇ = 26 + 45 + 5 = 76 dan U₈ = 45 + 76 + 6 = 127 (tepat!) (C)."
+  },
+  {
+    "id": "DRL-TIU-243",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka",
+    "level": "hots",
+    "soal": "Bilangan yang tepat untuk melengkapi posisi kosong (?) pada barisan berikut adalah...\n7, 11, 20, 45, 94, ?, 384",
+    "opsi": [
+      "195",
+      "205",
+      "215",
+      "219",
+      "238"
+    ],
+    "kunci": 2,
+    "pembahasan": "Hitung selisih antar-suku: +4 (= 2²), +9 (= 3²), +25 (= 5²), +49 (= 7²). Penambahnya adalah kuadrat bilangan prima berurutan (2, 3, 5, 7, 11, 13)! Maka langkah berikutnya adalah +11² (+121): 94 + 121 = 215. Uji suku penutup: 215 + 13² (169) = 384 (cocok!) (C)."
+  },
+  {
+    "id": "DRL-TIU-244",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka Bentuk Tabel",
+    "level": "hots",
+    "soal": "Setiap baris pada tabel 4 kolom berikut menerapkan satu aturan aritmetika non-linear yang sama. Nilai pengganti tanda tanya (?) pada baris pertama adalah...",
+    "visual": {
+      "kind": "number-table",
+      "rows": [
+        ["?", 7, 4, 40],
+        [6, 9, 5, 29],
+        [9, 8, 6, 36],
+        [7, 11, 8, 13]
+      ]
+    },
+    "opsi": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "kunci": 2,
+    "pembahasan": "Rumuskan aturan dari baris 2–4: Kolom 4 = (Kolom 1 × Kolom 2) − Kolom 3². Cek baris 2: (6 × 9) − 5² = 54 − 25 = 29; baris 3: (9 × 8) − 6² = 72 − 36 = 36; baris 4: (7 × 11) − 8² = 77 − 64 = 13. Terapkan pada baris 1: (? × 7) − 4² = 40 → 7×? − 16 = 40 → 7×? = 56 → ? = 8 (C)."
+  },
+  {
+    "id": "DRL-TIU-245",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka Bentuk Tabel",
+    "level": "hots",
+    "soal": "Tabel berikut mencatat pasangan indeks suku (n) dan nilai suku (Uₙ) dari sebuah barisan bertingkat dua (kuadratik). Nilai U₉ pengganti tanda tanya (?) adalah...",
+    "visual": {
+      "kind": "data-table",
+      "caption": "Nilai Suku Barisan Kuadratik Uₙ",
+      "headers": ["Indeks n", "2", "4", "6", "9"],
+      "rows": [["Nilai Uₙ", "9", "23", "45", "?"]]
+    },
+    "opsi": [
+      "72",
+      "84",
+      "89",
+      "93",
+      "99"
+    ],
+    "kunci": 3,
+    "pembahasan": "Uji apakah linear: selisih n=2→4 (+14 untuk Δn=2, rasio 7), n=4→6 (+22 untuk Δn=2, rasio 11) → beda tidak konstan (+8 tiap lompat 2, berarti kuadratik!). Misal Uₙ = an² + bn + c. Dari n=2,4,6: U₄ − U₂ = 12a + 2b = 14 → 6a + b = 7; U₆ − U₄ = 20a + 2b = 22 → 10a + b = 11. Kurangkan: 4a = 4 → a = 1, sehingga b = 1, lalu c = 9 − (4 + 2) = 3 → Uₙ = n² + n + 3. Untuk n = 9: U₉ = 81 + 9 + 3 = 93 (D)."
+  },
+  {
+    "id": "DRL-TIU-246",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Deret Angka Bentuk Tabel",
+    "level": "hots",
+    "soal": "Perhatikan pola antar-kolom pada tiap baris tabel berikut. Bilangan yang tepat mengisi tanda tanya (?) pada baris ketiga adalah...",
+    "visual": {
+      "kind": "number-table",
+      "rows": [
+        [7, 4, 5, 36],
+        [9, 5, 6, 45],
+        [8, "?", 10, 54]
+      ]
+    },
+    "opsi": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "9"
+    ],
+    "kunci": 2,
+    "pembahasan": "Pola pada baris 1 dan 2: Kolom 4 = (Kolom 1 + Kolom 3)² ÷ Kolom 2. Cek baris 1: (7 + 5)² ÷ 4 = 144 ÷ 4 = 36. Cek baris 2: (9 + 6)² ÷ 5 = 225 ÷ 5 = 45. Maka pada baris 3: (8 + 10)² ÷ ? = 54 → 324 ÷ ? = 54 → ? = 6 (C)."
+  },
+  {
+    "id": "DRL-TIU-247",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Perbandingan Kuantitatif",
+    "level": "hots",
+    "soal": "Diketahui bilangan real x memenuhi pertidaksamaan x² − 5x + 6 ≤ 0 dan bilangan real y memenuhi |y − 2| < 1. Manakah hubungan antara P dan Q pada tabel berikut?",
+    "visual": {
+      "kind": "data-table",
+      "headers": ["P", "Q"],
+      "rows": [["x + y", "x · y"]]
+    },
+    "opsi": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P + Q = 10",
+      "Hubungan antara P dan Q tidak dapat ditentukan"
+    ],
+    "kunci": 4,
+    "pembahasan": "Selesaikan batas: x² − 5x + 6 ≤ 0 → (x − 2)(x − 3) ≤ 0 → 2 ≤ x ≤ 3; sedangkan |y − 2| < 1 → 1 < y < 3. Uji nilai uji berbeda: (1) jika x = 2 dan y = 1,5 maka P = 3,5 dan Q = 3,0 (P > Q); (2) jika x = 3 dan y = 2,5 maka P = 5,5 dan Q = 7,5 (P < Q). Karena kedua arah mungkin terjadi, hubungan P dan Q tidak dapat ditentukan (E)."
+  },
+  {
+    "id": "DRL-TIU-248",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Perbandingan Kuantitatif",
+    "level": "hots",
+    "soal": "Diketahui dua bilangan real a dan b memenuhi syarat a > b > 0 serta a + b = 10. Perhatikan besaran P dan Q pada tabel berikut!",
+    "visual": {
+      "kind": "data-table",
+      "headers": ["P", "Q"],
+      "rows": [["1/a + 1/b", "2 / √(ab)"]]
+    },
+    "opsi": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Hubungan antara P dan Q tidak dapat ditentukan"
+    ],
+    "kunci": 0,
+    "pembahasan": "Sederhanakan P = (a + b)/(ab) = 10/(ab). Hitung selisih P − Q = (10 − 2√(ab))/(ab) = 2(5 − √(ab))/(ab). Berdasarkan ketaksamaan rata-rata AM–GM, karena a > b > 0 (berbeda), maka (a + b)/2 > √(ab), yakni 5 > √(ab). Akibatnya 5 − √(ab) > 0 dan ab > 0, sehingga P − Q > 0 atau PASTI P > Q (A)."
+  },
+  {
+    "id": "DRL-TIU-249",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Perbandingan Kuantitatif",
+    "level": "hots",
+    "soal": "Diketahui dua bilangan real x dan y memenuhi 0 < x < y. Manakah pernyataan yang tepat mengenai hubungan P dan Q pada tabel berikut?",
+    "visual": {
+      "kind": "data-table",
+      "headers": ["P", "Q"],
+      "rows": [["x / y", "(x + 1) / (y + 1)"]]
+    },
+    "opsi": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "2P = Q",
+      "Hubungan antara P dan Q tidak dapat ditentukan"
+    ],
+    "kunci": 1,
+    "pembahasan": "Jangan buru-buru mengira tidak dapat ditentukan hanya karena nilai x dan y tidak disebut! Hitung selisih P − Q = x/y − (x + 1)/(y + 1) = (xy + x − xy − y) / (y(y + 1)) = (x − y) / (y(y + 1)). Karena 0 < x < y, pembilang (x − y) bernilai negatif sedangkan penyebut y(y + 1) positif. Oleh karena itu P − Q < 0 atau SELALU P < Q (B)."
+  },
+  {
+    "id": "DRL-TIU-250",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Soal Cerita",
+    "level": "hots",
+    "soal": "Tim A yang berisi 4 ahli dapat menyelesaikan proyek audit dalam 15 hari, sedangkan Tim B yang berisi 6 asisten dapat menyelesaikan proyek yang sama dalam 20 hari. Kedua tim bekerja bersama selama 5 hari pertama, lalu 2 ahli dari Tim A dipindahkan ke proyek lain sehingga sisa pekerjaan diselesaikan oleh sisa Tim A bersama seluruh Tim B. Berapa total hari proyek tersebut selesai?",
+    "opsi": [
+      "9 hari",
+      "10 hari",
+      "11 hari",
+      "12 hari",
+      "14 hari"
+    ],
+    "kunci": 1,
+    "pembahasan": "Laju Tim A = 1/15 per hari (jadi 1 ahli = 1/60 per hari); laju Tim B = 1/20 per hari. Selama 5 hari bersama: bagian selesai = 5 × (1/15 + 1/20) = 5 × (7/60) = 35/60 = 7/12, sehingga tersisa 5/12 bagian. Setelah 2 ahli keluar, tersisa 2 ahli Tim A (laju 2/60 = 1/30) + Tim B (1/20) = 5/60 = 1/12 per hari. Waktu sisa = (5/12) ÷ (1/12) = 5 hari. Total hari = 5 + 5 = 10 hari (B)."
+  },
+  {
+    "id": "DRL-TIU-251",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Soal Cerita",
+    "level": "hots",
+    "soal": "Sebuah tangki laboratorium berisi 60 liter larutan disinfektan berkadar 40%. Petugas mengambil 15 liter larutan dari tangki lalu menggantinya dengan air murni hingga penuh 60 liter dan mengaduknya merata. Proses yang sama (mengeluarkan 15 liter campuran lalu menggantinya dengan air murni) diulangi satu kali lagi. Kadar larutan disinfektan setelah proses kedua adalah...",
+    "opsi": [
+      "18,5%",
+      "20,0%",
+      "22,5%",
+      "24,0%",
+      "25,0%"
+    ],
+    "kunci": 2,
+    "pembahasan": "Setiap penggantian 15 liter dari 60 liter menyisakan fraksi zat aktif sebesar (60 − 15)/60 = 45/60 = 3/4 dari kadar sebelumnya. Setelah dua kali proses berulang, kadar akhir = 40% × (3/4)² = 40% × 9/16 = 22,5% (C). Waspadai pengecoh 20% akibat pengurangan linear 40% − 10% − 10%."
+  },
+  {
+    "id": "DRL-TIU-252",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Soal Cerita",
+    "level": "hots",
+    "soal": "Kereta barang berangkat dari Stasiun M menuju Stasiun N (jarak 330 km) pada pukul 07.00 dengan kecepatan konstan 60 km/jam. Pukul 08.00 kereta penumpang berangkat dari Stasiun M pada jalur sejajar menuju N dengan kecepatan konstan 90 km/jam, namun sempat berhenti selama 20 menit di sebuah stasiun antara. Pada pukul berapa kereta penumpang tepat menyusul kereta barang?",
+    "opsi": [
+      "Pukul 10.20",
+      "Pukul 10.40",
+      "Pukul 11.00",
+      "Pukul 11.20",
+      "Pukul 11.40"
+    ],
+    "kunci": 2,
+    "pembahasan": "Misal kereta penumpang bergerak selama t jam setelah pukul 08.00 (karena berhenti 20 menit = 1/3 jam, total waktu berlalu sejak 08.00 hingga menyusul adalah t + 1/3 jam, dan sejak 07.00 bagi kereta barang adalah 1 + 1/3 + t = 4/3 + t jam). Syarat menyusul: 90t = 60(4/3 + t) → 90t = 80 + 60t → 30t = 80 → t = 8/3 jam = 2 jam 40 menit waktu jalan. Ditambah 20 menit berhenti = tepat 3 jam setelah pukul 08.00, yakni pukul 11.00 (jarak tempuh keduanya 240 km, belum mencapai 330 km) (C)."
+  },
+  {
+    "id": "DRL-TIU-253",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Kecukupan Data",
+    "level": "hots",
+    "soal": "Jika a dan b adalah bilangan bulat positif, berapakah nilai dari 3a + 2b?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) 9a + 6b = 42\n(2) a + b = 5",
+    "opsi": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "kunci": 0,
+    "pembahasan": "Jangan terjebak mengira butuh mencari a dan b satu per satu! Dari (1): bagi kedua ruas 9a + 6b = 42 dengan 3 → langsung diperoleh nilai tunggal 3a + 2b = 14, sehingga (1) SAJA CUKUP. Uji (2): a + b = 5 untuk bilangan bulat positif bisa (a,b) = (1,4) memberi 3a + 2b = 11 atau (2,3) memberi 3a + 2b = 12 (tidak tunggal → tidak cukup). Jadi jawabannya A."
+  },
+  {
+    "id": "DRL-TIU-254",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Kecukupan Data",
+    "level": "hots",
+    "soal": "Berapakah nilai bilangan real x?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) x² − 7x + 12 = 0\n(2) (x − 3)(x − 4)(x + 1) = 0",
+    "opsi": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "kunci": 4,
+    "pembahasan": "Dari (1): (x − 3)(x − 4) = 0 → x ∈ {3, 4} (tidak tunggal). Dari (2): x ∈ {−1, 3, 4} (tidak tunggal). Jika (1) dan (2) digabung, himpunan irisannya tetap {3, 4} karena −1 gugur namun 3 dan 4 masih memenuhi kedua pernyataan! Jadi (1) dan (2) bersama-sama tetap TIDAK CUKUP (E)."
+  },
+  {
+    "id": "DRL-TIU-255",
+    "kategori": "TIU",
+    "subtopik": "Numerik: Kecukupan Data",
+    "level": "hots",
+    "soal": "Berapakah nilai bilangan bulat positif x?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) 5x + 6y = 47 untuk suatu bilangan bulat positif y.\n(2) x adalah bilangan prima.",
+    "opsi": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "kunci": 2,
+    "pembahasan": "Dari (1), uji y = 1, 2, ... ∈ ℤ⁺ sehingga 47 − 6y kelipatan 5 positif: untuk y = 2 → 5x = 35 → x = 7; untuk y = 7 → 5x = 5 → x = 1; untuk y ≥ 8 bernilai negatif. Jadi (1) menyisakan dua kandidat x ∈ {1, 7} (belum cukup). Pernyataan (2) saja memberi tak hingga banyak bilangan prima (belum cukup). Gabungkan (1) + (2): karena 1 BUKAN bilangan prima, satu-satunya nilai yang tersisa adalah x = 7 (C)."
   }
 ];

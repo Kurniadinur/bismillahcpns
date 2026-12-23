@@ -249,6 +249,7 @@
     paket: 'paket1',
     jalur: 'umum',
     drillTab: 'TWK',
+    drillHotsOnly: false,
     materiTwkTab: 'nasionalisme',
     materiTwkSearch: '',
     shuffle: false,
@@ -572,10 +573,11 @@
     });
   }
 
-  function getDrillingQuestions(cat, subtopik) {
+  function getDrillingQuestions(cat, subtopik, hotsOnly) {
     const pool = cat === 'TWK' ? DATA_DRILLING_TWK : DATA_DRILLING_TIU;
-    if (!subtopik || subtopik === 'ALL') return pool;
-    return pool.filter((q) => q.subtopik === subtopik);
+    let filtered = !subtopik || subtopik === 'ALL' ? pool : pool.filter((q) => q.subtopik === subtopik);
+    if (hotsOnly) filtered = filtered.filter((q) => q.level === 'hots');
+    return filtered;
   }
 
   function renderDrillingGrid() {
@@ -584,6 +586,9 @@
     const cat = state.drillTab === 'TIU' ? 'TIU' : 'TWK';
     const groups = DRILLING_GROUPS[cat] || [];
     const badgeCls = cat === 'TWK' ? 'badge-rose' : 'badge-indigo';
+    const totalAllCat = getDrillingQuestions(cat, 'ALL', false).length;
+    const totalHotsCat = getDrillingQuestions(cat, 'ALL', true).length;
+    const hotsOnly = !!state.drillHotsOnly && totalHotsCat > 0;
 
     document.querySelectorAll('[data-drill-tab]').forEach((tab) => {
       const isAct = tab.dataset.drillTab === cat;
@@ -595,19 +600,21 @@
       .map((grp) => {
         const cardsHtml = grp.items
           .map((item) => {
-            const count = getDrillingQuestions(cat, item.subtopik).length;
-            const modeKey = `drill:${cat}|${item.subtopik}`;
+            const countAll = getDrillingQuestions(cat, item.subtopik, false).length;
+            const countHots = getDrillingQuestions(cat, item.subtopik, true).length;
+            const activeCount = hotsOnly ? countHots : countAll;
+            const modeKey = hotsOnly ? `drill-hots:${cat}|${item.subtopik}` : `drill:${cat}|${item.subtopik}`;
             return `
               <article class="drilling-card">
                 <div>
                   <div class="drilling-card-top">
                     <span class="badge ${badgeCls}">${cat}</span>
-                    <span class="mode-meta">${count} Soal • FR/HOTS</span>
+                    <span class="mode-meta">${countAll} Soal${countHots ? ` • ${countHots} Sulit/HOTS` : ''}</span>
                   </div>
                   <h4>${escHtml(item.subtopik)}</h4>
                   <p>${escHtml(item.desc)}</p>
                 </div>
-                <button type="button" class="btn btn-outline btn-block" data-start-mode="${escHtml(modeKey)}">Mulai Drilling (${count})</button>
+                <button type="button" class="btn btn-outline btn-block" data-start-mode="${escHtml(modeKey)}" ${activeCount === 0 ? 'disabled' : ''}>Mulai ${hotsOnly ? 'HOTS Sulit' : 'Drilling'} (${activeCount})</button>
               </article>
             `;
           })
@@ -624,25 +631,41 @@
       })
       .join('');
 
-    const totalCat = getDrillingQuestions(cat, 'ALL').length;
-    const allModeKey = cat === 'TWK' ? 'drill-twk-all' : 'drill-tiu-all';
+    const totalCat = hotsOnly ? totalHotsCat : totalAllCat;
+    const allModeKey = hotsOnly
+      ? (cat === 'TWK' ? 'drill-twk-hots' : 'drill-tiu-hots')
+      : (cat === 'TWK' ? 'drill-twk-all' : 'drill-tiu-all');
     const studyBtnHtml =
       cat === 'TWK'
         ? '<button type="button" class="btn btn-outline btn-sm-action" id="btn-drill-goto-materi-twk">Baca Materi TWK Dulu →</button>'
         : '';
+    const levelFilterHtml = totalHotsCat > 0
+      ? `<div class="nav-filter-row" style="margin:0 0 14px;">
+          <button type="button" class="chip ${!hotsOnly ? 'active' : ''}" data-app-drill-level="ALL">Semua Level (${totalAllCat})</button>
+          <button type="button" class="chip ${hotsOnly ? 'active' : ''}" data-app-drill-level="HOTS">Khusus Soal Sulit / HOTS (${totalHotsCat})</button>
+        </div>`
+      : '';
     container.innerHTML = `
+      ${levelFilterHtml}
       ${groupsHtml}
       <div class="drilling-footer-bar">
-        <span>Ingin maraton seluruh bank soal drilling <strong>${cat}</strong> sekaligus (${totalCat} soal FR &amp; HOTS)?</span>
+        <span>Ingin maraton seluruh bank soal ${hotsOnly ? '<strong>HOTS Sulit ' + cat + '</strong>' : 'drilling <strong>' + cat + '</strong>'} sekaligus (${totalCat} soal)?</span>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           ${studyBtnHtml}
-          <button type="button" class="btn btn-primary btn-sm-action" data-start-mode="${allModeKey}">Drilling Semua ${cat} (${totalCat} Soal)</button>
+          <button type="button" class="btn btn-primary btn-sm-action" data-start-mode="${allModeKey}">Drilling ${hotsOnly ? 'HOTS Sulit ' : 'Semua '}${cat} (${totalCat} Soal)</button>
         </div>
       </div>
     `;
 
     const btnStudyTwk = document.getElementById('btn-drill-goto-materi-twk');
     if (btnStudyTwk) btnStudyTwk.addEventListener('click', () => switchView('materi-twk'));
+
+    container.querySelectorAll('[data-app-drill-level]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.drillHotsOnly = btn.dataset.appDrillLevel === 'HOTS';
+        renderDrillingGrid();
+      });
+    });
 
     container.querySelectorAll('[data-start-mode]').forEach((btn) => {
       btn.addEventListener('click', () => startNewSession(btn.dataset.startMode));
@@ -654,13 +677,22 @@
     const maybeShuffle = (list) => (state.shuffle ? shuffleArray(list) : list);
 
     if (mode === 'drill-twk-all') return maybeShuffle(DATA_DRILLING_TWK.map((q) => q.id));
+    if (mode === 'drill-twk-hots') return maybeShuffle(DATA_DRILLING_TWK.filter((q) => q.level === 'hots').map((q) => q.id));
     if (mode === 'drill-tiu-all') return maybeShuffle(DATA_DRILLING_TIU.map((q) => q.id));
+    if (mode === 'drill-tiu-hots') return maybeShuffle(DATA_DRILLING_TIU.filter((q) => q.level === 'hots').map((q) => q.id));
+    if (mode.startsWith('drill-hots:')) {
+      const rest = mode.slice(11);
+      const sepIdx = rest.indexOf('|');
+      const cat = sepIdx >= 0 ? rest.slice(0, sepIdx) : 'TWK';
+      const subtopik = sepIdx >= 0 ? rest.slice(sepIdx + 1) : '';
+      return maybeShuffle(getDrillingQuestions(cat, subtopik, true).map((q) => q.id));
+    }
     if (mode.startsWith('drill:')) {
       const rest = mode.slice(6);
       const sepIdx = rest.indexOf('|');
       const cat = sepIdx >= 0 ? rest.slice(0, sepIdx) : 'TWK';
       const subtopik = sepIdx >= 0 ? rest.slice(sepIdx + 1) : '';
-      return maybeShuffle(getDrillingQuestions(cat, subtopik).map((q) => q.id));
+      return maybeShuffle(getDrillingQuestions(cat, subtopik, false).map((q) => q.id));
     }
 
     if (mode === 'twk') return maybeShuffle(pkg.twk.map((q) => q.id));
@@ -684,15 +716,31 @@
     if (mode === 'drill-twk-all') {
       return { title: `Drilling Lengkap TWK FR & HOTS (${DATA_DRILLING_TWK.length} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
     }
+    if (mode === 'drill-twk-hots') {
+      const n = DATA_DRILLING_TWK.filter((q) => q.level === 'hots').length;
+      return { title: `Drilling HOTS Sulit TWK (${n} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
+    }
     if (mode === 'drill-tiu-all') {
       return { title: `Drilling Lengkap TIU FR & HOTS (${DATA_DRILLING_TIU.length} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
+    }
+    if (mode === 'drill-tiu-hots') {
+      const n = DATA_DRILLING_TIU.filter((q) => q.level === 'hots').length;
+      return { title: `Drilling HOTS Sulit TIU (${n} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
+    }
+    if (mode.startsWith('drill-hots:')) {
+      const rest = mode.slice(11);
+      const sepIdx = rest.indexOf('|');
+      const cat = sepIdx >= 0 ? rest.slice(0, sepIdx) : 'TWK';
+      const subtopik = sepIdx >= 0 ? rest.slice(sepIdx + 1) : '';
+      const count = getDrillingQuestions(cat, subtopik, true).length;
+      return { title: `Drilling HOTS Sulit ${cat}: ${subtopik} (${count} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
     }
     if (mode.startsWith('drill:')) {
       const rest = mode.slice(6);
       const sepIdx = rest.indexOf('|');
       const cat = sepIdx >= 0 ? rest.slice(0, sepIdx) : 'TWK';
       const subtopik = sepIdx >= 0 ? rest.slice(sepIdx + 1) : '';
-      const count = getDrillingQuestions(cat, subtopik).length;
+      const count = getDrillingQuestions(cat, subtopik, false).length;
       return { title: `Drilling ${cat}: ${subtopik} (${count} Soal)`, minutes: 0, instantExplain: true, noTimer: true };
     }
 
@@ -897,8 +945,8 @@
     catBadge.textContent = q.kategori;
     catBadge.className = `badge ${catBadgeClass(q.kategori)}`;
     const subtopicBadge = document.getElementById('q-subtopic-badge');
-    subtopicBadge.textContent = q.subtopik;
-    subtopicBadge.classList.toggle('hidden', !s.instantExplain);
+    subtopicBadge.textContent = q.level === 'hots' ? `${q.subtopik} • HOTS Sulit` : q.subtopik;
+    subtopicBadge.classList.toggle('hidden', !s.instantExplain && q.level !== 'hots');
 
     document.getElementById('q-flag-status').classList.toggle('hidden', !isRagu);
     const btnRagu = document.getElementById('btn-ragu');
