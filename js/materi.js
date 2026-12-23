@@ -407,6 +407,11 @@
         .includes(q);
     });
 
+    const showShortcutSkd =
+      state.skdSubFilter === 'ALL' &&
+      (!q ||
+        'shortcut trik cepat tips waktu 100 menit twk tiu tkp operator biner diamond xor kecukupan data silogisme analitis teleskopik figural eyd'
+          .includes(q));
     const showCheatTiu =
       state.skdSubFilter === 'ALL' &&
       (!q ||
@@ -443,6 +448,17 @@
         })
         .join('');
 
+      const toolShortcutSkd = showShortcutSkd
+        ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool" data-mat-id="tool-shortcut-skd" role="listitem">
+            <div class="skb-reg-menu-top">
+              <span class="badge badge-emerald">Strategi Cepat SKD</span>
+              <span class="skb-reg-menu-state">Buka →</span>
+            </div>
+            <div class="skb-reg-menu-title">Shortcut &amp; Trik Cepat Segala Jenis Soal SKD</div>
+            <div class="skb-reg-menu-sub mat-clamp-2">Alokasi 100 menit, eliminasi TWK/TKP, rumus TIU, operator ◇ &amp; figural</div>
+          </button>`
+        : '';
+
       const toolTiu = showCheatTiu
         ? `<button type="button" class="skb-reg-menu-btn skb-reg-menu-tool" data-mat-id="tool-cheat-tiu" role="listitem">
             <div class="skb-reg-menu-top">
@@ -465,14 +481,14 @@
           </button>`
         : '';
 
-      if (skdCards || toolTiu || toolKisi) {
+      if (skdCards || toolShortcutSkd || toolTiu || toolKisi) {
         blocks.push(`
           <div class="mat-section-block">
             <div class="mat-section-head">
               <h3>Materi &amp; Drill SKD (TWK, TIU &amp; TKP)</h3>
               <span class="badge badge-indigo">${skdMods.length} Modul</span>
             </div>
-            <div class="skb-reg-menu-grid" role="list">${skdCards}${toolTiu}${toolKisi}</div>
+            <div class="skb-reg-menu-grid" role="list">${skdCards}${toolShortcutSkd}${toolTiu}${toolKisi}</div>
           </div>
         `);
       }
@@ -557,10 +573,10 @@
     if (searchEl) searchEl.closest('.mat-toolbar-row').classList.toggle('hidden', state.group === 'kisi');
 
     if (badge) {
-      if (state.group === 'skd') badge.textContent = '13 Modul + 2 Alat';
+      if (state.group === 'skd') badge.textContent = '13 Modul + 3 Alat';
       else if (state.group === 'skb') badge.textContent = '12 Regulasi + Kamus';
       else if (state.group === 'kisi') badge.textContent = 'KepmenPANRB 674/2026';
-      else badge.textContent = '25 Modul + 4 Alat Bantu';
+      else badge.textContent = '25 Modul + 5 Alat Bantu';
     }
 
     container.innerHTML = getMenuCardsHtml();
@@ -778,6 +794,130 @@
     }
 
     panel.classList.remove('hidden');
+
+    if (state.activeId === 'tool-shortcut-skd') {
+      panel.innerHTML = `
+        <div class="panel-title-bar">
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <button type="button" id="btn-close-mat-detail" class="btn btn-outline btn-sm-action" style="background:#fff;">← Daftar Modul</button>
+            <span class="step-heading">Shortcut &amp; Trik Cepat Segala Jenis Soal SKD</span>
+          </div>
+          <a href="index.html" class="btn btn-bkn-save btn-sm-action">Simulasi CAT SKD →</a>
+        </div>
+        <div class="panel-body mat-reading-body">
+          <p class="skb-mod-desc">Panduan universal memangkas waktu pengerjaan untuk seluruh tipe soal TWK, TIU, dan TKP — fokus pada teknik baca cepat, rumus sekali tembak, serta eliminasi opsi jebakan.</p>
+
+          <details class="mat-sec-collapse" open>
+            <summary>1. Strategi Waktu 100 Menit &amp; Aturan 60 Detik <span class="badge badge-emerald">Wajib</span></summary>
+            <div class="mat-sec-collapse-body">
+              <div class="table-wrap" style="margin-bottom:10px;">
+                <table class="data-table skb-mini-table">
+                  <thead><tr><th>Kategori</th><th>Jumlah</th><th>Target Waktu</th><th>Batas / Soal</th><th>Urutan</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>TKP</strong></td><td>45</td><td>26–28 menit</td><td>~35 detik</td><td><strong>Ke-1</strong> (panen poin 1–5)</td></tr>
+                    <tr><td><strong>TWK</strong></td><td>30</td><td>20–22 menit</td><td>~40–45 detik</td><td><strong>Ke-2</strong> (kata kunci &amp; struktur)</td></tr>
+                    <tr><td><strong>TIU</strong></td><td>35</td><td>40–45 menit</td><td>~65–75 detik</td><td><strong>Ke-3</strong> (2 putaran: cepat → berat)</td></tr>
+                    <tr><td><strong>Cadangan</strong></td><td>—</td><td>7–10 menit</td><td>—</td><td>Selesaikan Ragu-Ragu &amp; pastikan 0 kosong</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <ul>
+                <li><strong>Aturan 60 Detik:</strong> bila buntu lebih dari 60 detik, pilih opsi paling masuk akal → klik <em>Tandai Ragu-Ragu</em> → <em>Lewatkan</em>. Jangan korbankan 3–4 soal mudah demi 1 soal sulit.</li>
+                <li><strong>0 Nomor Kosong:</strong> SKD tidak memiliki pengurangan nilai; 30 detik terakhir wajib isi semua nomor yang belum terjawab.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="mat-sec-collapse">
+            <summary>2. Shortcut TWK: Kata Kunci, Pembeda 3 Klaster &amp; EYD V <span class="badge badge-rose">30 Soal</span></summary>
+            <div class="mat-sec-collapse-body">
+              <ul>
+                <li><strong>Baca kalimat tanya paling akhir dulu:</strong> tentukan apakah soal menguji pengamalan sila, pasal UUD, klaster sikap, atau tata bahasa sebelum membaca paragraf panjang.</li>
+                <li><strong>Pemicu 1 kata → Pasal UUD:</strong> Pemakzulan = <code>Pasal 7A–7B</code> • Perppu/kegentingan = <code>Pasal 22</code> • BPK = <code>Pasal 23E</code> • Beragama = <code>Pasal 29(2)</code> • Pembatasan HAM = <code>Pasal 28J(2)</code>.</li>
+              </ul>
+              <div class="table-wrap" style="margin:8px 0;">
+                <table class="data-table skb-mini-table">
+                  <thead><tr><th>Klaster</th><th>Ciri Cepat di Soal</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Nasionalisme</strong></td><td>Identitas, cinta produk lokal, menghargai pahlawan, persatuan bangsa.</td></tr>
+                    <tr><td><strong>Bela Negara</strong></td><td>Menangkal ancaman nyata/non-militer (hoaks, siber, krisis pangan, kedaulatan).</td></tr>
+                    <tr><td><strong>Integritas</strong></td><td>Kejujuran, etika jabatan, tolak gratifikasi/SPJ fiktif, lapor penyimpangan.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <ul>
+                <li><strong>Bahasa Indonesia (EYD V):</strong> langsung cari <em>pembunuh subjek</em> di awal kalimat (<code>Bagi</code>, <code>Dalam</code>, <code>Untuk</code>, <code>Kepada</code>, <code>Menurut</code> + kata kerja pasif) dan pleonasme (<code>agar supaya</code>, <code>para hadirin</code>).</li>
+                <li><strong>Tiga titik cek EYD V:</strong> bentuk terikat serangkai (<code>pascapandemi</code>), Rupiah tanpa titik/spasi (<code>Rp25.000.000,00</code>), gelar depan <code>Dr.</code> (doktor) vs <code>dr.</code> (dokter).</li>
+                <li><strong>Gagasan utama paragraf:</strong> baca kalimat pertama dan terakhir dulu.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="mat-sec-collapse">
+            <summary>3. Shortcut TIU Verbal: Induktif, Silogisme, Negasi &amp; Analitis <span class="badge badge-indigo">Verbal</span></summary>
+            <div class="mat-sec-collapse-body">
+              <ul>
+                <li><strong>Penalaran Induktif (bacaan panjang):</strong> baca kalimat tanya paling bawah dulu. Ubah klaim ke panah <code>X → Y</code>. Untuk <em>memperlemah</em>, cari faktor lain <code>Z</code>; untuk <em>asumsi tersirat</em>, lakukan <strong>uji negasi</strong> (balik opsi jadi TIDAK—jika klaim runtuh, itulah asumsinya). Buang opsi berlabel absolut (<em>semua/pasti/selalu</em>) bila tak ditegaskan teks.</li>
+                <li><strong>Silogisme &amp; Ekuivalensi:</strong> <code>P → Q ≡ ¬Q → ¬P ≡ ¬P ∨ Q</code>.</li>
+                <li><strong>Negasi Implikasi Tunggal:</strong> <code>¬(P → Q) ≡ P ∧ ¬Q</code> (hapus "Jika... maka...", ubah jadi "DAN tidak...").</li>
+                <li><strong>Negasi Implikasi Majemuk:</strong> <code>¬(P → (Q ∧ R)) ≡ P ∧ (¬Q ∨ ¬R)</code> — pertahankan syarat depan, ganti <em>dan</em> menjadi <em>atau</em>, lalu negasikan dua belakangnya.</li>
+                <li><strong>Penalaran Analitis (urutan/jadwal/tim):</strong> gambar slot kosong 1 baris → masukkan syarat paling kaku dulu → langsung eliminasi opsi A–E tanpa menyusun semua kemungkinan.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="mat-sec-collapse">
+            <summary>4. Shortcut TIU Numerik: Berhitung, Operator ◇, Cerita &amp; Kecukupan Data <span class="badge badge-indigo">Numerik</span></summary>
+            <div class="mat-sec-collapse-body">
+              <ul>
+                <li><strong>Pembagian dulu, baru bulatkan:</strong> pada <code>(699 × 195) ÷ 15</code>, bagi <code>195 ÷ 15 = 13</code> dulu, lalu <code>700 × 13 = 9.100</code>.</li>
+                <li><strong>Perkalian berantai teleskopik:</strong> pada <code>(1−1/3)(1−1/4)⋯(1−1/n)</code> = <code>(2/3)(3/4)⋯((n−1)/n)</code>, coret tengahnya → tersisa <code>2/n</code>.</li>
+                <li><strong>Akar desimal:</strong> akar angka bulatnya lalu bagi dua jumlah digit belakang koma (<code>√0,0144 = 0,12</code>).</li>
+                <li><strong>Operator biner buatan (<code>◇</code>, <code>*</code>, <code>#</code>, <code>@</code>):</strong> sederhanakan rumusnya dulu sebelum substitusi angka (mis. <code>(p²−q²)/(p−q) + 2p = 3p + q</code>).</li>
+                <li><strong>Tambahan pekerja (proyek terhenti):</strong> <code>Δp = (pekerja × hari_henti) ÷ sisa_hari_bersih</code>.</li>
+                <li><strong>Kecepatan menyusul:</strong> <code>t_susul = (v_awal × Δt) ÷ (v_pengejar − v_awal)</code> (dihitung setelah pengejar berangkat).</li>
+                <li><strong>Diskon beruntun:</strong> <code>d₁ + d₂ − (d₁ × d₂)/100</code>.</li>
+                <li><strong>Perbandingan P vs Q:</strong> cek identitas aljabar dulu (mis. <code>(a+b)² − 4ab = (a−b)²</code>). Jika domain bilangan real tak nol, uji 3 angka jebakan: <code>t = 2</code>, <code>t = 1/2</code>, dan <code>t = −2</code>; bila tanda berubah, langsung pilih <em>tidak dapat ditentukan</em>.</li>
+                <li><strong>Kecukupan Data (jangan hitung hasil akhir!):</strong> cukup cek apakah jawabannya <em>unik</em>. Satu persamaan linier 2 variabel tidak cukup; pangkat genap (<code>z² = 81</code> → 2 akar) tidak cukup, pangkat ganjil (<code>z³ = −729</code> → 1 akar) cukup; rata-rata gabungan butuh <em>rasio</em> jumlah, bukan sekadar selisih.</li>
+                <li><strong>Deret &amp; Tabel:</strong> bila naik-turun, pisah larik ganjil-genap atau cek pola 2 operasi bergantian (mis. <code>×2, −3</code>). Pada tabel baris, uji cepat <code>(Col1+Col2)×k</code>, <code>Col1×Col2±k</code>, dan <code>Col1²±Col2</code>.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="mat-sec-collapse">
+            <summary>5. Shortcut TIU Figural: Matriks XOR, Serial Tengah &amp; Rotasi <span class="badge badge-indigo">Figural</span></summary>
+            <div class="mat-sec-collapse-body">
+              <ul>
+                <li><strong>Matriks 3×3 / XOR:</strong> jangan bandingkan seluruh gambar! Lacak <strong>1 elemen saja</strong> dulu (mis. garis diagonal). Jika muncul di dua sel awal, elemen hilang di sel ke-3 → langsung coret opsi yang salah. Dua elemen saja biasanya sudah menyisakan 1 jawaban.</li>
+                <li><strong>Serial dengan <code>?</code> di posisi tengah:</strong> baca pola perubahan dari 3 → 4 → 5 terlebih dahulu, lalu balik arahnya untuk menebak posisi ke-2.</li>
+                <li><strong>Rotasi &amp; Pencerminan:</strong> tandai 1 sudut/ujung panah saja dan ikuti perpindahannya (<code>90° CW</code>: kanan → bawah → kiri → atas).</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="mat-sec-collapse">
+            <summary>6. Shortcut TKP: Saring Cepat Skor 5 vs Skor 4 <span class="badge badge-emerald">45 Soal</span></summary>
+            <div class="mat-sec-collapse-body">
+              <p style="margin-top:0;">Singkirkan 3 opsi yang jelas pasif, emosional, melanggar SOP/data, atau melempar tanggung jawab. Fokus bandingkan 2 opsi terbaik dengan kompas 6 aspek:</p>
+              <div class="table-wrap" style="margin-bottom:8px;">
+                <table class="data-table skb-mini-table">
+                  <thead><tr><th>Aspek</th><th>Pola Utama Skor 5</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Pelayanan Publik</strong></td><td>Proaktif + solusi alternatif + komunikasi adil ke antrean/pihak rentan.</td></tr>
+                    <tr><td><strong>Jejaring Kerja</strong></td><td>Kolaborasi setara + win-win + tetap patuh aturan/privasi data (UU PDP).</td></tr>
+                    <tr><td><strong>Profesionalisme</strong></td><td>Tanggung jawab penuh + cari akar masalah + perbaiki sistem + utamakan dinas.</td></tr>
+                    <tr><td><strong>Sosial Budaya</strong></td><td>Hargai adat/agama/perbedaan sambil menjaga netralitas &amp; aturan.</td></tr>
+                    <tr><td><strong>TIK</strong></td><td>Adaptif teknologi + keamanan siber/phishing + verifikasi &amp; pelindungan data.</td></tr>
+                    <tr><td><strong>Anti-Radikalisme</strong></td><td>Tenang + edukasi/counter-narasi moderat + lapor saluran resmi/atasan.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p style="margin-bottom:0;"><strong>Cheat Rule Skor 5 vs 4:</strong> jika dua opsi sama-sama baik, pilih opsi yang <strong>menyelesaikan masalah hari ini sekaligus mencegah masalah terulang</strong> (sistem/SOP/edukasi/koordinasi resmi).</p>
+            </div>
+          </details>
+        </div>`;
+      return;
+    }
 
     if (state.activeId === 'tool-cheat-tiu') {
       panel.innerHTML = `
