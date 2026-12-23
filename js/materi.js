@@ -595,111 +595,281 @@
     const kat = String(q.kategori || '');
     const low = text.toLowerCase();
 
-    // 1) Deteksi pola spesifik dalam kalimat soal (prioritas utama)
-    if (/[◇⊗⊕⊙★☆#]/.test(text) || /didefinisikan operasi|operasi biner/i.test(text)) {
-      return {
-        label: 'Trik Operator Buatan',
-        tip: 'Sederhanakan rumus simbolnya dulu sebelum memasukkan angka! Contoh: p ◇ q = (p² − q²)/(p − q) + 2p → jadi (p + q) + 2p = 3p + q, baru substitusi nilai.'
-      };
+    // 1) TIU — dikelompokkan ketat sesuai subtopik agar tidak pernah salah pasang!
+    if (kat === 'TIU') {
+      if (sub.startsWith('Figural:')) {
+        if (/\bxor\b|saling meniadakan/i.test(text)) {
+          return {
+            label: 'Trik Matriks XOR 1 Elemen',
+            tip: 'Jangan lacak seluruh gambar! Pilih 1 garis saja: muncul di sel 1 & 2 berarti hilang di sel 3. Dua elemen saja biasanya langsung menyisakan 1 opsi.'
+          };
+        }
+        if (/jaring-jaring|\bkubus\b/i.test(text)) {
+          return {
+            label: 'Trik Jaring-Jaring Kubus',
+            tip: 'Dua sisi yang terpisah tepat 1 kotak lurus selalu BERHADAPAN, jadi tidak mungkin terlihat bersamaan pada satu sudut pandang kubus.'
+          };
+        }
+      } else if (sub.startsWith('Verbal:')) {
+        if (/\b(ingkaran|negasi)\b/i.test(text)) {
+          return {
+            label: 'Rumus Negasi Cepat',
+            tip: '¬(P → Q) ≡ P ∧ ¬Q; untuk ¬(P → Q ∧ R) pertahankan P, ubah "dan" menjadi "atau", negasikan Q & R. Kuantor: "Semua" ↔ "Ada/sebagian ... tidak".'
+          };
+        }
+        if (/\b(memperlemah|melemahkan)\b/i.test(text)) {
+          return {
+            label: 'Trik Memperlemah Argumen',
+            tip: 'Ubah klaim menjadi panah X → Y. Cari opsi yang menyebut faktor lain Z penyebab Y, atau kasus X terjadi tetapi Y gagal.'
+          };
+        }
+        if (/\b(memperkuat|menguatkan)\b/i.test(text)) {
+          return {
+            label: 'Trik Memperkuat Argumen',
+            tip: 'Cari opsi yang menyingkirkan faktor pengganggu (kontrol pembanding) atau memberi bukti empiris bahwa X mendorong Y.'
+          };
+        }
+        if (/\b(asumsi|anggapan)\b/i.test(text)) {
+          return {
+            label: 'Trik Uji Negasi Asumsi',
+            tip: 'Balik opsi menjadi kalimat "TIDAK". Jika kesimpulan soal langsung runtuh, itulah asumsi tersiratnya.'
+          };
+        }
+      } else if (sub.startsWith('Numerik:')) {
+        // --- Berhitung spesifik ---
+        if (sub === 'Numerik: Berhitung') {
+          if (/[◇⊗⊕⊙★☆#]/.test(text) || /didefinisikan operasi|operasi biner/i.test(text)) {
+            return {
+              label: 'Trik Operator Buatan',
+              tip: 'Sederhanakan rumus simbolnya terlebih dahulu sebelum memasukkan angka, agar tidak menghitung pecahan/kuadrat berulang kali.'
+            };
+          }
+          if (/paling mendekati|aproksimasi|perkiraan/i.test(text)) {
+            return {
+              label: 'Trik Bagi Dulu & Pembulatan Selektif',
+              tip: 'Jangan mengalikan angka besar dulu! 1) Cari faktor yang habis membagi penyebut terlebih dahulu. 2) Bulatkan faktor seperti ×499 menjadi (×500 − 1) agar mudah dihitung di kepala lalu koreksi sedikit bila perlu.'
+            };
+          }
+          if (/sama persis dengan.*÷|pembagian berikut yang menghasilkan/i.test(text)) {
+            return {
+              label: 'Trik Pembagian Ekuivalen',
+              tip: 'Dua pembagian bernilai sama jika pembilang & penyebut dikali atau dibagi faktor yang sama persis. Sederhanakan dulu ke bentuk paling kecil, lalu cocokkan opsinya.'
+            };
+          }
+          if (/0,\d{2,}\.{2,}/.test(text) || /\d,\d+\.{3}/.test(text)) {
+            return {
+              label: 'Trik Desimal Berulang',
+              tip: 'Ubah ke pecahan berpenyebut 9: 0,aaa... = a/9 dan 0,abab... = ab/99. Jika penyebut sama (mis. sama-sama /99), langsung bandingkan atau jumlahkan pembilangnya!'
+            };
+          }
+          if (/\d+!/.test(text)) {
+            return {
+              label: 'Trik Faktorial Cepat',
+              tip: 'Jangan hitung nilai faktorial penuh! Faktorkan keluar faktorial terkecil (mis. 11! − 10! = 10!(11 − 1) = 10 × 10 × 9!) lalu coret dengan penyebut.'
+            };
+          }
+          if (/angka satuan/i.test(text)) {
+            return {
+              label: 'Trik Siklus Angka Satuan (Mod 4)',
+              tip: 'Ambil digit terakhir basis saja; pangkat dari 2, 3, 7, 8 berulang tiap 4 langkah. Bagi eksponen dengan 4, lalu pakai sisa baginya (sisa 0 = pangkat ke-4).'
+            };
+          }
+          if (/\d+\s*\+\s*1\s*\/\s*\(/.test(text) || /pecahan sederhana dari \d+ \+ 1/i.test(text)) {
+            return {
+              label: 'Trik Pecahan Bersusun',
+              tip: 'Kerjakan bertahap dari tingkat PALING BAWAH ke atas: ubah a + b/c → balik menjadi c/(ac+b) → ulangi hingga puncak.'
+            };
+          }
+          if (/\/\s*\(?√\d+\s*[−-]\s*√\d+/.test(text) || (/√/.test(text) && /rasional/i.test(text))) {
+            return {
+              label: 'Trik Rasionalkan Penyebut',
+              tip: 'Kalikan pembilang & penyebut dengan sekawan (√a + √b) agar penyebut berubah jadi (a − b), lalu sederhanakan dengan pembilang.'
+            };
+          }
+          if (/\(1\s*[−-]\s*1\/\d+\)\(1\s*[−-]\s*1\/\d+\)/.test(text)) {
+            return {
+              label: 'Trik Perkalian Teleskopik',
+              tip: 'Ubah tiap kurung menjadi pecahan tunggal: (1 − 1/k) = (k−1)/k. Coret silang seluruh angka tengah — biasanya hanya tersisa pembilang awal & penyebut akhir!'
+            };
+          }
+          if (/\d+²\s*[−-]\s*\d+²/.test(text)) {
+            return {
+              label: 'Trik Selisih Kuadrat',
+              tip: 'Jangan menguadratkan satu per satu! Gunakan a² − b² = (a + b)(a − b), lalu coret faktor yang sama pada pembilang dan penyebut.'
+            };
+          }
+          if (/x\s*\+\s*1\/x|a\s*\+\s*b\s*=.*ab\s*=/.test(low)) {
+            return {
+              label: 'Trik Identitas Aljabar',
+              tip: 'Gunakan bentuk cepat: a² + b² = (a + b)² − 2ab dan x² + 1/x² = (x + 1/x)² − 2. Tidak perlu mencari nilai a, b, atau x satu per satu.'
+            };
+          }
+          if (/\d+\^\(/.test(low) || (/[⁸⁹0-9][⁵⁴³²⁶⁷]/.test(text) && /\//.test(text))) {
+            return {
+              label: 'Trik Basis Berpangkat',
+              tip: 'Ubah semua bilangan ke basis prima yang sama (mis. 8 = 2³, 16 = 2⁴, 9 = 3², 27 = 3³). Kalikan pangkatnya, lalu jumlahkan/kurangkan sesuai kali atau bagi.'
+            };
+          }
+          if (/³√|√\d/.test(text)) {
+            return {
+              label: 'Trik Akar Kuadrat & Kubik',
+              tip: 'Tentukan rentang puluhan lalu cek digit satuan! Pada akar kubik, digit akhir 7 berasal dari 3 (3³=27), 8 dari 2, 3 dari 7, dan sisanya tetap sama.'
+            };
+          }
+          if (/%/.test(text)) {
+            return {
+              label: 'Trik Pecahan Istimewa',
+              tip: 'Ubah persen berulang ke pecahan agar bebas koma: 12,5% = 1/8 • 37,5% = 3/8 • 62,5% = 5/8 • 87,5% = 7/8 • 16 2/3% = 1/6 • 14 2/7% = 1/7.'
+            };
+          }
+        }
+
+        // --- Soal Cerita & Perbandingan spesifik (Kecukupan Data pakai aturan emas sendiri!) ---
+        if (sub === 'Numerik: Soal Cerita' || sub === 'Numerik: Perbandingan Kuantitatif') {
+          if (/\b(terhenti|libur)\b|pekerja tambahan|tambahan pekerja/i.test(text)) {
+            return {
+              label: 'Rumus Cepat Proyek Terhenti',
+              tip: 'Δp = (pekerja × hari_henti) ÷ sisa_hari_bersih. Pastikan sisa_hari_bersih = target − hari_berjalan − hari_henti.'
+            };
+          }
+          if (/mesin.*mencetak|identik mampu/i.test(text)) {
+            return {
+              label: 'Rumus 3 Variabel (O-W-P)',
+              tip: 'Pakai perbandingan (Mesin₁ × Waktu₁) / Hasil₁ = (Mesin₂ × Waktu₂) / Hasil₂. Coret nol terlebih dahulu sebelum mengalikan.'
+            };
+          }
+          if (/keran.*mengisi|mengisi penuh|bekerja bersama/i.test(text)) {
+            return {
+              label: 'Rumus Kerja / Keran Gabungan',
+              tip: 'Untuk 2 pihak bekerja bersama: t = (a × b) ÷ (a + b). Bila salah satu menguras, ubah penyebut menjadi (a − b).'
+            };
+          }
+          if (/\bmenyusul\b/i.test(text)) {
+            return {
+              label: 'Rumus Cepat Menyusul',
+              tip: 't_susul = (v_awal × Δt) ÷ (v_pengejar − v_awal), dihitung sejak jam berangkat pengejar. Pastikan Δt dalam satuan jam.'
+            };
+          }
+          if (/\bberpapasan\b/i.test(text)) {
+            return {
+              label: 'Rumus Cepat Berpapasan',
+              tip: 't_papas = jarak_sisa ÷ (v₁ + v₂). Bila berangkat beda jam, kurangi dulu jarak yang sudah ditempuh pihak pertama.'
+            };
+          }
+          if (/pergi-pulang|90 km pertama|kecepatan rata-rata/i.test(text) && /\bkm\b/.test(low)) {
+            return {
+              label: 'Rumus Kecepatan Rata-Rata PP',
+              tip: 'Untuk dua jarak yang sama besar, JANGAN dirata biasa! Pakai rata-rata harmonik: v_rata = (2 × v₁ × v₂) ÷ (v₁ + v₂).'
+            };
+          }
+          if (/\b(bruto|neto|tara)\b/i.test(text)) {
+            return {
+              label: 'Rumus Bruto–Neto–Tara',
+              tip: 'Ingat B = N + T (Bruto = bersih + kemasan). Hitung berat bersih (Neto) dulu sebelum mencari harga per kg atau untung/rugi.'
+            };
+          }
+          if (/dinaikkan.*didiskon|ditambah.*dikurangi/i.test(low)) {
+            return {
+              label: 'Trik Perubahan Persen Beruntun',
+              tip: 'Pakai a + b + (a×b)/100 (tanda minus untuk turun). Jika naik p% lalu turun p%, hasil akhir PASTI turun sebesar p²/100 %.'
+            };
+          }
+          if (/\bdiskon\b/i.test(text)) {
+            return {
+              label: 'Rumus Diskon Beruntun',
+              tip: 'Diskon tidak dijumlahkan langsung! Diskon total = d₁ + d₂ − (d₁ × d₂)/100. Untuk cari harga awal: bagi harga jual dengan (1 − diskon_total/100).'
+            };
+          }
+          if (/mengikuti kelas|irisan|\bgemar\b|\bmenyukai\b/i.test(text)) {
+            return {
+              label: 'Rumus Himpunan Venn',
+              tip: 'Total = A + B − Irisan + Tidak_Keduanya. Masukkan angka ke rumus ini satu baris tanpa perlu menggambar lingkaran panjang.'
+            };
+          }
+          if (/\b(usia|umur)\b/i.test(low)) {
+            return {
+              label: 'Trik Soal Umur',
+              tip: 'Selisih umur dua orang SELALU tetap di masa lalu, sekarang, maupun masa depan. Susun rasio atau uji cepat opsi pilihan.'
+            };
+          }
+          if (/bunga majemuk|bunga tunggal|bunga per tahun|tabungan/i.test(text)) {
+            return {
+              label: 'Trik Bunga Tunggal vs Majemuk',
+              tip: 'Tunggal: B = M × i% × (t_bln/12). Majemuk selalu lebih besar mulai tahun ke-2 karena menghasilkan bunga di atas bunga.'
+            };
+          }
+          if (/mencampur|larutan.*kadar/i.test(text)) {
+            return {
+              label: 'Trik Campuran (Selisih Kadar)',
+              tip: 'Rasio volume larutan berbanding terbalik dengan jarak kadarnya ke target: V₁ : V₂ = |k₂ − k_target| : |k_target − k₁|.'
+            };
+          }
+          if (/ubin persegi.*paling besar|paling banyak.*sama rata/i.test(text)) {
+            return {
+              label: 'Trik FPB vs KPK',
+              tip: 'Mencari ukuran/potongan TERBESAR sama rata → FPB (faktor persekutuan terbesar). Mencari jadwal bertemu kembali → KPK.'
+            };
+          }
+          if (/\bdadu\b/i.test(text)) {
+            return {
+              label: 'Trik Ruang Sampel 2 Dadu',
+              tip: 'Total = 36 titik sampel. Banyaknya pasangan berjumlah 2..12 membentuk piramida simetris: 1-2-3-4-5-6-5-4-3-2-1!'
+            };
+          }
+          if (/\b(peluang|kombinasi|permutasi|susunan|berfoto|meja bundar)\b|dibentuk.*tim.*beranggotakan/i.test(text)) {
+            return {
+              label: 'Trik Peluang & Susunan',
+              tip: 'Urutan penting → Permutasi; urutan bebas (tim/jabat tangan) → Kombinasi; meja bundar → (n−1)!. Untuk "minimal satu", pakai komplemen 1 − P(tidak ada).'
+            };
+          }
+          if (/sudut.*\bjam\b|jarum jam/i.test(text)) {
+            return {
+              label: 'Rumus Sudut Jarum Jam',
+              tip: 'Gunakan |30J − 5,5M|. Jika hasilnya > 180°, kurangkan dari 360° untuk mendapat sudut terkecil.'
+            };
+          }
+          if (/jari-jari.*volume|tinggi.*volume/i.test(low)) {
+            return {
+              label: 'Trik Skala Luas & Volume',
+              tip: 'Abaikan π dan konstanta! Cukup kalikan faktor perubahan sesuai pangkatnya: r² untuk luas/tabung, t¹ untuk tinggi (mis. (2)² × (1/2) = 2× volume).'
+            };
+          }
+          if (/pangkat besar/i.test(low) && sub.includes('Perbandingan')) {
+            return {
+              label: 'Trik Basis Berpangkat',
+              tip: 'Bagi kedua eksponen dengan FPB-nya (atau samakan basis prima), sehingga tinggal membandingkan bilangan pangkat kecil!'
+            };
+          }
+          if (/bandingkan.*akar|akar kuadrat/i.test(low) && sub.includes('Perbandingan')) {
+            return {
+              label: 'Trik Bandingkan Akar',
+              tip: 'Kuadratkan kedua kuantitas (P² vs Q²) untuk menghilangkan tanda akar — bilangan positif yang lebih besar kuadratnya pasti lebih besar!'
+            };
+          }
+          if (/\btabel berikut mencatat\b/i.test(text)) {
+            return {
+              label: 'Trik Baca Tabel Data',
+              tip: 'Jangan hitung semua sel! Cek langsung baris dan perbandingan yang diminta oleh masing-masing opsi pilihan A–E.'
+            };
+          }
+          if (sub.includes('Perbandingan') && /0\s*<\s*x\s*<\s*1|x\s*<\s*0|bilangan real tak nol|x²\s*=/.test(low)) {
+            return {
+              label: 'Trik Uji Angka Domain',
+              tip: 'Perhatikan syarat domain! Untuk 0 < x < 1 uji x = 1/2 (pangkat makin besar justru makin kecil). Untuk real bebas uji t = 2 dan t = −2; bila arah berubah → tak dapat ditentukan.'
+            };
+          }
+        }
+      }
     }
-    if (/terhenti|libur|pekerja tambahan|tambahan pekerja/i.test(text)) {
-      return {
-        label: 'Rumus Cepat Proyek Terhenti',
-        tip: 'Pakai Δp = (pekerja × hari_henti) ÷ sisa_hari_bersih. Contoh: 18 orang, henti 4 hari, sisa bersih 24 hari → (18 × 4) ÷ 24 = 3 pekerja tambahan.'
-      };
-    }
-    if (/menyusul/i.test(text)) {
-      return {
-        label: 'Rumus Cepat Menyusul',
-        tip: 't_susul = (v_awal × Δt) ÷ (v_pengejar − v_awal), dihitung dari jam berangkat pengejar. Contoh: beda 30 km, selisih kecepatan 15 km/jam → 2 jam.'
-      };
-    }
-    if (/berpapasan/i.test(text)) {
-      return {
-        label: 'Rumus Cepat Berpapasan',
-        tip: 't_papas = jarak_sisa ÷ (v₁ + v₂). Bila berangkat beda jam, kurangi dulu jarak yang sudah ditempuh pihak pertama.'
-      };
-    }
-    if (/diskon/i.test(text)) {
-      return {
-        label: 'Rumus Diskon Beruntun',
-        tip: 'Jangan dijumlahkan langsung! Diskon total = d₁ + d₂ − (d₁ × d₂)/100. Contoh: 20% + 10% = 30 − 2 = 28%.'
-      };
-    }
-    if (/bruto|neto|tara/i.test(text)) {
-      return {
-        label: 'Rumus Bruto–Neto–Tara',
-        tip: 'Ingat B = N + T (Bruto = bersih + kemasan). Contoh: Bruto 50 kg, Tara 2% (= 1 kg) → Neto = 49 kg.'
-      };
-    }
-    if (/bunga tunggal|bunga per tahun|tabungan/i.test(text)) {
-      return {
-        label: 'Rumus Bunga Tunggal',
-        tip: 'Bunga = M × (i/100) × (t_bulan / 12). Untuk cepat mencari lama bulan: t = (Bunga × 12) ÷ (M × i%).'
-      };
-    }
-    if (/peluang|kombinasi|permutasi|susunan|berfoto|meja bundar/i.test(text)) {
-      return {
-        label: 'Trik Peluang & Susunan',
-        tip: 'Urutan penting → Permutasi; urutan bebas (tim/jabat tangan) → Kombinasi; meja bundar → (n−1)!. Untuk "minimal satu", pakai komplemen: 1 − P(tidak ada).'
-      };
-    }
-    if (/sudut.*jam|jarum jam/i.test(text)) {
-      return {
-        label: 'Rumus Sudut Jarum Jam',
-        tip: 'Gunakan |30J − 5,5M|. Contoh pukul 03.20 → |90 − 110| = 20°. Bila > 180°, kurangkan dari 360°.'
-      };
-    }
-    if (/ingkaran|negasi/i.test(text)) {
-      return {
-        label: 'Rumus Negasi Cepat',
-        tip: '¬(P → Q) ≡ P ∧ ¬Q; untuk ¬(P → Q ∧ R) pertahankan P, ubah "dan" jadi "atau", negasikan Q & R. Untuk kuantor: "Semua" ↔ "Ada/sebagian ... tidak".'
-      };
-    }
-    if (/memperlemah|melemahkan/i.test(text)) {
-      return {
-        label: 'Trik Memperlemah Argumen',
-        tip: 'Ubah klaim menjadi panah X → Y. Cari opsi yang menyebut faktor lain Z penyebab Y, atau kasus X terjadi tetapi Y gagal.'
-      };
-    }
-    if (/memperkuat|menguatkan/i.test(text)) {
-      return {
-        label: 'Trik Memperkuat Argumen',
-        tip: 'Cari opsi yang menyingkirkan faktor pengganggu (kontrol pembanding) atau memberi bukti empiris bahwa X memang mendorong Y.'
-      };
-    }
-    if (/asumsi|anggapan/i.test(text)) {
-      return {
-        label: 'Trik Uji Negasi Asumsi',
-        tip: 'Balik opsi menjadi kalimat "TIDAK". Jika kesimpulan soal langsung runtuh/tidak masuk akal, itulah asumsi tersiratnya.'
-      };
-    }
-    if (/xor|saling meniadakan/i.test(text)) {
-      return {
-        label: 'Trik Matriks XOR 1 Elemen',
-        tip: 'Jangan lacak seluruh gambar! Pilih 1 garis saja: muncul di sel 1 & 2 berarti hilang di sel 3. Dua elemen saja biasanya langsung menyisakan 1 opsi.'
-      };
-    }
-    if (/jaring-jaring|kubus/i.test(text)) {
-      return {
-        label: 'Trik Jaring-Jaring Kubus',
-        tip: 'Dua sisi yang terpisah tepat 1 kotak lurus selalu BERHADAPAN, jadi tidak mungkin terlihat bersamaan pada satu sudut pandang kubus.'
-      };
-    }
-    if (kat === 'TIU' && /p\s*=|q\s*=/.test(low) && sub.includes('Perbandingan')) {
-      return {
-        label: 'Trik P vs Q (3 Angka Jebakan)',
-        tip: 'Cek penyederhanaan aljabar dulu (mis. a² − b² = (a+b)(a−b)). Bila variabel real bebas, uji t = 2, t = 1/2, dan t = −2; jika tanda berubah → tidak dapat ditentukan.'
-      };
-    }
-    if (kat === 'TWK' && sub === 'Bahasa Indonesia' && (/bagi\s|agar supaya|efektif|subjek|baku|eyd/i.test(text))) {
+
+    if (kat === 'TWK' && sub === 'Bahasa Indonesia' && /\bbagi\s|agar supaya|efektif|\bsubjek\b|\bbaku\b|\beyd\b/i.test(text)) {
       return {
         label: 'Trik EYD V & Kalimat Efektif',
         tip: 'Coret "pembunuh subjek" di awal kalimat (Bagi/Dalam/Untuk/Kepada + pasif) & pleonasme (agar supaya, para hadirin). Cek: bentuk terikat serangkai (pasca-), Rupiah tanpa titik (Rp10.000,00).'
       };
     }
 
-    // 2) Trik spesifik berdasarkan ke-29 subtopik
+    // 2) Fallback terarah berdasarkan ke-29 subtopik (nol contoh tidak nyambung!)
     const BY_SUB = {
       'TWK :: Nasionalisme': { label: 'Pemicu Cepat Nasionalisme', tip: 'Cek motif: kebanggaan identitas bangsa, produk lokal, persatuan lintas suku, dan jasa pahlawan. Bila fokus ancaman negara → Bela Negara.' },
       'TWK :: Bela Negara': { label: 'Pemicu Cepat Bela Negara', tip: 'Fokus pada kesiapsiagaan melindungi kedaulatan/keselamatan rakyat dari ancaman nyata maupun non-militer (hoaks, siber, krisis pangan, radikalisme).' },
@@ -709,14 +879,14 @@
       'TIU :: Verbal: Penalaran Induktif': { label: 'Trik Teks Induktif Panjang', tip: 'Baca kalimat pertanyaan paling bawah DULU agar tidak buang waktu. Eliminasi opsi berlabel absolut (semua/pasti/selalu) bila teks tidak menyatakan mutlak.' },
       'TIU :: Verbal: Silogisme': { label: 'Rumus Silogisme Cepat', tip: 'Ubah ke simbol: P→Q ≡ ¬Q→¬P ≡ ¬P∨Q. Kuantor "Semua A = B" + "Sebagian C = A" → "Sebagian C = B" (tidak boleh lompat ke "Semua").' },
       'TIU :: Verbal: Penalaran Analitis': { label: 'Trik Slot & Eliminasi Analitis', tip: 'Jangan susun semua permutasi! Gambar slot 1 baris, isi syarat paling kaku dulu, lalu langsung coret opsi A–E yang melanggar 1 aturan.' },
-      'TIU :: Numerik: Berhitung': { label: 'Trik Hitung Kilat', tip: 'Utamakan pembagian/pecahan sebelum perkalian besar, pakai selisih kuadrat (a²−b²)=(a+b)(a−b), persen bolak-balik (16%×25 = 25%×16 = 4), dan pembulatan selektif.' },
-      'TIU :: Numerik: Deret Angka': { label: 'Trik Pola Deret', tip: 'Cek selisih 1 langkah. Bila naik-turun, pisah 2 larik ganjil-genap atau cek operasi bergantian (×2, −3). Bila melonjak tajam, uji pola perkalian/kuadrat/Fibonacci.' },
+      'TIU :: Numerik: Berhitung': { label: 'Trik Sederhanakan Dulu', tip: 'Sebelum menghitung panjang, cek apakah ada faktor yang dapat dicoret, disederhanakan, atau dikelompokkan menjadi kelipatan 10/100.' },
+      'TIU :: Numerik: Deret Angka': { label: 'Trik Pola Deret', tip: 'Cek selisih 1 langkah. Bila naik-turun, pisah 2 larik ganjil-genap atau cek operasi bergantian. Bila melonjak tajam, uji pola kali/kuadrat/Fibonacci.' },
       'TIU :: Numerik: Deret Angka Bentuk Tabel': { label: 'Trik Deret Tabel Baris', tip: 'Uji 3 rumus di Baris 1 & 2 secara berurutan: (Col1+Col2)×k, Col1×Col2±k, dan Col1²±Col2. Konfirmasi baris ke-2 sebelum hitung tanda (?).' },
-      'TIU :: Numerik: Perbandingan Kuantitatif': { label: 'Trik Cepat P vs Q', tip: 'Sederhanakan bentuk aljabar dan coret suku sama di P & Q sebelum menghitung angka. Selalu cek kemungkinan nilai negatif dan pecahan 0–1.' },
-      'TIU :: Numerik: Soal Cerita': { label: 'Trik Soal Cerita', tip: 'Terjemahkan langsung ke 1 rumus (O-W-P, kerja gabungan (ab)/(a+b), Venn A+B−Irisan+Tdk, atau jarak=v×t) dan samakan satuan waktu/panjang di awal.' },
+      'TIU :: Numerik: Perbandingan Kuantitatif': { label: 'Trik Cepat P vs Q', tip: 'Sederhanakan bentuk aljabar dan coret suku sama di P & Q sebelum menghitung angka. Selalu cek tanda negatif dan syarat domain.' },
+      'TIU :: Numerik: Soal Cerita': { label: 'Trik Terjemah Soal Cerita', tip: 'Catat besaran diketahui + satuan yang sama di awal, lalu ubah kalimat menjadi 1 persamaan singkat sebelum menghitung.' },
       'TIU :: Numerik: Kecukupan Data': { label: 'Aturan Emas Kecukupan Data', tip: 'JANGAN hitung nilai akhir! Cek cukup/tidaknya untuk 1 jawaban UNIK: uji (1) saja → (2) saja → gabung (1)+(2). Waspada pangkat genap (±) & rasio vs selisih.' },
       'TIU :: Figural: Serial Gambar': { label: 'Trik Serial Gambar', tip: 'Pisahkan perubahan tiap elemen (rotasi, jumlah titik, warna isi). Jika tanda (?) ada di tengah/langkah ke-2, baca pola dari kanan ke kiri (3→4→5) lalu balik arahnya.' },
-      'TIU :: Figural: Analogi Gambar': { label: 'Trik Analogi Gambar', tip: 'Ubah hubungan gambar 1→2 menjadi kata kerja singkat ("putar 90° CW + balik warna + tukar ukuran"), lalu terapkan persis ke gambar 3.' },
+      'TIU :: Figural: Analogi Gambar': { label: 'Trik Analogi Gambar', tip: 'Ubah hubungan gambar 1→2 menjadi kata kerja singkat (rotasi/pencerminan/balik warna/tukar ukuran), lalu terapkan persis ke gambar 3.' },
       'TIU :: Figural: Penalaran Matriks': { label: 'Trik Matriks 3×3', tip: 'Cek pola baris dulu (kiri→tengah→kanan), lalu kolom bila perlu. Lacak 1 elemen saja pada satu waktu untuk mencoret 3–4 opsi sekaligus.' },
       'TKP :: Pelayanan Publik': { label: 'Kompas Skor 5 Pelayanan Publik', tip: 'Buang opsi kaku/menolak/emosional. Menangkan opsi yang proaktif membantu (terutama pihak rentan/darurat), transparan ke antrean, dan tetap sesuai prosedur.' },
       'TKP :: Jejaring Kerja': { label: 'Kompas Skor 5 Jejaring Kerja', tip: 'Pilih kolaborasi setara + jalan tengah win-win yang menjaga hubungan jangka panjang tanpa melanggar aturan atau membocorkan data rahasia.' },
@@ -734,7 +904,6 @@
 
     return BY_SUB[`${kat} :: ${sub}`] || null;
   }
-
   function renderDrillStepper(modObj, drillIds) {
     const host = document.getElementById('materi-inline-drill');
     if (!host) return;
