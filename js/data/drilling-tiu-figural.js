@@ -8661,29 +8661,119 @@ window.SKDApp.DATA_DRILLING_TIU_FIGURAL = [
     "visual": null,
     "opsiVisual": [
       [
-        { "type": "triangle", "cx": 45, "cy": 45, "r": 20, "rot": 0, "fill": "none" },
-        { "type": "dot", "cx": 20, "cy": 20, "r": 5 },
-        { "type": "square", "cx": 70, "cy": 70, "r": 7, "fill": "solid" }
+        {
+          "type": "triangle",
+          "cx": 45,
+          "cy": 45,
+          "r": 20,
+          "rot": 0,
+          "fill": "none"
+        },
+        {
+          "type": "dot",
+          "cx": 20,
+          "cy": 20,
+          "r": 5
+        },
+        {
+          "type": "square",
+          "cx": 70,
+          "cy": 70,
+          "r": 7,
+          "fill": "solid"
+        }
       ],
       [
-        { "type": "triangle", "cx": 45, "cy": 45, "r": 20, "rot": 180, "fill": "striped" },
-        { "type": "dot", "cx": 20, "cy": 20, "r": 5 },
-        { "type": "circle", "cx": 70, "cy": 20, "r": 7, "fill": "none" }
+        {
+          "type": "triangle",
+          "cx": 45,
+          "cy": 45,
+          "r": 20,
+          "rot": 180,
+          "fill": "striped"
+        },
+        {
+          "type": "dot",
+          "cx": 20,
+          "cy": 20,
+          "r": 5
+        },
+        {
+          "type": "circle",
+          "cx": 70,
+          "cy": 20,
+          "r": 7,
+          "fill": "none"
+        }
       ],
       [
-        { "type": "triangle", "cx": 45, "cy": 45, "r": 20, "rot": 90, "fill": "none" },
-        { "type": "dot", "cx": 70, "cy": 20, "r": 5 },
-        { "type": "square", "cx": 20, "cy": 70, "r": 7, "fill": "solid" }
+        {
+          "type": "triangle",
+          "cx": 45,
+          "cy": 45,
+          "r": 20,
+          "rot": 90,
+          "fill": "none"
+        },
+        {
+          "type": "dot",
+          "cx": 70,
+          "cy": 20,
+          "r": 5
+        },
+        {
+          "type": "square",
+          "cx": 20,
+          "cy": 70,
+          "r": 7,
+          "fill": "solid"
+        }
       ],
       [
-        { "type": "triangle", "cx": 45, "cy": 45, "r": 20, "rot": 90, "fill": "none" },
-        { "type": "dot", "cx": 20, "cy": 70, "r": 5 },
-        { "type": "square", "cx": 20, "cy": 20, "r": 7, "fill": "solid" }
+        {
+          "type": "triangle",
+          "cx": 45,
+          "cy": 45,
+          "r": 20,
+          "rot": 90,
+          "fill": "none"
+        },
+        {
+          "type": "dot",
+          "cx": 20,
+          "cy": 70,
+          "r": 5
+        },
+        {
+          "type": "square",
+          "cx": 20,
+          "cy": 20,
+          "r": 7,
+          "fill": "solid"
+        }
       ],
       [
-        { "type": "triangle", "cx": 45, "cy": 45, "r": 20, "rot": 270, "fill": "striped" },
-        { "type": "dot", "cx": 70, "cy": 20, "r": 5 },
-        { "type": "circle", "cx": 70, "cy": 70, "r": 7, "fill": "none" }
+        {
+          "type": "triangle",
+          "cx": 45,
+          "cy": 45,
+          "r": 20,
+          "rot": 270,
+          "fill": "striped"
+        },
+        {
+          "type": "dot",
+          "cx": 70,
+          "cy": 20,
+          "r": 5
+        },
+        {
+          "type": "circle",
+          "cx": 70,
+          "cy": 70,
+          "r": 7,
+          "fill": "none"
+        }
       ]
     ],
     "opsi": [
@@ -8706,53 +8796,208 @@ window.SKDApp.DATA_DRILLING_TIU_FIGURAL = [
       "hasInlineQuestion": true,
       "panels": [
         [
-          { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "none" },
-          { "type": "dot", "cx": 18, "cy": 18, "r": 5.5 },
-          { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 0 }
+          {
+            "type": "square",
+            "cx": 45,
+            "cy": 45,
+            "r": 26,
+            "fill": "none"
+          },
+          {
+            "type": "dot",
+            "cx": 18,
+            "cy": 18,
+            "r": 5.5
+          },
+          {
+            "type": "arrow",
+            "cx": 45,
+            "cy": 45,
+            "r": 14,
+            "rot": 0
+          }
         ],
         [
-          { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "muted" },
-          { "type": "dot", "cx": 72, "cy": 18, "r": 5.5 },
-          { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 315 }
+          {
+            "type": "square",
+            "cx": 45,
+            "cy": 45,
+            "r": 26,
+            "fill": "muted"
+          },
+          {
+            "type": "dot",
+            "cx": 72,
+            "cy": 18,
+            "r": 5.5
+          },
+          {
+            "type": "arrow",
+            "cx": 45,
+            "cy": 45,
+            "r": 14,
+            "rot": 315
+          }
         ],
         [
-          { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "none" },
-          { "type": "dot", "cx": 72, "cy": 72, "r": 5.5 },
-          { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 270 }
+          {
+            "type": "square",
+            "cx": 45,
+            "cy": 45,
+            "r": 26,
+            "fill": "none"
+          },
+          {
+            "type": "dot",
+            "cx": 72,
+            "cy": 72,
+            "r": 5.5
+          },
+          {
+            "type": "arrow",
+            "cx": 45,
+            "cy": 45,
+            "r": 14,
+            "rot": 270
+          }
         ],
-        { "questionMark": true },
+        {
+          "questionMark": true
+        },
         [
-          { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "none" },
-          { "type": "dot", "cx": 18, "cy": 18, "r": 5.5 },
-          { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 180 }
+          {
+            "type": "square",
+            "cx": 45,
+            "cy": 45,
+            "r": 26,
+            "fill": "none"
+          },
+          {
+            "type": "dot",
+            "cx": 18,
+            "cy": 18,
+            "r": 5.5
+          },
+          {
+            "type": "arrow",
+            "cx": 45,
+            "cy": 45,
+            "r": 14,
+            "rot": 180
+          }
         ]
       ]
     },
     "opsiVisual": [
       [
-        { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "none" },
-        { "type": "dot", "cx": 18, "cy": 72, "r": 5.5 },
-        { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 225 }
+        {
+          "type": "square",
+          "cx": 45,
+          "cy": 45,
+          "r": 26,
+          "fill": "none"
+        },
+        {
+          "type": "dot",
+          "cx": 18,
+          "cy": 72,
+          "r": 5.5
+        },
+        {
+          "type": "arrow",
+          "cx": 45,
+          "cy": 45,
+          "r": 14,
+          "rot": 225
+        }
       ],
       [
-        { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "muted" },
-        { "type": "dot", "cx": 18, "cy": 72, "r": 5.5 },
-        { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 225 }
+        {
+          "type": "square",
+          "cx": 45,
+          "cy": 45,
+          "r": 26,
+          "fill": "muted"
+        },
+        {
+          "type": "dot",
+          "cx": 18,
+          "cy": 72,
+          "r": 5.5
+        },
+        {
+          "type": "arrow",
+          "cx": 45,
+          "cy": 45,
+          "r": 14,
+          "rot": 225
+        }
       ],
       [
-        { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "muted" },
-        { "type": "dot", "cx": 72, "cy": 72, "r": 5.5 },
-        { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 225 }
+        {
+          "type": "square",
+          "cx": 45,
+          "cy": 45,
+          "r": 26,
+          "fill": "muted"
+        },
+        {
+          "type": "dot",
+          "cx": 72,
+          "cy": 72,
+          "r": 5.5
+        },
+        {
+          "type": "arrow",
+          "cx": 45,
+          "cy": 45,
+          "r": 14,
+          "rot": 225
+        }
       ],
       [
-        { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "muted" },
-        { "type": "dot", "cx": 18, "cy": 72, "r": 5.5 },
-        { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 135 }
+        {
+          "type": "square",
+          "cx": 45,
+          "cy": 45,
+          "r": 26,
+          "fill": "muted"
+        },
+        {
+          "type": "dot",
+          "cx": 18,
+          "cy": 72,
+          "r": 5.5
+        },
+        {
+          "type": "arrow",
+          "cx": 45,
+          "cy": 45,
+          "r": 14,
+          "rot": 135
+        }
       ],
       [
-        { "type": "square", "cx": 45, "cy": 45, "r": 26, "fill": "muted" },
-        { "type": "dot", "cx": 18, "cy": 18, "r": 5.5 },
-        { "type": "arrow", "cx": 45, "cy": 45, "r": 14, "rot": 315 }
+        {
+          "type": "square",
+          "cx": 45,
+          "cy": 45,
+          "r": 26,
+          "fill": "muted"
+        },
+        {
+          "type": "dot",
+          "cx": 18,
+          "cy": 18,
+          "r": 5.5
+        },
+        {
+          "type": "arrow",
+          "cx": 45,
+          "cy": 45,
+          "r": 14,
+          "rot": 315
+        }
       ]
     ],
     "opsi": [
@@ -8774,60 +9019,205 @@ window.SKDApp.DATA_DRILLING_TIU_FIGURAL = [
       "kind": "matrix",
       "grid": [
         [
-          { "type": "triangle", "cx": 45, "cy": 45, "r": 24, "fill": "none" },
-          { "type": "dot", "cx": 18, "cy": 18, "r": 5.2 }
+          {
+            "type": "triangle",
+            "cx": 45,
+            "cy": 45,
+            "r": 24,
+            "fill": "none"
+          },
+          {
+            "type": "dot",
+            "cx": 18,
+            "cy": 18,
+            "r": 5.2
+          }
         ],
         [
-          { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "muted" },
-          { "type": "dot", "cx": 72, "cy": 18, "r": 5.2 }
+          {
+            "type": "diamond",
+            "cx": 45,
+            "cy": 45,
+            "r": 24,
+            "fill": "muted"
+          },
+          {
+            "type": "dot",
+            "cx": 72,
+            "cy": 18,
+            "r": 5.2
+          }
         ],
         [
-          { "type": "hexagon", "cx": 45, "cy": 45, "r": 24, "fill": "striped" },
-          { "type": "dot", "cx": 72, "cy": 72, "r": 5.2 }
+          {
+            "type": "hexagon",
+            "cx": 45,
+            "cy": 45,
+            "r": 24,
+            "fill": "striped"
+          },
+          {
+            "type": "dot",
+            "cx": 72,
+            "cy": 72,
+            "r": 5.2
+          }
         ],
         [
-          { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "muted" },
-          { "type": "dot", "cx": 72, "cy": 18, "r": 5.2 }
+          {
+            "type": "diamond",
+            "cx": 45,
+            "cy": 45,
+            "r": 24,
+            "fill": "muted"
+          },
+          {
+            "type": "dot",
+            "cx": 72,
+            "cy": 18,
+            "r": 5.2
+          }
         ],
         [
-          { "type": "hexagon", "cx": 45, "cy": 45, "r": 24, "fill": "striped" },
-          { "type": "dot", "cx": 72, "cy": 72, "r": 5.2 }
+          {
+            "type": "hexagon",
+            "cx": 45,
+            "cy": 45,
+            "r": 24,
+            "fill": "striped"
+          },
+          {
+            "type": "dot",
+            "cx": 72,
+            "cy": 72,
+            "r": 5.2
+          }
         ],
         [
-          { "type": "triangle", "cx": 45, "cy": 45, "r": 24, "fill": "none" },
-          { "type": "dot", "cx": 18, "cy": 72, "r": 5.2 }
+          {
+            "type": "triangle",
+            "cx": 45,
+            "cy": 45,
+            "r": 24,
+            "fill": "none"
+          },
+          {
+            "type": "dot",
+            "cx": 18,
+            "cy": 72,
+            "r": 5.2
+          }
         ],
         [
-          { "type": "hexagon", "cx": 45, "cy": 45, "r": 24, "fill": "striped" },
-          { "type": "dot", "cx": 72, "cy": 72, "r": 5.2 }
+          {
+            "type": "hexagon",
+            "cx": 45,
+            "cy": 45,
+            "r": 24,
+            "fill": "striped"
+          },
+          {
+            "type": "dot",
+            "cx": 72,
+            "cy": 72,
+            "r": 5.2
+          }
         ],
         [
-          { "type": "triangle", "cx": 45, "cy": 45, "r": 24, "fill": "none" },
-          { "type": "dot", "cx": 18, "cy": 72, "r": 5.2 }
+          {
+            "type": "triangle",
+            "cx": 45,
+            "cy": 45,
+            "r": 24,
+            "fill": "none"
+          },
+          {
+            "type": "dot",
+            "cx": 18,
+            "cy": 72,
+            "r": 5.2
+          }
         ],
-        { "questionMark": true }
+        {
+          "questionMark": true
+        }
       ]
     },
     "opsiVisual": [
       [
-        { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "none" },
-        { "type": "dot", "cx": 18, "cy": 18, "r": 5.2 }
+        {
+          "type": "diamond",
+          "cx": 45,
+          "cy": 45,
+          "r": 24,
+          "fill": "none"
+        },
+        {
+          "type": "dot",
+          "cx": 18,
+          "cy": 18,
+          "r": 5.2
+        }
       ],
       [
-        { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "muted" },
-        { "type": "dot", "cx": 72, "cy": 18, "r": 5.2 }
+        {
+          "type": "diamond",
+          "cx": 45,
+          "cy": 45,
+          "r": 24,
+          "fill": "muted"
+        },
+        {
+          "type": "dot",
+          "cx": 72,
+          "cy": 18,
+          "r": 5.2
+        }
       ],
       [
-        { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "muted" },
-        { "type": "dot", "cx": 18, "cy": 18, "r": 5.2 }
+        {
+          "type": "diamond",
+          "cx": 45,
+          "cy": 45,
+          "r": 24,
+          "fill": "muted"
+        },
+        {
+          "type": "dot",
+          "cx": 18,
+          "cy": 18,
+          "r": 5.2
+        }
       ],
       [
-        { "type": "hexagon", "cx": 45, "cy": 45, "r": 24, "fill": "muted" },
-        { "type": "dot", "cx": 18, "cy": 18, "r": 5.2 }
+        {
+          "type": "hexagon",
+          "cx": 45,
+          "cy": 45,
+          "r": 24,
+          "fill": "muted"
+        },
+        {
+          "type": "dot",
+          "cx": 18,
+          "cy": 18,
+          "r": 5.2
+        }
       ],
       [
-        { "type": "diamond", "cx": 45, "cy": 45, "r": 24, "fill": "striped" },
-        { "type": "dot", "cx": 18, "cy": 72, "r": 5.2 }
+        {
+          "type": "diamond",
+          "cx": 45,
+          "cy": 45,
+          "r": 24,
+          "fill": "striped"
+        },
+        {
+          "type": "dot",
+          "cx": 18,
+          "cy": 72,
+          "r": 5.2
+        }
       ]
     ],
     "opsi": [
@@ -8839,5 +9229,546 @@ window.SKDApp.DATA_DRILLING_TIU_FIGURAL = [
     ],
     "kunci": 2,
     "pembahasan": "Setiap baris dan kolom memuat tepat satu pasangan bentuk-isian lengkap: {segitiga putih, belah ketupat abu-abu, segi enam arsir}. Pada baris ke-3 yang belum muncul adalah belah ketupat abu-abu. Selain itu, titik sudut berpindah +1 sudut searah jarum jam tiap ke kanan dan +1 sudut ke bawah: baris ke-3 kanan-bawah → kiri-bawah → kiri-atas (C)."
+  },
+  {
+    "id": "DRL-TIU-200",
+    "kategori": "TIU",
+    "subtopik": "Figural: Serial Gambar",
+    "soal": "Amati rangkaian lima langkah gambar berikut dengan saksama. Tentukan gambar yang tepat untuk mengisi posisi KE-2 (?)!",
+    "visual": {
+      "kind": "serial",
+      "hasInlineQuestion": true,
+      "panels": [
+        [
+          {
+            "type": "pentagon",
+            "cx": 45,
+            "cy": 45,
+            "r": 23,
+            "fill": "striped"
+          },
+          {
+            "type": "arrow",
+            "cx": 45,
+            "cy": 45,
+            "r": 12,
+            "rot": 45
+          },
+          {
+            "type": "dot",
+            "cx": 16,
+            "cy": 16,
+            "r": 4.5
+          }
+        ],
+        {
+          "questionMark": true
+        },
+        [
+          {
+            "type": "pentagon",
+            "cx": 45,
+            "cy": 45,
+            "r": 23,
+            "fill": "striped"
+          },
+          {
+            "type": "arrow",
+            "cx": 45,
+            "cy": 45,
+            "r": 12,
+            "rot": 225
+          },
+          {
+            "type": "dot",
+            "cx": 74,
+            "cy": 74,
+            "r": 4.5
+          }
+        ],
+        [
+          {
+            "type": "pentagon",
+            "cx": 45,
+            "cy": 45,
+            "r": 23,
+            "fill": "none"
+          },
+          {
+            "type": "arrow",
+            "cx": 45,
+            "cy": 45,
+            "r": 12,
+            "rot": 315
+          },
+          {
+            "type": "dot",
+            "cx": 16,
+            "cy": 74,
+            "r": 4.5
+          }
+        ],
+        [
+          {
+            "type": "pentagon",
+            "cx": 45,
+            "cy": 45,
+            "r": 23,
+            "fill": "striped"
+          },
+          {
+            "type": "arrow",
+            "cx": 45,
+            "cy": 45,
+            "r": 12,
+            "rot": 45
+          },
+          {
+            "type": "dot",
+            "cx": 16,
+            "cy": 16,
+            "r": 4.5
+          }
+        ]
+      ]
+    },
+    "opsiVisual": [
+      [
+        {
+          "type": "pentagon",
+          "cx": 45,
+          "cy": 45,
+          "r": 23,
+          "fill": "striped"
+        },
+        {
+          "type": "arrow",
+          "cx": 45,
+          "cy": 45,
+          "r": 12,
+          "rot": 135
+        },
+        {
+          "type": "dot",
+          "cx": 74,
+          "cy": 16,
+          "r": 4.5
+        }
+      ],
+      [
+        {
+          "type": "pentagon",
+          "cx": 45,
+          "cy": 45,
+          "r": 23,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "cx": 45,
+          "cy": 45,
+          "r": 12,
+          "rot": 225
+        },
+        {
+          "type": "dot",
+          "cx": 74,
+          "cy": 16,
+          "r": 4.5
+        }
+      ],
+      [
+        {
+          "type": "pentagon",
+          "cx": 45,
+          "cy": 45,
+          "r": 23,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "cx": 45,
+          "cy": 45,
+          "r": 12,
+          "rot": 135
+        },
+        {
+          "type": "dot",
+          "cx": 74,
+          "cy": 16,
+          "r": 4.5
+        }
+      ],
+      [
+        {
+          "type": "pentagon",
+          "cx": 45,
+          "cy": 45,
+          "r": 23,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "cx": 45,
+          "cy": 45,
+          "r": 12,
+          "rot": 135
+        },
+        {
+          "type": "dot",
+          "cx": 74,
+          "cy": 74,
+          "r": 4.5
+        }
+      ],
+      [
+        {
+          "type": "pentagon",
+          "cx": 45,
+          "cy": 45,
+          "r": 23,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "cx": 45,
+          "cy": 45,
+          "r": 12,
+          "rot": 45
+        },
+        {
+          "type": "dot",
+          "cx": 16,
+          "cy": 16,
+          "r": 4.5
+        }
+      ]
+    ],
+    "opsi": [
+      "Gambar A",
+      "Gambar B",
+      "Gambar C",
+      "Gambar D",
+      "Gambar E"
+    ],
+    "kunci": 2,
+    "pembahasan": "Baca pola dari langkah ke-1 menuju langkah ke-3–5: (1) segilima bergantian arsir → kosong → arsir → kosong → arsir, sehingga langkah ke-2 kosong (putih); (2) panah di pusat berputar +90° searah jarum jam (45° → 135° → 225° → 315° → 45°), sehingga langkah ke-2 menghadap 135° (serong kanan-bawah); (3) titik hitam bergeser searah jarum jam antar-sudut (kiri-atas → kanan-atas → kanan-bawah → kiri-bawah → kiri-atas), sehingga langkah ke-2 berada di kanan-atas (C)."
+  },
+  {
+    "id": "DRL-TIU-201",
+    "kategori": "TIU",
+    "subtopik": "Figural: Penalaran Matriks",
+    "soal": "Pada setiap baris matriks 3×3 berikut berlaku aturan saling meniadakan (XOR): garis yang muncul tepat SATU kali pada dua sel pertama bertahan di sel ketiga, sedangkan garis yang sama pada KEDUANYA saling menghilangkan. Gambar yang tepat untuk sel (?) adalah...",
+    "visual": {
+      "kind": "matrix",
+      "grid": [
+        [
+          {
+            "type": "circle",
+            "cx": 45,
+            "cy": 45,
+            "r": 28,
+            "fill": "none"
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 0
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 90
+          }
+        ],
+        [
+          {
+            "type": "circle",
+            "cx": 45,
+            "cy": 45,
+            "r": 28,
+            "fill": "none"
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 90
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 45
+          }
+        ],
+        [
+          {
+            "type": "circle",
+            "cx": 45,
+            "cy": 45,
+            "r": 28,
+            "fill": "none"
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 0
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 45
+          }
+        ],
+        [
+          {
+            "type": "circle",
+            "cx": 45,
+            "cy": 45,
+            "r": 28,
+            "fill": "none"
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 45
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 135
+          }
+        ],
+        [
+          {
+            "type": "circle",
+            "cx": 45,
+            "cy": 45,
+            "r": 28,
+            "fill": "none"
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 0
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 45
+          }
+        ],
+        [
+          {
+            "type": "circle",
+            "cx": 45,
+            "cy": 45,
+            "r": 28,
+            "fill": "none"
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 0
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 135
+          }
+        ],
+        [
+          {
+            "type": "circle",
+            "cx": 45,
+            "cy": 45,
+            "r": 28,
+            "fill": "none"
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 0
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 90
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 135
+          }
+        ],
+        [
+          {
+            "type": "circle",
+            "cx": 45,
+            "cy": 45,
+            "r": 28,
+            "fill": "none"
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 90
+          },
+          {
+            "type": "line",
+            "cx": 45,
+            "cy": 45,
+            "r": 22,
+            "rot": 135
+          }
+        ],
+        {
+          "questionMark": true
+        }
+      ]
+    },
+    "opsiVisual": [
+      [
+        {
+          "type": "circle",
+          "cx": 45,
+          "cy": 45,
+          "r": 28,
+          "fill": "none"
+        },
+        {
+          "type": "line",
+          "cx": 45,
+          "cy": 45,
+          "r": 22,
+          "rot": 90
+        }
+      ],
+      [
+        {
+          "type": "circle",
+          "cx": 45,
+          "cy": 45,
+          "r": 28,
+          "fill": "none"
+        },
+        {
+          "type": "line",
+          "cx": 45,
+          "cy": 45,
+          "r": 22,
+          "rot": 45
+        },
+        {
+          "type": "line",
+          "cx": 45,
+          "cy": 45,
+          "r": 22,
+          "rot": 135
+        }
+      ],
+      [
+        {
+          "type": "circle",
+          "cx": 45,
+          "cy": 45,
+          "r": 28,
+          "fill": "none"
+        },
+        {
+          "type": "line",
+          "cx": 45,
+          "cy": 45,
+          "r": 22,
+          "rot": 0
+        },
+        {
+          "type": "line",
+          "cx": 45,
+          "cy": 45,
+          "r": 22,
+          "rot": 90
+        }
+      ],
+      [
+        {
+          "type": "circle",
+          "cx": 45,
+          "cy": 45,
+          "r": 28,
+          "fill": "none"
+        },
+        {
+          "type": "line",
+          "cx": 45,
+          "cy": 45,
+          "r": 22,
+          "rot": 0
+        }
+      ],
+      [
+        {
+          "type": "circle",
+          "cx": 45,
+          "cy": 45,
+          "r": 28,
+          "fill": "none"
+        },
+        {
+          "type": "line",
+          "cx": 45,
+          "cy": 45,
+          "r": 22,
+          "rot": 0
+        },
+        {
+          "type": "line",
+          "cx": 45,
+          "cy": 45,
+          "r": 22,
+          "rot": 135
+        }
+      ]
+    ],
+    "opsi": [
+      "Gambar A",
+      "Gambar B",
+      "Gambar C",
+      "Gambar D",
+      "Gambar E"
+    ],
+    "kunci": 3,
+    "pembahasan": "Pada baris ke-3: sel (3,1) memiliki garis horizontal, vertikal, dan diagonal kiri-atas ke kanan-bawah (\\); sel (3,2) memiliki garis vertikal dan diagonal (\\). Dengan prinsip XOR, garis vertikal dan diagonal muncul di kedua sel sehingga saling meniadakan, menyisakan hanya satu garis horizontal di dalam lingkaran (D)."
   }
 ];

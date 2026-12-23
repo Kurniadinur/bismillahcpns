@@ -251,6 +251,12 @@
       .replace(/'/g, '&#39;');
   }
 
+  function formatRichInline(str) {
+    return escHtml(str)
+      .replace(/&lt;i&gt;([\s\S]*?)&lt;\/i&gt;/g, '<em>$1</em>')
+      .replace(/&lt;em&gt;([\s\S]*?)&lt;\/em&gt;/g, '<em>$1</em>');
+  }
+
   function formatTime(totalSeconds) {
     const s = Math.max(0, Math.floor(totalSeconds));
     const hrs = Math.floor(s / 3600);
@@ -875,7 +881,7 @@
     btnRagu.classList.toggle('active', isRagu);
     btnRagu.textContent = isRagu ? 'Hapus Tanda Ragu' : 'Tandai Ragu-Ragu';
 
-    document.getElementById('q-text').textContent = q.soal;
+    document.getElementById('q-text').innerHTML = formatRichInline(q.soal);
 
     const visualEl = document.getElementById('q-visual');
     visualEl.innerHTML = q.visual ? Figural.renderPromptVisual(q.visual) : '';
@@ -902,7 +908,7 @@
           <button type="button" class="option-item ${isSel ? 'selected' : ''}" data-opt-index="${i}">
             <span class="opt-radio"></span>
             <span class="opt-letter">${LETTERS[i]}.</span>
-            <span class="opt-text">${escHtml(label)}</span>
+            <span class="opt-text">${formatRichInline(label)}</span>
           </button>
         `;
       })
@@ -932,7 +938,7 @@
         } else {
           keyLine = `<strong>Kunci Jawaban: ${LETTERS[q.kunci]}</strong>`;
         }
-        explainBox.innerHTML = `${keyLine}<br>${escHtml(q.pembahasan)}`;
+        explainBox.innerHTML = `${keyLine}<br>${formatRichInline(q.pembahasan)}`;
         explainBox.classList.remove('hidden');
       } else {
         explainBox.classList.add('hidden');
@@ -1490,7 +1496,7 @@
 
           const body = isVisual
             ? `<div style="display:flex;align-items:center;gap:10px;"><strong>${LETTERS[i]}.</strong>${Figural.renderCellSvg(q.opsiVisual[i], 64)}</div>`
-            : `<span><strong>${LETTERS[i]}.</strong> ${escHtml(label)}</span>`;
+            : `<span><strong>${LETTERS[i]}.</strong> ${formatRichInline(label)}</span>`;
 
           return `<div class="${cls}">${body}${rightBadge}</div>`;
         })
@@ -1498,7 +1504,7 @@
 
       const issueTitle = encodeURIComponent(`[Koreksi Soal] ${q.id} (${q.kategori} - ${q.subtopik})`);
       const issueBody = encodeURIComponent(
-        `ID Soal: ${q.id}\nKategori/Subtopik: ${q.kategori} / ${q.subtopik}\nCuplikan Soal: ${String(q.soal || '').slice(0, 140)}...\n\nJelaskan kendala atau usul perbaikan (typo/hitungan/kunci/bobot):`
+        `ID Soal: ${q.id}\nKategori/Subtopik: ${q.kategori} / ${q.subtopik}\nCuplikan Soal: ${String(q.soal || '').replace(/<\/?(i|em)>/gi, '').slice(0, 140)}...\n\nJelaskan kendala atau usul perbaikan (typo/hitungan/kunci/bobot):`
       );
       const reportUrl = `https://github.com/Kurniadinur/tryoutskdskb/issues/new?title=${issueTitle}&body=${issueBody}`;
 
@@ -1512,10 +1518,10 @@
             </div>
             <span class="badge ${needsEval ? 'badge-amber' : 'badge-emerald'}">${scoreTag}</span>
           </div>
-          <div style="white-space:pre-line;margin-bottom:12px;">${escHtml(q.soal)}</div>
+          <div style="white-space:pre-line;margin-bottom:12px;">${formatRichInline(q.soal)}</div>
           ${q.visual ? `<div style="margin-bottom:12px;">${Figural.renderPromptVisual(q.visual)}</div>` : ''}
           <div>${optsHtml}</div>
-          <div class="review-explain"><strong>Pembahasan:</strong> ${escHtml(q.pembahasan)}</div>
+          <div class="review-explain"><strong>Pembahasan:</strong> ${formatRichInline(q.pembahasan)}</div>
           <div class="review-card-meta-foot">
             <span>Kode Soal: <code>${escHtml(q.id)}</code></span>
             <a class="report-q-link" href="${reportUrl}" target="_blank" rel="noopener noreferrer">Laporkan / Usul Koreksi →</a>
@@ -1671,7 +1677,7 @@
               <button type="button" class="btn btn-outline btn-sm-action" data-jump-materi="${escHtml(h.mod.id)}">Buka Modul Penuh →</button>
             </div>
             <h4>${escHtml(h.judul)}</h4>
-            <ul>${h.poin.map((p) => `<li>${escHtml(p)}</li>`).join('')}</ul>
+            <ul>${h.poin.map((p) => `<li>${formatRichInline(p)}</li>`).join('')}</ul>
           </div>
         `
         )
@@ -1828,7 +1834,7 @@
             (sec) => `
           <div class="materi-section-box">
             <h4>${escHtml(sec.judul)}</h4>
-            <ul>${sec.poin.map((p) => `<li>${escHtml(p)}</li>`).join('')}</ul>
+            <ul>${sec.poin.map((p) => `<li>${formatRichInline(p)}</li>`).join('')}</ul>
           </div>
         `
           )
@@ -1836,7 +1842,7 @@
 
         <div class="materi-trap-box">
           <h4>Waspada Jebakan Pengecoh BKN</h4>
-          <ul>${mod.jebakanBKN.map((t) => `<li>${escHtml(t)}</li>`).join('')}</ul>
+          <ul>${mod.jebakanBKN.map((t) => `<li>${formatRichInline(t)}</li>`).join('')}</ul>
         </div>
       </div>
     `;

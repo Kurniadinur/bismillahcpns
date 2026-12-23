@@ -23,7 +23,8 @@ window.SKDApp.MATERI_TWK = {
           judul: '1. Hakikat Nasionalisme Indonesia (Civic Nationalism)',
           poin: [
             'Indonesia menganut nasionalisme sipil yang inklusif: persatuan dibangun di atas kesatuan nasib, cita-cita bersama, Pancasila, dan UUD NRI 1945—bukan kesamaan suku, agama, atau ras.',
-            'Lawan kata yang sering diujikan: Etnosentrisme/Primordialisme (mengutamakan daerah/suku sendiri dalam jabatan publik) dan Chauvinisme (mencintai bangsa sendiri secara berlebihan sambil merendahkan bangsa lain; bertentangan dengan Sila ke-2 & ke-3).'
+            'Lawan kata yang sering diujikan: Etnosentrisme/Primordialisme (mengutamakan daerah/suku sendiri dalam jabatan publik) dan Chauvinisme (mencintai bangsa sendiri secara berlebihan sambil merendahkan bangsa lain; bertentangan dengan Sila ke-2 & ke-3).',
+            'Posisi Cinta Tanah Air & Patriotisme: Cinta Tanah Air masuk ke Nasionalisme jika soal menekankan rasa bangga, persatuan lintas daerah, serta memajukan identitas dan produk bangsa. Namun, jika fokusnya aksi menjaga wilayah/SDA atau ada pengorbanan nyata demi bangsa (Patriotisme), keduanya masuk ke rumpun Bela Negara.'
           ]
         },
         {
@@ -32,7 +33,9 @@ window.SKDApp.MATERI_TWK = {
             'Kebangkitan Nasional (20 Mei 1908 — Budi Utomo): pergeseran perjuangan fisik kedaerahan menjadi pergerakan modern berbasis organisasi dan pendidikan.',
             'Sumpah Pemuda (28 Oktober 1928): menggeser ego kedaerahan menjadi persatuan satu nusa, satu bangsa, satu bahasa—tanpa menghapus keragaman budaya lokal.',
             'P3DN & TKDN (Pengadaan Barang/Jasa): ASN wajib memprioritaskan produk dalam negeri yang memenuhi spesifikasi teknis, TKDN, dan prosedur e-katalog yang transparan (bukan melonggarkan mutu keselamatan).',
-            'Kedaulatan Rupiah & Bahasa Negara (UU No. 24/2009): Bahasa Indonesia wajib utama di ruang publik/dokumen resmi negara; bahasa daerah/asing sebagai pelengkap.'
+            'Kedaulatan Rupiah & Bahasa Negara (UU No. 24/2009): Bahasa Indonesia wajib utama di ruang publik/dokumen resmi negara; bahasa daerah/asing sebagai pelengkap.',
+            'Diplomasi Positif & Kedaulatan Sumber Daya: Indonesia aktif berkolaborasi di forum regional/internasional (seperti ASEAN atau agenda hijau) tanpa mengorbankan kedaulatan pengelolaan sumber daya rakyat sendiri.',
+            'Nasionalisme Sipil vs Kuota Primordial (UU ASN): Pengisian jabatan ASN wajib meritokratis dan terbuka bagi seluruh WNI tanpa kuota suku/daerah asal (kecuali afirmasi resmi berbasis regulasi nasional).'
           ]
         },
         {
@@ -109,11 +112,11 @@ window.SKDApp.MATERI_TWK = {
         {
           judul: '2. Lima Nilai Dasar Bela Negara & Peran Nyata ASN',
           poin: [
-            'Cinta Tanah Air: melestarikan lingkungan/hutan/sungai, menjaga kedaulatan wilayah & kekayaan alam.',
+            'Cinta Tanah Air (dalam Bela Negara): bukan sekadar rasa bangga, melainkan tindakan menjaga kelestarian lingkungan/hutan/sungai, kekayaan alam, dan kedaulatan wilayah (berbeda dengan Nasionalisme yang lebih menonjolkan rasa bangga, identitas, dan produk bangsa).',
             'Sadar Berbangsa & Bernegara: menjaga kerukunan di tengah ketegangan SARA, memverifikasi fakta, kolaborasi tokoh masyarakat & aparat.',
             'Setia pada Pancasila sebagai Ideologi Negara: menyaring provokasi, menolak radikalisme/ekstremisme kekerasan dan upaya mengganti dasar negara.',
             'Rela Berkorban untuk Bangsa dan Negara: mendahulukan keselamatan warga/layanan darurat bencana di atas kenyamanan pribadi.',
-            'Pembeda Patriotisme vs Nasionalisme (Kasus Ekonomi/Sosial): Patriotisme menekankan kerelaan berkorban (opportunity cost — mis. merelakan margin keuntungan pribadi lebih kecil demi ketahanan pasokan nasional atau mencegah panic buying); sedangkan Nasionalisme menekankan identitas, persatuan lintas suku, dan kebanggaan produk bangsa.',
+            'Patriotisme Masuk Bela Negara: Patriotisme adalah wujud nilai "Rela Berkorban"—ciri utamanya ada pengorbanan nyata (melepas keuntungan finansial, waktu, atau kenyamanan pribadi demi warga/negara, mis. merelakan margin laba demi ketahanan pasokan nasional atau menolak kontrak besar saat bencana).',
             'Aktualisasi Bela Negara Lintas Strata: Pelajar/mahasiswa berprestasi melalui riset & literasi digital; pekerja menjaga etos dan mutu produksi strategis; masyarakat umum menaati hukum serta menjaga kerukunan distribusi barang kebutuhan tanpa menimbun.',
             'Kemampuan Awal Bela Negara: kesiapsiagaan fisik & psikis/intelektual (kebugaran, literasi kritis anti-hoaks, disiplin, analisis isu kontemporer).'
           ]
@@ -166,7 +169,8 @@ window.SKDApp.MATERI_TWK = {
           poin: [
             '6 Urusan Pemerintahan Absolut Pusat (UU No. 23/2014): Politik Luar Negeri, Pertahanan, Keamanan, Yustisi, Moneter & Fiskal Nasional, serta Agama. Selain itu (pendidikan, kesehatan, tata ruang, dll.) adalah urusan konkuren.',
             'Tonggak NKRI: Mosi Integral Mohammad Natsir (3 April 1950 → kembali ke NKRI 17 Agustus 1950 dari RIS secara konstitusional) & Deklarasi Djuanda (13 Desember 1957 → laut antarpulau menyatu dalam negara kepulauan, diakui UNCLOS 1982).',
-            'Bhinneka Tunggal Ika (Kitab Sutasoma, Mpu Tantular): "Tan Hana Dharma Mangrwa" — tidak mendua dalam pengabdian pada kebenaran, keadilan, dan persatuan di tengah keragaman.'
+            'Bhinneka Tunggal Ika (Kitab Sutasoma, Mpu Tantular): "Tan Hana Dharma Mangrwa" — tidak mendua dalam pengabdian pada kebenaran, keadilan, dan persatuan di tengah keragaman.',
+            'Tantangan Ruang Gema Digital (Echo Chamber): Algoritma media sosial kerap mengurung pengguna pada kelompok sepaham sehingga memicu polarisasi dan meremehkan identitas daerah/budaya lain—Bhinneka Tunggal Ika menuntut literasi dialog lintas kelompok.'
           ]
         }
       ],
@@ -191,20 +195,20 @@ window.SKDApp.MATERI_TWK = {
             'Imbuhan vs Kata Depan: imbuhan verba "di-" dirangkai (dibiayai, diwajibkan); kata depan penunjuk tempat/arah "di" dipisah (di kecamatan, di ruang rapat).',
             'Gabungan Kata & Partikel: "kerja sama", "tanggung jawab", "terima kasih" dipisah; bila mendapat awalan+akhiran sekaligus dirangkai (pertanggungjawaban, menandatangani, penandatanganan). Partikel "pun" pada "apa pun", "siapa pun", "kapan pun" DIPISAH (kecuali penghubung baku seperti "meskipun", "walaupun", "adapun"). Kata "per" bermakna "tiap" DIPISAH ("per orang").',
             'Bilangan & Mata Uang: bilangan 1–2 kata di tengah kalimat umumnya ditulis huruf (dua puluh lima, tiga), kecuali perincian berurutan (8 meja, 24 kursi, 2 proyektor) atau satuan ukuran/waktu (5 hari); bilangan di awal kalimat WAJIB huruf ("Lima belas pegawai..."). Penulisan Rupiah tanpa titik setelah Rp, tanpa spasi, dan tanpa ",-" jika memakai ",00" ("Rp1.500.000,00").',
-            'Huruf Kapital & Daftar Pustaka: jabatan (gubernur, bupati) hanya kapital bila diikuti nama orang/daerah; nama geografi kapital beserta jenisnya (Sungai Musi, Selat Sunda), tetapi nama jenis/varietas tidak kapital (jeruk bali, pisang ambon); judul karya kapital tiap kata kecuali kata tugas (di, ke, dari, untuk, yang, dan) di tengah judul. Daftar pustaka baku: Nama Belakang, Nama Depan. Tahun. Judul Buku Miring. Kota: Penerbit.'
+            'Huruf Kapital & Daftar Pustaka: jabatan (gubernur, bupati) hanya kapital bila diikuti nama orang/daerah; nama geografi kapital beserta jenisnya (Sungai Musi, Selat Sunda), tetapi nama jenis/varietas tidak kapital (jeruk bali, pisang ambon); judul karya kapital tiap kata kecuali kata tugas (di, ke, dari, untuk, yang, dan) di tengah judul. Daftar pustaka baku (buku 1 penulis): Nama Belakang, Nama Depan. Tahun. <i>Judul Buku Dicetak Miring</i>. Kota: Penerbit. (contoh: Mahfud, Moh. 2017. <i>Politik Hukum di Indonesia</i>. Jakarta: Rajawali Pers.).'
           ]
         },
         {
           judul: '2. Daftar Kata Baku KBBI Langganan FR',
           poin: [
-            'Baku vs Tidak Baku: antre (bukan antri), mengubah (bukan merubah), sistem (bukan sistim), praktik (bukan praktek), analisis/menganalisis (bukan analisa/menganalisa), risiko (bukan resiko), ijazah (bukan ijasah), kuesioner (bukan kuisioner), objektif (bukan obyektif), teknik/teknis (bukan tehnik/tehnis), fotokopi (bukan fotocopy), pasfoto (bukan pas foto), hierarki (bukan hirarki), ekstrem (bukan ekstrim), karier (bukan karir), sekadar (bukan sekedar), cenderamata (bukan cinderamata).'
+            'Baku vs Tidak Baku: antre (bukan antri), mengubah (bukan merubah), sistem (bukan sistim), praktik (bukan praktek), analisis/menganalisis (bukan analisa/menganalisa), risiko (bukan resiko), ijazah (bukan ijasah), kuesioner (bukan kuisioner), objektif (bukan obyektif), teknik/teknis (bukan tehnik/tehnis), fotokopi (bukan fotocopy), pasfoto (bukan pas foto), hierarki (bukan hirarki), ekstrem (bukan ekstrim), karier (bukan karir), sekadar (bukan sekedar), cenderamata (bukan cinderamata), jadwal (bukan jadual), kuitansi (bukan kwitansi), apotek (bukan apotik), nasihat (bukan nasehat), mengonsumsi (bukan mengkonsumsi), memengaruhi (bukan mempengaruhi).'
           ]
         },
         {
           judul: '3. Kalimat Efektif, Paragraf & Surat Dinas',
           poin: [
             'Syarat Subjek-Predikat: hindari preposisi ("Dalam", "Bagi", "Kepada", "Untuk") di awal kalimat aktif yang membuat kalimat kehilangan subjek ("Dalam rapat kemarin membahas..." → hilangkan "Dalam").',
-            'Hemat & Logis: buang pleonasme ("para hadirin", "sangat pesat sekali", "saling tolong-menolong") dan hindari ketidaklogisan ("waktu dan tempat kami persilakan" → "Hadirin kami persilakan...").',
+            'Hemat & Logis: buang pleonasme ("para hadirin sekalian", "agar supaya", "saling tukar-menukar", "sangat pesat sekali") dan hindari ketidaklogisan ("waktu dan tempat kami persilakan" → "Hadirin kami persilakan...").',
             'Kesejajaran (Paralelisme) & Konjungsi: perincian harus setara kelas katanya ("percepatan..., peningkatan..., dan pengawasan..." bukan "peningkatkan"). Konjungsi intrakalimat ("sehingga", "sedangkan") tidak didahului koma kecuali "sedangkan/melainkan" sesuai konteks kontras; konjungsi antarkalimat ("Oleh karena itu,", "Dengan demikian,") wajib diikuti koma.',
             'Surat Dinas Baku: gunakan sapaan jelas ("Atas perhatian dan kerja sama Bapak/Ibu, kami ucapkan terima kasih"), bukan "-nya" ("Atas perhatiannya...").',
             'Pembeda Kalimat Fakta vs Opini: Fakta memuat data/peristiwa terverifikasi secara objektif; Opini memuat kata sifat evaluatif subjektif ("sangat mendesak", "kurang memadai", "lebih baik"), saran ("seharusnya"), atau perkiraan yang belum pasti.',
@@ -237,6 +241,12 @@ window.SKDApp.MATERI_TWK = {
         nasionalisme: 'Memprioritaskan produk ber-TKDN & melayani tanpa diskriminasi suku/daerah',
         integritas: 'Menolak amplop/parsel & melapor UPG/KPK; mundur saat menilai keluarga',
         belaNegara: 'Mengamankan sistem data publik, edukasi anti-hoaks warga, tanggap darurat'
+      },
+      {
+        aspek: 'Patriotisme & Cinta Tanah Air',
+        nasionalisme: 'Cinta tanah air = rasa bangga, persatuan, dan memajukan identitas/produk bangsa',
+        integritas: 'Pengabdian jujur, amanah, dan bersih tanpa pamrih di tengah tekanan',
+        belaNegara: 'Patriotisme (rela berkorban nyata) & Cinta tanah air (menjaga wilayah, hutan/sungai, & SDA)'
       }
     ],
     pasalUUD: [

@@ -899,13 +899,13 @@ window.SKDApp.DATA_DRILLING_TIU_VERBAL = [
     "soal": "Kepala Dinas Perhubungan menyatakan: \"Subsidi tarif bus kota malam hari sebesar 40% sejak Januari terbukti meningkatkan jumlah penumpang bus malam hingga 55%, yang membuktikan potongan harga merupakan faktor utama pendorong minat warga beralih ke bus.\"\n\nPernyataan manakah berikut ini yang PALING MELEMAHKAN argumen tersebut?",
     "opsi": [
       "Sebagian besar penumpang bus kota malam hari menyatakan kursi armada baru jauh lebih nyaman dibanding tahun lalu.",
-      "Pada awal Januari, layanan kereta komuter lintas koridor yang sama menghentikan operasional di atas pukul 21.00 WIB sehingga penumpang tidak punya pilihan transportasi umum lain.",
-      "Subsidi tarif 40% juga dibarengi pengecatan ulang halte dengan warna lebih cerah agar terlihat menarik dari kejauhan.",
       "Biaya operasional pemeliharaan bus kota mengalami kenaikan 8% akibat inflasi harga suku cadang kendaraan.",
+      "Subsidi tarif 40% juga dibarengi pengecatan ulang halte dengan warna lebih cerah agar terlihat menarik dari kejauhan.",
+      "Awal Januari, kereta komuter pada koridor yang sama berhenti beroperasi di atas pukul 21.00 WIB sehingga warga tak punya pilihan lain.",
       "Pemerintah kota berencana mengevaluasi besaran subsidi bus malam pada akhir tahun anggaran berjalan."
     ],
-    "kunci": 1,
-    "pembahasan": "Untuk melemahkan klaim kausal \"subsidi tarif (X) adalah faktor utama kenaikan penumpang bus (Y)\", cari faktor tandingan yang memutus hubungan tersebut. Opsi B menunjukkan adanya penghentian kereta komuter malam di koridor yang sama sejak Januari sehingga penumpang terpaksa naik bus bukan karena tarif disubsidi (B)."
+    "kunci": 3,
+    "pembahasan": "Untuk melemahkan klaim kausal \"subsidi tarif (X) adalah faktor utama kenaikan penumpang bus (Y)\", cari faktor tandingan yang memutus hubungan tersebut. Opsi B menunjukkan adanya penghentian kereta komuter malam di koridor yang sama sejak Januari sehingga penumpang terpaksa naik bus bukan karena tarif disubsidi (D)."
   },
   {
     "id": "DRL-TIU-182",
@@ -929,13 +929,13 @@ window.SKDApp.DATA_DRILLING_TIU_VERBAL = [
     "soal": "Puskesmas Mawar dan Puskesmas Melati memiliki jumlah loket pendaftaran yang sama serta menggunakan aplikasi antrean QR yang persis sama sejak bulan lalu. Data evaluasi menunjukkan 94% pasien di Puskesmas Mawar berhasil mendaftar mandiri tanpa bantuan petugas, sedangkan di Puskesmas Melati hanya 58% yang berhasil sehingga antrean fisik kembali padat. Hasil survei cepat mencatat bahwa 70% pengunjung Puskesmas Melati adalah warga lanjut usia tanpa ponsel pintar.\n\nSimpulan induktif yang paling beralasan berdasarkan pengamatan tersebut adalah...",
     "opsi": [
       "Aplikasi antrean QR dipastikan gagal diterapkan di seluruh puskesmas yang berada di kawasan permukiman padat.",
-      "Karakteristik demografis pengguna layanan cenderung memengaruhi tingkat keberhasilan penerapan antrean digital.",
+      "Menambah jumlah loket fisik merupakan satu-satunya cara memperbaiki tingkat kepuasan pasien di kedua puskesmas.",
       "Petugas loket Puskesmas Melati lebih lambat bekerja dibandingkan petugas di Puskesmas Mawar.",
       "Semua warga lanjut usia tidak akan pernah mampu menggunakan perangkat layanan kesehatan berbasis internet.",
-      "Menambah jumlah loket fisik merupakan satu-satunya cara memperbaiki tingkat kepuasan pasien di kedua puskesmas."
+      "Karakteristik demografis pengguna layanan cenderung memengaruhi tingkat keberhasilan penerapan antrean digital."
     ],
-    "kunci": 1,
-    "pembahasan": "Dengan aplikasi & jumlah loket terkontrol sama, pembeda konsisten antara kedua kasus adalah profil demografis mayoritas pengunjung (banyak lansia tanpa ponsel pintar). Penalaran induktif yang sah menggunakan bahasa terukur (\"cenderung memengaruhi\") dan menghindari klaim ekstrem \"dipastikan\", \"semua\", atau \"satu-satunya\" (B)."
+    "kunci": 4,
+    "pembahasan": "Dengan aplikasi & jumlah loket terkontrol sama, pembeda konsisten antara kedua kasus adalah profil demografis mayoritas pengunjung (banyak lansia tanpa ponsel pintar). Penalaran induktif yang sah menggunakan bahasa terukur (\"cenderung memengaruhi\") dan menghindari klaim ekstrem \"dipastikan\", \"semua\", atau \"satu-satunya\" (E)."
   },
   {
     "id": "DRL-TIU-184",
@@ -966,5 +966,35 @@ window.SKDApp.DATA_DRILLING_TIU_VERBAL = [
     ],
     "kunci": 2,
     "pembahasan": "Urutan penjemputan berjalan dari TERJAUH (slot 1) ke TERDEKAT (slot 5): L = 1. Pasangan berurutan (N, M) dan J di antara L(1) serta N dengan J ≠ 2 memaksa: jika (N, M) = (4, 5), maka J = 3 (berada di antara 1 dan 4, bukan slot 2), sehingga slot 2 = K (memenuhi K ≠ 5). Jadi urutan Terjauh → Terdekat adalah L – K – J – N – M. Karena soal meminta dari PALING DEKAT ke PALING JAUH, urutannya dibalik menjadi M – N – J – K – L (C)."
+  },
+  {
+    "id": "DRL-TIU-196",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "soal": "Kepala Bagian Pengadaan menyatakan: \"Pelatihan teknik negosiasi kontrak sejak awal triwulan berhasil menekan deviasi harga pembelian barang operasional sebesar 22% dibandingkan kuartal sebelumnya.\"\n\nPernyataan manakah yang PALING MEMPERKUAT kesimpulan kausal tersebut?",
+    "opsi": [
+      "Sebagian besar staf pengadaan menyatakan materi pelatihan negosiasi kontrak cukup mudah dipahami dalam dua hari.",
+      "Unit pengadaan di wilayah pembanding tanpa pelatihan mencatat kenaikan deviasi harga 4% untuk jenis barang serupa.",
+      "Anggaran penyelenggaraan pelatihan negosiasi kontrak hanya menyerap 1,5% dari pagu belanja alat tulis kantor.",
+      "Harga pasar beberapa komoditas elektronik kantor tahun ini tetap berfluktuasi akibat kurs valuta asing.",
+      "Kementerian berencana memperluas pelatihan negosiasi kontrak ke seluruh unit pengadaan tahun depan."
+    ],
+    "kunci": 1,
+    "pembahasan": "Untuk memperkuat klaim sebab-akibat bahwa pelatihan (X) menurunkan deviasi harga (Y), dibutuhkan data pembanding terkontrol (kelompok tanpa X pada periode dan jenis barang serupa) yang tidak mengalami penurunan Y. Opsi B menunjukkan kelompok tanpa pelatihan justru mengalami kenaikan deviasi 4% (B)."
+  },
+  {
+    "id": "DRL-TIU-197",
+    "kategori": "TIU",
+    "subtopik": "Verbal: Penalaran Induktif",
+    "soal": "Pemerintah kota memutuskan menaikkan tarif parkir mobil pribadi di kawasan pusat niaga hingga tiga kali lipat mulai bulan depan guna mengurangi kemacetan jalan protokol dengan mendorong pengendara beralih ke bus kota.\n\nAsumsi dasar yang HARUS dipenuhi agar kebijakan tersebut dapat berjalan efektif sesuai tujuan adalah...",
+    "opsi": [
+      "Seluruh pemilik kendaraan pribadi di pusat niaga bekerja pada instansi pemerintahan kota yang memiliki jam masuk seragam.",
+      "Pendapatan asli daerah dari sektor retribusi parkir pusat niaga dipastikan turun drastis pada minggu pertama.",
+      "Sebagian besar pemilik toko di kawasan niaga bersedia menutup area parkir pribadi mereka pada hari kerja.",
+      "Tarif tiket bus kota di jalur pusat niaga dinaikkan sebanding agar tidak menimbulkan lonjakan penumpang.",
+      "Kenaikan biaya parkir memengaruhi keputusan pengendara dan layanan bus kota tersedia memadai menuju pusat niaga."
+    ],
+    "kunci": 4,
+    "pembahasan": "Agar kenaikan tarif parkir (alat dorong) menghasilkan perpindahan ke bus kota, kebijakan itu mutlak mengasumsikan dua syarat jembatan: pengendara sensitif terhadap kenaikan tarif parkir DAN moda pengganti (bus kota) tersedia serta dapat diakses memadai menuju kawasan niaga (E)."
   }
 ];
