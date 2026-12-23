@@ -416,7 +416,7 @@
     const showShortcutSkd =
       state.skdSubFilter === 'ALL' &&
       (!q ||
-        'shortcut trik cepat tips waktu 100 menit twk tiu tkp operator biner diamond xor kecukupan data silogisme analitis teleskopik figural eyd'
+        'shortcut trik cepat tips waktu 100 menit twk tiu tkp operator biner diamond xor kecukupan data silogisme analitis teleskopik figural eyd venn peluang kombinasi permutasi kubus sudut jam bruto neto tara bunga tunggal analogi kata kuadrat 11 99'
           .includes(q));
     const showCheatTiu =
       state.skdSubFilter === 'ALL' &&
@@ -588,6 +588,153 @@
     container.innerHTML = getMenuCardsHtml();
   }
 
+  function getDrillShortcutTip(q) {
+    if (!q) return null;
+    const text = String(q.soal || '');
+    const sub = String(q.subtopik || '');
+    const kat = String(q.kategori || '');
+    const low = text.toLowerCase();
+
+    // 1) Deteksi pola spesifik dalam kalimat soal (prioritas utama)
+    if (/[◇⊗⊕⊙★☆#]/.test(text) || /didefinisikan operasi|operasi biner/i.test(text)) {
+      return {
+        label: 'Trik Operator Buatan',
+        tip: 'Sederhanakan rumus simbolnya dulu sebelum memasukkan angka! Contoh: p ◇ q = (p² − q²)/(p − q) + 2p → jadi (p + q) + 2p = 3p + q, baru substitusi nilai.'
+      };
+    }
+    if (/terhenti|libur|pekerja tambahan|tambahan pekerja/i.test(text)) {
+      return {
+        label: 'Rumus Cepat Proyek Terhenti',
+        tip: 'Pakai Δp = (pekerja × hari_henti) ÷ sisa_hari_bersih. Contoh: 18 orang, henti 4 hari, sisa bersih 24 hari → (18 × 4) ÷ 24 = 3 pekerja tambahan.'
+      };
+    }
+    if (/menyusul/i.test(text)) {
+      return {
+        label: 'Rumus Cepat Menyusul',
+        tip: 't_susul = (v_awal × Δt) ÷ (v_pengejar − v_awal), dihitung dari jam berangkat pengejar. Contoh: beda 30 km, selisih kecepatan 15 km/jam → 2 jam.'
+      };
+    }
+    if (/berpapasan/i.test(text)) {
+      return {
+        label: 'Rumus Cepat Berpapasan',
+        tip: 't_papas = jarak_sisa ÷ (v₁ + v₂). Bila berangkat beda jam, kurangi dulu jarak yang sudah ditempuh pihak pertama.'
+      };
+    }
+    if (/diskon/i.test(text)) {
+      return {
+        label: 'Rumus Diskon Beruntun',
+        tip: 'Jangan dijumlahkan langsung! Diskon total = d₁ + d₂ − (d₁ × d₂)/100. Contoh: 20% + 10% = 30 − 2 = 28%.'
+      };
+    }
+    if (/bruto|neto|tara/i.test(text)) {
+      return {
+        label: 'Rumus Bruto–Neto–Tara',
+        tip: 'Ingat B = N + T (Bruto = bersih + kemasan). Contoh: Bruto 50 kg, Tara 2% (= 1 kg) → Neto = 49 kg.'
+      };
+    }
+    if (/bunga tunggal|bunga per tahun|tabungan/i.test(text)) {
+      return {
+        label: 'Rumus Bunga Tunggal',
+        tip: 'Bunga = M × (i/100) × (t_bulan / 12). Untuk cepat mencari lama bulan: t = (Bunga × 12) ÷ (M × i%).'
+      };
+    }
+    if (/peluang|kombinasi|permutasi|susunan|berfoto|meja bundar/i.test(text)) {
+      return {
+        label: 'Trik Peluang & Susunan',
+        tip: 'Urutan penting → Permutasi; urutan bebas (tim/jabat tangan) → Kombinasi; meja bundar → (n−1)!. Untuk "minimal satu", pakai komplemen: 1 − P(tidak ada).'
+      };
+    }
+    if (/sudut.*jam|jarum jam/i.test(text)) {
+      return {
+        label: 'Rumus Sudut Jarum Jam',
+        tip: 'Gunakan |30J − 5,5M|. Contoh pukul 03.20 → |90 − 110| = 20°. Bila > 180°, kurangkan dari 360°.'
+      };
+    }
+    if (/ingkaran|negasi/i.test(text)) {
+      return {
+        label: 'Rumus Negasi Cepat',
+        tip: '¬(P → Q) ≡ P ∧ ¬Q; untuk ¬(P → Q ∧ R) pertahankan P, ubah "dan" jadi "atau", negasikan Q & R. Untuk kuantor: "Semua" ↔ "Ada/sebagian ... tidak".'
+      };
+    }
+    if (/memperlemah|melemahkan/i.test(text)) {
+      return {
+        label: 'Trik Memperlemah Argumen',
+        tip: 'Ubah klaim menjadi panah X → Y. Cari opsi yang menyebut faktor lain Z penyebab Y, atau kasus X terjadi tetapi Y gagal.'
+      };
+    }
+    if (/memperkuat|menguatkan/i.test(text)) {
+      return {
+        label: 'Trik Memperkuat Argumen',
+        tip: 'Cari opsi yang menyingkirkan faktor pengganggu (kontrol pembanding) atau memberi bukti empiris bahwa X memang mendorong Y.'
+      };
+    }
+    if (/asumsi|anggapan/i.test(text)) {
+      return {
+        label: 'Trik Uji Negasi Asumsi',
+        tip: 'Balik opsi menjadi kalimat "TIDAK". Jika kesimpulan soal langsung runtuh/tidak masuk akal, itulah asumsi tersiratnya.'
+      };
+    }
+    if (/xor|saling meniadakan/i.test(text)) {
+      return {
+        label: 'Trik Matriks XOR 1 Elemen',
+        tip: 'Jangan lacak seluruh gambar! Pilih 1 garis saja: muncul di sel 1 & 2 berarti hilang di sel 3. Dua elemen saja biasanya langsung menyisakan 1 opsi.'
+      };
+    }
+    if (/jaring-jaring|kubus/i.test(text)) {
+      return {
+        label: 'Trik Jaring-Jaring Kubus',
+        tip: 'Dua sisi yang terpisah tepat 1 kotak lurus selalu BERHADAPAN, jadi tidak mungkin terlihat bersamaan pada satu sudut pandang kubus.'
+      };
+    }
+    if (kat === 'TIU' && /p\s*=|q\s*=/.test(low) && sub.includes('Perbandingan')) {
+      return {
+        label: 'Trik P vs Q (3 Angka Jebakan)',
+        tip: 'Cek penyederhanaan aljabar dulu (mis. a² − b² = (a+b)(a−b)). Bila variabel real bebas, uji t = 2, t = 1/2, dan t = −2; jika tanda berubah → tidak dapat ditentukan.'
+      };
+    }
+    if (kat === 'TWK' && sub === 'Bahasa Indonesia' && (/bagi\s|agar supaya|efektif|subjek|baku|eyd/i.test(text))) {
+      return {
+        label: 'Trik EYD V & Kalimat Efektif',
+        tip: 'Coret "pembunuh subjek" di awal kalimat (Bagi/Dalam/Untuk/Kepada + pasif) & pleonasme (agar supaya, para hadirin). Cek: bentuk terikat serangkai (pasca-), Rupiah tanpa titik (Rp10.000,00).'
+      };
+    }
+
+    // 2) Trik spesifik berdasarkan ke-29 subtopik
+    const BY_SUB = {
+      'TWK :: Nasionalisme': { label: 'Pemicu Cepat Nasionalisme', tip: 'Cek motif: kebanggaan identitas bangsa, produk lokal, persatuan lintas suku, dan jasa pahlawan. Bila fokus ancaman negara → Bela Negara.' },
+      'TWK :: Bela Negara': { label: 'Pemicu Cepat Bela Negara', tip: 'Fokus pada kesiapsiagaan melindungi kedaulatan/keselamatan rakyat dari ancaman nyata maupun non-militer (hoaks, siber, krisis pangan, radikalisme).' },
+      'TWK :: Integritas': { label: 'Pemicu Cepat Integritas', tip: 'Pilih tindakan yang konsisten antara kata, aturan, dan perbuatan — tolak gratifikasi/SPJ fiktif/konflik kepentingan meski tidak diawasi.' },
+      'TWK :: Empat Konsensus Kebangsaan': { label: 'Trik Konsensus & Pasal UUD', tip: 'Baca kalimat tanya akhir dulu. Bedakan Sila 2 (martabat/kemanusiaan individu) vs Sila 5 (keadilan distribusi/fasilitas publik) serta pasal kunci UUD (7A-B, 22, 23E, 28J, 29, 31, 33, 34).' },
+      'TWK :: Bahasa Indonesia': { label: 'Trik Baca Cepat Bahasa Indonesia', tip: 'Untuk gagasan utama baca kalimat 1 & terakhir dulu. Untuk ejaan/kalimat baku, pindai subjek-predikat, kesejajaran imbuhan (me-/me-), dan kata serapan KBBI.' },
+      'TIU :: Verbal: Penalaran Induktif': { label: 'Trik Teks Induktif Panjang', tip: 'Baca kalimat pertanyaan paling bawah DULU agar tidak buang waktu. Eliminasi opsi berlabel absolut (semua/pasti/selalu) bila teks tidak menyatakan mutlak.' },
+      'TIU :: Verbal: Silogisme': { label: 'Rumus Silogisme Cepat', tip: 'Ubah ke simbol: P→Q ≡ ¬Q→¬P ≡ ¬P∨Q. Kuantor "Semua A = B" + "Sebagian C = A" → "Sebagian C = B" (tidak boleh lompat ke "Semua").' },
+      'TIU :: Verbal: Penalaran Analitis': { label: 'Trik Slot & Eliminasi Analitis', tip: 'Jangan susun semua permutasi! Gambar slot 1 baris, isi syarat paling kaku dulu, lalu langsung coret opsi A–E yang melanggar 1 aturan.' },
+      'TIU :: Numerik: Berhitung': { label: 'Trik Hitung Kilat', tip: 'Utamakan pembagian/pecahan sebelum perkalian besar, pakai selisih kuadrat (a²−b²)=(a+b)(a−b), persen bolak-balik (16%×25 = 25%×16 = 4), dan pembulatan selektif.' },
+      'TIU :: Numerik: Deret Angka': { label: 'Trik Pola Deret', tip: 'Cek selisih 1 langkah. Bila naik-turun, pisah 2 larik ganjil-genap atau cek operasi bergantian (×2, −3). Bila melonjak tajam, uji pola perkalian/kuadrat/Fibonacci.' },
+      'TIU :: Numerik: Deret Angka Bentuk Tabel': { label: 'Trik Deret Tabel Baris', tip: 'Uji 3 rumus di Baris 1 & 2 secara berurutan: (Col1+Col2)×k, Col1×Col2±k, dan Col1²±Col2. Konfirmasi baris ke-2 sebelum hitung tanda (?).' },
+      'TIU :: Numerik: Perbandingan Kuantitatif': { label: 'Trik Cepat P vs Q', tip: 'Sederhanakan bentuk aljabar dan coret suku sama di P & Q sebelum menghitung angka. Selalu cek kemungkinan nilai negatif dan pecahan 0–1.' },
+      'TIU :: Numerik: Soal Cerita': { label: 'Trik Soal Cerita', tip: 'Terjemahkan langsung ke 1 rumus (O-W-P, kerja gabungan (ab)/(a+b), Venn A+B−Irisan+Tdk, atau jarak=v×t) dan samakan satuan waktu/panjang di awal.' },
+      'TIU :: Numerik: Kecukupan Data': { label: 'Aturan Emas Kecukupan Data', tip: 'JANGAN hitung nilai akhir! Cek cukup/tidaknya untuk 1 jawaban UNIK: uji (1) saja → (2) saja → gabung (1)+(2). Waspada pangkat genap (±) & rasio vs selisih.' },
+      'TIU :: Figural: Serial Gambar': { label: 'Trik Serial Gambar', tip: 'Pisahkan perubahan tiap elemen (rotasi, jumlah titik, warna isi). Jika tanda (?) ada di tengah/langkah ke-2, baca pola dari kanan ke kiri (3→4→5) lalu balik arahnya.' },
+      'TIU :: Figural: Analogi Gambar': { label: 'Trik Analogi Gambar', tip: 'Ubah hubungan gambar 1→2 menjadi kata kerja singkat ("putar 90° CW + balik warna + tukar ukuran"), lalu terapkan persis ke gambar 3.' },
+      'TIU :: Figural: Penalaran Matriks': { label: 'Trik Matriks 3×3', tip: 'Cek pola baris dulu (kiri→tengah→kanan), lalu kolom bila perlu. Lacak 1 elemen saja pada satu waktu untuk mencoret 3–4 opsi sekaligus.' },
+      'TKP :: Pelayanan Publik': { label: 'Kompas Skor 5 Pelayanan Publik', tip: 'Buang opsi kaku/menolak/emosional. Menangkan opsi yang proaktif membantu (terutama pihak rentan/darurat), transparan ke antrean, dan tetap sesuai prosedur.' },
+      'TKP :: Jejaring Kerja': { label: 'Kompas Skor 5 Jejaring Kerja', tip: 'Pilih kolaborasi setara + jalan tengah win-win yang menjaga hubungan jangka panjang tanpa melanggar aturan atau membocorkan data rahasia.' },
+      'TKP :: Profesionalisme': { label: 'Kompas Skor 5 Profesionalisme', tip: 'Ambil tanggung jawab penuh, cari akar masalah, perbaiki sistem/SOP, dan utamakan tugas kedinasan di atas kepentingan pribadi.' },
+      'TKP :: Sosial Budaya': { label: 'Kompas Skor 5 Sosial Budaya', tip: 'Hargai tradisi, agama, dan keberagaman secara inklusif sambil tetap menjaga netralitas ASN serta kepatuhan hukum.' },
+      'TKP :: Teknologi Informasi dan Komunikasi': { label: 'Kompas Skor 5 TIK', tip: 'Pilih opsi melek digital + aman siber (cek phishing, jaga privasi data/UU PDP, audit output AI) dan sediakan fallback bila sistem error.' },
+      'TKP :: Anti-Radikalisme': { label: 'Kompas Skor 5 Anti-Radikalisme', tip: 'Respons tenang (jangan diam & jangan main hakim sendiri): lakukan edukasi/counter-narasi moderat lalu laporkan melalui saluran resmi/atasan.' },
+      'SKB-SDMA :: UU 20/2023 & Sistem Merit': { label: 'Jangkar Hafalan UU 20/2023', tip: 'Ingat 3 pilar merit: kualifikasi, kompetensi, kinerja. Pindahkan kata kunci ke prinsip dasar (netralitas, objektivitas, tanpa diskriminasi) dan beda peran PANRB/BKN/LAN.' },
+      'SKB-SDMA :: Jabfung SDMA & Angka Kredit': { label: 'Jangkar Hafalan JF & AK', tip: 'Bedakan jenjang Pertama (12,5/thn), Muda (25/thn), Madya (37,5/thn), Utama (50/thn) dan fokus butir kegiatan inti vs pengembangan profesi.' },
+      'SKB-SDMA :: Kebutuhan, Pengadaan & Bangkom': { label: 'Jangkar Pengadaan & Bangkom', tip: 'Cek urutan siklus: Anjab/ABK → Formasi → Seleksi → CPNS/PPPK → Bangkom (hak minimal 20 JP/tahun PNS). Waspada masa kerja & syarat pindah instansi.' },
+      'SKB-SDMA :: Kinerja, Cuti & Pensiun': { label: 'Jangkar Kinerja, Cuti & Pensiun', tip: 'Ingat kuadran predikat SKP (Hasil × Perilaku): salah satu di bawah ekspektasi maksimal Butuh Perbaikan / Kurang. Cek BUP: 58 (Pelaksana/Pengawas/Ahli Muda) vs 60 (JPT/Madya) vs 65 (Utama).' },
+      'SKB-SDMA :: Disiplin PNS & Studi Kasus': { label: 'Jangkar Bolos PP 94/2021', tip: 'Hafal tangga hari tanpa alasan sah: 3–10 (Ringan) • 11–20 (Sedang: potong Tukin 25% 6/9/12 bln) • 21–24 turun jabatan, 25–27 bebas pelaksana, ≥28 atau 10 berturut-turut = PDHTAPS.' },
+      'SKB-SDMA :: Tata Laksana, ZI, Penghargaan & Kebijakan': { label: 'Jangkar ZI & Tata Laksana', tip: 'Bedakan 6 area perubahan Zona Integritas (WBK/WBBM), peta proses bisnis vs SOP, dan mekanisme penghargaan/SPIP tanpa tertukar istilah.' }
+    };
+
+    return BY_SUB[`${kat} :: ${sub}`] || null;
+  }
+
   function renderDrillStepper(modObj, drillIds) {
     const host = document.getElementById('materi-inline-drill');
     if (!host) return;
@@ -705,6 +852,18 @@
           ? 'Jawaban Tepat!'
           : `Kurang Tepat (Pilihan Kamu: ${LETTERS[picked]})`;
 
+      const trick = getDrillShortcutTip(q);
+      const showGuideBtn = q.kategori !== 'SKB-SDMA';
+      const trickHtml = trick
+        ? `<div class="drill-trick-box">
+            <div class="drill-trick-head">
+              <span>⚡ ${escHtml(trick.label)}</span>
+              ${showGuideBtn ? '<button type="button" class="drill-trick-link" data-open-mat-tool="tool-shortcut-skd">Semua Trik + Contoh →</button>' : ''}
+            </div>
+            <div>${escHtml(trick.tip)}</div>
+          </div>`
+        : '';
+
       explainHtml = `
       <div class="instant-explain" style="margin-top:14px;">
         <div class="explain-head">
@@ -712,6 +871,7 @@
           <strong>${isTkp ? `Poin 5: ${LETTERS[bestIdx]}` : `Kunci: ${LETTERS[bestIdx]}`}</strong>
         </div>
         <p class="explain-body">${formatRichInline(q.pembahasan)}</p>
+        ${trickHtml}
       </div>`;
     }
 
@@ -811,7 +971,7 @@
           <a href="index.html" class="btn btn-bkn-save btn-sm-action">Simulasi CAT SKD →</a>
         </div>
         <div class="panel-body mat-reading-body">
-          <p class="skb-mod-desc">Panduan universal memangkas waktu pengerjaan untuk seluruh tipe soal TWK, TIU, dan TKP — fokus pada teknik baca cepat, rumus sekali tembak, serta eliminasi opsi jebakan.</p>
+          <p class="skb-mod-desc">Pustaka universal trik cepat CAT SKD BKN (tidak terbatas pada soal di portal ini) lengkap dengan <strong>contoh perhitungan/eliminasi mini</strong> di setiap trik agar langsung bisa dipraktikkan.</p>
 
           <details class="mat-sec-collapse" open>
             <summary>1. Strategi Waktu 100 Menit &amp; Aturan 60 Detik <span class="badge badge-emerald">Wajib</span></summary>
@@ -828,97 +988,151 @@
                 </table>
               </div>
               <ul>
-                <li><strong>Aturan 60 Detik:</strong> bila buntu lebih dari 60 detik, pilih opsi paling masuk akal → klik <em>Tandai Ragu-Ragu</em> → <em>Lewatkan</em>. Jangan korbankan 3–4 soal mudah demi 1 soal sulit.</li>
-                <li><strong>0 Nomor Kosong:</strong> SKD tidak memiliki pengurangan nilai; 30 detik terakhir wajib isi semua nomor yang belum terjawab.</li>
+                <li><strong>Aturan 60 Detik:</strong> bila buntu &gt; 60 detik, pilih jawaban paling masuk akal → klik <em>Tandai Ragu-Ragu</em> → <em>Lewatkan</em>.
+                  <span class="shortcut-ex">Contoh: soal Analitis jadwal yang macet di menit ke-2 lebih baik di-skip dulu untuk menyelamatkan 3 soal Deret/Figural yang masing-masing hanya 20 detik.</span>
+                </li>
+                <li><strong>0 Nomor Kosong:</strong> TWK, TIU, dan TKP tidak ada minus — 30 detik terakhir wajib terisi semua.</li>
               </ul>
             </div>
           </details>
 
           <details class="mat-sec-collapse">
-            <summary>2. Shortcut TWK: Kata Kunci, Pembeda 3 Klaster &amp; EYD V <span class="badge badge-rose">30 Soal</span></summary>
+            <summary>2. Shortcut TWK: Pancasila, Pasal UUD, 3 Klaster &amp; EYD V <span class="badge badge-rose">30 Soal</span></summary>
             <div class="mat-sec-collapse-body">
               <ul>
-                <li><strong>Baca kalimat tanya paling akhir dulu:</strong> tentukan apakah soal menguji pengamalan sila, pasal UUD, klaster sikap, atau tata bahasa sebelum membaca paragraf panjang.</li>
-                <li><strong>Pemicu 1 kata → Pasal UUD:</strong> Pemakzulan = <code>Pasal 7A–7B</code> • Perppu/kegentingan = <code>Pasal 22</code> • BPK = <code>Pasal 23E</code> • Beragama = <code>Pasal 29(2)</code> • Pembatasan HAM = <code>Pasal 28J(2)</code>.</li>
+                <li><strong>Baca kalimat tanya paling akhir dulu:</strong> langsung tahu apakah yang diminta pengamalan sila, nomor pasal, klaster sikap, atau tata bahasa.</li>
+                <li><strong>Pembeda Sila 2 vs Sila 5 (sering tertukar!):</strong>
+                  <span class="shortcut-ex"><strong>Sila 2</strong> = martabat &amp; hak individu/kemanusiaan (<em>mis. menolong korban kecelakaan, tolak perundungan</em>). <strong>Sila 5</strong> = keadilan sosial &amp; fasilitas publik/kolektif (<em>mis. sekolah gratis daerah 3T, subsidi pupuk petani</em>).</span>
+                </li>
+                <li><strong>Pembeda Sila 3 vs Sila 4:</strong> Sila 3 = persatuan &amp; rela berkorban untuk bangsa; Sila 4 = musyawarah, pemilu, &amp; menerima keputusan bersama.</li>
+                <li><strong>Pemicu 1 kata → Pasal UUD NRI 1945:</strong> Pemakzulan <code>7A–7B</code> • Perang/damai/perjanjian <code>11</code> • Grasi/amnesti <code>14</code> • Legislasi DPR <code>20</code> • Perppu <code>22</code> • BPK <code>23E</code> • Pembatasan HAM <code>28J(2)</code> • Beragama <code>29(2)</code> • Bela Negara/Pertahanan <code>30</code> • Pendidikan <code>31</code> • Ekonomi/Bumi-air <code>33</code> • Fakir miskin <code>34</code>.</li>
               </ul>
               <div class="table-wrap" style="margin:8px 0;">
                 <table class="data-table skb-mini-table">
-                  <thead><tr><th>Klaster</th><th>Ciri Cepat di Soal</th></tr></thead>
+                  <thead><tr><th>Klaster</th><th>Ciri Cepat</th><th>Contoh Singkat</th></tr></thead>
                   <tbody>
-                    <tr><td><strong>Nasionalisme</strong></td><td>Identitas, cinta produk lokal, menghargai pahlawan, persatuan bangsa.</td></tr>
-                    <tr><td><strong>Bela Negara</strong></td><td>Menangkal ancaman nyata/non-militer (hoaks, siber, krisis pangan, kedaulatan).</td></tr>
-                    <tr><td><strong>Integritas</strong></td><td>Kejujuran, etika jabatan, tolak gratifikasi/SPJ fiktif, lapor penyimpangan.</td></tr>
+                    <tr><td><strong>Nasionalisme</strong></td><td>Identitas, cinta produk lokal, persatuan, pahlawan</td><td>Pilih produk dalam negeri di e-katalog; kembali mengabdi usai kuliah luar negeri.</td></tr>
+                    <tr><td><strong>Bela Negara</strong></td><td>Tangkal ancaman nyata &amp; non-militer</td><td>Lawan hoaks/penipuan siber/ransomware; jaga ketahanan pangan &amp; kedaulatan.</td></tr>
+                    <tr><td><strong>Integritas</strong></td><td>Kejujuran, konsistensi aturan vs godaan</td><td>Tolak bingkisan rekanan; kembalikan sisa SPJ perjalanan dinas.</td></tr>
                   </tbody>
                 </table>
               </div>
               <ul>
-                <li><strong>Bahasa Indonesia (EYD V):</strong> langsung cari <em>pembunuh subjek</em> di awal kalimat (<code>Bagi</code>, <code>Dalam</code>, <code>Untuk</code>, <code>Kepada</code>, <code>Menurut</code> + kata kerja pasif) dan pleonasme (<code>agar supaya</code>, <code>para hadirin</code>).</li>
-                <li><strong>Tiga titik cek EYD V:</strong> bentuk terikat serangkai (<code>pascapandemi</code>), Rupiah tanpa titik/spasi (<code>Rp25.000.000,00</code>), gelar depan <code>Dr.</code> (doktor) vs <code>dr.</code> (dokter).</li>
-                <li><strong>Gagasan utama paragraf:</strong> baca kalimat pertama dan terakhir dulu.</li>
+                <li><strong>EYD V — Pembunuh subjek &amp; pleonasme:</strong>
+                  <span class="shortcut-ex">Salah: <em>"<u>Bagi</u> seluruh peserta <u>diharapkan agar supaya</u> hadir."</em> → Coret <code>Bagi</code> (agar ada subjek) &amp; <code>agar supaya</code> → Benar: <em>"Seluruh peserta diharapkan hadir."</em></span>
+                </li>
+                <li><strong>Peluluhan <code>meN-</code> (K-P-T-S + vokal):</strong> luluh jika diikuti huruf vokal tunggal (<code>memengaruhi</code>, <code>memesona</code>, <code>mengubah</code> — bukan <em>merubah</em>!), tidak luluh jika gugus konsonan (<code>memproses</code>, <code>mentransfer</code>).</li>
+                <li><strong>Bentuk terikat, gelar &amp; Rupiah:</strong> <code>pascapandemi</code> (serangkai huruf kecil), <code>non-ASN</code> (pakai tanda hubung bila huruf kapital), <code>Dr.</code> (doktor) vs <code>dr.</code> (dokter), <code>Rp25.000.000,00</code> (tanpa titik/spasi).</li>
+                <li><strong>Gagasan utama paragraf:</strong> baca kalimat ke-1 &amp; terakhir dulu; pastikan kalimat penjelas merujuk padanya.</li>
               </ul>
             </div>
           </details>
 
           <details class="mat-sec-collapse">
-            <summary>3. Shortcut TIU Verbal: Induktif, Silogisme, Negasi &amp; Analitis <span class="badge badge-indigo">Verbal</span></summary>
+            <summary>3. Shortcut TIU Verbal: Induktif, Silogisme, Analitis &amp; Analogi Kata <span class="badge badge-indigo">Verbal</span></summary>
             <div class="mat-sec-collapse-body">
               <ul>
-                <li><strong>Penalaran Induktif (bacaan panjang):</strong> baca kalimat tanya paling bawah dulu. Ubah klaim ke panah <code>X → Y</code>. Untuk <em>memperlemah</em>, cari faktor lain <code>Z</code>; untuk <em>asumsi tersirat</em>, lakukan <strong>uji negasi</strong> (balik opsi jadi TIDAK—jika klaim runtuh, itulah asumsinya). Buang opsi berlabel absolut (<em>semua/pasti/selalu</em>) bila tak ditegaskan teks.</li>
-                <li><strong>Silogisme &amp; Ekuivalensi:</strong> <code>P → Q ≡ ¬Q → ¬P ≡ ¬P ∨ Q</code>.</li>
-                <li><strong>Negasi Implikasi Tunggal:</strong> <code>¬(P → Q) ≡ P ∧ ¬Q</code> (hapus "Jika... maka...", ubah jadi "DAN tidak...").</li>
-                <li><strong>Negasi Implikasi Majemuk:</strong> <code>¬(P → (Q ∧ R)) ≡ P ∧ (¬Q ∨ ¬R)</code> — pertahankan syarat depan, ganti <em>dan</em> menjadi <em>atau</em>, lalu negasikan dua belakangnya.</li>
-                <li><strong>Penalaran Analitis (urutan/jadwal/tim):</strong> gambar slot kosong 1 baris → masukkan syarat paling kaku dulu → langsung eliminasi opsi A–E tanpa menyusun semua kemungkinan.</li>
+                <li><strong>Induktif (Memperkuat / Memperlemah):</strong> ubah klaim jadi panah <code>X → Y</code>.
+                  <span class="shortcut-ex">Klaim: "Layar GPS di halte menaikkan penumpang 20%." <strong>Memperlemah:</strong> "Tarif bus dipangkas 50% di periode sama" (ada faktor Z lain). <strong>Memperkuat:</strong> "Halte tanpa GPS pada rute sama tidak naik."</span>
+                </li>
+                <li><strong>Asumsi tersirat (Uji Negasi):</strong> balik opsi jadi kalimat TIDAK; jika kesimpulan langsung runtuh, itulah asumsinya.</li>
+                <li><strong>Silogisme &amp; Ekuivalensi:</strong> <code>P → Q ≡ ¬Q → ¬P ≡ ¬P ∨ Q</code>.
+                  <span class="shortcut-ex">Premis: "Jika lulus seleksi, peserta ikut pelatihan." Setara dengan: "Jika tidak ikut pelatihan, berarti tidak lulus seleksi" atau "Tidak lulus seleksi atau ikut pelatihan."</span>
+                </li>
+                <li><strong>Negasi Implikasi Majemuk:</strong> <code>¬(P → (Q ∧ R)) ≡ P ∧ (¬Q ∨ ¬R)</code>.
+                  <span class="shortcut-ex">"Jika audit selesai, kabid tanda tangan <u>dan</u> kirim laporan" → Negasi: "Audit selesai, tetapi kabid <u>tidak</u> tanda tangan <u>atau tidak</u> kirim laporan."</span>
+                </li>
+                <li><strong>Kuantor (Semua / Sebagian / Tidak ada):</strong> ingkaran "Semua" = "Ada/sebagian ... tidak". "Semua A = B" + "Sebagian C = A" → "Sebagian C = B".</li>
+                <li><strong>Analitis (urutan/jadwal/melingkar/tim):</strong> gambar slot kosong 1 baris → masukkan syarat mutlak dulu → langsung coret opsi A–E.
+                  <span class="shortcut-ex">Untuk meja bundar 6 orang, kunci 1 orang tetap di posisi "jam 12" agar tidak menghitung rotasi ganda.</span>
+                </li>
+                <li><strong>Analogi Hubungan Kata (umum di CAT):</strong> buat 1 kalimat jembatan aktif lalu terapkan persis ke opsi.
+                  <span class="shortcut-ex"><code>KUAS : PELUKIS</code> → "<strong>Kuas</strong> adalah <u>alat utama</u> seorang <strong>pelukis</strong>" (sejalan dengan <code>STETOSKOP : DOKTER</code>, bukan <code>DOKTER : STETOSKOP</code> — cek arah!).</span>
+                </li>
               </ul>
             </div>
           </details>
 
           <details class="mat-sec-collapse">
-            <summary>4. Shortcut TIU Numerik: Berhitung, Operator ◇, Cerita &amp; Kecukupan Data <span class="badge badge-indigo">Numerik</span></summary>
+            <summary>4. Shortcut TIU Numerik: Hitung Kilat, Pecahan, Cerita, Peluang &amp; Kecukupan Data <span class="badge badge-indigo">Numerik</span></summary>
             <div class="mat-sec-collapse-body">
               <ul>
-                <li><strong>Pembagian dulu, baru bulatkan:</strong> pada <code>(699 × 195) ÷ 15</code>, bagi <code>195 ÷ 15 = 13</code> dulu, lalu <code>700 × 13 = 9.100</code>.</li>
-                <li><strong>Perkalian berantai teleskopik:</strong> pada <code>(1−1/3)(1−1/4)⋯(1−1/n)</code> = <code>(2/3)(3/4)⋯((n−1)/n)</code>, coret tengahnya → tersisa <code>2/n</code>.</li>
-                <li><strong>Akar desimal:</strong> akar angka bulatnya lalu bagi dua jumlah digit belakang koma (<code>√0,0144 = 0,12</code>).</li>
-                <li><strong>Operator biner buatan (<code>◇</code>, <code>*</code>, <code>#</code>, <code>@</code>):</strong> sederhanakan rumusnya dulu sebelum substitusi angka (mis. <code>(p²−q²)/(p−q) + 2p = 3p + q</code>).</li>
-                <li><strong>Tambahan pekerja (proyek terhenti):</strong> <code>Δp = (pekerja × hari_henti) ÷ sisa_hari_bersih</code>.</li>
-                <li><strong>Kecepatan menyusul:</strong> <code>t_susul = (v_awal × Δt) ÷ (v_pengejar − v_awal)</code> (dihitung setelah pengejar berangkat).</li>
-                <li><strong>Diskon beruntun:</strong> <code>d₁ + d₂ − (d₁ × d₂)/100</code>.</li>
-                <li><strong>Perbandingan P vs Q:</strong> cek identitas aljabar dulu (mis. <code>(a+b)² − 4ab = (a−b)²</code>). Jika domain bilangan real tak nol, uji 3 angka jebakan: <code>t = 2</code>, <code>t = 1/2</code>, dan <code>t = −2</code>; bila tanda berubah, langsung pilih <em>tidak dapat ditentukan</em>.</li>
-                <li><strong>Kecukupan Data (jangan hitung hasil akhir!):</strong> cukup cek apakah jawabannya <em>unik</em>. Satu persamaan linier 2 variabel tidak cukup; pangkat genap (<code>z² = 81</code> → 2 akar) tidak cukup, pangkat ganjil (<code>z³ = −729</code> → 1 akar) cukup; rata-rata gabungan butuh <em>rasio</em> jumlah, bukan sekadar selisih.</li>
-                <li><strong>Deret &amp; Tabel:</strong> bila naik-turun, pisah larik ganjil-genap atau cek pola 2 operasi bergantian (mis. <code>×2, −3</code>). Pada tabel baris, uji cepat <code>(Col1+Col2)×k</code>, <code>Col1×Col2±k</code>, dan <code>Col1²±Col2</code>.</li>
+                <li><strong>Kuadrat akhiran 5:</strong> kalikan puluhan dengan <code>(puluhan + 1)</code>, tempel <code>25</code>.
+                  <span class="shortcut-ex"><code>75²</code> → <code>7 × 8 = 56</code> → <strong><code>5.625</code></strong>.</span>
+                </li>
+                <li><strong>Perkalian 11 &amp; 99:</strong>
+                  <span class="shortcut-ex"><code>43 × 11</code> → sisipkan <code>4+3=7</code> di tengah → <strong><code>473</code></strong>. • <code>34 × 99</code> → <code>3.400 − 34</code> → <strong><code>3.366</code></strong>.</span>
+                </li>
+                <li><strong>Selisih kuadrat &amp; Persen bolak-balik (<code>a% × b = b% × a</code>):</strong>
+                  <span class="shortcut-ex"><code>52² − 48² = (52+48)(52−48) = 100 × 4 = <strong>400</strong></code>. • <code>16% dari 25 = 25% dari 16 = <strong>4</strong></code>.</span>
+                </li>
+                <li><strong>Pecahan istimewa wajib hafal:</strong> <code>1/3 ≈ 33,3%</code> • <code>1/6 ≈ 16,7%</code> • <code>1/7 ≈ 14,3%</code> • <code>1/8 = 12,5%</code> • <code>3/8 = 37,5%</code> • <code>5/8 = 62,5%</code> • <code>7/8 = 87,5%</code> • <code>1/9 ≈ 11,1%</code> • <code>1/12 ≈ 8,3%</code>.</li>
+                <li><strong>Pembagian dulu, baru bulatkan:</strong>
+                  <span class="shortcut-ex"><code>(699 × 195) ÷ 15</code> → bagi <code>195 ÷ 15 = 13</code> dulu, lalu <code>700 × 13 = <strong>9.100</strong></code>.</span>
+                </li>
+                <li><strong>Teleskopik &amp; Akar Desimal:</strong>
+                  <span class="shortcut-ex"><code>(1−1/3)(1−1/4)⋯(1−1/30) = (2/3)(3/4)⋯(29/30) = 2/30 = <strong>1/15</strong></code>. • <code>√0,0144</code> → <code>√144 = 12</code>, 4 desimal ÷ 2 → <strong><code>0,12</code></strong>.</span>
+                </li>
+                <li><strong>Operator biner buatan (<code>◇</code>, <code>*</code>, <code>#</code>, <code>@</code>):</strong> sederhanakan rumus simbolnya dulu sebelum substitusi!
+                  <span class="shortcut-ex"><code>p ◇ q = (p²−q²)/(p−q) + 2p</code> → <code>(p+q)+2p = 3p+q</code>. Maka <code>(17◇13) − (9◇5) = 64 − 32 = <strong>32</strong></code>.</span>
+                </li>
+                <li><strong>Perbandingan 3 variabel (O-W-P) &amp; Kerja gabungan 2 orang:</strong>
+                  <span class="shortcut-ex"><code>(Orang₁ × Waktu₁)/Hasil₁ = (Orang₂ × Waktu₂)/Hasil₂</code>. Kerja bareng 2 orang: <code>t = (a × b) / (a + b)</code> (mis. 6 jam &amp; 3 jam → <code>18/9 = <strong>2 jam</strong></code>).</span>
+                </li>
+                <li><strong>Proyek terhenti (tambahan pekerja):</strong> <code>Δp = (p × hari_henti) ÷ sisa_hari_bersih</code>.
+                  <span class="shortcut-ex">18 orang, 40 hari, kerja 12 hari, henti 4 hari → sisa bersih 24 → <code>(18×4) ÷ 24 = <strong>3 pekerja tambahan</strong></code>.</span>
+                </li>
+                <li><strong>Kecepatan (Menyusul, Berpapasan, &amp; Rata-rata PP):</strong>
+                  <span class="shortcut-ex"><strong>Menyusul:</strong> <code>ΔJ ÷ (v₂−v₁)</code>. <strong>Berpapasan:</strong> <code>J_sisa ÷ (v₁+v₂)</code>. <strong>Rata-rata pulang-pergi (jarak sama):</strong> <code>2v₁v₂ ÷ (v₁+v₂)</code> (mis. pergi 40, pulang 60 → <code>4.800/100 = <strong>48 km/jam</strong></code>, bukan 50!).</span>
+                </li>
+                <li><strong>Aritmetika sosial:</strong> Diskon beruntun <code>d₁+d₂−(d₁d₂)/100</code> • Harga beli awal dari jual untung <code>p%</code> = <code>HJ ÷ (1 + p/100)</code> • <code>Bruto = Neto + Tara</code> • Bunga tunggal <code>M × i% × (t/12)</code>.</li>
+                <li><strong>Himpunan Venn 2 lingkaran &amp; Sudut Jarum Jam:</strong>
+                  <span class="shortcut-ex"><strong>Venn:</strong> <code>Total = A + B − Irisan + Tidak_Keduanya</code>. <strong>Jam:</strong> <code>|30J − 5,5M|</code> (pukul 03.20 → <code>|90−110| = <strong>20°</strong></code>).</span>
+                </li>
+                <li><strong>Peluang, Kombinasi, Permutasi &amp; Meja Bundar:</strong>
+                  <span class="shortcut-ex">Urutan penting → <code>Permutasi</code>; urutan bebas (tim/jabat tangan) → <code>Kombinasi = n(n−1)/2</code> (mis. 6 orang jabat tangan = <code>6×5/2 = <strong>15 kali</strong></code>); meja bundar → <code>(n−1)!</code>; "minimal satu" → <code>1 − P(gagal semua)</code>.</span>
+                </li>
+                <li><strong>Perbandingan P vs Q:</strong> cek identitas aljabar dulu; jika variabel real tak nol, uji <code>t = 2</code>, <code>t = 1/2</code>, dan <code>t = −2</code>. Begitu tanda <code>&lt;</code> / <code>&gt;</code> berubah, langsung pilih <em>tidak dapat ditentukan</em>.</li>
+                <li><strong>Kecukupan Data (jangan hitung nilai akhir!):</strong> 1 persamaan linier 2 variabel tidak cukup; pangkat genap (<code>z²=81 → ±9</code>) tidak cukup vs ganjil (<code>z³=−729 → −9</code>) cukup; rata-rata gabungan butuh <em>rasio</em> jumlah peserta, bukan selisih.</li>
+                <li><strong>Deret Angka, Huruf &amp; Tabel:</strong> naik-turun → pisah larik ganjil-genap / operasi bergantian (<code>×2, −3</code>). <strong>Deret huruf:</strong> ubah ke angka 1–26 (patokan 5: <em>EJOTY</em> = 5, 10, 15, 20, 25!). <strong>Tabel baris:</strong> uji <code>(Col1+Col2)×k</code>, <code>Col1×Col2±k</code>, dan <code>Col1²±Col2</code>.</li>
               </ul>
             </div>
           </details>
 
           <details class="mat-sec-collapse">
-            <summary>5. Shortcut TIU Figural: Matriks XOR, Serial Tengah &amp; Rotasi <span class="badge badge-indigo">Figural</span></summary>
+            <summary>5. Shortcut TIU Figural: Matriks XOR, Serial Tengah, Rotasi &amp; Kubus <span class="badge badge-indigo">Figural</span></summary>
             <div class="mat-sec-collapse-body">
               <ul>
-                <li><strong>Matriks 3×3 / XOR:</strong> jangan bandingkan seluruh gambar! Lacak <strong>1 elemen saja</strong> dulu (mis. garis diagonal). Jika muncul di dua sel awal, elemen hilang di sel ke-3 → langsung coret opsi yang salah. Dua elemen saja biasanya sudah menyisakan 1 jawaban.</li>
-                <li><strong>Serial dengan <code>?</code> di posisi tengah:</strong> baca pola perubahan dari 3 → 4 → 5 terlebih dahulu, lalu balik arahnya untuk menebak posisi ke-2.</li>
-                <li><strong>Rotasi &amp; Pencerminan:</strong> tandai 1 sudut/ujung panah saja dan ikuti perpindahannya (<code>90° CW</code>: kanan → bawah → kiri → atas).</li>
+                <li><strong>Matriks 3×3 / XOR:</strong> jangan bandingkan seluruh gambar! Lacak <strong>1 garis/elemen saja</strong>.
+                  <span class="shortcut-ex">Diagonal muncul di sel (3,1) &amp; (3,2) → pasti hilang di (3,3). Coret semua opsi yang ada diagonalnya. Lanjut 1 garis lagi untuk langsung dapat 1 jawaban.</span>
+                </li>
+                <li><strong>Serial dengan <code>?</code> di tengah/posisi ke-2:</strong> baca aturan dari langkah 3 → 4 → 5 terlebih dahulu, lalu balik arahnya mundur ke posisi ke-2.</li>
+                <li><strong>Rotasi &amp; Pencerminan:</strong> tandai 1 sudut/panah saja (<code>90° CW</code>: kanan → bawah → kiri → atas).</li>
+                <li><strong>Jaring-Jaring Kubus (klasik CAT):</strong> dua kotak yang terpisah tepat <strong>1 kotak lurus</strong> pasti <strong>berhadapan</strong>.
+                  <span class="shortcut-ex">Jika sisi ★ dan sisi ● terpisah 1 kotak pada deret lurus, opsi kubus 3D yang menampilkan ★ sekaligus ● langsung salah!</span>
+                </li>
               </ul>
             </div>
           </details>
 
           <details class="mat-sec-collapse">
-            <summary>6. Shortcut TKP: Saring Cepat Skor 5 vs Skor 4 <span class="badge badge-emerald">45 Soal</span></summary>
+            <summary>6. Shortcut TKP: Kata Kunci Hijau vs Merah &amp; Saring Skor 5 vs 4 <span class="badge badge-emerald">45 Soal</span></summary>
             <div class="mat-sec-collapse-body">
-              <p style="margin-top:0;">Singkirkan 3 opsi yang jelas pasif, emosional, melanggar SOP/data, atau melempar tanggung jawab. Fokus bandingkan 2 opsi terbaik dengan kompas 6 aspek:</p>
+              <p style="margin-top:0;">Coret cepat 3 opsi yang mengandung <strong>Kata Kunci Merah (skor 1–2)</strong>: <em>diam/mengabaikan, marah/menolak mentah-mentah, melanggar SOP/membocorkan data, menunda tanpa solusi, melempar semua ke atasan</em>. Lalu pilih pemenang <strong>skor 5 vs 4</strong>:</p>
               <div class="table-wrap" style="margin-bottom:8px;">
                 <table class="data-table skb-mini-table">
-                  <thead><tr><th>Aspek</th><th>Pola Utama Skor 5</th></tr></thead>
+                  <thead><tr><th>Aspek</th><th>Pola Skor 5</th><th>Contoh Skor 5 vs Skor 4</th></tr></thead>
                   <tbody>
-                    <tr><td><strong>Pelayanan Publik</strong></td><td>Proaktif + solusi alternatif + komunikasi adil ke antrean/pihak rentan.</td></tr>
-                    <tr><td><strong>Jejaring Kerja</strong></td><td>Kolaborasi setara + win-win + tetap patuh aturan/privasi data (UU PDP).</td></tr>
-                    <tr><td><strong>Profesionalisme</strong></td><td>Tanggung jawab penuh + cari akar masalah + perbaiki sistem + utamakan dinas.</td></tr>
-                    <tr><td><strong>Sosial Budaya</strong></td><td>Hargai adat/agama/perbedaan sambil menjaga netralitas &amp; aturan.</td></tr>
-                    <tr><td><strong>TIK</strong></td><td>Adaptif teknologi + keamanan siber/phishing + verifikasi &amp; pelindungan data.</td></tr>
-                    <tr><td><strong>Anti-Radikalisme</strong></td><td>Tenang + edukasi/counter-narasi moderat + lapor saluran resmi/atasan.</td></tr>
+                    <tr><td><strong>Pelayanan Publik</strong></td><td>Proaktif + solusi alternatif + adil</td><td><strong>5:</strong> beri jalur prioritas rentan &amp; jelaskan ke antrean. • <em>4:</em> bantu tapi lupa mengomunikasikan ke antrean.</td></tr>
+                    <tr><td><strong>Jejaring Kerja</strong></td><td>Kolaborasi + win-win + patuh aturan/data</td><td><strong>5:</strong> bagikan data anonim/agregat + MoU resmi. • <em>4:</em> tolak mentah tanpa opsi alternatif.</td></tr>
+                    <tr><td><strong>Profesionalisme</strong></td><td>Tanggung jawab penuh + perbaiki sistem</td><td><strong>5:</strong> evaluasi akar masalah &amp; buat SOP cek ulang. • <em>4:</em> hanya perbaiki kesalahan kali ini saja.</td></tr>
+                    <tr><td><strong>Sosial Budaya</strong></td><td>Hargai perbedaan + tetap netral</td><td><strong>5:</strong> dengarkan tokoh adat lalu selaraskan aturan hukum. • <em>4:</em> patuh aturan tanpa komunikasi budaya.</td></tr>
+                    <tr><td><strong>TIK</strong></td><td>Adaptif digital + aman siber/privasi</td><td><strong>5:</strong> blokir/lapor phishing &amp; edukasi tim. • <em>4:</em> cukup hapus pesan sendiri tanpa melapor.</td></tr>
+                    <tr><td><strong>Anti-Radikalisme</strong></td><td>Tenang + moderat + lapor saluran resmi</td><td><strong>5:</strong> edukasi fakta moderat &amp; lapor atasan/saluran resmi. • <em>4:</em> hanya menegur singkat tanpa tindak lanjut.</td></tr>
                   </tbody>
                 </table>
               </div>
-              <p style="margin-bottom:0;"><strong>Cheat Rule Skor 5 vs 4:</strong> jika dua opsi sama-sama baik, pilih opsi yang <strong>menyelesaikan masalah hari ini sekaligus mencegah masalah terulang</strong> (sistem/SOP/edukasi/koordinasi resmi).</p>
+              <p style="margin-bottom:0;"><strong>Cheat Rule Skor 5 vs 4:</strong> antara dua opsi sama-sama baik, pilih yang <strong>menyelesaikan masalah hari ini sekaligus mencegahnya terulang</strong> (sistem/SOP/edukasi/koordinasi resmi).</p>
             </div>
           </details>
         </div>`;
@@ -1124,6 +1338,16 @@
     detailPanel.addEventListener('click', (e) => {
       if (e.target.id === 'btn-close-mat-detail') {
         state.activeId = null;
+        renderMenuSection();
+        renderDetailPanel();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+
+      const openToolBtn = e.target.closest('[data-open-mat-tool]');
+      if (openToolBtn) {
+        state.activeId = openToolBtn.dataset.openMatTool;
+        state.detailTab = 'materi';
         renderMenuSection();
         renderDetailPanel();
         window.scrollTo({ top: 0, behavior: 'smooth' });
