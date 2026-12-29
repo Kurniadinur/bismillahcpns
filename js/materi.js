@@ -20,7 +20,46 @@
     ...(appNs.DATA_CONTOH_TIU || []),
     ...(appNs.DATA_CONTOH_TKP || [])
   ];
-  const CONTOH_PAGE_SIZE = 15;
+  const CONTOH_SETS = {
+    TWK: {
+      kat: 'TWK',
+      title: 'Simulasi Contoh Soal TWK',
+      badge: 'badge-rose',
+      minutes: 30,
+      desc: 'Nasionalisme, Bela Negara, Empat Konsensus Kebangsaan, Bahasa Indonesia (EYD V & kalimat efektif), dan Integritas.'
+    },
+    TIU: {
+      kat: 'TIU',
+      title: 'Simulasi Contoh Soal TIU',
+      badge: 'badge-indigo',
+      minutes: 45,
+      desc: 'Silogisme, Induktif & Paradoks Simpson, Analitis, Berhitung Cepat, Kecukupan Data Tabel, Deret Tabel, dan Figural SVG.'
+    },
+    TKP: {
+      kat: 'TKP',
+      title: 'Simulasi Contoh Soal TKP',
+      badge: 'badge-emerald',
+      minutes: 30,
+      desc: 'Pelayanan Publik, Jejaring Kerja, Profesionalisme, Sosial Budaya, TIK, dan Anti-Radikalisme (skala bobot 1–5).'
+    }
+  };
+
+  function shuffleList(arr) {
+    const out = [...arr];
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
+  }
+
+  function formatCountdown(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const r = s % 60;
+    return [h, m, r].map((v) => String(v).padStart(2, '0')).join(':');
+  }
 
   // Materi & Drill memakai bank soal drill mandiri (terpisah dari paket Tryout SKD/SKB agar tidak plek ketiplek sama)
   const Q_BY_ID = new Map(DRILL_BANK.map((q) => [q.id, q]));
@@ -74,12 +113,8 @@
     drillProgress: { answers: {}, catalog: [] },
     glossaryQuery: '',
     glossaryCat: 'ALL',
-    contohKat: 'ALL',
-    contohSub: 'ALL',
-    contohPage: 1,
-    contohReveal: {},
-    contohPicked: {},
-    contohRevealAll: false
+    contohShuffle: false,
+    contohExam: null
   };
 
   function getLocalDateKey(dateObj) {
@@ -597,12 +632,12 @@
     const showSkdSubs = state.group === 'skd' || state.group === 'all';
     if (subPills) subPills.classList.toggle('hidden', !showSkdSubs);
     const searchEl = document.getElementById('input-materi-search');
-    if (searchEl) searchEl.closest('.mat-toolbar-row').classList.toggle('hidden', state.group === 'kisi');
+    if (searchEl) searchEl.closest('.mat-toolbar-row').classList.toggle('hidden', state.group === 'kisi' || state.group === 'contoh');
 
     if (badge) {
       if (state.group === 'skd') badge.textContent = '13 Modul + 3 Alat';
       else if (state.group === 'skb') badge.textContent = '12 Regulasi + Kamus';
-      else if (state.group === 'contoh') badge.textContent = `${CONTOH_BANK.length} Contoh Soal HOTS`;
+      else if (state.group === 'contoh') badge.textContent = '3 Paket Terpisah × 40 Soal';
       else if (state.group === 'kisi') badge.textContent = 'KepmenPANRB 674/2026';
       else badge.textContent = '25 Modul + 5 Alat Bantu';
     }
@@ -611,161 +646,455 @@
     if (headingEl) {
       headingEl.textContent =
         state.group === 'contoh'
-          ? 'Bank Contoh Soal & Pembahasan HOTS (Di Luar Drill & Tryout)'
+          ? 'Pilih Kategori Contoh Soal (Dipisah per Subtes & Bertimer)'
           : 'Pilih Topik atau Regulasi untuk Membuka Materi & Drill';
     }
 
     container.innerHTML = getMenuCardsHtml();
   }
 
-  function getFilteredContoh() {
-    const q = state.query.trim().toLowerCase();
-    return CONTOH_BANK.filter((it) => {
-      if (state.contohKat !== 'ALL' && it.kategori !== state.contohKat) return false;
-      if (state.contohSub !== 'ALL' && it.subtopik !== state.contohSub) return false;
-      if (!q) return true;
-      return `${it.id} ${it.kategori} ${it.subtopik} ${it.pola || ''} ${it.soal} ${it.pembahasan}`.toLowerCase().includes(q);
+  function stopContohTimer() {
+    if (state.contohExam && state.contohExam.timerId) {
+      clearInterval(state.contohExam.timerId);
+      state.contohExam.timerId = null;
+    }
+  }
+
+  function updateContohTimerUI() {
+    const ex = state.contohExam;
+    const pill = document.getElementById('contoh-timer-pill');
+    if (!ex || !pill) return;
+    pill.textContent = formatCountdown(ex.remainingSeconds);
+    pill.className = ex.remainingSeconds <= 300 ? 'skb-timer-badge skb-timer-warn' : 'skb-timer-badge skb-timer-active';
+  }
+
+  function startContohSession(kat) {
+    const meta = CONTOH_SETS[kat];
+    if (!meta) return;
+    stopContohTimer();
+    const rawItems = CONTOH_BANK.filter((q) => q.kategori === kat);
+    const items = state.contohShuffle ? shuffleList(rawItems) : rawItems;
+    const totalSeconds = meta.minutes * 60;
+
+    state.activeId = 'contoh-session';
+    state.contohExam = {
+      kat,
+      meta,
+      items,
+      index: 0,
+      answers: {},
+      flagged: {},
+      fontSize: 'md',
+      totalSeconds,
+      remainingSeconds: totalSeconds,
+      timerId: null,
+      finished: false,
+      isTimeout: false,
+      reviewFilter: 'ALL',
+      confirmFinish: false,
+      confirmExit: false
+    };
+
+    state.contohExam.timerId = setInterval(() => {
+      if (!state.contohExam || state.contohExam.finished) {
+        stopContohTimer();
+        return;
+      }
+      state.contohExam.remainingSeconds -= 1;
+      updateContohTimerUI();
+      if (state.contohExam.remainingSeconds <= 0) {
+        finishContohSession(true);
+      }
+    }, 1000);
+
+    renderMenuSection();
+    renderDetailPanel();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function finishContohSession(isTimeout) {
+    const ex = state.contohExam;
+    if (!ex || ex.finished) return;
+    stopContohTimer();
+    ex.finished = true;
+    ex.isTimeout = !!isTimeout;
+    ex.confirmFinish = false;
+    ex.confirmExit = false;
+    ex.reviewFilter = 'ALL';
+    renderDetailPanel();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function exitContohSession() {
+    stopContohTimer();
+    state.contohExam = null;
+    state.activeId = null;
+    state.group = 'contoh';
+    document.querySelectorAll('[data-mat-group]').forEach((b) => {
+      const on = b.dataset.matGroup === 'contoh';
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', String(on));
     });
+    renderMenuSection();
+    renderDetailPanel();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   function renderContohBankHtml() {
-    const countAll = CONTOH_BANK.length;
-    const countTwk = CONTOH_BANK.filter((x) => x.kategori === 'TWK').length;
-    const countTiu = CONTOH_BANK.filter((x) => x.kategori === 'TIU').length;
-    const countTkp = CONTOH_BANK.filter((x) => x.kategori === 'TKP').length;
-
-    const subOptions = [
-      ...new Set(
-        CONTOH_BANK.filter((x) => state.contohKat === 'ALL' || x.kategori === state.contohKat).map((x) => x.subtopik)
-      )
-    ];
-    if (state.contohSub !== 'ALL' && !subOptions.includes(state.contohSub)) state.contohSub = 'ALL';
-
-    const filtered = getFilteredContoh();
-    const totalPages = Math.max(1, Math.ceil(filtered.length / CONTOH_PAGE_SIZE));
-    if (state.contohPage > totalPages) state.contohPage = totalPages;
-    if (state.contohPage < 1) state.contohPage = 1;
-
-    const startIdx = (state.contohPage - 1) * CONTOH_PAGE_SIZE;
-    const pageItems = filtered.slice(startIdx, startIdx + CONTOH_PAGE_SIZE);
-
-    const cardsHtml = pageItems.length
-      ? pageItems
-          .map((q, idxOnPage) => {
-            const no = startIdx + idxOnPage + 1;
-            const isTkp = q.kategori === 'TKP' && Array.isArray(q.bobot);
-            const bestIdx = isTkp ? q.bobot.indexOf(5) : q.kunci;
-            const picked = state.contohPicked[q.id];
-            const hasPick = typeof picked === 'number';
-            const isOpen = !!state.contohRevealAll || !!state.contohReveal[q.id] || hasPick;
-            const isVisualOpts = Array.isArray(q.opsiVisual) && Figural;
-            const visualHtml =
-              q.visual && Figural
-                ? `<div class="question-visual" style="margin-bottom:12px;">${Figural.renderPromptVisual(q.visual)}</div>`
-                : '';
-
-            const optsHtml = q.opsi
-              .map((optText, oIdx) => {
-                let cls = 'option-item';
-                if (isVisualOpts) cls += ' option-visual-card';
-                if (isOpen) {
-                  if (oIdx === bestIdx) cls += ' option-correct';
-                  else if (hasPick && oIdx === picked && oIdx !== bestIdx) cls += ' option-wrong';
-                }
-                const weightTag =
-                  isOpen && isTkp
-                    ? `<span class="badge ${q.bobot[oIdx] === 5 ? 'badge-emerald' : q.bobot[oIdx] === 4 ? 'badge-blue' : 'badge-amber'}" style="margin-left:auto;">Poin ${q.bobot[oIdx]}</span>`
-                    : '';
-                if (isVisualOpts) {
-                  return `
-                  <button type="button" class="${cls}" data-contoh-qid="${escHtml(q.id)}" data-contoh-opt="${oIdx}">
-                    <div style="display:flex;align-items:center;gap:6px;">
-                      <span class="opt-radio"></span>
-                      <span class="opt-letter">${LETTERS[oIdx]}.</span>
-                    </div>
-                    <div>${Figural.renderCellSvg(q.opsiVisual[oIdx], 76)}</div>
-                  </button>`;
-                }
-                return `
-                <button type="button" class="${cls}" data-contoh-qid="${escHtml(q.id)}" data-contoh-opt="${oIdx}">
-                  <span class="opt-radio"></span>
-                  <span class="opt-letter">${LETTERS[oIdx]}.</span>
-                  <span class="opt-text">${formatRichInline(optText)}</span>
-                  ${weightTag}
-                </button>`;
-              })
-              .join('');
-
-            const statusBadge = hasPick
-              ? isTkp
-                ? `<span class="badge ${q.bobot[picked] === 5 ? 'badge-emerald' : q.bobot[picked] === 4 ? 'badge-blue' : 'badge-amber'}">Poin ${q.bobot[picked]}/5 • Pilihan ${LETTERS[picked]}</span>`
-                : `<span class="badge ${picked === bestIdx ? 'badge-emerald' : 'badge-rose'}">${picked === bestIdx ? 'Pilihan Tepat!' : `Pilihan ${LETTERS[picked]} (Kurang Tepat)`}</span>`
-              : `<span class="badge badge-blue">${isTkp ? `Poin 5: ${LETTERS[bestIdx]}` : `Kunci: ${LETTERS[bestIdx]}`}</span>`;
-
-            const explainHtml = isOpen
-              ? `<div class="instant-explain" style="margin-top:12px;">
-                  <div class="explain-head">
-                    ${statusBadge}
-                    <strong>${isTkp ? `Terbaik: ${LETTERS[bestIdx]}` : `Jawaban Benar: ${LETTERS[bestIdx]}`}</strong>
-                  </div>
-                  <p class="explain-body">${formatRichInline(q.pembahasan)}</p>
-                </div>`
-              : '';
-
-            return `
-            <article class="contoh-card">
-              <div class="contoh-card-head">
-                <div class="contoh-card-meta">
-                  <span class="badge ${klasterBadgeClass(q.kategori)}">${escHtml(q.kategori)}</span>
-                  <strong style="font-size:13px;color:var(--navy);">#${no} • ${escHtml(q.id)}</strong>
-                  <span class="calc-hint" style="display:inline;">${escHtml(q.subtopik)}</span>
-                </div>
-                ${q.pola ? `<span class="contoh-pola-badge">${escHtml(q.pola)}</span>` : ''}
-              </div>
-              <p class="mat-drill-stem">${formatSoalHtml(q.soal)}</p>
-              ${visualHtml}
-              <div class="${isVisualOpts ? 'options-list options-visual-grid' : 'options-list'}">${optsHtml}</div>
-              <div class="contoh-card-actions">
-                <button type="button" class="btn ${isOpen ? 'btn-outline' : 'btn-primary'} btn-sm-action" data-contoh-toggle="${escHtml(q.id)}">
-                  ${isOpen ? 'Sembunyikan Pembahasan' : 'Lihat Kunci & Pembahasan'}
-                </button>
-                <span class="calc-hint" style="display:inline;">Klik opsi A–E untuk uji cepat (tidak memengaruhi progres Drill/Tryout)</span>
-              </div>
-              ${explainHtml}
-            </article>`;
-          })
-          .join('')
-      : '<p style="color:var(--text-muted);margin:10px 0;">Tidak ada contoh soal yang cocok dengan filter atau kata kunci pencarian.</p>';
-
-    const paginationHtml =
-      filtered.length > CONTOH_PAGE_SIZE
-        ? `<div class="contoh-pagination">
-            <button type="button" class="btn btn-outline btn-sm-action" data-contoh-page="${state.contohPage - 1}" ${state.contohPage === 1 ? 'disabled' : ''}>← Sebelumnya</button>
-            <span class="contoh-page-info">Menampilkan ${startIdx + 1}–${Math.min(startIdx + CONTOH_PAGE_SIZE, filtered.length)} dari ${filtered.length} contoh soal (Hal. ${state.contohPage}/${totalPages})</span>
-            <button type="button" class="btn btn-outline btn-sm-action" data-contoh-page="${state.contohPage + 1}" ${state.contohPage === totalPages ? 'disabled' : ''}>Berikutnya →</button>
-          </div>`
-        : `<div class="contoh-pagination"><span class="contoh-page-info">Menampilkan ${filtered.length} contoh soal</span></div>`;
+    const cards = ['TWK', 'TIU', 'TKP']
+      .map((kat) => {
+        const meta = CONTOH_SETS[kat];
+        const count = CONTOH_BANK.filter((q) => q.kategori === kat).length;
+        const perQSec = count ? Math.round((meta.minutes * 60) / count) : 0;
+        return `
+        <article class="contoh-set-card">
+          <div class="contoh-set-top">
+            <span class="badge ${meta.badge}">${escHtml(kat)}</span>
+            <span class="badge badge-blue">Mode Tryout</span>
+          </div>
+          <h3 class="contoh-set-title">${escHtml(meta.title)}</h3>
+          <p class="contoh-set-desc">${escHtml(meta.desc)}</p>
+          <div class="contoh-set-meta">
+            <span>${count} Soal</span>
+            <span>•</span>
+            <span>${meta.minutes} Menit</span>
+            <span>•</span>
+            <span>~${perQSec} dtk/soal</span>
+          </div>
+          <button type="button" class="btn btn-bkn-save" data-start-contoh="${escHtml(kat)}" style="width:100%;">Mulai Simulasi ${escHtml(kat)} →</button>
+        </article>`;
+      })
+      .join('');
 
     return `
-      <div class="contoh-toolbar">
-        <div class="nav-filter-row" style="margin:0;">
-          <button type="button" class="chip ${state.contohKat === 'ALL' ? 'active' : ''}" data-contoh-kat="ALL">Semua (${countAll})</button>
-          <button type="button" class="chip ${state.contohKat === 'TWK' ? 'active' : ''}" data-contoh-kat="TWK">TWK (${countTwk})</button>
-          <button type="button" class="chip ${state.contohKat === 'TIU' ? 'active' : ''}" data-contoh-kat="TIU">TIU (${countTiu})</button>
-          <button type="button" class="chip ${state.contohKat === 'TKP' ? 'active' : ''}" data-contoh-kat="TKP">TKP (${countTkp})</button>
+      <div class="contoh-launcher-grid">${cards}</div>
+      <div class="contoh-setup-bar">
+        <label class="checkbox-row" style="color:var(--navy);font-weight:600;">
+          <input type="checkbox" id="check-contoh-shuffle" ${state.contohShuffle ? 'checked' : ''} />
+          <span>Acak urutan soal saat mulai</span>
+        </label>
+        <span>Jawaban &amp; pembahasan <strong>disembunyikan</strong> selama timer berjalan dan baru dibuka setelah klik <strong>Selesai</strong> (tidak memengaruhi progres Drill/Tryout).</span>
+      </div>
+    `;
+  }
+
+  function renderContohSessionPanel(panel) {
+    const ex = state.contohExam;
+    if (!ex) {
+      exitContohSession();
+      return;
+    }
+
+    if (ex.finished) {
+      const isTkp = ex.kat === 'TKP';
+      const total = ex.items.length;
+      const usedSec = Math.max(0, ex.totalSeconds - ex.remainingSeconds);
+      let answered = 0;
+      let correct = 0;
+      let totalPts = 0;
+      let score5Count = 0;
+      const subMap = {};
+
+      const evaluated = ex.items.map((q, idx) => {
+        const picked = ex.answers[q.id];
+        const hasAns = typeof picked === 'number';
+        if (hasAns) answered += 1;
+        const bestIdx = isTkp ? q.bobot.indexOf(5) : q.kunci;
+        const pts = isTkp ? (hasAns ? Number(q.bobot[picked] || 0) : 0) : (hasAns && picked === q.kunci ? 5 : 0);
+        const isRight = isTkp ? pts === 5 : hasAns && picked === q.kunci;
+        if (isRight) {
+          correct += 1;
+          if (isTkp) score5Count += 1;
+        }
+        totalPts += pts;
+
+        if (!subMap[q.subtopik]) subMap[q.subtopik] = { nama: q.subtopik, earned: 0, max: 0, totalQ: 0, ok: 0 };
+        subMap[q.subtopik].earned += pts;
+        subMap[q.subtopik].max += 5;
+        subMap[q.subtopik].totalQ += 1;
+        if (isRight) subMap[q.subtopik].ok += 1;
+
+        return { no: idx + 1, q, picked, hasAns, bestIdx, pts, isRight };
+      });
+
+      const emptyCount = total - answered;
+      const wrongCount = answered - correct;
+      const maxPts = total * 5;
+      const avgTkp = total ? (totalPts / total).toLocaleString('id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 2 }) : '0';
+
+      const subRows = Object.values(subMap)
+        .map((st) => {
+          const pct = st.max ? Math.round((st.earned / st.max) * 100) : 0;
+          const bCls = pct >= 75 ? 'badge-emerald' : pct >= 55 ? 'badge-blue' : 'badge-amber';
+          const info = isTkp ? `${st.earned} / ${st.max} poin (${st.ok} skor 5)` : `${st.ok} / ${st.totalQ} benar`;
+          return `<tr><td><strong>${escHtml(st.nama)}</strong></td><td>${info}</td><td><span class="badge ${bCls}">${pct}%</span></td></tr>`;
+        })
+        .join('');
+
+      const filtered = evaluated.filter((it) => {
+        if (ex.reviewFilter === 'SALAH') return !it.isRight;
+        if (ex.reviewFilter === 'BENAR') return it.isRight;
+        return true;
+      });
+
+      const reviewCardsHtml = filtered.length
+        ? filtered
+            .map((it) => {
+              const isVisualOpts = Array.isArray(it.q.opsiVisual) && Figural;
+              const visualHtml =
+                it.q.visual && Figural
+                  ? `<div class="question-visual" style="margin:10px 0;">${Figural.renderPromptVisual(it.q.visual)}</div>`
+                  : '';
+
+              const statusBadge = !it.hasAns
+                ? '<span class="badge badge-amber">Kosong (0)</span>'
+                : isTkp
+                  ? `<span class="badge ${it.pts === 5 ? 'badge-emerald' : it.pts === 4 ? 'badge-blue' : 'badge-amber'}">Poin ${it.pts}/5</span>`
+                  : it.isRight
+                    ? '<span class="badge badge-emerald">Benar (+5)</span>'
+                    : '<span class="badge badge-rose">Salah (0)</span>';
+
+              const optsReviewHtml = isVisualOpts
+                ? `<div class="options-list options-visual-grid" style="margin:10px 0;">${it.q.opsiVisual
+                    .map((ov, oIdx) => {
+                      const cls =
+                        oIdx === it.bestIdx
+                          ? 'option-item option-visual-card option-correct'
+                          : it.hasAns && oIdx === it.picked
+                            ? 'option-item option-visual-card option-wrong'
+                            : 'option-item option-visual-card';
+                      return `<div class="${cls}"><div style="display:flex;align-items:center;gap:6px;"><span class="opt-letter">${LETTERS[oIdx]}.</span>${oIdx === it.bestIdx ? '<span class="badge badge-emerald">Kunci</span>' : it.hasAns && oIdx === it.picked ? '<span class="badge badge-rose">Pilihan</span>' : ''}</div><div>${Figural.renderCellSvg(ov, 72)}</div></div>`;
+                    })
+                    .join('')}</div>`
+                : `<div class="contoh-review-opts">${it.q.opsi
+                    .map((optText, oIdx) => {
+                      const cls =
+                        oIdx === it.bestIdx
+                          ? 'contoh-review-opt is-key'
+                          : it.hasAns && oIdx === it.picked
+                            ? 'contoh-review-opt is-wrong'
+                            : 'contoh-review-opt';
+                      const tag = isTkp
+                        ? `<span class="badge ${it.q.bobot[oIdx] === 5 ? 'badge-emerald' : it.q.bobot[oIdx] === 4 ? 'badge-blue' : 'badge-amber'}" style="margin-left:auto;">Poin ${it.q.bobot[oIdx]}${it.hasAns && oIdx === it.picked ? ' • Pilihan Anda' : ''}</span>`
+                        : oIdx === it.bestIdx
+                          ? '<span class="badge badge-emerald" style="margin-left:auto;">Kunci</span>'
+                          : it.hasAns && oIdx === it.picked
+                            ? '<span class="badge badge-rose" style="margin-left:auto;">Pilihan Anda</span>'
+                            : '';
+                      return `<div class="${cls}"><strong>${LETTERS[oIdx]}.</strong><span>${formatRichInline(optText)}</span>${tag}</div>`;
+                    })
+                    .join('')}</div>`;
+
+              return `
+              <article class="review-card ${it.isRight ? 'review-ok' : 'review-bad'}">
+                <div class="review-card-head">
+                  <div class="contoh-card-meta">
+                    <strong>No. ${it.no}</strong>
+                    <span class="badge ${ex.meta.badge}">${escHtml(it.q.subtopik)}</span>
+                    ${it.q.pola ? `<span class="contoh-pola-badge">${escHtml(it.q.pola)}</span>` : ''}
+                    <span class="calc-hint" style="display:inline;">${escHtml(it.q.id)}</span>
+                  </div>
+                  ${statusBadge}
+                </div>
+                <p class="review-stem">${formatSoalHtml(it.q.soal)}</p>
+                ${visualHtml}
+                ${optsReviewHtml}
+                <div class="review-explain"><strong>Pembahasan:</strong> ${formatRichInline(it.q.pembahasan)}</div>
+              </article>`;
+            })
+            .join('')
+        : '<p style="color:var(--text-muted);margin:8px 0;">Tidak ada soal pada filter ini.</p>';
+
+      panel.innerHTML = `
+        <div class="panel-title-bar">
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <button type="button" id="btn-contoh-exit" class="btn btn-outline btn-sm-action" style="background:#fff;">← Pilih Kategori Lain</button>
+            <span class="step-heading">Hasil &amp; Pembahasan — ${escHtml(ex.meta.title)}</span>
+          </div>
+          <button type="button" id="btn-contoh-retry" class="btn btn-bkn-save btn-sm-action">Ulangi Sesi ${escHtml(ex.kat)}</button>
         </div>
-        <div class="contoh-toolbar-right">
-          <select id="select-contoh-sub" class="select-input" style="width:auto;padding:5px 10px;font-size:12.5px;" aria-label="Filter subtopik contoh soal">
-            <option value="ALL" ${state.contohSub === 'ALL' ? 'selected' : ''}>Semua Subtopik</option>
-            ${subOptions.map((s) => `<option value="${escHtml(s)}" ${state.contohSub === s ? 'selected' : ''}>${escHtml(s)}</option>`).join('')}
-          </select>
-          <button type="button" id="btn-contoh-reveal-all" class="btn btn-outline btn-sm-action">
-            ${state.contohRevealAll ? 'Tutup Semua Pembahasan' : 'Buka Semua Pembahasan'}
-          </button>
+        <div class="panel-body">
+          <div class="card result-summary-card" style="margin-bottom:14px;">
+            <div class="result-top">
+              <div>
+                <span class="badge ${ex.isTimeout ? 'badge-amber' : 'badge-emerald'}">${ex.isTimeout ? 'Waktu Habis — Otomatis Diselesaikan' : 'Selesai • Pembahasan Terbuka'}</span>
+                <h2 style="margin:6px 0 4px;color:var(--navy);">Skor ${escHtml(ex.kat)}: ${totalPts} / ${maxPts}</h2>
+                <p style="margin:0;color:var(--text-muted);font-size:13.5px;">${
+                  isTkp
+                    ? `Rata-rata <strong>${avgTkp} / 5,0</strong> • Skor 5: <strong>${score5Count}</strong> • Kosong: <strong>${emptyCount}</strong> • Waktu: <strong>${formatCountdown(usedSec)}</strong>`
+                    : `Benar <strong>${correct}</strong> • Salah <strong>${wrongCount}</strong> • Kosong <strong>${emptyCount}</strong> • Waktu: <strong>${formatCountdown(usedSec)}</strong>`
+                }</p>
+              </div>
+              <div class="result-actions-top">
+                <button type="button" id="btn-contoh-retry-2" class="btn btn-bkn-save">Ulangi ${escHtml(ex.kat)}</button>
+                <button type="button" id="btn-contoh-exit-2" class="btn btn-outline">Pilih Kategori Lain</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="margin-bottom:14px;">
+            <h3 style="margin:0 0 10px;color:var(--navy);font-size:15.5px;">Pemetaan Capaian per Subtopik</h3>
+            <div class="table-wrap">
+              <table class="data-table skb-mini-table">
+                <thead><tr><th>Subtopik</th><th>Capaian</th><th>Persentase</th></tr></thead>
+                <tbody>${subRows}</tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+              <h3 style="margin:0;color:var(--navy);font-size:15.5px;">Pembahasan Lengkap (${total} Soal)</h3>
+              <div class="nav-filter-row" style="margin:0;">
+                <button type="button" class="chip ${ex.reviewFilter === 'ALL' ? 'active' : ''}" data-contoh-rev="ALL">Semua (${total})</button>
+                <button type="button" class="chip ${ex.reviewFilter === 'SALAH' ? 'active' : ''}" data-contoh-rev="SALAH">${isTkp ? `Belum Skor 5 (${total - score5Count})` : `Salah / Kosong (${total - correct})`}</button>
+                <button type="button" class="chip ${ex.reviewFilter === 'BENAR' ? 'active' : ''}" data-contoh-rev="BENAR">${isTkp ? `Skor 5 (${score5Count})` : `Benar (${correct})`}</button>
+              </div>
+            </div>
+            <div class="review-list">${reviewCardsHtml}</div>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    // Active Timed Exam Stage (1 question per screen, NO answers/explanations shown!)
+    const total = ex.items.length;
+    const q = ex.items[ex.index];
+    const picked = ex.answers[q.id];
+    const isFlagged = !!ex.flagged[q.id];
+    const isVisualOpts = Array.isArray(q.opsiVisual) && Figural;
+    const visualHtml =
+      q.visual && Figural
+        ? `<div class="question-visual" style="margin-bottom:12px;">${Figural.renderPromptVisual(q.visual)}</div>`
+        : '';
+
+    const optsHtml = q.opsi
+      .map((optText, oIdx) => {
+        const isSel = picked === oIdx;
+        if (isVisualOpts) {
+          return `
+          <button type="button" class="option-item option-visual-card ${isSel ? 'selected' : ''}" data-ce-opt="${oIdx}">
+            <div style="display:flex;align-items:center;gap:6px;">
+              <span class="opt-radio"></span>
+              <span class="opt-letter">${LETTERS[oIdx]}.</span>
+            </div>
+            <div>${Figural.renderCellSvg(q.opsiVisual[oIdx], 80)}</div>
+          </button>`;
+        }
+        return `
+        <button type="button" class="option-item ${isSel ? 'selected' : ''}" data-ce-opt="${oIdx}">
+          <span class="opt-radio"></span>
+          <span class="opt-letter">${LETTERS[oIdx]}.</span>
+          <span class="opt-text">${formatRichInline(optText)}</span>
+        </button>`;
+      })
+      .join('');
+
+    let answeredCount = 0;
+    let flaggedCount = 0;
+    const gridHtml = ex.items
+      .map((it, idx) => {
+        const hasAns = typeof ex.answers[it.id] === 'number';
+        const ragu = !!ex.flagged[it.id];
+        if (hasAns) answeredCount += 1;
+        if (ragu) flaggedCount += 1;
+        const cls = ['q-grid-btn', ragu ? 'ragu' : hasAns ? 'answered' : 'empty', idx === ex.index ? 'current' : '']
+          .filter(Boolean)
+          .join(' ');
+        return `<button type="button" class="${cls}" data-ce-jump="${idx}">${idx + 1}</button>`;
+      })
+      .join('');
+    const emptyCount = total - answeredCount;
+
+    const confirmHtml = ex.confirmFinish
+      ? `<div class="contoh-confirm-bar">
+          <span>${emptyCount > 0 ? `Masih ada ${emptyCount} soal belum dijawab.` : 'Semua soal sudah terjawab.'} Yakin selesai dan buka pembahasan?</span>
+          <div style="display:flex;gap:8px;">
+            <button type="button" id="btn-ce-confirm-finish" class="btn btn-danger btn-sm-action">Ya, Selesai &amp; Buka Pembahasan</button>
+            <button type="button" id="btn-ce-cancel-finish" class="btn btn-outline btn-sm-action">Batal</button>
+          </div>
+        </div>`
+      : ex.confirmExit
+        ? `<div class="contoh-confirm-bar">
+            <span>Keluar sekarang akan menghentikan timer dan menghapus jawaban sesi ini. Lanjut keluar?</span>
+            <div style="display:flex;gap:8px;">
+              <button type="button" id="btn-ce-confirm-exit" class="btn btn-danger btn-sm-action">Ya, Keluar</button>
+              <button type="button" id="btn-ce-cancel-exit" class="btn btn-outline btn-sm-action">Lanjutkan Ujian</button>
+            </div>
+          </div>`
+        : '';
+
+    const timerCls = ex.remainingSeconds <= 300 ? 'skb-timer-badge skb-timer-warn' : 'skb-timer-badge skb-timer-active';
+
+    panel.innerHTML = `
+      <div class="panel-title-bar">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <button type="button" id="btn-contoh-exit" class="btn btn-outline btn-sm-action" style="background:#fff;">← Keluar</button>
+          <span class="step-heading">${escHtml(ex.meta.title)} (${total} Soal)</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span id="contoh-timer-pill" class="${timerCls}" aria-live="polite">${formatCountdown(ex.remainingSeconds)}</span>
+          <button type="button" id="btn-ce-finish-top" class="btn btn-danger btn-sm-action">Selesai &amp; Lihat Pembahasan</button>
         </div>
       </div>
-      <div class="contoh-list">${cardsHtml}</div>
-      ${paginationHtml}
+      <div class="panel-body">
+        ${confirmHtml}
+        <div class="exam-layout">
+          <div class="question-area">
+            <div class="question-card">
+              <div class="question-meta">
+                <div class="question-meta-left">
+                  <span class="q-number">Soal No. ${ex.index + 1} dari ${total}</span>
+                  <span class="badge ${ex.meta.badge}">${escHtml(q.subtopik)}</span>
+                  ${q.pola ? `<span class="contoh-pola-badge">${escHtml(q.pola)}</span>` : ''}
+                </div>
+                <div class="question-meta-right">
+                  ${isFlagged ? '<span class="q-flag-status">Ragu-Ragu</span>' : ''}
+                  <div class="font-size-controls" role="group" aria-label="Ukuran teks soal">
+                    <button type="button" class="font-btn ${ex.fontSize === 'sm' ? 'active' : ''}" data-ce-font="sm">A-</button>
+                    <button type="button" class="font-btn ${ex.fontSize === 'md' ? 'active' : ''}" data-ce-font="md">A</button>
+                    <button type="button" class="font-btn ${ex.fontSize === 'lg' ? 'active' : ''}" data-ce-font="lg">A+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="question-body font-${ex.fontSize}">
+                <div class="question-text">${formatSoalHtml(q.soal)}</div>
+                ${visualHtml}
+                <div class="${isVisualOpts ? 'options-list options-visual-grid' : 'options-list'}">${optsHtml}</div>
+              </div>
+
+              <div class="question-actions">
+                <div class="qa-left">
+                  <button type="button" id="btn-ce-next" class="btn btn-bkn-save">${ex.index === total - 1 ? 'Simpan (Soal Terakhir)' : 'Simpan & Lanjut →'}</button>
+                  <button type="button" id="btn-ce-prev" class="btn btn-ghost" ${ex.index === 0 ? 'disabled' : ''}>← Sebelumnya</button>
+                </div>
+                <div class="qa-right">
+                  <button type="button" id="btn-ce-flag" class="btn btn-warning-outline">${isFlagged ? 'Batal Ragu-Ragu' : 'Tandai Ragu-Ragu'}</button>
+                  <button type="button" id="btn-ce-clear" class="btn btn-ghost">Kosongkan</button>
+                </div>
+              </div>
+            </div>
+            <div class="keyboard-hint">
+              <span>Pintasan keyboard: <code>A</code>–<code>E</code> pilih opsi • <code>←</code> / <code>→</code> pindah nomor • <code>R</code> tandai ragu-ragu</span>
+            </div>
+          </div>
+
+          <aside class="navigator-panel">
+            <div class="nav-panel-card">
+              <div class="nav-panel-head">
+                <h3>Nomor Soal ${escHtml(ex.kat)}</h3>
+                <p style="margin:4px 0 0;font-size:12px;color:var(--text-muted);">${answeredCount} terisi • ${flaggedCount} ragu • ${emptyCount} kosong</p>
+              </div>
+              <div class="question-grid">${gridHtml}</div>
+              <div style="margin-top:12px;">
+                <button type="button" id="btn-ce-finish-side" class="btn btn-danger" style="width:100%;">Selesai &amp; Lihat Pembahasan</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
     `;
   }
 
@@ -987,6 +1316,11 @@
     }
 
     panel.classList.remove('hidden');
+
+    if (state.activeId === 'contoh-session') {
+      renderContohSessionPanel(panel);
+      return;
+    }
 
     if (state.activeId === 'tool-shortcut-skd') {
       panel.innerHTML = `
@@ -1348,64 +1682,20 @@
 
     document.getElementById('input-materi-search').addEventListener('input', (e) => {
       state.query = e.target.value;
-      state.contohPage = 1;
       renderMenuSection();
     });
 
     const menuContainer = document.getElementById('materi-menu-container');
     menuContainer.addEventListener('change', (e) => {
-      if (e.target.id === 'select-contoh-sub') {
-        state.contohSub = e.target.value;
-        state.contohPage = 1;
-        renderMenuSection();
+      if (e.target.id === 'check-contoh-shuffle') {
+        state.contohShuffle = e.target.checked;
       }
     });
 
     menuContainer.addEventListener('click', (e) => {
-      const katChip = e.target.closest('[data-contoh-kat]');
-      if (katChip) {
-        state.contohKat = katChip.dataset.contohKat;
-        state.contohSub = 'ALL';
-        state.contohPage = 1;
-        renderMenuSection();
-        return;
-      }
-
-      if (e.target.id === 'btn-contoh-reveal-all') {
-        state.contohRevealAll = !state.contohRevealAll;
-        renderMenuSection();
-        return;
-      }
-
-      const pageBtn = e.target.closest('[data-contoh-page]');
-      if (pageBtn) {
-        state.contohPage = Number(pageBtn.dataset.contohPage);
-        renderMenuSection();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        return;
-      }
-
-      const toggleBtn = e.target.closest('[data-contoh-toggle]');
-      if (toggleBtn) {
-        const qid = toggleBtn.dataset.contohToggle;
-        const currentlyOpen = !!state.contohRevealAll || !!state.contohReveal[qid] || typeof state.contohPicked[qid] === 'number';
-        if (currentlyOpen) {
-          delete state.contohReveal[qid];
-          delete state.contohPicked[qid];
-          if (state.contohRevealAll) state.contohRevealAll = false;
-        } else {
-          state.contohReveal[qid] = true;
-        }
-        renderMenuSection();
-        return;
-      }
-
-      const optBtn = e.target.closest('[data-contoh-qid]');
-      if (optBtn) {
-        const qid = optBtn.dataset.contohQid;
-        state.contohPicked[qid] = Number(optBtn.dataset.contohOpt);
-        state.contohReveal[qid] = true;
-        renderMenuSection();
+      const startBtn = e.target.closest('[data-start-contoh]');
+      if (startBtn) {
+        startContohSession(startBtn.dataset.startContoh);
         return;
       }
 
@@ -1420,6 +1710,95 @@
 
     const detailPanel = document.getElementById('materi-detail-panel');
     detailPanel.addEventListener('click', (e) => {
+      if (e.target.id === 'btn-contoh-exit' || e.target.id === 'btn-contoh-exit-2') {
+        const ex = state.contohExam;
+        if (ex && !ex.finished && Object.keys(ex.answers).length > 0 && e.target.id === 'btn-contoh-exit') {
+          ex.confirmExit = true;
+          ex.confirmFinish = false;
+          renderDetailPanel();
+        } else {
+          exitContohSession();
+        }
+        return;
+      }
+      if (e.target.id === 'btn-ce-confirm-exit') {
+        exitContohSession();
+        return;
+      }
+      if (e.target.id === 'btn-ce-cancel-exit' && state.contohExam) {
+        state.contohExam.confirmExit = false;
+        renderDetailPanel();
+        return;
+      }
+      if ((e.target.id === 'btn-contoh-retry' || e.target.id === 'btn-contoh-retry-2') && state.contohExam) {
+        startContohSession(state.contohExam.kat);
+        return;
+      }
+      if ((e.target.id === 'btn-ce-finish-top' || e.target.id === 'btn-ce-finish-side') && state.contohExam && !state.contohExam.finished) {
+        state.contohExam.confirmFinish = true;
+        state.contohExam.confirmExit = false;
+        renderDetailPanel();
+        return;
+      }
+      if (e.target.id === 'btn-ce-confirm-finish') {
+        finishContohSession(false);
+        return;
+      }
+      if (e.target.id === 'btn-ce-cancel-finish' && state.contohExam) {
+        state.contohExam.confirmFinish = false;
+        renderDetailPanel();
+        return;
+      }
+      const ceFont = e.target.closest('[data-ce-font]');
+      if (ceFont && state.contohExam) {
+        state.contohExam.fontSize = ceFont.dataset.ceFont;
+        renderDetailPanel();
+        return;
+      }
+      const ceOpt = e.target.closest('[data-ce-opt]');
+      if (ceOpt && state.contohExam && !state.contohExam.finished) {
+        const q = state.contohExam.items[state.contohExam.index];
+        state.contohExam.answers[q.id] = Number(ceOpt.dataset.ceOpt);
+        renderDetailPanel();
+        return;
+      }
+      const ceJump = e.target.closest('[data-ce-jump]');
+      if (ceJump && state.contohExam && !state.contohExam.finished) {
+        state.contohExam.index = Number(ceJump.dataset.ceJump);
+        state.contohExam.confirmFinish = false;
+        renderDetailPanel();
+        return;
+      }
+      if (e.target.id === 'btn-ce-prev' && state.contohExam && state.contohExam.index > 0) {
+        state.contohExam.index -= 1;
+        renderDetailPanel();
+        return;
+      }
+      if (e.target.id === 'btn-ce-next' && state.contohExam && state.contohExam.index < state.contohExam.items.length - 1) {
+        state.contohExam.index += 1;
+        renderDetailPanel();
+        return;
+      }
+      if (e.target.id === 'btn-ce-flag' && state.contohExam && !state.contohExam.finished) {
+        const q = state.contohExam.items[state.contohExam.index];
+        if (state.contohExam.flagged[q.id]) delete state.contohExam.flagged[q.id];
+        else state.contohExam.flagged[q.id] = true;
+        renderDetailPanel();
+        return;
+      }
+      if (e.target.id === 'btn-ce-clear' && state.contohExam && !state.contohExam.finished) {
+        const q = state.contohExam.items[state.contohExam.index];
+        delete state.contohExam.answers[q.id];
+        renderDetailPanel();
+        return;
+      }
+      const ceRev = e.target.closest('[data-contoh-rev]');
+      if (ceRev && state.contohExam && state.contohExam.finished) {
+        state.contohExam.reviewFilter = ceRev.dataset.contohRev;
+        renderDetailPanel();
+        return;
+      }
+
       if (e.target.id === 'btn-close-mat-detail') {
         state.activeId = null;
         renderMenuSection();
@@ -1498,6 +1877,32 @@
         state.glossaryCat = chip.dataset.matGlosCat;
         document.querySelectorAll('[data-mat-glos-cat]').forEach((b) => b.classList.toggle('active', b === chip));
         renderGlossaryInside('materi-glossary-grid');
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      const ex = state.contohExam;
+      if (state.activeId !== 'contoh-session' || !ex || ex.finished) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const tag = (e.target && e.target.tagName) || '';
+      if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+
+      const idx = LETTERS.indexOf(e.key.toUpperCase());
+      if (idx >= 0) {
+        const q = ex.items[ex.index];
+        ex.answers[q.id] = idx;
+        renderDetailPanel();
+      } else if (e.key === 'ArrowRight' && ex.index < ex.items.length - 1) {
+        ex.index += 1;
+        renderDetailPanel();
+      } else if (e.key === 'ArrowLeft' && ex.index > 0) {
+        ex.index -= 1;
+        renderDetailPanel();
+      } else if (e.key.toUpperCase() === 'R') {
+        const q = ex.items[ex.index];
+        if (ex.flagged[q.id]) delete ex.flagged[q.id];
+        else ex.flagged[q.id] = true;
+        renderDetailPanel();
       }
     });
 
