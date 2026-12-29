@@ -351,7 +351,7 @@
     host.innerHTML = `
       <div class="panel-box" style="margin-bottom:14px;">
         <div class="panel-title-bar panel-title-bar-light">
-          <span class="step-heading">Dasbor Progres Harian — Khusus Tryout SKB Analis SDMA</span>
+          <span class="step-heading">Tryout SKB — Analis SDMA</span>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
             <select id="select-prog-skb-filter" class="select-input" style="width:auto;padding:5px 10px;font-size:12.5px;" aria-label="Filter riwayat SKB">
               <option value="ALL" ${state.skbFilter === 'ALL' ? 'selected' : ''}>Semua Paket (${allHist.length})</option>
@@ -403,7 +403,7 @@
           ? `<div class="panel-box">
               <div class="panel-body" style="text-align:center;padding:28px 18px;">
                 <h3 style="margin:0 0 6px;color:var(--navy);">Belum Ada Riwayat Tryout SKB</h3>
-                <p style="margin:0 0 14px;color:var(--text-muted);font-size:13.5px;">Kerjakan minimal 1 paket Try Out di menu <strong>Tryout SKB</strong> lalu klik <strong>Selesai &amp; Hitung Nilai</strong>. Latihan drill di halaman Materi tidak dicampur ke sini.</p>
+                <p style="margin:0 0 14px;color:var(--text-muted);font-size:13.5px;">Kerjakan salah satu paket di menu <strong>Tryout SKB</strong> untuk melihat grafik perkembangan nilai harianmu.</p>
                 <a href="skb.html?to=to1" class="btn btn-bkn-save">Mulai Try Out 1 Sekarang →</a>
               </div>
             </div>`
@@ -475,7 +475,7 @@
         <div class="panel-box">
           <div class="panel-body" style="text-align:center;padding:28px 18px;">
             <h3 style="margin:0 0 6px;color:var(--navy);">Belum Ada Riwayat Tryout SKD</h3>
-            <p style="margin:0 0 14px;color:var(--text-muted);font-size:13.5px;">Kerjakan salah satu dari <strong>8 Paket Tryout CAT SKD (110 soal)</strong> di menu <strong>Tryout SKD</strong> untuk merekam progres harian TWK, TIU, TKP, dan status Passing Grade. Latihan drill di halaman Materi dicatat terpisah.</p>
+            <p style="margin:0 0 14px;color:var(--text-muted);font-size:13.5px;">Kerjakan salah satu dari <strong>8 paket Tryout SKD</strong> untuk memantau skor harian TWK, TIU, TKP, dan status Passing Grade.</p>
             <a href="index.html" class="btn btn-bkn-save">Buka Tryout SKD Sekarang →</a>
           </div>
         </div>`;
@@ -646,7 +646,7 @@
     host.innerHTML = `
       <div class="panel-box" style="margin-bottom:14px;">
         <div class="panel-title-bar panel-title-bar-light">
-          <span class="step-heading">Dasbor Progres Harian — Khusus Tryout CAT SKD</span>
+          <span class="step-heading">Tryout SKD</span>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
             ${
               quickRuns.length > 0
@@ -771,7 +771,7 @@
         <div class="panel-box">
           <div class="panel-body" style="text-align:center;padding:28px 18px;">
             <h3 style="margin:0 0 6px;color:var(--navy);">Belum Ada Progres Latihan Drill &amp; Contoh Soal</h3>
-            <p style="margin:0 0 14px;color:var(--text-muted);font-size:13.5px;">Kerjakan contoh soal &amp; drill mandiri di menu <strong>Materi &amp; Drill</strong> (${DEFAULT_DRILL_TOTAL_BANK} soal across 25 modul). Progres ini khusus memantau ketuntasan belajar dan <strong>tidak dicampur</strong> ke skor Tryout SKD maupun SKB.</p>
+            <p style="margin:0 0 14px;color:var(--text-muted);font-size:13.5px;">Mulai latihan di menu <strong>Materi &amp; Drill</strong> (${DEFAULT_DRILL_TOTAL_BANK} soal di 25 modul) untuk melacak ketuntasan belajarmu.</p>
             <a href="materi.html" class="btn btn-bkn-save">Buka Materi &amp; Drill Sekarang →</a>
           </div>
         </div>`;
@@ -888,7 +888,7 @@
     host.innerHTML = `
       <div class="panel-box" style="margin-bottom:14px;">
         <div class="panel-title-bar panel-title-bar-light">
-          <span class="step-heading">Dasbor Ketuntasan Drill &amp; Contoh Soal (Terpisah dari Tryout)</span>
+          <span class="step-heading">Latihan Drill</span>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
             <a href="materi.html" class="btn btn-outline btn-sm-action">Buka Materi &amp; Drill</a>
             <button type="button" id="btn-reset-drill-hist" class="btn btn-ghost btn-sm-action" style="color:#b91c1c;">${
@@ -939,7 +939,7 @@
         </div>
         <div class="panel-body">
           <div class="skb-prog-chart-wrap">${buildTrendSvg(chartPoints, 'Grafik ketepatan drill harian', 75)}</div>
-          <p class="calc-hint" style="margin-top:8px;">Menampilkan persentase ketepatan soal drill yang Anda kerjakan tiap hari. Angka ini murni untuk memantau pemahaman konsep belajar, bukan nilai ujian CAT.</p>
+          <p class="calc-hint" style="margin-top:8px;">Persentase ketepatan latihan drill per hari.</p>
         </div>
       </div>
 

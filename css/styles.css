@@ -1681,7 +1681,8 @@ table.data-table tbody tr:nth-child(even) {
 .site-footer {
   border-top: 1px solid var(--border);
   background: var(--surface);
-  padding: 14px 0;
+  padding: 16px 0;
+  margin-top: 20px;
   font-size: 12px;
   color: var(--text-muted);
 }
@@ -1689,7 +1690,8 @@ table.data-table tbody tr:nth-child(even) {
 .site-footer-inner {
   display: flex;
   justify-content: space-between;
-  gap: 10px;
+  align-items: center;
+  gap: 8px 16px;
   flex-wrap: wrap;
 }
 
@@ -2892,13 +2894,14 @@ table.data-table tbody tr:nth-child(even) {
 
 /* ==================== CLEAN DE-CLUTTERED LAYOUTS (KALKULATOR & SKB) ==================== */
 .portal-header-compact {
-  padding: 16px 20px;
+  padding: 14px 20px;
   margin-bottom: 14px;
 }
 
 .portal-header-compact h1 {
   font-size: 20px;
-  margin-bottom: 3px;
+  letter-spacing: -0.015em;
+  margin-bottom: 2px;
 }
 
 .portal-header-compact p {

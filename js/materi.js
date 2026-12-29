@@ -637,7 +637,7 @@
     if (badge) {
       if (state.group === 'skd') badge.textContent = '13 Modul + 3 Alat';
       else if (state.group === 'skb') badge.textContent = '12 Regulasi + Kamus';
-      else if (state.group === 'contoh') badge.textContent = '3 Paket Terpisah × 40 Soal';
+      else if (state.group === 'contoh') badge.textContent = '3 × 40 Soal';
       else if (state.group === 'kisi') badge.textContent = 'KepmenPANRB 674/2026';
       else badge.textContent = '25 Modul + 5 Alat Bantu';
     }
@@ -646,8 +646,8 @@
     if (headingEl) {
       headingEl.textContent =
         state.group === 'contoh'
-          ? 'Pilih Kategori Contoh Soal (Dipisah per Subtes & Bertimer)'
-          : 'Pilih Topik atau Regulasi untuk Membuka Materi & Drill';
+          ? 'Pilih Subtes Contoh Soal'
+          : 'Pilih Topik atau Regulasi';
     }
 
     container.innerHTML = getMenuCardsHtml();
@@ -750,14 +750,12 @@
         <article class="contoh-set-card">
           <div class="contoh-set-top">
             <span class="badge ${meta.badge}">${escHtml(kat)}</span>
-            <span class="badge badge-blue">Mode Tryout</span>
+            <span class="calc-hint" style="display:inline;font-weight:700;">${meta.minutes} Menit</span>
           </div>
           <h3 class="contoh-set-title">${escHtml(meta.title)}</h3>
           <p class="contoh-set-desc">${escHtml(meta.desc)}</p>
           <div class="contoh-set-meta">
             <span>${count} Soal</span>
-            <span>•</span>
-            <span>${meta.minutes} Menit</span>
             <span>•</span>
             <span>~${perQSec} dtk/soal</span>
           </div>
@@ -771,9 +769,9 @@
       <div class="contoh-setup-bar">
         <label class="checkbox-row" style="color:var(--navy);font-weight:600;">
           <input type="checkbox" id="check-contoh-shuffle" ${state.contohShuffle ? 'checked' : ''} />
-          <span>Acak urutan soal saat mulai</span>
+          <span>Acak urutan soal</span>
         </label>
-        <span>Jawaban &amp; pembahasan <strong>disembunyikan</strong> selama timer berjalan dan baru dibuka setelah klik <strong>Selesai</strong> (tidak memengaruhi progres Drill/Tryout).</span>
+        <span>Kunci &amp; pembahasan dibuka setelah ujian selesai.</span>
       </div>
     `;
   }
@@ -917,7 +915,7 @@
           <div class="card result-summary-card" style="margin-bottom:14px;">
             <div class="result-top">
               <div>
-                <span class="badge ${ex.isTimeout ? 'badge-amber' : 'badge-emerald'}">${ex.isTimeout ? 'Waktu Habis — Otomatis Diselesaikan' : 'Selesai • Pembahasan Terbuka'}</span>
+                <span class="badge ${ex.isTimeout ? 'badge-amber' : 'badge-emerald'}">${ex.isTimeout ? 'Waktu Habis' : 'Selesai'}</span>
                 <h2 style="margin:6px 0 4px;color:var(--navy);">Skor ${escHtml(ex.kat)}: ${totalPts} / ${maxPts}</h2>
                 <p style="margin:0;color:var(--text-muted);font-size:13.5px;">${
                   isTkp
@@ -1332,7 +1330,7 @@
           <a href="index.html" class="btn btn-bkn-save btn-sm-action">Simulasi CAT SKD →</a>
         </div>
         <div class="panel-body mat-reading-body">
-          <p class="skb-mod-desc">Pustaka universal trik cepat CAT SKD BKN (tidak terbatas pada soal di portal ini) lengkap dengan <strong>contoh perhitungan/eliminasi mini</strong> di setiap trik agar langsung bisa dipraktikkan.</p>
+          <p class="skb-mod-desc">Ringkasan strategi waktu, rumus cepat, dan contoh singkat untuk soal TWK, TIU, dan TKP.</p>
 
           <details class="mat-sec-collapse" open>
             <summary>1. Strategi Waktu 100 Menit &amp; Aturan 60 Detik <span class="badge badge-emerald">Wajib</span></summary>
