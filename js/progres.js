@@ -10,7 +10,7 @@
     { id: 'to4', label: 'Try Out 4', sub: 'Paket Harian 4 • 50 Soal • 45 mnt' }
   ];
 
-  const DEFAULT_DRILL_TOTAL_BANK = 507;
+  const DEFAULT_DRILL_TOTAL_BANK = 567;
 
   const state = {
     activeTab: 'skd',

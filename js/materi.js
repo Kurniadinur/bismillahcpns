@@ -15,6 +15,13 @@
     ...(appNs.DATA_DRILLING_SKB || [])
   ];
 
+  const CONTOH_BANK = [
+    ...(appNs.DATA_CONTOH_TWK || []),
+    ...(appNs.DATA_CONTOH_TIU || []),
+    ...(appNs.DATA_CONTOH_TKP || [])
+  ];
+  const CONTOH_PAGE_SIZE = 15;
+
   // Materi & Drill memakai bank soal drill mandiri (terpisah dari paket Tryout SKD/SKB agar tidak plek ketiplek sama)
   const Q_BY_ID = new Map(DRILL_BANK.map((q) => [q.id, q]));
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
@@ -66,7 +73,13 @@
     drillAnswers: {},
     drillProgress: { answers: {}, catalog: [] },
     glossaryQuery: '',
-    glossaryCat: 'ALL'
+    glossaryCat: 'ALL',
+    contohKat: 'ALL',
+    contohSub: 'ALL',
+    contohPage: 1,
+    contohReveal: {},
+    contohPicked: {},
+    contohRevealAll: false
   };
 
   function getLocalDateKey(dateObj) {
@@ -560,6 +573,10 @@
       blocks.push(renderKisiFullHtml());
     }
 
+    if (state.group === 'contoh') {
+      blocks.push(renderContohBankHtml());
+    }
+
     return blocks.length
       ? blocks.join('')
       : '<p style="color:var(--text-muted);margin:10px 0;">Tidak ada modul atau istilah yang cocok dengan kata kunci pencarian.</p>';
@@ -585,11 +602,171 @@
     if (badge) {
       if (state.group === 'skd') badge.textContent = '13 Modul + 3 Alat';
       else if (state.group === 'skb') badge.textContent = '12 Regulasi + Kamus';
+      else if (state.group === 'contoh') badge.textContent = `${CONTOH_BANK.length} Contoh Soal HOTS`;
       else if (state.group === 'kisi') badge.textContent = 'KepmenPANRB 674/2026';
       else badge.textContent = '25 Modul + 5 Alat Bantu';
     }
 
+    const headingEl = document.getElementById('materi-grid-heading');
+    if (headingEl) {
+      headingEl.textContent =
+        state.group === 'contoh'
+          ? 'Bank Contoh Soal & Pembahasan HOTS (Di Luar Drill & Tryout)'
+          : 'Pilih Topik atau Regulasi untuk Membuka Materi & Drill';
+    }
+
     container.innerHTML = getMenuCardsHtml();
+  }
+
+  function getFilteredContoh() {
+    const q = state.query.trim().toLowerCase();
+    return CONTOH_BANK.filter((it) => {
+      if (state.contohKat !== 'ALL' && it.kategori !== state.contohKat) return false;
+      if (state.contohSub !== 'ALL' && it.subtopik !== state.contohSub) return false;
+      if (!q) return true;
+      return `${it.id} ${it.kategori} ${it.subtopik} ${it.pola || ''} ${it.soal} ${it.pembahasan}`.toLowerCase().includes(q);
+    });
+  }
+
+  function renderContohBankHtml() {
+    const countAll = CONTOH_BANK.length;
+    const countTwk = CONTOH_BANK.filter((x) => x.kategori === 'TWK').length;
+    const countTiu = CONTOH_BANK.filter((x) => x.kategori === 'TIU').length;
+    const countTkp = CONTOH_BANK.filter((x) => x.kategori === 'TKP').length;
+
+    const subOptions = [
+      ...new Set(
+        CONTOH_BANK.filter((x) => state.contohKat === 'ALL' || x.kategori === state.contohKat).map((x) => x.subtopik)
+      )
+    ];
+    if (state.contohSub !== 'ALL' && !subOptions.includes(state.contohSub)) state.contohSub = 'ALL';
+
+    const filtered = getFilteredContoh();
+    const totalPages = Math.max(1, Math.ceil(filtered.length / CONTOH_PAGE_SIZE));
+    if (state.contohPage > totalPages) state.contohPage = totalPages;
+    if (state.contohPage < 1) state.contohPage = 1;
+
+    const startIdx = (state.contohPage - 1) * CONTOH_PAGE_SIZE;
+    const pageItems = filtered.slice(startIdx, startIdx + CONTOH_PAGE_SIZE);
+
+    const cardsHtml = pageItems.length
+      ? pageItems
+          .map((q, idxOnPage) => {
+            const no = startIdx + idxOnPage + 1;
+            const isTkp = q.kategori === 'TKP' && Array.isArray(q.bobot);
+            const bestIdx = isTkp ? q.bobot.indexOf(5) : q.kunci;
+            const picked = state.contohPicked[q.id];
+            const hasPick = typeof picked === 'number';
+            const isOpen = !!state.contohRevealAll || !!state.contohReveal[q.id] || hasPick;
+            const isVisualOpts = Array.isArray(q.opsiVisual) && Figural;
+            const visualHtml =
+              q.visual && Figural
+                ? `<div class="question-visual" style="margin-bottom:12px;">${Figural.renderPromptVisual(q.visual)}</div>`
+                : '';
+
+            const optsHtml = q.opsi
+              .map((optText, oIdx) => {
+                let cls = 'option-item';
+                if (isVisualOpts) cls += ' option-visual-card';
+                if (isOpen) {
+                  if (oIdx === bestIdx) cls += ' option-correct';
+                  else if (hasPick && oIdx === picked && oIdx !== bestIdx) cls += ' option-wrong';
+                }
+                const weightTag =
+                  isOpen && isTkp
+                    ? `<span class="badge ${q.bobot[oIdx] === 5 ? 'badge-emerald' : q.bobot[oIdx] === 4 ? 'badge-blue' : 'badge-amber'}" style="margin-left:auto;">Poin ${q.bobot[oIdx]}</span>`
+                    : '';
+                if (isVisualOpts) {
+                  return `
+                  <button type="button" class="${cls}" data-contoh-qid="${escHtml(q.id)}" data-contoh-opt="${oIdx}">
+                    <div style="display:flex;align-items:center;gap:6px;">
+                      <span class="opt-radio"></span>
+                      <span class="opt-letter">${LETTERS[oIdx]}.</span>
+                    </div>
+                    <div>${Figural.renderCellSvg(q.opsiVisual[oIdx], 76)}</div>
+                  </button>`;
+                }
+                return `
+                <button type="button" class="${cls}" data-contoh-qid="${escHtml(q.id)}" data-contoh-opt="${oIdx}">
+                  <span class="opt-radio"></span>
+                  <span class="opt-letter">${LETTERS[oIdx]}.</span>
+                  <span class="opt-text">${formatRichInline(optText)}</span>
+                  ${weightTag}
+                </button>`;
+              })
+              .join('');
+
+            const statusBadge = hasPick
+              ? isTkp
+                ? `<span class="badge ${q.bobot[picked] === 5 ? 'badge-emerald' : q.bobot[picked] === 4 ? 'badge-blue' : 'badge-amber'}">Poin ${q.bobot[picked]}/5 • Pilihan ${LETTERS[picked]}</span>`
+                : `<span class="badge ${picked === bestIdx ? 'badge-emerald' : 'badge-rose'}">${picked === bestIdx ? 'Pilihan Tepat!' : `Pilihan ${LETTERS[picked]} (Kurang Tepat)`}</span>`
+              : `<span class="badge badge-blue">${isTkp ? `Poin 5: ${LETTERS[bestIdx]}` : `Kunci: ${LETTERS[bestIdx]}`}</span>`;
+
+            const explainHtml = isOpen
+              ? `<div class="instant-explain" style="margin-top:12px;">
+                  <div class="explain-head">
+                    ${statusBadge}
+                    <strong>${isTkp ? `Terbaik: ${LETTERS[bestIdx]}` : `Jawaban Benar: ${LETTERS[bestIdx]}`}</strong>
+                  </div>
+                  <p class="explain-body">${formatRichInline(q.pembahasan)}</p>
+                </div>`
+              : '';
+
+            return `
+            <article class="contoh-card">
+              <div class="contoh-card-head">
+                <div class="contoh-card-meta">
+                  <span class="badge ${klasterBadgeClass(q.kategori)}">${escHtml(q.kategori)}</span>
+                  <strong style="font-size:13px;color:var(--navy);">#${no} • ${escHtml(q.id)}</strong>
+                  <span class="calc-hint" style="display:inline;">${escHtml(q.subtopik)}</span>
+                </div>
+                ${q.pola ? `<span class="contoh-pola-badge">${escHtml(q.pola)}</span>` : ''}
+              </div>
+              <p class="mat-drill-stem">${formatSoalHtml(q.soal)}</p>
+              ${visualHtml}
+              <div class="${isVisualOpts ? 'options-list options-visual-grid' : 'options-list'}">${optsHtml}</div>
+              <div class="contoh-card-actions">
+                <button type="button" class="btn ${isOpen ? 'btn-outline' : 'btn-primary'} btn-sm-action" data-contoh-toggle="${escHtml(q.id)}">
+                  ${isOpen ? 'Sembunyikan Pembahasan' : 'Lihat Kunci & Pembahasan'}
+                </button>
+                <span class="calc-hint" style="display:inline;">Klik opsi A–E untuk uji cepat (tidak memengaruhi progres Drill/Tryout)</span>
+              </div>
+              ${explainHtml}
+            </article>`;
+          })
+          .join('')
+      : '<p style="color:var(--text-muted);margin:10px 0;">Tidak ada contoh soal yang cocok dengan filter atau kata kunci pencarian.</p>';
+
+    const paginationHtml =
+      filtered.length > CONTOH_PAGE_SIZE
+        ? `<div class="contoh-pagination">
+            <button type="button" class="btn btn-outline btn-sm-action" data-contoh-page="${state.contohPage - 1}" ${state.contohPage === 1 ? 'disabled' : ''}>← Sebelumnya</button>
+            <span class="contoh-page-info">Menampilkan ${startIdx + 1}–${Math.min(startIdx + CONTOH_PAGE_SIZE, filtered.length)} dari ${filtered.length} contoh soal (Hal. ${state.contohPage}/${totalPages})</span>
+            <button type="button" class="btn btn-outline btn-sm-action" data-contoh-page="${state.contohPage + 1}" ${state.contohPage === totalPages ? 'disabled' : ''}>Berikutnya →</button>
+          </div>`
+        : `<div class="contoh-pagination"><span class="contoh-page-info">Menampilkan ${filtered.length} contoh soal</span></div>`;
+
+    return `
+      <div class="contoh-toolbar">
+        <div class="nav-filter-row" style="margin:0;">
+          <button type="button" class="chip ${state.contohKat === 'ALL' ? 'active' : ''}" data-contoh-kat="ALL">Semua (${countAll})</button>
+          <button type="button" class="chip ${state.contohKat === 'TWK' ? 'active' : ''}" data-contoh-kat="TWK">TWK (${countTwk})</button>
+          <button type="button" class="chip ${state.contohKat === 'TIU' ? 'active' : ''}" data-contoh-kat="TIU">TIU (${countTiu})</button>
+          <button type="button" class="chip ${state.contohKat === 'TKP' ? 'active' : ''}" data-contoh-kat="TKP">TKP (${countTkp})</button>
+        </div>
+        <div class="contoh-toolbar-right">
+          <select id="select-contoh-sub" class="select-input" style="width:auto;padding:5px 10px;font-size:12.5px;" aria-label="Filter subtopik contoh soal">
+            <option value="ALL" ${state.contohSub === 'ALL' ? 'selected' : ''}>Semua Subtopik</option>
+            ${subOptions.map((s) => `<option value="${escHtml(s)}" ${state.contohSub === s ? 'selected' : ''}>${escHtml(s)}</option>`).join('')}
+          </select>
+          <button type="button" id="btn-contoh-reveal-all" class="btn btn-outline btn-sm-action">
+            ${state.contohRevealAll ? 'Tutup Semua Pembahasan' : 'Buka Semua Pembahasan'}
+          </button>
+        </div>
+      </div>
+      <div class="contoh-list">${cardsHtml}</div>
+      ${paginationHtml}
+    `;
   }
 
   function renderDrillStepper(modObj, drillIds) {
@@ -1171,10 +1348,67 @@
 
     document.getElementById('input-materi-search').addEventListener('input', (e) => {
       state.query = e.target.value;
+      state.contohPage = 1;
       renderMenuSection();
     });
 
-    document.getElementById('materi-menu-container').addEventListener('click', (e) => {
+    const menuContainer = document.getElementById('materi-menu-container');
+    menuContainer.addEventListener('change', (e) => {
+      if (e.target.id === 'select-contoh-sub') {
+        state.contohSub = e.target.value;
+        state.contohPage = 1;
+        renderMenuSection();
+      }
+    });
+
+    menuContainer.addEventListener('click', (e) => {
+      const katChip = e.target.closest('[data-contoh-kat]');
+      if (katChip) {
+        state.contohKat = katChip.dataset.contohKat;
+        state.contohSub = 'ALL';
+        state.contohPage = 1;
+        renderMenuSection();
+        return;
+      }
+
+      if (e.target.id === 'btn-contoh-reveal-all') {
+        state.contohRevealAll = !state.contohRevealAll;
+        renderMenuSection();
+        return;
+      }
+
+      const pageBtn = e.target.closest('[data-contoh-page]');
+      if (pageBtn) {
+        state.contohPage = Number(pageBtn.dataset.contohPage);
+        renderMenuSection();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+
+      const toggleBtn = e.target.closest('[data-contoh-toggle]');
+      if (toggleBtn) {
+        const qid = toggleBtn.dataset.contohToggle;
+        const currentlyOpen = !!state.contohRevealAll || !!state.contohReveal[qid] || typeof state.contohPicked[qid] === 'number';
+        if (currentlyOpen) {
+          delete state.contohReveal[qid];
+          delete state.contohPicked[qid];
+          if (state.contohRevealAll) state.contohRevealAll = false;
+        } else {
+          state.contohReveal[qid] = true;
+        }
+        renderMenuSection();
+        return;
+      }
+
+      const optBtn = e.target.closest('[data-contoh-qid]');
+      if (optBtn) {
+        const qid = optBtn.dataset.contohQid;
+        state.contohPicked[qid] = Number(optBtn.dataset.contohOpt);
+        state.contohReveal[qid] = true;
+        renderMenuSection();
+        return;
+      }
+
       const btn = e.target.closest('[data-mat-id]');
       if (!btn) return;
       state.activeId = btn.dataset.matId;
@@ -1281,7 +1515,7 @@
 
     const params = new URLSearchParams(window.location.search);
     const g = params.get('group');
-    if (g === 'skd' || g === 'skb' || g === 'kisi' || g === 'all') {
+    if (g === 'skd' || g === 'skb' || g === 'contoh' || g === 'kisi' || g === 'all') {
       state.group = g;
       document.querySelectorAll('[data-mat-group]').forEach((b) => {
         const on = b.dataset.matGroup === g;
